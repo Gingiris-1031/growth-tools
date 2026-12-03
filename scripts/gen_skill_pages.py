@@ -75,7 +75,18 @@ def jsonld(s):
 
 def render(s):
     url = f"{SITE}/skills/{s['slug']}/"
-    install_command = f"npx skills add {s['install']}" + (f" --skill {s['install_skill']}" if s.get('install_skill') else "")
+    skill_name = s.get('install_skill') or s['install'].rsplit('/', 1)[-1]
+    install_command = f"npx -y skills add Gingiris-1031/gingiris-skills --skill {skill_name}"
+    onboarding_html = f"""<section id="try-and-install"><h2>Browse, try or install</h2>
+      <p class="body">Run these commands in a terminal with Node.js/npm. Give the business task to your AI assistant afterwards. 在终端浏览或安装，再到助手中提交任务。</p>
+      <h3>1. Browse the collection · 查看技能</h3><pre class="usage-command">npx -y skills add Gingiris-1031/gingiris-skills -l</pre>
+      <p class="body">CLI 1.10.0 listed 66 skills with descriptions on 2026-12-03. The inventory may change.</p>
+      <h3>2. Try this skill · 无需正式安装</h3><pre class="usage-command">npx -y skills use Gingiris-1031/gingiris-skills@{skill_name}</pre>
+      <p class="body">This prints a prompt and may download reference files to a temporary directory. Give the prompt plus your materials to your assistant. It does not execute the task by itself. 临时试用可能下载参考文件，并非完全不落文件。</p>
+      <h3>3. Install for repeated use · 正式安装</h3><pre class="usage-command">{install_command}</pre>
+      <p class="body">Choose your assistant when prompted. Default: current project; add <code>-g</code> for user-level installation. <code>npx -y</code> accepts npm downloads, not skill-install choices. Then ask the assistant to use <code>{skill_name}</code> with your task and sources.</p>
+      <p class="body"><a href="https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/USAGE.md">Full usage and troubleshooting guide</a> · <a href="https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/USAGE.zh-CN.md">中文使用教程</a></p>
+    </section>"""
     usage_html = ""
     if s.get("usage"):
         u = s["usage"]
@@ -179,6 +190,7 @@ def render(s):
   .hero {{ padding:40px 0 8px; text-align:center; }}
   .hero h1 {{ font-size:clamp(28px,5vw,44px); font-weight:800; line-height:1.15; letter-spacing:-0.02em; margin-bottom:16px; }}
   .hero .tag-line {{ font-size:18px; color:var(--text-secondary); margin:0 auto 28px; max-width:660px; }}
+  .usage-command {{ white-space:pre-wrap; overflow-wrap:anywhere; padding:16px; border:1px solid var(--border); border-radius:8px; }}
   .meta-install {{ display:inline-flex; align-items:center; gap:10px; background:var(--code-bg); color:var(--code-text); font-family:'JetBrains Mono',monospace; font-size:15px; padding:12px 14px 12px 20px; border-radius:8px; }}
   .meta-install b {{ color:#4ade80; font-weight:500; }}
   .copy-btn {{ background:transparent; border:1px solid #374151; color:var(--code-text); font:inherit; font-size:13px; padding:5px 11px; border-radius:6px; cursor:pointer; transition:background .15s; }}
@@ -269,7 +281,7 @@ def render(s):
       <h1>{html.escape(s['h1'])}</h1>
       <p class="tag-line">{s['tagline']}</p>
       <div class="meta-install" id="install">
-        <span>npx skills add <b>{s['install']}</b>{(' --skill ' + s['install_skill']) if s.get('install_skill') else ''}</span>
+        <span>{install_command}</span>
         <button class="copy-btn" onclick="navigator.clipboard.writeText('{install_command}').then(()=>{{this.classList.add('copied');this.textContent='✓ copied'}}).catch(()=>{{this.textContent='Select command to copy'}})">copy</button>
       </div>
       <p class="body">Workflow guide updated {html.escape(str(s.get("updated", "2026-11-11")))} · <a href="https://github.com/{s['install']}/tree/main/skills/{s.get('install_skill', s['hf'])}">Maintained source and prerequisites</a></p>
@@ -299,6 +311,7 @@ def render(s):
       </tbody></table></div>
     </section>
 
+{onboarding_html}
 {usage_html}
     <section>
       <h2>{s['howto']['title']}</h2>

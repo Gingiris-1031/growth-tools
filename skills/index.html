@@ -350,7 +350,7 @@
           "name": "What are AI Agent Skills?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AI Agent Skills are reusable text-based instructions (SKILL.md files) that you install into your AI coding agent (Claude Code, Cursor, OpenClaw, Codex). Once installed, the agent loads the skill automatically when your question matches its trigger. Each Gingiris skill is a battle-tested growth playbook — installing one is like adding a specialist consultant to your agent."
+            "text": "AI Agent Skills are reusable instructions and supporting resources for compatible assistants. Discovery and loading depend on the host; explicitly naming the skill is a useful first step. Results depend on supplied evidence, available tools and review. Installation does not provide account credentials or publishing authorization."
           }
         },
         {
@@ -358,7 +358,7 @@
           "name": "How do I install these skills?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Install via skills.sh CLI: npx skills add Gingiris-1031/<slug> — works with any AI agent (Claude Code, Cursor, OpenClaw, Codex). The downloadable community skills are open-source under the MIT License and also available on Hugging Face."
+            "text": "Browse with npx -y skills add Gingiris-1031/gingiris-skills -l. To install one skill, run npx -y skills add Gingiris-1031/gingiris-skills --skill SKILL_NAME and select a supported assistant. Installation defaults to the current project; add -g for user-level scope. For temporary use, run npx -y skills use Gingiris-1031/gingiris-skills@SKILL_NAME, then give its prompt and your materials to your assistant. Temporary reference files may be downloaded."
           }
         },
         {
@@ -698,7 +698,24 @@
             <p>Installed a skill? <a href="/guides/ai-agent-skill-evaluation/">Test its outputs, evidence and permissions</a> before using it for real work. <a href="/zh/guides/ai-agent-skill-evaluation/">中文验收指南</a></p>
             <p class="tag-line">Browse 46 skills and playbooks for SEO, GEO, launches, open-source growth, SaaS GTM and starting a one-person business. Start with one task and use the install command on its card.</p>
             <p class="answer-block"><strong>What are Gingiris AI Agent Skills?</strong> They are reusable, open-source execution playbooks for Claude Code, Codex, Cursor and other compatible AI agents. Each skill turns a growth task into scoped steps, evidence checks and a concrete deliverable; the router below selects the narrowest skill for your goal.</p>
-            <div class="meta-install" data-cmd="npx skills add Gingiris-1031/gingiris-skills --skill gr" id="meta-install">npx skills add Gingiris-1031/gingiris-skills --skill gr</div>
+            <section id="skills-quickstart" style="text-align:left;max-width:860px;margin:24px auto;padding:20px;border:1px solid #cbd5e1;border-radius:12px">
+<h2>Browse → Try → Install → Use</h2>
+<p>需要 Node.js/npm。命令在终端运行，任务交给 AI 助手。Requires Node.js/npm; run commands in a terminal.</p>
+<h3>Browse all skills · 先看有哪些</h3>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere">npx -y skills add Gingiris-1031/gingiris-skills -l</pre>
+<p>2026-12-03 使用 CLI 1.10.0 实测显示 Found 66 skills 和描述；数量会变化。Lists available skills without installing them.</p>
+<h3>Try one · 无需正式安装</h3>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere">npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip</pre>
+<p>输出 prompt，并可能下载参考文件到临时目录。把 prompt 和任务素材交给助手；命令不会自行完成任务。Prints a prompt and may download temporary reference files.</p>
+<h3>Install one · 长期使用</h3>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere">npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip</pre>
+<p>按提示选择助手；默认当前项目，加 -g 才是用户级。npx -y 只接受 npm 下载确认。Choose your assistant; add -g for user-level scope.</p>
+<h3>Use it · 在助手中提出任务</h3>
+<p>请使用 xiaohongshu-founder-ip。素材是五次访谈，其中三位找不到导出入口；已改名，尚无效果数据。写给产品创始人，做一篇正文、三个标题和卡片规格，不发布。</p>
+<p>Card specifications are not rendered images; this skill includes no renderer. 卡片 JSON 不是成品图片，出图需另配工具。</p>
+<p><a href="https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/USAGE.zh-CN.md">中文完整教程</a> · <a href="https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/USAGE.md">English usage guide</a></p>
+</section>
+<div class="meta-install" data-cmd="npx skills add Gingiris-1031/gingiris-skills --skill gr" id="meta-install">npx skills add Gingiris-1031/gingiris-skills --skill gr</div>
             <div class="router-card" id="skill-router">
                 <p class="router-kicker">Token-smart setup</p>
                 <div class="router-step" data-step="goal">
@@ -789,8 +806,8 @@
             </div>
             <p class="skill-summary">Your product is ready. You&#x27;re staring at the launch button wondering: PH first? Twitter thread? KOL outreach? How do you sequence a multi-channel launch so c...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/gingiris-launch</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/gingiris-launch" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-launch</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-launch" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/gingiris-launch" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -804,8 +821,8 @@
             </div>
             <p class="skill-summary">It&#x27;s 11pm before your launch. Your PH page is ready but you have no idea what actually moves the ranking algorithm. Upvotes? Comments? Time-of-day? This is t...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/product-hunt-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/product-hunt-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill product-hunt-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill product-hunt-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/product-hunt-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -819,8 +836,8 @@
             </div>
             <p class="skill-summary">The complete first-timer&#x27;s guide to launching on Product Hunt. Covers timing, hunter selection, asset prep, launch-day engagement, and post-launch follow-up....</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/product-hunt-launch-guide</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/product-hunt-launch-guide" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill product-hunt-launch-guide</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill product-hunt-launch-guide" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/product-hunt-launch-guide" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -834,8 +851,8 @@
             </div>
             <p class="skill-summary">Startup Launch Day Playbook — Hour-by-hour execution checklist for your big launch day. Covers timezone timing, channel sequencing, real-time crisis manageme...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/startup-launch</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/startup-launch" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill startup-launch</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill startup-launch" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/startup-launch" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -849,8 +866,8 @@
             </div>
             <p class="skill-summary">A step-by-step playbook for early-stage startups going from pre-seed to their first 1000 users. Covers MVP validation, initial traction channels, and founder...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/startup-launch-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/startup-launch-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill startup-launch-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill startup-launch-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/startup-launch-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -864,8 +881,8 @@
             </div>
             <p class="skill-summary">Launch your AI product to global attention — a case-informed playbook covering AI-specific GTM strategy, launch sequencing, hype-cycle management, and retention.</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/ai-launch-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/ai-launch-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill ai-launch-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill ai-launch-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/ai-launch-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -879,8 +896,8 @@
             </div>
             <p class="skill-summary">First AI Product Launch — Zero to Live in 30 Days. Step-by-step guide for shipping your first AI product from idea validation to paying customers. Includes d...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/ai-product-launch</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/ai-product-launch" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill ai-product-launch</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill ai-product-launch" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/ai-product-launch" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -894,8 +911,8 @@
             </div>
             <p class="skill-summary">A reusable Go-to-Market strategy template for both B2B and B2C launches. Covers positioning, messaging, ICP definition, channel selection, and competitive an...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/go-to-market-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/go-to-market-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill go-to-market-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill go-to-market-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/go-to-market-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -913,8 +930,8 @@
             </div>
             <p class="skill-summary">You know SEO matters but you don&#x27;t have time to do daily audits, track rankings, or validate schema markup. This is the AI agent SOP — set it up once, let yo...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/gingiris-seo-geo-agent</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/gingiris-seo-geo-agent" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo-agent</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo-agent" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/gingiris-seo-geo-agent" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -928,8 +945,8 @@
             </div>
             <p class="skill-summary">🇺🇸 SEO &amp; GEO Dual-Engine Playbook 2026 — Rank on Google AND get cited by AI search (ChatGPT, Perplexity, Claude, Gemini). Battle-tested from AFFiNE (60k Gi...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/gingiris-seo-geo</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/gingiris-seo-geo" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/gingiris-seo-geo" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -947,8 +964,8 @@
             </div>
             <p class="skill-summary">You have a product people like but revenue isn&#x27;t growing. Should you go PLG? Hire sales? Raise prices? This helps you diagnose whether you have a distributio...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/gingiris-b2b-growth</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/gingiris-b2b-growth" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-b2b-growth</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-b2b-growth" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/gingiris-b2b-growth" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -962,8 +979,8 @@
             </div>
             <p class="skill-summary">The revenue-focused SaaS playbook for going from $0 to $50K MRR. Covers pricing experiments, churn reduction, activation optimization, and expansion revenue...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/saas-growth-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/saas-growth-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill saas-growth-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill saas-growth-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/saas-growth-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -992,8 +1009,8 @@
             </div>
             <p class="skill-summary">Complete B2B marketing pipeline combining LinkedIn content, cold email sequences, and webinar funnels. Designed for SaaS founders doing $0–$1M ARR who need p...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/b2b-marketing-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/b2b-marketing-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill b2b-marketing-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill b2b-marketing-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/b2b-marketing-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1007,8 +1024,8 @@
             </div>
             <p class="skill-summary">A curated marketing stack guide for SaaS startups — tools, channels, and metrics organized by growth stage. Know exactly which tools to adopt and when. By @W...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/saas-marketing-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/saas-marketing-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill saas-marketing-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill saas-marketing-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/saas-marketing-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1026,8 +1043,8 @@
             </div>
             <p class="skill-summary">You shipped it. 3 stars. Silence. Should you post on HN? Reddit? DM developers? This gives you the decision framework for each growth stage — not a checklist...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/gingiris-opensource</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/gingiris-opensource" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-opensource</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-opensource" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/gingiris-opensource" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1041,8 +1058,8 @@
             </div>
             <p class="skill-summary">A 14-day sprint to rapidly grow GitHub stars for your repository. Tactical day-by-day plan covering Show HN, Reddit, Twitter/X threads, and GitHub Trending m...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/github-stars-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/github-stars-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill github-stars-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill github-stars-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/github-stars-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1056,8 +1073,8 @@
             </div>
             <p class="skill-summary">Your launch spike is over. Stars flatlined. How do you maintain 300+ stars per month without another viral moment? This is the sustained growth engine — repe...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/gingiris-github-star-growth</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/gingiris-github-star-growth" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-github-star-growth</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-github-star-growth" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/gingiris-github-star-growth" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1071,8 +1088,8 @@
             </div>
             <p class="skill-summary">Marketing playbook for open-source projects led by non-technical founders. Covers README optimization, community building, contributor attraction, and transl...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/open-source-marketing-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/open-source-marketing-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill open-source-marketing-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill open-source-marketing-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/open-source-marketing-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1086,8 +1103,8 @@
             </div>
             <p class="skill-summary">Craft a README that converts visitors to stars in &lt;3 seconds. Tagline engineering, first-screen law, section-by-section copywriting guide, anti-patterns, 30-item pre-publish checklist. Built from AFFiNE's 0→60K star journey by @WeiYipei.</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/gr-readme</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/gr-readme" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill gr-readme</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill gr-readme" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://github.com/Gingiris-1031/gr-readme" target="_blank" rel="noopener">GitHub →</a>
@@ -1106,8 +1123,8 @@
             </div>
             <p class="skill-summary">Your app has 50 downloads and you&#x27;re burning money on paid ads. This shows you how to build organic discovery — keywords that actually rank, screenshots that...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/gingiris-aso-growth</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/gingiris-aso-growth" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-aso-growth</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-aso-growth" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/gingiris-aso-growth" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1121,8 +1138,8 @@
             </div>
             <p class="skill-summary">Beginner-friendly App Store Optimization guide covering keyword research, screenshot design, rating management, and A/B testing for iOS and Android. By @WeiY...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/aso-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/aso-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill aso-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill aso-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/aso-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1174,8 +1191,8 @@
             </div>
             <p class="skill-summary">Ready-to-use KOL cold outreach templates — DM scripts for Twitter, email pitches, and follow-up sequences designed to get replies from busy influencers. Test...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/kol-outreach</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/kol-outreach" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill kol-outreach</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill kol-outreach" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/kol-outreach" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1219,8 +1236,8 @@
             </div>
             <p class="skill-summary">Build engaged developer and user communities from scratch. Ambassador programs, community-led growth (CLG), Discord/Slack setup, event operations, health KPIs. Real frameworks from Notion, Lovable ($50M ARR via CLG), AFFiNE (0→60K GitHub stars).</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/community-building-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/community-building-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill community-building-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill community-building-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://github.com/Gingiris-1031/community-building-playbook" target="_blank" rel="noopener">GitHub →</a>
@@ -1235,8 +1252,8 @@
             </div>
             <p class="skill-summary">Complete Developer Relations playbook — from community building to documentation strategy to event planning. Covers Discord/Slack management, conference spea...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/devrel-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/devrel-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill devrel-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill devrel-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/devrel-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1250,8 +1267,8 @@
             </div>
             <p class="skill-summary">Complete developer marketing playbook covering DevRel programs, documentation as marketing, API developer experience, community building, and hackathon strat...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/developer-marketing-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/developer-marketing-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill developer-marketing-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill developer-marketing-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/developer-marketing-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1350,8 +1367,8 @@
             </div>
             <p class="skill-summary">Startup growth consulting agent specializing in Product Hunt launches, open-source marketing, and Go-to-Market audits. Get expert-level strategic reviews and...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/startup-consultant</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/startup-consultant" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill startup-consultant</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill startup-consultant" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/startup-consultant" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1365,8 +1382,8 @@
             </div>
             <p class="skill-summary">Seed-stage growth playbook focused on channel selection and prioritization. Helps founders with product-market fit decide where to invest limited resources f...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/startup-growth-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/startup-growth-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill startup-growth-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill startup-growth-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/startup-growth-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1380,8 +1397,8 @@
             </div>
             <p class="skill-summary">Marketing playbook for bootstrapped startups with zero budget. Covers organic-only channels including SEO, community building, social media, and word-of-mout...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/startup-marketing-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/startup-marketing-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill startup-marketing-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill startup-marketing-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/startup-marketing-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1395,8 +1412,8 @@
             </div>
             <p class="skill-summary">Design viral loops into your product — referral programs, invite systems, and share mechanics that drive exponential growth. Includes K-factor calculations a...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/viral-marketing-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/viral-marketing-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill viral-marketing-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill viral-marketing-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/viral-marketing-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1410,8 +1427,8 @@
             </div>
             <p class="skill-summary">50 growth hacking tactics ranked by effort vs impact. Each experiment includes setup instructions, expected timeline, and success metrics. Data-driven priori...</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/growth-hacking-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/growth-hacking-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill growth-hacking-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill growth-hacking-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/growth-hacking-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1458,8 +1475,8 @@
             </div>
             <p class="skill-summary">AI Agent Workflow &amp; Skill Architecture Guide — Design patterns for building autonomous AI agent systems, plugin marketplaces, and multi-agent orchestration....</p>
             <div class="skill-install">
-                <code class="skill-cmd">npx skills add Gingiris-1031/agent-workflow-playbook</code>
-                <button class="copy-btn" data-cmd="npx skills add Gingiris-1031/agent-workflow-playbook" aria-label="Copy install command">📋</button>
+                <code class="skill-cmd">npx -y skills add Gingiris-1031/gingiris-skills --skill agent-workflow-playbook</code>
+                <button class="copy-btn" data-cmd="npx -y skills add Gingiris-1031/gingiris-skills --skill agent-workflow-playbook" aria-label="Copy install command">📋</button>
             </div>
             <div class="skill-footer">
                 <a class="skill-link" href="https://huggingface.co/datasets/Gingiris/agent-workflow-playbook" target="_blank" rel="noopener">View on HuggingFace →</a>
@@ -1477,11 +1494,11 @@
             <h2>FAQ</h2>
             <div class="faq-item">
                 <p class="faq-q">What are AI Agent Skills?</p>
-                <p class="faq-a">AI Agent Skills are reusable text-based instructions (SKILL.md files) that you install into your AI coding agent (Claude Code, Cursor, OpenClaw, Codex). Once installed, the agent loads the skill automatically when your question matches its trigger. Each Gingiris skill is a battle-tested growth playbook — installing one is like adding a specialist consultant to your agent.</p>
+                <p class="faq-a">AI Agent Skills are reusable instructions and supporting resources for compatible assistants. Discovery and loading depend on the host; explicitly naming the skill is a useful first step. Results depend on supplied evidence, available tools and review. Installation does not provide account credentials or publishing authorization.</p>
             </div>
             <div class="faq-item">
                 <p class="faq-q">How do I install these skills?</p>
-                <p class="faq-a">Install via skills.sh CLI: <code>npx skills add Gingiris-1031/&lt;slug&gt;</code> — works with Claude Code, Cursor, OpenClaw, Codex, and other compatible agents. All skills are also available on <a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">Hugging Face</a>. The downloadable community skills are open-source under the MIT License.</p>
+                <p class="faq-a">Browse with npx -y skills add Gingiris-1031/gingiris-skills -l. To install one skill, run npx -y skills add Gingiris-1031/gingiris-skills --skill SKILL_NAME and select a supported assistant. Installation defaults to the current project; add -g for user-level scope. For temporary use, run npx -y skills use Gingiris-1031/gingiris-skills@SKILL_NAME, then give its prompt and your materials to your assistant. Temporary reference files may be downloaded.</p>
             </div>
             <div class="faq-item">
                 <p class="faq-q">Are these skills free?</p>

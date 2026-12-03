@@ -1818,7 +1818,7 @@
   - Separate verified observations from unsupported outcome claims. 区分已知事实与未验证效果。
   stats:
   - - Version
-    - 1.1.1
+    - 1.2.0
   - - References
     - 5 task-specific guides
   - - Default delivery
@@ -1830,7 +1830,7 @@
     title: From firsthand material to a useful Xiaohongshu note
     steps:
     - name: Define reader and evidence
-      text: Provide reader problem, permitted fragments, voice and capacity. Ask only for missing context.
+      text: Provide firsthand material, target reader and number of notes. Reuse context; other details are optional unless needed.
     - name: Draft and specify cards
       text: Review Chinese copy, three titles, ordered card JSON and unresolved evidence. Actual rendering depends on tools.
     - name: Verify or review
@@ -1878,9 +1878,9 @@
   - - Content Repurposing
     - /skills/gr-social-distill/
   updated: '2026-12-03'
-  version: 1.1.1
+  version: 1.2.0
   usage:
-    inputs: Reader, firsthand source, public-use permission, voice, capacity and output scope / 读者、亲历素材、公开权限、文风、产能与交付范围
+    inputs: Firsthand material, target reader and number of notes / 一手素材、目标读者和需要几条；复用已有信息，交付列明假设
     outputs: Chinese note, three titles, card JSON, source map and unresolved checks / 正文、三个标题、卡片 JSON、来源表和待核验项
     prompt: 'Use xiaohongshu-founder-ip. Turn five user interviews into a Chinese note about an export-label change; outcome
       data is not available. Deliver draft and card specs only.

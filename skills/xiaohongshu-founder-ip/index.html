@@ -62,7 +62,7 @@
         ]
       },
       "keywords": "Xiaohongshu founder content, RED content operations, RedNote personal branding, 小红书创始人IP, 小红书图文运营",
-      "softwareVersion": "1.1.1",
+      "softwareVersion": "1.2.0",
       "dateModified": "2026-12-03"
     },
     {
@@ -73,7 +73,7 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Define reader and evidence",
-          "text": "Provide reader problem, permitted fragments, voice and capacity. Ask only for missing context."
+          "text": "Provide firsthand material, target reader and number of notes. Reuse context; other details are optional unless needed."
         },
         {
           "@type": "HowToStep",
@@ -182,6 +182,7 @@
   .hero { padding:40px 0 8px; text-align:center; }
   .hero h1 { font-size:clamp(28px,5vw,44px); font-weight:800; line-height:1.15; letter-spacing:-0.02em; margin-bottom:16px; }
   .hero .tag-line { font-size:18px; color:var(--text-secondary); margin:0 auto 28px; max-width:660px; }
+  .usage-command { white-space:pre-wrap; overflow-wrap:anywhere; padding:16px; border:1px solid var(--border); border-radius:8px; }
   .meta-install { display:inline-flex; align-items:center; gap:10px; background:var(--code-bg); color:var(--code-text); font-family:'JetBrains Mono',monospace; font-size:15px; padding:12px 14px 12px 20px; border-radius:8px; }
   .meta-install b { color:#4ade80; font-weight:500; }
   .copy-btn { background:transparent; border:1px solid #374151; color:var(--code-text); font:inherit; font-size:13px; padding:5px 11px; border-radius:6px; cursor:pointer; transition:background .15s; }
@@ -275,8 +276,8 @@
       <h1>Xiaohongshu Founder IP · 小红书创始人 IP 图文运营</h1>
       <p class="tag-line">Plan source-backed Xiaohongshu (RED) founder content: Chinese drafts, titles, card specifications and weekly reviews with clear evidence limits.</p>
       <div class="meta-install" id="install">
-        <span>npx skills add <b>Gingiris-1031/gingiris-skills</b> --skill xiaohongshu-founder-ip</span>
-        <button class="copy-btn" onclick="navigator.clipboard.writeText('npx skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip').then(()=>{this.classList.add('copied');this.textContent='✓ copied'}).catch(()=>{this.textContent='Select command to copy'})">copy</button>
+        <span>npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip</span>
+        <button class="copy-btn" onclick="navigator.clipboard.writeText('npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip').then(()=>{this.classList.add('copied');this.textContent='✓ copied'}).catch(()=>{this.textContent='Select command to copy'})">copy</button>
       </div>
       <p class="body">Workflow guide updated 2026-12-03 · <a href="https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/xiaohongshu-founder-ip">Maintained source and prerequisites</a></p>
       <p class="credentials">By <strong>Iris Wei (生姜)</strong> · Gingiris growth workflows</p>
@@ -304,16 +305,26 @@
     <section>
       <h2>Package and deliverables</h2>
       <div class="stats"><table><tbody>
-        <tr><td>Version</td><td class="v">1.1.1</td></tr>
+        <tr><td>Version</td><td class="v">1.2.0</td></tr>
         <tr><td>References</td><td class="v">5 task-specific guides</td></tr>
         <tr><td>Default delivery</td><td class="v">Draft + title options + card specification + evidence checks</td></tr>
         <tr><td>Reviewed</td><td class="v">2026-12-03</td></tr>
       </tbody></table></div>
     </section>
 
+<section id="try-and-install"><h2>Browse, try or install</h2>
+      <p class="body">Run these commands in a terminal with Node.js/npm. Give the business task to your AI assistant afterwards. 在终端浏览或安装，再到助手中提交任务。</p>
+      <h3>1. Browse the collection · 查看技能</h3><pre class="usage-command">npx -y skills add Gingiris-1031/gingiris-skills -l</pre>
+      <p class="body">CLI 1.10.0 listed 66 skills with descriptions on 2026-12-03. The inventory may change.</p>
+      <h3>2. Try this skill · 无需正式安装</h3><pre class="usage-command">npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip</pre>
+      <p class="body">This prints a prompt and may download reference files to a temporary directory. Give the prompt plus your materials to your assistant. It does not execute the task by itself. 临时试用可能下载参考文件，并非完全不落文件。</p>
+      <h3>3. Install for repeated use · 正式安装</h3><pre class="usage-command">npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip</pre>
+      <p class="body">Choose your assistant when prompted. Default: current project; add <code>-g</code> for user-level installation. <code>npx -y</code> accepts npm downloads, not skill-install choices. Then ask the assistant to use <code>xiaohongshu-founder-ip</code> with your task and sources.</p>
+      <p class="body"><a href="https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/USAGE.md">Full usage and troubleshooting guide</a> · <a href="https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/USAGE.zh-CN.md">中文使用教程</a></p>
+    </section>
 <section id="use-this-skill"><h2>Use this skill</h2>
         <p class="body">An AI agent instruction package: it guides a supported agent through a task. Results depend on your inputs, connected tools and review.</p>
-        <h3>What to provide</h3><p class="body">Reader, firsthand source, public-use permission, voice, capacity and output scope / 读者、亲历素材、公开权限、文风、产能与交付范围</p>
+        <h3>What to provide</h3><p class="body">Firsthand material, target reader and number of notes / 一手素材、目标读者和需要几条；复用已有信息，交付列明假设</p>
         <h3>What you get</h3><p class="body">Chinese note, three titles, card JSON, source map and unresolved checks / 正文、三个标题、卡片 JSON、来源表和待核验项</p>
         <h3>Starter prompt</h3><pre style="white-space:pre-wrap;overflow-wrap:anywhere;background:var(--surface);padding:16px;border:1px solid var(--border);border-radius:8px">Use xiaohongshu-founder-ip. Turn five user interviews into a Chinese note about an export-label change; outcome data is not available. Deliver draft and card specs only.
 
@@ -323,7 +334,7 @@
     <section>
       <h2>From firsthand material to a useful Xiaohongshu note</h2>
       <ol class="steps">
-        <li class="step"><span class="step-n">1</span><div><p class="step-t">Define reader and evidence</p><p class="step-d">Provide reader problem, permitted fragments, voice and capacity. Ask only for missing context.</p></div></li>
+        <li class="step"><span class="step-n">1</span><div><p class="step-t">Define reader and evidence</p><p class="step-d">Provide firsthand material, target reader and number of notes. Reuse context; other details are optional unless needed.</p></div></li>
         <li class="step"><span class="step-n">2</span><div><p class="step-t">Draft and specify cards</p><p class="step-d">Review Chinese copy, three titles, ordered card JSON and unresolved evidence. Actual rendering depends on tools.</p></div></li>
         <li class="step"><span class="step-n">3</span><div><p class="step-t">Verify or review</p><p class="step-d">Publish only when authorized; submit once and verify the actual state. Compare metrics at matching observation windows.</p></div></li>
       </ol>
