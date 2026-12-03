@@ -97,6 +97,7 @@ def render(s):
         <h3>Starter prompt</h3><pre style="white-space:pre-wrap;overflow-wrap:anywhere;background:var(--surface);padding:16px;border:1px solid var(--border);border-radius:8px">{html.escape(u['prompt'])}</pre>
         <h3>Example decision</h3><p class="body">Illustrative example: {html.escape(u['example'])}</p>
         <p class="body"><a href="https://github.com/{s['install']}/tree/main/skills/{s['install_skill']}">Read the maintained SKILL.md and templates on GitHub</a></p></section>"""
+    brand_cta = '<section class="gingiris-open-source-cta" aria-label="Support Gingiris Skills" style="margin:28px 0;padding:26px;background:#f5f8ef;color:#171c15;border:1px solid #c0d696;border-radius:16px;text-align:left">\n<img src="/assets/images/brand/gingiris-wordmark.svg" alt="Gingiris" width="180" style="max-width:100%;height:auto">\n<h2 style="font-size:24px;margin:18px 0 10px">Make your next move.</h2>\n<p>Try one skill on a real task. If it helps, a GitHub star is always welcome.</p>\n<p>带着一个真实问题试用。觉得有帮助，欢迎点个 Star，也欢迎分享使用反馈。</p>\n<p style="display:flex;flex-wrap:wrap;gap:12px"><a href="https://github.com/Gingiris-1031/gingiris-skills" style="padding:10px 16px;background:#c0d696;color:#171c15;border-radius:8px;font-weight:600">Star on GitHub</a><a href="https://gingiris.com" style="padding:10px 16px;color:#171c15;text-decoration:underline">Meet Gingiris</a></p>\n</section>'
     package_footer = (f'<a href="https://huggingface.co/datasets/Gingiris/{s["hf"]}" target="_blank" rel="noopener">Hugging Face</a>'
                       if s.get("hf_available", True) else
                       f'<a href="https://github.com/{s["install"]}/tree/main/skills/{s["install_skill"]}" target="_blank" rel="noopener">Source package</a>')
@@ -311,6 +312,7 @@ def render(s):
       </tbody></table></div>
     </section>
 
+{brand_cta}
 {onboarding_html}
 {usage_html}
     <section>
