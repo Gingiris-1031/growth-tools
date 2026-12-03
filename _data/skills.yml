@@ -1128,7 +1128,7 @@
   install_skill: gingiris-twitter-agent-ops
   notice: A draft does not require analytics credentials. A proposed schedule does not create automation; live posting
     needs platform access.
-  version: 2.3.1
+  version: 2.4.0
   updated: '2026-11-17'
   usage:
     inputs: Target account, source material, language, format, authorization scope and analysis window. / 目标账号、素材、语言、格式、授权范围和需要分析的时间窗
@@ -1818,7 +1818,7 @@
   - Separate verified observations from unsupported outcome claims. 区分已知事实与未验证效果。
   stats:
   - - Version
-    - 1.2.0
+    - 1.3.0
   - - References
     - 5 task-specific guides
   - - Default delivery
@@ -1878,7 +1878,7 @@
   - - Content Repurposing
     - /skills/gr-social-distill/
   updated: '2026-12-03'
-  version: 1.2.0
+  version: 1.3.0
   usage:
     inputs: Firsthand material, target reader and number of notes / 一手素材、目标读者和需要几条；复用已有信息，交付列明假设
     outputs: Chinese note, three titles, card JSON, source map and unresolved checks / 正文、三个标题、卡片 JSON、来源表和待核验项
