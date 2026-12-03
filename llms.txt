@@ -8,7 +8,7 @@ Base: Kunshan, China. Consulting focus: open source + SaaS going global.
 ## Resources
 > Open-source growth playbooks installable into AI agents (Claude Code, Cursor, OpenClaw).
 
-- **Skills hub (46 curated AI agent skills and playbooks)**: https://tools.gingiris.com/skills/ — Use the task router, filter by category, or copy an exact install command. The complete source package index at /skills/#all-packages covers 65 entries including compatibility routers; package count is not independent workflow count.
+- **Skills hub (46 curated AI agent skills and playbooks)**: https://tools.gingiris.com/skills/ — Use the task router, filter by category, or copy an exact install command. The complete source package index at /skills/#all-packages covers 66 entries including compatibility routers; package count is not independent workflow count.
 - **All playbooks on Hugging Face**: https://huggingface.co/Gingiris
 - **Core playbooks**:
   - Open Source Marketing (GitHub stars 0 to 60K)
@@ -98,7 +98,9 @@ These are agent instruction packages, not hosted apps. Examples describe outputs
 
 ## Additional workflow documentation
 
-All 65 source packages now include a README. Package count includes compatibility names: gr-core directs new users to gr; gr-seo-geo-agent is deprecated in favor of gingiris-seo-geo-agent. Use the existing directory to compare tasks rather than treating aliases as separate products.
+All 66 source packages now include a README. Package count includes compatibility names: gr-core directs new users to gr; gr-seo-geo-agent is deprecated in favor of gingiris-seo-geo-agent. Use the existing directory to compare tasks rather than treating aliases as separate products.
 
 - Complete workflow selection and install guide: https://github.com/Gingiris-1031/gingiris-skills#additional-workflow-guides--更多工作流说明
 - Hardware and subscription GTM: https://tools.gingiris.com/skills/hardware-saas-gtm/ — Separate device sales, software activation and retained subscriptions.
+
+- Xiaohongshu Founder IP / 小红书创始人 IP 图文运营: https://tools.gingiris.com/skills/xiaohongshu-founder-ip/ — Source-backed Chinese RED notes, titles, card specifications and weekly review. Version 1.1.1, reviewed 2026-12-03. Publishing requires authorization; no bundled renderer or publishing API.

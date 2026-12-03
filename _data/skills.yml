@@ -1795,3 +1795,98 @@
   version: 1.5.0
   discovery_update: true
   stats_title: Inputs and deliverables
+
+- slug: xiaohongshu-founder-ip
+  hf: xiaohongshu-founder-ip
+  install: Gingiris-1031/gingiris-skills
+  install_skill: xiaohongshu-founder-ip
+  title: Xiaohongshu Founder IP Skill | 小红书图文运营 | Gingiris
+  h1: Xiaohongshu Founder IP · 小红书创始人 IP 图文运营
+  tagline: 'Plan source-backed Xiaohongshu (RED) founder content: Chinese drafts, titles, card specifications and weekly reviews
+    with clear evidence limits.'
+  meta_description: 'Plan source-backed Xiaohongshu (RED) founder content: Chinese drafts, titles, card specifications and
+    weekly reviews with clear evidence limits.'
+  keywords: Xiaohongshu founder content, RED content operations, RedNote personal branding, 小红书创始人IP, 小红书图文运营
+  software_description: 'Plan source-backed Xiaohongshu (RED) founder content: Chinese drafts, titles, card specifications
+    and weekly reviews with clear evidence limits.'
+  what: 'Plan source-backed Xiaohongshu (RED) founder content: Chinese drafts, titles, card specifications and weekly reviews
+    with clear evidence limits. 把亲历素材转成有读者收益的选题、正文与卡片，按产能规划，按可比数据复盘。'
+  notice: Instruction package, not a publishing API or image renderer. 草稿请求止于草稿；发布需明确授权与已登录工具。
+  takeaways:
+  - Start with a reader problem and permitted firsthand material. 先明确读者问题与可公开素材。
+  - Choose a single note or a sustainable weekly plan; no mandatory daily posting. 单篇、周计划均可。
+  - Separate verified observations from unsupported outcome claims. 区分已知事实与未验证效果。
+  stats:
+  - - Version
+    - 1.1.1
+  - - References
+    - 5 task-specific guides
+  - - Default delivery
+    - Draft + title options + card specification + evidence checks
+  - - Reviewed
+    - '2026-12-03'
+  stats_title: Package and deliverables
+  howto:
+    title: From firsthand material to a useful Xiaohongshu note
+    steps:
+    - name: Define reader and evidence
+      text: Provide reader problem, permitted fragments, voice and capacity. Ask only for missing context.
+    - name: Draft and specify cards
+      text: Review Chinese copy, three titles, ordered card JSON and unresolved evidence. Actual rendering depends on tools.
+    - name: Verify or review
+      text: Publish only when authorized; submit once and verify the actual state. Compare metrics at matching observation
+        windows.
+  compare:
+    title: Choose the relevant content workflow
+    intro: Select by the output you need.
+    columns:
+    - Workflow
+    - Use it for
+    rows:
+    - - Xiaohongshu Founder IP
+      - Founder-led RED notes and card specifications / 小红书图文
+    - - AI Content Operations
+      - Broader blog and channel strategy / 内容策略
+    - - Brand Voice Calibration
+      - Voice rules from original samples / 文风校准
+  donts:
+    title: Scope and limits
+    items:
+    - No guaranteed growth, search rankings or AI citations. 不承诺涨粉与排名。
+    - Cadence and card counts are adaptable suggestions, not platform rules.
+    - Private material needs public-use permission; missing data is not zero.
+    - A scheduled note is not proof of publication; an unknown result stops the batch.
+  faqs:
+  - q: Who is this skill for? / 适合谁？
+    a: Founders, consultants and operators creating source-backed Xiaohongshu personal-brand content. 适合有亲历素材的创始人、顾问与运营者。
+  - q: What do I receive? / 交付什么？
+    a: A topic plan or Chinese draft, three titles, ordered card specifications and evidence checks. Rendered images require
+      an available tool. 交付选题或正文、三个标题、卡片规格与核验项。
+  - q: Does it publish automatically? / 会自动发布吗？
+    a: No. Draft requests stop at drafts; posting requires authorization, an authenticated browser and result verification.
+      不会因为安装而获得发布授权。
+  - q: Must I post every day? / 必须日更吗？
+    a: No. Choose cadence and card count from capacity and reader benefit. 按产能与内容价值安排。
+  - q: Does it guarantee SEO/GEO results? / 保证搜索或 AI 引用吗？
+    a: No. Clear descriptions and evidence improve readability and traceability; visibility and citations require independent
+      measurement. 不保证排名或引用。
+  related:
+  - - AI Content Operations
+    - /skills/gr-ai-content-ops/
+  - - Brand Voice Calibration
+    - /skills/gr-brand-voice-calibration/
+  - - Content Repurposing
+    - /skills/gr-social-distill/
+  updated: '2026-12-03'
+  version: 1.1.1
+  usage:
+    inputs: Reader, firsthand source, public-use permission, voice, capacity and output scope / 读者、亲历素材、公开权限、文风、产能与交付范围
+    outputs: Chinese note, three titles, card JSON, source map and unresolved checks / 正文、三个标题、卡片 JSON、来源表和待核验项
+    prompt: 'Use xiaohongshu-founder-ip. Turn five user interviews into a Chinese note about an export-label change; outcome
+      data is not available. Deliver draft and card specs only.
+
+
+      用 xiaohongshu-founder-ip：五次访谈里三人找不到导出入口，改名后尚无效果数据。每周最多三篇，素材可匿名公开。本次只交付一篇正文与卡片规格，不发布。'
+    example: Show the observation, the label change and next measurement. Do not claim improved activation without outcome
+      data. 展示观察、改动和下一步验证，不编造转化提升。
+  discovery_update: true
