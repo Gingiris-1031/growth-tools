@@ -46,7 +46,9 @@
       "social",
       "seo"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gr-ai-content-ops/",
+    "case_zh": "/zh/skills/examples/gr-ai-content-ops/"
   },
   {
     "slug": "gr-social-distill",
@@ -70,7 +72,9 @@
     "categories": [
       "social"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-social-distill/examples/worked-example.md",
+    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-social-distill/examples/worked-example.zh-CN.md"
   },
   {
     "slug": "gr-brand-voice-calibration",
@@ -167,7 +171,9 @@
     "categories": [
       "research"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/competitor-research-playbook/",
+    "case_zh": "/zh/skills/examples/competitor-research-playbook/"
   },
   {
     "slug": "gr-competitor",
@@ -191,7 +197,9 @@
     "categories": [
       "research"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-competitor/examples/worked-example.md",
+    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-competitor/examples/worked-example.zh-CN.md"
   },
   {
     "slug": "gr-user-interview",
@@ -215,7 +223,9 @@
     "categories": [
       "research"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-user-interview/examples/worked-example.md",
+    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-user-interview/examples/worked-example.zh-CN.md"
   },
   {
     "slug": "gingiris-user-interview",
@@ -289,7 +299,9 @@
     "categories": [
       "social"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gingiris-twitter-agent-ops/",
+    "case_zh": "/zh/skills/examples/gingiris-twitter-agent-ops/"
   },
   {
     "slug": "gr-readme",
@@ -313,7 +325,9 @@
     "categories": [
       "opensource"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-readme/examples/worked-example.md",
+    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-readme/examples/worked-example.zh-CN.md"
   },
   {
     "slug": "gr-backlinks",
@@ -1329,7 +1343,9 @@
     "categories": [
       "seo"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gingiris-seo-geo/",
+    "case_zh": "/zh/skills/examples/gingiris-seo-geo/"
   },
   {
     "slug": "team-motivation-ops",
@@ -1522,7 +1538,9 @@
     "categories": [
       "launch"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gingiris-launch/",
+    "case_zh": "/zh/skills/examples/gingiris-launch/"
   },
   {
     "slug": "gingiris-b2b-growth",
@@ -1546,7 +1564,9 @@
     "categories": [
       "b2b"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gingiris-b2b-growth/",
+    "case_zh": "/zh/skills/examples/gingiris-b2b-growth/"
   },
   {
     "slug": "xiaohongshu-founder-ip",
@@ -1571,7 +1591,9 @@
       "xiaohongshu",
       "social"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/examples/worked-example.md",
+    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/examples/worked-example.zh-CN.md"
   },
   {
     "slug": "gr-competitor-research",
@@ -1595,7 +1617,9 @@
     "categories": [
       "research"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-competitor-research/examples/worked-example.md",
+    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-competitor-research/examples/worked-example.zh-CN.md"
   },
   {
     "slug": "solopreneur-coach-skill",

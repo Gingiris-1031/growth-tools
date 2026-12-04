@@ -15,7 +15,8 @@
     const card = link.closest('.skill-card');
     const destination = new URL(link.href, location.href);
     const params = {skill_slug: card?.dataset.skill || 'directory', destination: destination.origin + destination.pathname};
-    if (link.dataset.track === 'read_guide' || link.classList.contains('starter')) track('read_guide', params);
+    if (link.dataset.track === 'read_case') track('read_case', params);
+    else if (link.dataset.track === 'read_guide' || link.classList.contains('starter')) track('read_guide', params);
     else if (link.closest('.platform-links') || link.matches('.primary-button,.ghost-button')) track('cta_click', params);
   });
   let category = 'all', limit = 12;
