@@ -13,7 +13,12 @@
     "prompt_zh": "已有试用注册，但很少人完成设置。请判断下一步该用哪个研究或增长工作流，并列出需要的证据。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr"
+    }
   },
   {
     "slug": "gr-ai-content-ops",
@@ -29,7 +34,12 @@
     "prompt_zh": "我们有两份产品演示，每周六小时。研究一个竞品的早期内容，给出一篇有用的博客方案和完整 LinkedIn 草稿，标注待验证事实。",
     "category": "content",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-ai-content-ops",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-ai-content-ops"
+    }
   },
   {
     "slug": "gr-social-distill",
@@ -45,7 +55,12 @@
     "prompt_zh": "将这篇文章改成一条英文 LinkedIn 长帖，先讲清读者能带走什么，再引用博客；保留他人经历的原始归属。",
     "category": "content",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-social-distill",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-social-distill"
+    }
   },
   {
     "slug": "gr-brand-voice-calibration",
@@ -61,7 +76,12 @@
     "prompt_zh": "对照这些原始动态和我的修改，建立暂定文风指南，再用一条英文试写验证，不添加我没经历过的故事。",
     "category": "content",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-brand-voice-calibration",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-brand-voice-calibration"
+    }
   },
   {
     "slug": "gr-wechat-editorial",
@@ -77,7 +97,12 @@
     "prompt_zh": "用这些笔记写公众号文章，保留观点来源，交付本地审阅包，不正式发布。",
     "category": "content",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-wechat-editorial",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-wechat-editorial",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-wechat-editorial"
+    }
   },
   {
     "slug": "gr-opc-service-validation",
@@ -93,7 +118,12 @@
     "prompt_zh": "设计一个两周的 onboarding 审计试单，我能投入八小时。明确买方适配、客户输入、交付物、排除项和验收。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-opc-service-validation",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-opc-service-validation",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-opc-service-validation"
+    }
   },
   {
     "slug": "competitor-research-playbook",
@@ -109,7 +139,12 @@
     "prompt_zh": "对照一个相关竞品最早可得的内容，研究我们发布阶段的 SaaS；区分事实与推断，提出本周能执行的测试。",
     "category": "research",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/competitor-research-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/competitor-research-playbook"
+    }
   },
   {
     "slug": "gr-competitor",
@@ -125,7 +160,12 @@
     "prompt_zh": "研究这个竞品的客户证据，区分案例客户、免费用户与有付款证据的买方，再建议我们该访谈谁。",
     "category": "research",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-competitor",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-competitor",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-competitor"
+    }
   },
   {
     "slug": "gr-user-interview",
@@ -141,7 +181,12 @@
     "prompt_zh": "复盘这五次访谈，把实际替代流程与功能建议分开，定义一个可在回访中验收的改动。",
     "category": "research",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-user-interview",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-user-interview",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-user-interview"
+    }
   },
   {
     "slug": "gingiris-user-interview",
@@ -157,7 +202,12 @@
     "prompt_zh": "为新工作流设计小规模 Beta，覆盖活跃与卡住的用户，明确要观察的任务、回访问题和 onboarding 调整条件。",
     "category": "research",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-user-interview",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-user-interview",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-user-interview"
+    }
   },
   {
     "slug": "gingiris-ugc-matrix",
@@ -173,7 +223,12 @@
     "prompt_zh": "在预算内给三位产品演示创作者写 Brief，明确真实演示、复用权、修改轮次和激活指标。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-ugc-matrix",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-ugc-matrix",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-ugc-matrix"
+    }
   },
   {
     "slug": "gingiris-twitter-agent-ops",
@@ -189,7 +244,12 @@
     "prompt_zh": "用我的原始笔记准备一条 X 帖子并核对事实；如本次已授权发布，先核对账号，发布后回读。",
     "category": "content",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-twitter-agent-ops",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-twitter-agent-ops",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-twitter-agent-ops"
+    }
   },
   {
     "slug": "gr-readme",
@@ -205,7 +265,12 @@
     "prompt_zh": "按首次访问者视角检查 README，改写开头，把可运行的快速开始前置，区分已上线功能与计划。",
     "category": "content",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-readme",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-readme",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-readme"
+    }
   },
   {
     "slug": "gr-backlinks",
@@ -221,7 +286,12 @@
     "prompt_zh": "为开发者工具找相关媒体机会，检查已有提交，准备事实准确的邀约稿，分开建议联系与已获刊登。",
     "category": "search",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-backlinks",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-backlinks",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-backlinks"
+    }
   },
   {
     "slug": "oss-growth-attribution",
@@ -237,7 +307,12 @@
     "prompt_zh": "还原这个仓库前三个月，把 Star 峰值与原始发布内容对齐，标明推断，并列出查过但没找到证据的渠道。",
     "category": "research",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/oss-growth-attribution",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/oss-growth-attribution",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/oss-growth-attribution"
+    }
   },
   {
     "slug": "community-building-playbook",
@@ -253,7 +328,12 @@
     "prompt_zh": "开发者群里大多数人沉默。按每周四小时设计一场有用的活动和入群引导改动，定义参与指标。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/community-building-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/community-building-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/community-building-playbook"
+    }
   },
   {
     "slug": "agent-workflow-playbook",
@@ -269,7 +349,12 @@
     "prompt_zh": "拆解每周研究交付流程，明确哪些步骤保留人工，以及如何比较质量、成本与返工。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/agent-workflow-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/agent-workflow-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/agent-workflow-playbook"
+    }
   },
   {
     "slug": "developer-marketing-playbook",
@@ -285,7 +370,12 @@
     "prompt_zh": "SDK 有访问但很少人跑通示例，设计一个以文档和演示为主的获客测试。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/developer-marketing-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/developer-marketing-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/developer-marketing-playbook"
+    }
   },
   {
     "slug": "devrel-playbook",
@@ -301,7 +391,12 @@
     "prompt_zh": "审计教程、社区支持和黑客松，给出与成功集成挂钩的30天 DevRel 计划。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/devrel-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/devrel-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/devrel-playbook"
+    }
   },
   {
     "slug": "github-stars-playbook",
@@ -317,7 +412,12 @@
     "prompt_zh": "为仓库做两周发现度冲刺，优先跑通首个示例，安装与 Star 分开记录。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/github-stars-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/github-stars-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/github-stars-playbook"
+    }
   },
   {
     "slug": "gr-oss-marketing",
@@ -333,7 +433,12 @@
     "prompt_zh": "围绕开源工具的一个真实场景做活动，验证 Web/CLI 演示并准备渠道草稿。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-oss-marketing",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-oss-marketing",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-oss-marketing"
+    }
   },
   {
     "slug": "open-source-marketing-playbook",
@@ -349,7 +454,12 @@
     "prompt_zh": "检查项目是否适合公开推广，列出缺失文档、首次使用演示和能执行的发布周计划。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/open-source-marketing-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/open-source-marketing-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/open-source-marketing-playbook"
+    }
   },
   {
     "slug": "gr-community-ambassador",
@@ -365,7 +475,12 @@
     "prompt_zh": "为已有贡献者设计小规模大使试点，明确贡献、我们提供的支持及参与复盘。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-community-ambassador",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-community-ambassador",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-community-ambassador"
+    }
   },
   {
     "slug": "kol-outreach",
@@ -381,7 +496,12 @@
     "prompt_zh": "为受众匹配的创作者写邮件，说明具体演示思路、报酬范围和披露要求。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/kol-outreach",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/kol-outreach",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/kol-outreach"
+    }
   },
   {
     "slug": "gr-product-dev-ops",
@@ -397,7 +517,12 @@
     "prompt_zh": "合并用户反馈与研发约束，区分缺陷、需求、方案和验收责任，形成迭代计划。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-product-dev-ops",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-product-dev-ops",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-product-dev-ops"
+    }
   },
   {
     "slug": "gr-core",
@@ -413,7 +538,12 @@
     "prompt_zh": "使用 gr 为当前增长卡点选择最合适的工作流。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": true
+    "compatibility": true,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-core",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-core",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-core"
+    }
   },
   {
     "slug": "gr-seo-patrol",
@@ -429,7 +559,12 @@
     "prompt_zh": "调查自然点击下降，对比可比时间窗，检查受影响页面，区分索引问题与数据缺失。",
     "category": "search",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-seo-patrol",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-seo-patrol",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-seo-patrol"
+    }
   },
   {
     "slug": "gr-geo-cite",
@@ -445,7 +580,12 @@
     "prompt_zh": "用固定买方问题检查域名引用，记录答案链接与日期，再提出有证据支持的页面改进。",
     "category": "search",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-geo-cite",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-geo-cite",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-geo-cite"
+    }
   },
   {
     "slug": "ai-launch-playbook",
@@ -461,7 +601,12 @@
     "prompt_zh": "为 AI 助手准备发布策略，展示一个当前能完成的任务，区分真实能力与路线图。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/ai-launch-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/ai-launch-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/ai-launch-playbook"
+    }
   },
   {
     "slug": "ai-product-launch",
@@ -477,7 +622,12 @@
     "prompt_zh": "为首个 AI 产品做四周规划草案，是否发布依据真实任务完成情况，而不只看日期。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/ai-product-launch",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/ai-product-launch",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/ai-product-launch"
+    }
   },
   {
     "slug": "go-to-market-playbook",
@@ -493,7 +643,12 @@
     "prompt_zh": "比较两个买方群体，选择首个 GTM 重点，给出定位句与低成本渠道测试。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/go-to-market-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/go-to-market-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/go-to-market-playbook"
+    }
   },
   {
     "slug": "gr-ph-launch",
@@ -509,7 +664,12 @@
     "prompt_zh": "准备 PH 发布清单与首评，包含真实反馈处理、上线门槛和发布后激活复盘。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ph-launch",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-ph-launch",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-ph-launch"
+    }
   },
   {
     "slug": "product-hunt-launch-guide",
@@ -525,7 +685,12 @@
     "prompt_zh": "我们第一次发 PH，说明准备事项、是否需要 hunter，以及如何判断受众适配。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/product-hunt-launch-guide",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/product-hunt-launch-guide",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/product-hunt-launch-guide"
+    }
   },
   {
     "slug": "product-hunt-playbook",
@@ -541,7 +706,12 @@
     "prompt_zh": "把已确认素材整理成发布日手册，列出负责人、支持检查和演示故障处理。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/product-hunt-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/product-hunt-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/product-hunt-playbook"
+    }
   },
   {
     "slug": "startup-launch",
@@ -557,7 +727,12 @@
     "prompt_zh": "为官网、邮件和创始人社媒做发布日手册，加入注册故障的应对方案。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-launch",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/startup-launch",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/startup-launch"
+    }
   },
   {
     "slug": "startup-launch-playbook",
@@ -573,7 +748,12 @@
     "prompt_zh": "规划如何找到首批相关用户，区分验证与推广，并给各渠道实验设定工时和现金上限。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-launch-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/startup-launch-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/startup-launch-playbook"
+    }
   },
   {
     "slug": "hardware-saas-gtm",
@@ -589,7 +769,12 @@
     "prompt_zh": "评估硬件加订阅发布，把硬件购买、软件激活和订阅留存分开，再推荐渠道。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/hardware-saas-gtm",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/hardware-saas-gtm",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/hardware-saas-gtm"
+    }
   },
   {
     "slug": "gr-blog-post",
@@ -605,7 +790,12 @@
     "prompt_zh": "用这些材料准备 Jekyll 文章，使用认可文风，确定 canonical，并列出多语与链接发布检查。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-blog-post",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-blog-post",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-blog-post"
+    }
   },
   {
     "slug": "gr-seo-geo-agent",
@@ -621,7 +811,12 @@
     "prompt_zh": "改用 gingiris-seo-geo-agent 巡检，并报告当前可用的数据连接。",
     "category": "search",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": true
+    "compatibility": true,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-seo-geo-agent",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-seo-geo-agent",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-seo-geo-agent"
+    }
   },
   {
     "slug": "aso-playbook",
@@ -637,7 +832,12 @@
     "prompt_zh": "检查一个地区的 iOS 商店页，优先提出关键词与截图假设，并定义评估方式。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/aso-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/aso-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/aso-playbook"
+    }
   },
   {
     "slug": "gr-aso",
@@ -653,7 +853,12 @@
     "prompt_zh": "在一个市场设计小规模 App 冷启，区分商店转化、创作者流量和 App 内激活。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-aso",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-aso",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-aso"
+    }
   },
   {
     "slug": "b2b-marketing-playbook",
@@ -669,7 +874,12 @@
     "prompt_zh": "为一种 B2B 买方规划内容、网络研讨会与相关跟进，不把每位参会者都当有效线索。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/b2b-marketing-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/b2b-marketing-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/b2b-marketing-playbook"
+    }
   },
   {
     "slug": "gr-b2b-growth",
@@ -685,7 +895,12 @@
     "prompt_zh": "有 demo 但没有付费试单，先区分买方优先级、预算、证据与实施约束，再决定是否加流量。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-b2b-growth",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/gr-b2b-growth",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-b2b-growth"
+    }
   },
   {
     "slug": "plg-playbook",
@@ -701,7 +916,12 @@
     "prompt_zh": "审计免费试用，先确认激活事件正确记录，再提出一个上手或定价测试。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/plg-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/plg-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/plg-playbook"
+    }
   },
   {
     "slug": "saas-growth-playbook",
@@ -717,7 +937,12 @@
     "prompt_zh": "按队列复盘经常性收入与流失，核对算术，选择一个有可观察验收条件的改动。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/saas-growth-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/saas-growth-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/saas-growth-playbook"
+    }
   },
   {
     "slug": "saas-marketing-playbook",
@@ -733,7 +958,12 @@
     "prompt_zh": "审计营销工具与渠道，减少重叠工作，选出衡量一次获客实验所需的最小工具组合。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/saas-marketing-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/saas-marketing-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/saas-marketing-playbook"
+    }
   },
   {
     "slug": "startup-consultant",
@@ -749,7 +979,12 @@
     "prompt_zh": "按有限预算评审发布与获客方案，找出主要约束和一个能改变判断的动作。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-consultant",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/startup-consultant",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/startup-consultant"
+    }
   },
   {
     "slug": "startup-growth-playbook",
@@ -765,7 +1000,12 @@
     "prompt_zh": "比较种子期产品的两个获客渠道，说明何时应该暂停获客、先修激活。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-growth-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/startup-growth-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/startup-growth-playbook"
+    }
   },
   {
     "slug": "startup-marketing-playbook",
@@ -781,7 +1021,12 @@
     "prompt_zh": "没有广告预算，每周只有四小时，选择一份有用素材与一个相关分发渠道。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-marketing-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/startup-marketing-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/startup-marketing-playbook"
+    }
   },
   {
     "slug": "growth-hacking-playbook",
@@ -797,7 +1042,12 @@
     "prompt_zh": "激活较弱，设计一个小实验，写明分母、比较窗口，以及数据不足时的未定论结果。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/growth-hacking-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/growth-hacking-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/growth-hacking-playbook"
+    }
   },
   {
     "slug": "viral-marketing-playbook",
@@ -813,7 +1063,12 @@
     "prompt_zh": "在用户完成有价值任务后设计推荐实验，明确邀请与转化假设，并衡量被推荐用户的留存。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/viral-marketing-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/viral-marketing-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/viral-marketing-playbook"
+    }
   },
   {
     "slug": "gingiris-aso-growth",
@@ -829,7 +1084,12 @@
     "prompt_zh": "应用有下载但用户很少完成设置。检查商店承诺，设计一个以激活为目标的创作者测试。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-aso-growth",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-aso-growth",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-aso-growth"
+    }
   },
   {
     "slug": "gingiris-seo-geo-agent",
@@ -845,7 +1105,12 @@
     "prompt_zh": "迁站后自然流量下降，请比较可比窗口、检查变更网址，区分已确认问题和数据缺失。",
     "category": "search",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-seo-geo-agent",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-seo-geo-agent",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-seo-geo-agent"
+    }
   },
   {
     "slug": "gingiris-kol-outreach",
@@ -861,7 +1126,12 @@
     "prompt_zh": "给开发者工具设计小规模红人合作，明确受众适配、演示简报和激活口径。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-kol-outreach",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-kol-outreach",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-kol-outreach"
+    }
   },
   {
     "slug": "gingiris-seo-geo",
@@ -877,7 +1147,12 @@
     "prompt_zh": "SaaS 已有产品页但缺少对比内容。将买家问题映射到少量页面，说明各页所需证据。",
     "category": "search",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-seo-geo",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-seo-geo",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-seo-geo"
+    }
   },
   {
     "slug": "team-motivation-ops",
@@ -893,7 +1168,12 @@
     "prompt_zh": "八人团队只汇报动作，很少解决卡点。重做下周站会和一次周会议程。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/team-motivation-ops",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/team-motivation-ops",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/team-motivation-ops"
+    }
   },
   {
     "slug": "gingiris-growth-finder",
@@ -909,7 +1189,12 @@
     "prompt_zh": "我们卖软件并提供入门服务，请判断现在优先解决获客、交付产能还是激活。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-growth-finder",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-growth-finder",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-growth-finder"
+    }
   },
   {
     "slug": "community-ambassador-playbook",
@@ -925,7 +1210,12 @@
     "prompt_zh": "开发者社区想启动大使计划，请判断需要哪些角色，以及能持续提供什么支持。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/community-ambassador-playbook",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/community-ambassador-playbook",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/community-ambassador-playbook"
+    }
   },
   {
     "slug": "gingiris-opensource",
@@ -941,7 +1231,12 @@
     "prompt_zh": "检查开源发布方案，新用户安装困难。请明确推广前必须跑通什么。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-opensource",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-opensource",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-opensource"
+    }
   },
   {
     "slug": "product-hunt-launch-playbook-win-1-daily",
@@ -957,7 +1252,12 @@
     "prompt_zh": "复核计划中的 Product Hunt 活动，找出发布前最大的就绪缺口。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/product-hunt-launch-playbook-win-1-daily",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-skills/tree/main/skills/product-hunt-launch-playbook-win-1-daily",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/product-hunt-launch-playbook-win-1-daily"
+    }
   },
   {
     "slug": "gingiris-go-global",
@@ -973,7 +1273,12 @@
     "prompt_zh": "帮助 B2B 开发者工具选择首个海外市场，设计聚焦的首批用户获取测试。",
     "category": "workflow",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-go-global",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-go-global",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-go-global"
+    }
   },
   {
     "slug": "gingiris-github-star-growth",
@@ -989,7 +1294,12 @@
     "prompt_zh": "仓库发布时有一波增长，之后停滞。安排一个月的实用示例与贡献者支持。",
     "category": "community",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-github-star-growth",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-github-star-growth",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-github-star-growth"
+    }
   },
   {
     "slug": "gingiris-launch",
@@ -1005,7 +1315,12 @@
     "prompt_zh": "给开发者工具制定发布计划，判断是否适合 Product Hunt，定义注册后的首次有效动作。",
     "category": "launch",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-launch",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-launch",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-launch"
+    }
   },
   {
     "slug": "gingiris-b2b-growth",
@@ -1021,7 +1336,12 @@
     "prompt_zh": "试用增长但付费没变化，请结合买家与使用证据比较自助转化和销售辅助路径。",
     "category": "business",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-b2b-growth",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gingiris-b2b-growth",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gingiris-b2b-growth"
+    }
   },
   {
     "slug": "xiaohongshu-founder-ip",
@@ -1037,7 +1357,12 @@
     "prompt_zh": "五位受访用户中三位找不到导出入口。已改按钮名称，尚无效果数据。写一篇正文与卡片规格，不发布。",
     "category": "content",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": false
+    "compatibility": false,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/xiaohongshu-founder-ip",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/xiaohongshu-founder-ip",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/xiaohongshu-founder-ip"
+    }
   },
   {
     "slug": "gr-competitor-research",
@@ -1053,7 +1378,12 @@
     "prompt_zh": "对照一个相关竞品最早可得的内容，研究我们发布阶段的 SaaS；区分事实与推断，提出本周能执行的测试。",
     "category": "research",
     "repo": "Gingiris-1031/gingiris-skills",
-    "compatibility": true
+    "compatibility": true,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-competitor-research",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/gr-competitor-research",
+      "skills_sh": "https://skills.sh/Gingiris-1031/gingiris-skills/gr-competitor-research"
+    }
   },
   {
     "slug": "solopreneur-coach-skill",
@@ -1070,6 +1400,11 @@
     "category": "business",
     "repo": "Gingiris-1031/solopreneur-coach-skill",
     "compatibility": false,
-    "standalone": true
+    "standalone": true,
+    "platforms": {
+      "github": "https://github.com/Gingiris-1031/solopreneur-coach-skill",
+      "huggingface": "https://huggingface.co/datasets/Gingiris/solopreneur-coach-skill",
+      "skills_sh": "https://skills.sh/Gingiris-1031/solopreneur-coach-skill/solopreneur-coach-skill"
+    }
   }
 ]

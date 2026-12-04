@@ -357,13 +357,13 @@
       do not promise indexing or citations.
     example: If two pages answer the same query, compare their purpose and existing evidence before choosing one primary page; do not create a third duplicate.
 
-  h1: SEO &amp; GEO Dual-Engine Playbook
+  h1: SEO & GEO Dual-Engine Playbook
 
 - slug: aso-growth
   hf: gingiris-aso-growth
   install: Gingiris-1031/gingiris-skills
   title: "ASO Skill: App Store Listings and Growth Experiments"
-  h1: "ASO &amp; App Cold-Start Playbook"
+  h1: "ASO & App Cold-Start Playbook"
   tagline: "From App Store keyword ranking to a UGC creator matrix — the organic-first cold-start system."
   meta_description: "Review an app store listing by locale, improve copy and screenshots, and define measurable acquisition experiments with this AI agent workflow."
   keywords: "ASO, app store optimization, Google Play optimization, app cold start, UGC creator matrix, TikTok marketing, Instagram Reels, YouTube Shorts, mobile user acquisition, organic first"
@@ -434,7 +434,7 @@
   install: Gingiris-1031/gingiris-skills
   install_skill: gingiris-kol-outreach
   title: "KOL Outreach Skill: Creator Briefs and Attribution"
-  h1: "KOL Outreach &amp; Influencer Marketing Playbook"
+  h1: "KOL Outreach & Influencer Marketing Playbook"
   tagline: "Creator outreach from discovery to ROI, with staged product testing and channel-by-channel response evidence."
   meta_description: "Build creator selection criteria, outreach drafts and deliverable briefs. Track replies, trials, completed testing and conversions as separate stages."
   keywords: "KOL outreach, influencer marketing, KOL pricing, creator partnership, micro-influencer, content package, UTM tracking, KOL ROI, Twitter thread pricing, YouTube sponsorship"
@@ -874,7 +874,7 @@
   install: Gingiris-1031/gingiris-skills
   install_skill: community-ambassador-playbook
   title: "Community Ambassador Skill: Roles and Contribution"
-  h1: "Community &amp; Ambassador Program Playbook"
+  h1: "Community & Ambassador Program Playbook"
   tagline: "Separate volunteer ambassadors, paid tutorial creators and code contributors, with clear deliverables and attribution."
   meta_description: "Design contributor roles, onboarding, deliverables and incentives. Separate volunteer ambassadors, paid creators and code contributors before recruitment."
   keywords: "ambassador program, community building, community-led growth, DevRel, Bronze to Platinum, incentive framework, community operations, user retention, KOL cultivation"
