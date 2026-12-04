@@ -1,0 +1,46 @@
+{
+  "all": [
+    "All skills",
+    "全部技能"
+  ],
+  "seo": [
+    "SEO / GEO",
+    "SEO / GEO"
+  ],
+  "social": [
+    "Social & content",
+    "社媒与内容运营"
+  ],
+  "xiaohongshu": [
+    "Xiaohongshu & founder brand",
+    "小红书与创始人 IP"
+  ],
+  "launch": [
+    "Launch & cold start",
+    "产品发布与冷启动"
+  ],
+  "opensource": [
+    "Open source & GitHub",
+    "开源与 GitHub 增长"
+  ],
+  "b2b": [
+    "B2B / SaaS growth",
+    "B2B / SaaS 增长"
+  ],
+  "aso": [
+    "ASO & mobile apps",
+    "ASO 与移动应用"
+  ],
+  "research": [
+    "Competitors & user research",
+    "竞品调研与用户访谈"
+  ],
+  "community": [
+    "Creators, communities & ambassadors",
+    "KOL、社区与大使计划"
+  ],
+  "startup": [
+    "Startups & solopreneurs",
+    "创业与一人公司"
+  ]
+}

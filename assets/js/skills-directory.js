@@ -8,7 +8,7 @@
   let category = 'all', limit = 12;
   function update() {
     const query = search.value.trim().toLocaleLowerCase();
-    const matching = cards.filter(card => (category === 'all' || card.dataset.category === category) && card.dataset.search.toLocaleLowerCase().includes(query));
+    const matching = cards.filter(card => (category === 'all' || card.dataset.categories.split(' ').includes(category)) && card.dataset.search.toLocaleLowerCase().includes(query));
     const shown = new Set(matching.slice(0, limit));
     cards.forEach(card => { card.hidden = !shown.has(card); });
     count.textContent = zh ? `找到 ${matching.length} 个技能，显示 ${shown.size} 个` : `${matching.length} skills found · ${shown.size} shown`;

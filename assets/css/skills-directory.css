@@ -9,3 +9,5 @@
 
 /* Keep installation and distribution choices visible without expanding a card. */
 .card-install{margin-top:auto;padding-top:18px}.install-label{font-family:system-ui,sans-serif!important;font-size:12px!important;font-weight:600;letter-spacing:.02em;margin:0 0 8px!important}.skill-card .command{display:flex;flex-direction:column;align-items:stretch;gap:10px;margin:0}.skill-card .command code{font-size:12px;line-height:1.65;overflow-wrap:anywhere;white-space:normal}.skill-card .command .copy{align-self:flex-start;min-height:38px;white-space:normal}.platform-links{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}.platform-links a{font-family:system-ui,sans-serif;font-size:12px;line-height:1.4;border:1px solid var(--line);border-radius:999px;padding:9px 11px;text-decoration:none;background:rgba(255,255,255,.65)}.platform-links a:hover{background:#e2edcf}.skill-card .card-bottom{margin-top:14px}.skill-card details{margin-bottom:0}
+
+.filter-count{font-family:system-ui,sans-serif;font-size:11px;opacity:.7;margin-left:5px}.card-top{gap:8px;flex-wrap:wrap}.card-top .eyebrow{line-height:1.7}
