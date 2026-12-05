@@ -1578,8 +1578,8 @@
     "inputs_zh": "读者、可公开素材、文风、每周产能",
     "outputs": "Chinese draft; three titles; ordered card JSON; evidence checks",
     "outputs_zh": "中文正文、三个标题、有序卡片 JSON、证据检查",
-    "prompt": "Five users were interviewed; three could not find export. We changed the label but have no outcome data. Draft one Chinese note and card specifications; do not publish.",
-    "prompt_zh": "五位受访用户中三位找不到导出入口。已改按钮名称，尚无效果数据。写一篇正文与卡片规格，不发布。",
+    "prompt": "Use xiaohongshu-founder-ip with my permitted firsthand material. Show one founder decision in a full Chinese note, three titles and six card specifications. Do not publish or invent outcomes.",
+    "prompt_zh": "用 xiaohongshu-founder-ip，根据我提供且允许使用的亲历素材，写清一次创始人的判断。交付完整正文、三个标题和六张卡片规格，不发布、不编造效果。",
     "repo": "Gingiris-1031/gingiris-skills",
     "compatibility": false,
     "platforms": {
@@ -1592,8 +1592,8 @@
       "social"
     ],
     "routing": false,
-    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/examples/worked-example.md",
-    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/examples/worked-example.zh-CN.md"
+    "case_en": "/skills/examples/xiaohongshu-founder-ip/",
+    "case_zh": "/zh/skills/examples/xiaohongshu-founder-ip/"
   },
   {
     "slug": "gr-competitor-research",

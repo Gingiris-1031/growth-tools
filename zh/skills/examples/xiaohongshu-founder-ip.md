@@ -1,0 +1,86 @@
+---
+layout: skill-case
+title: 创始人内容案例：从服务清单到一次判断
+description: 完整正文、六张图文、素材账本与编辑判断，展示小红书创始人 IP 工作流。
+lang: zh-CN
+permalink: /zh/skills/examples/xiaohongshu-founder-ip/
+canonical_url: https://tools.gingiris.com/zh/skills/examples/xiaohongshu-founder-ip/
+bilingual_en: https://tools.gingiris.com/skills/examples/xiaohongshu-founder-ip/
+bilingual_zh: https://tools.gingiris.com/zh/skills/examples/xiaohongshu-founder-ip/
+directory: /skills/zh/
+other_language: /skills/examples/xiaohongshu-founder-ip/
+readme: https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/README.zh-CN.md
+---
+
+> 教学重构：以下人物、对话和经历均为虚构写作素材，不是 Iris 或客户的真实经历。正文中的“我”属于示例作者。可学习结构，不能直接当成自己的亲历发布。无成交、涨粉或流量效果声明。
+
+## 输入素材
+
+- 作者：提供研究与内容服务的独立创始人。
+- 读者：有业务能力，却不知道如何写出有用内容的服务型创始人。
+- 素材 A：作者自述，过去介绍业务时习惯列能力清单。
+- 素材 B：虚构对话，对方问“那我现在应该先做什么？”
+- 素材 C：作者决定先问具体卡点，再讨论服务；没有结果数据。
+- 约束：一篇笔记，六张普通密度卡片；不发布、不导流、不披露身份。
+
+## 编辑判断
+
+| 决定 | 依据 | 不采用的写法 |
+|---|---|---|
+| 聚焦“如何呈现判断过程” | A–C 足以支撑一次做法改变 | 成交增长复盘：没有成交数据 |
+| 给读者一个删掉服务名称的自查动作 | 能立即检查原稿是否具体 | 只说“打造个人品牌” |
+| 保留不知道结果的部分 | C 明确缺少效果证据 | 暗示新写法提高转化 |
+| 用六张卡片呈现一条论点 | 素材只有一个转折 | 用重复观点凑页数 |
+
+## 标题备选
+
+1. 先别急着列服务清单（采用，直接对应正文）
+2. 我开始把判断过程写出来（突出作者变化）
+3. 介绍业务前，先讲清这件事（较含蓄，需封面补足）
+
+## 完整正文草稿
+
+以前介绍自己的服务，我习惯先列一张清单：能做调研、能做内容、也能帮忙梳理增长动作。写完觉得挺完整，真正聊起来，对方还是会问：“那我现在应该先做什么？”
+
+这句话让我意识到，我讲的是自己的能力，对方要解决的却是眼前的选择。把清单写得更长，并不能替他做判断。
+
+我现在会先追问一个具体场景：你最近一次卡住，是准备发什么内容、改哪个页面，还是决定先接触哪一类用户？再看他手里已经有什么材料。一个准备上线的产品，和一个已经有人试用却没人留下来的产品，需要讨论的问题很不一样。
+
+如果我要把这样的经历写成一篇笔记，我会保留三样东西。
+
+第一，是当时让我改变做法的那句话。不是把客户的聊天记录整张贴出来，而是在获得许可、去掉可识别细节后，讲清楚问题发生在哪个环节。
+
+第二，是我怎么做选择。为什么先看真实的使用过程，为什么有些内容暂时不写，为什么这一周只做一个验证。把取舍写出来，读者才有机会判断我的方法是否适合自己。
+
+第三，是还不知道的部分。换了介绍方式之后，有没有带来更多合作？我目前没有可以证明这一点的数据，就不把这段经历包装成成交案例。它最多说明，我开始用另一种方式理解对方的问题。
+
+你也可以拿最近的一篇业务介绍试一下：删掉服务名称以后，读者还能看懂你帮谁处理过什么问题、凭什么做出判断、下一步可以先试什么吗？如果看不出来，先补一个具体场景，比继续增加能力标签更有用。
+
+对我来说，创始人内容值得记录的，正是这些看起来很小的判断。读者不一定马上购买，但至少能看见：遇到类似问题时，我会怎么想、怎么做，以及哪里还需要验证。
+
+#创始人日常 #内容创作 #个人品牌 #Gingiris
+
+## 六张卡片成品预览
+
+![六张中英文分版示例中的中文版](/assets/images/skills/xiaohongshu-founder-ip/founder-case/preview.zh-CN.png)
+
+[卡片规格 JSON](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/examples/founder-cards.zh-CN.json) · [英文对照](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/examples/worked-example.md)
+
+这些 PNG 是本次文档制作并逐张检查的实际排版示例，包内同时保留 SVG 源图。技能默认输出正文与卡片规格，不内置图片渲染器；如需 PNG，使用可用渲染工具导出并检查，不能把 JSON 当成图片交付。
+
+## 证据账本与验收
+
+| 内容 | 来源状态 | 允许表达 |
+|---|---|---|
+| 原来列服务清单 | 虚构素材 A | 仅在教学示例内作为第一人称 |
+| 对方提问 | 虚构素材 B | 不能冒充真实客户原话 |
+| 先问卡点的新做法 | 虚构素材 C | 做法变化，非效果验证 |
+| 成交、转化或涨粉提升 | 未提供 | 不写 |
+
+- 正文兑现封面的承诺，并给出一个能执行的小动作。
+- 六张卡片一页一意，文案与正文一致；图片文字没有联系方式或二维码。
+- 真实使用时逐条替换 A–C；没有亲历素材时，改成有来源的说明文或先补材料。
+- 发布前按当前编辑器检查标题、正文、图片限制；本例没有完成平台发布验收。
+- 若后续复盘，按同格式、相近发布时长比较；缺少阅读或关注数据就标 unavailable，不能记为零。
+
+[返回使用指南](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/examples/../README.zh-CN.md) · [另一个产品反馈写作示例](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/xiaohongshu-founder-ip/examples/product-feedback.zh-CN.md)
