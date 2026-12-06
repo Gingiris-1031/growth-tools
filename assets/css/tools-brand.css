@@ -62,6 +62,24 @@
 .gingiris-directory .hero-trust,
 .gingiris-directory .hero-trust strong { color: var(--text-secondary); }
 .gingiris-directory .tool-card { border-radius: 20px; }
+.gingiris-directory :is(#categoryTitle, .tool-name, .tool-desc, .tool-category, .tool-count, .filter-btn, .price-tag, .tool-link) {
+  font-family: "Gingiris Display", "Gingiris CJK", "PingFang SC", serif;
+  font-weight: 400;
+}
+.gingiris-directory #categoryTitle { font-size: 26px; line-height: 1.3; }
+.gingiris-directory .tool-name { font-size: 22px; line-height: 1.35; }
+.gingiris-directory .tool-desc { font-size: 17px; line-height: 1.75; }
+.gingiris-directory :is(.tool-category, .tool-count) { font-size: 15px; line-height: 1.5; }
+.gingiris-directory :is(.filter-btn, .price-tag, .tool-link) { font-size: 15px; line-height: 1.4; }
+.gingiris-directory .filter-btn { min-height: 40px; border-radius: 999px; }
+.gingiris-directory .filter-btn.active { background: #415f2a; color: #fff; border-color: #415f2a; }
+.gingiris-directory .price-free { background: #edf3e3; color: #365a2b; }
+.gingiris-directory .price-freemium { background: #eaf4f6; color: #285d70; }
+.gingiris-directory .price-paid { background: #fff3e6; color: #875013; }
+.gingiris-directory .content { min-width: 0; }
+.gingiris-directory .tool-card { min-width: 0; overflow-wrap: anywhere; }
+.gingiris-directory .filters { flex-wrap: wrap; }
+.gingiris-directory .content-header { gap: 16px; flex-wrap: wrap; }
 .gingiris-directory .category-item { border-radius: 12px; }
 .gingiris-directory .category-item.active { background: #e5eed6; color: #30491e; }
 .gingiris-directory :is(a, button, input):focus-visible { outline: 3px solid #557628; outline-offset: 3px; }

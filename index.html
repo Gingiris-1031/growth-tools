@@ -1243,9 +1243,9 @@
                 </div>
                 <div class="filters">
                     <button class="filter-btn active" data-price="all">全部</button>
-                    <button class="filter-btn" data-price="free">Free</button>
-                    <button class="filter-btn" data-price="freemium">Freemium</button>
-                    <button class="filter-btn" data-price="paid">Paid</button>
+                    <button class="filter-btn" data-price="free">免费</button>
+                    <button class="filter-btn" data-price="freemium">免费＋付费</button>
+                    <button class="filter-btn" data-price="paid">付费</button>
                 </div>
             </div>
             
@@ -1658,7 +1658,7 @@
             
             // Update header
             title.textContent = activeCategory === 'all' ? '全部工具' : activeCategory;
-            count.textContent = `${filtered.length} 工具`;
+            count.textContent = `${filtered.length} 个工具`;
 
             // Guide banner
             const banner = document.getElementById('guideBanner');
@@ -1692,8 +1692,8 @@
                     </div>
                     <div class="tool-desc">${tool.desc}</div>
                     <div class="tool-footer">
-                        <span class="price-tag price-${tool.price}">${tool.price === "unknown" ? "以官网为准" : tool.price.charAt(0).toUpperCase() + tool.price.slice(1)}</span>
-                        <span class="tool-link">访问 →</span>
+                        <span class="price-tag price-${tool.price}">${({free: "免费", freemium: "免费＋付费", paid: "付费"})[tool.price] || "以官网为准"}</span>
+                        <span class="tool-link">查看工具 →</span>
                     </div>
                 </a>
             `).join('');
