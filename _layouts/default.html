@@ -543,7 +543,7 @@
 
     <footer class="footer">
         {% include footer-directory.html %}
-        <p>© {{ 'now' | date: "%Y" }} <a href="https://gingiris.com">Gingiris</a>{% unless page.privacy_strict %} · Built by <a href="https://twitter.com/WeiYipei">@Iris</a>{% endunless %} · <a href="{{ site.baseurl }}/partnership/">Partners</a></p>
+        <p>© {{ 'now' | date: "%Y" }} <a href="https://gingiris.com">Gingiris</a>{% unless page.privacy_strict %} · {% if nav_locale == 'zh' %}创建者{% else %}Built by{% endif %} <a href="https://twitter.com/WeiYipei">@Iris</a>{% endunless %} · <a href="{{ site.baseurl }}/partnership/">{% if nav_locale == 'zh' %}合作伙伴{% else %}Partners{% endif %}</a></p>
     </footer>
 
     <script>
