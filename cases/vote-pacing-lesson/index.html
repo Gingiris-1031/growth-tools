@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Product Hunt 1800 票被清票的教训：上票控速红线案例 | Gingiris</title>
-<meta name="description" content="某数据 Agent 产品复盘：全漏斗归因 + 每周按 CAC 砍渠道；PH 发布日 24 小时 1800 票登顶，却因上票节奏违规被收回 badge——「≤100 票/小时」控速红线从建议变成铁律。">
+<meta name="description" content="第一方自述，非独立审计、非效果保证；计划不等于成果。某数据 Agent 产品复盘：全漏斗归因 + 每周按 CAC 砍渠道；PH 发布日 24 小时 1800 票登顶，却因上票节奏违规被收回 badge——「≤100 票/小时」控速红线从建议变成铁律。">
 <meta name="keywords" content="Product Hunt, 上票节奏, 渠道归因, CAC, 全漏斗分析, LinkedIn 获客, 数据 Agent">
 <meta name="author" content="Iris Wei">
 <meta name="robots" content="index, follow">
@@ -18,12 +18,12 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://tools.gingiris.com/cases/vote-pacing-lesson/">
 <meta property="og:title" content="某数据 Agent 产品：1800 票教会我们的事——节奏比票数值钱">
-<meta property="og:description" content="24 小时 1800 票登上日榜第一——然后 badge 被收回。票数可以买到，节奏失控就归零。">
+<meta property="og:description" content="第一方自述，非独立审计、非效果保证；计划不等于成果。24 小时 1800 票登上日榜第一——然后 badge 被收回。不能把购票或控速当成有效、合规的发布方法。">
 <meta property="og:image" content="https://tools.gingiris.com/assets/images/og-banner.jpg">
 <meta property="og:site_name" content="Gingiris Growth Tools">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="某数据 Agent 产品：1800 票教会我们的事——节奏比票数值钱">
-<meta name="twitter:description" content="24 小时 1800 票登上日榜第一——然后 badge 被收回。票数可以买到，节奏失控就归零。">
+<meta name="twitter:description" content="第一方自述，非独立审计、非效果保证；计划不等于成果。24 小时 1800 票登上日榜第一——然后 badge 被收回。不能把购票或控速当成有效、合规的发布方法。">
 <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/og-banner.jpg">
 <meta name="twitter:creator" content="@WeiYipei">
 <script type="application/ld+json">
@@ -33,7 +33,7 @@
     {
       "@type": "Article",
       "headline": "某数据 Agent 产品：1800 票教会我们的事——节奏比票数值钱",
-      "description": "某数据 Agent 产品复盘：全漏斗归因 + 每周按 CAC 砍渠道；PH 发布日 24 小时 1800 票登顶，却因上票节奏违规被收回 badge——「≤100 票/小时」控速红线从建议变成铁律。",
+      "description": "第一方自述，非独立审计、非效果保证；计划不等于成果。某数据 Agent 产品复盘：全漏斗归因 + 每周按 CAC 砍渠道；PH 发布日 24 小时 1800 票登顶，却因上票节奏违规被收回 badge——「≤100 票/小时」控速红线从建议变成铁律。",
       "inLanguage": "zh-CN",
       "url": "https://tools.gingiris.com/cases/vote-pacing-lesson/",
       "mainEntityOfPage": {
@@ -193,32 +193,33 @@
     .pn-nav { grid-template-columns:1fr; }
   }
 </style>
+<link rel="stylesheet" href="/assets/css/cases-brand.css">
 </head>
-<body>
+<body class="cases-page">
+<a class="skip-link" href="#case-content">跳到案例正文 / Skip to case</a>
   <nav class="site-nav">
     <div class="container">
       <a href="/" class="logo">Gingiris Growth Tools</a>
-      <div class="nav-links">
-        <a href="/blog/">Blog</a>
-        <a href="/tools/">Free Tools</a>
-                <a href="/cases/">Cases</a>
-                <a href="/services/">Services</a>
-                <a href="/playbook/2b-deals/">Playbook</a>
-        <a href="/skills/">Skills</a>
-        <a href="/cases/" style="color:var(--accent)">Cases</a>
-        <a href="/services/">Services</a>
-      </div>
+      <div class="nav-links"><a href="/blog/">Blog</a><a href="/tools/">Free Tools</a><a href="/cases/" aria-current="page">Cases</a><a href="/services/">Services</a><a href="/skills/">Skills</a></div>
     </div>
   </nav>
 
+  <main id="case-content" tabindex="-1">
   <div class="container">
     <nav class="crumbs"><a href="/">Home</a> / <a href="/cases/">实战案例库</a> / 某数据 Agent 产品</nav>
   </div>
 
+
+  <details class="case-evidence narrow">
+    <summary>第一方自述 · 阅读数据口径 / <span lang="en">Self-reported · Evidence notes</span></summary>
+    <p>本页保留原始案例叙述与数值，属于第一方自述（self-reported），未经独立审计，不是效果保证。作者履历、比较基准与因果判断同样未在此独立验证。计划、目标与已报告结果必须分开理解；匿名不代表可反向识别，也不新增或证明客户关系。</p>
+    <p>1,800 票及 badge 被收回是原文事件自述，原因未获独立核实。「≤100 票/小时」仅为原作者的经验判断，不是经核验的平台规则或安全阈值，也不构成购票、互投或操纵投票的建议。</p>
+    <p lang="en">First-party, self-reported claims; not independently audited and not a guarantee. Plans are not achieved results. Anonymity is preserved; inclusion does not establish a client relationship. The case body remains in Chinese; these English reading notes and next steps are not a full translation.</p>
+  </details>
   <header class="hero">
     <div class="container narrow">
       <h1>某数据 Agent 产品：1800 票教会我们的事——节奏比票数值钱</h1>
-      <p class="tag-line">24 小时 1800 票登上日榜第一——然后 badge 被收回。票数可以买到，节奏失控就归零。</p>
+      <p class="tag-line">24 小时 1800 票登上日榜第一——然后 badge 被收回。不能把购票或控速当成有效、合规的发布方法。</p>
       <div class="case-meta">
         <span>发布战役 · 渠道归因</span>
         <span>2025</span>
@@ -233,7 +234,7 @@
       <div class="takeaways">
         <h2>关键要点</h2>
         <ul>
-          <li><strong>上票控速红线（≤100 票/小时）是铁律不是建议</strong>——票数可以买到，节奏失控就归零。</li>
+          <li><strong>原作者曾提出「≤100 票/小时」的经验判断（未经核验）</strong>——不能把购票或控速当成有效、合规的发布方法。</li>
           <li><strong>先跑通全漏斗归因</strong>（曝光→点击→注册→激活→付费），再谈渠道取舍。</li>
           <li><strong>每周按渠道 CAC 排序砍渠道</strong>：砍掉转化持平但花费高的 Twitter，加码 LinkedIn。</li>
           <li>LinkedIn 实测 <strong>$60 换来 2 个付费用户</strong>——小预算实验先于大预算下注。</li>
@@ -244,14 +245,14 @@
     <section>
       <h2>背景与挑战</h2>
       <p class="body">一支 10 人团队全力出海的数据 Agent 产品，注册近万但渠道 ROI 一团迷雾： 不知道钱花在哪里有效，也不知道 PH 发布该冲多猛。</p>
-      <p class="anon-note">依保密约定，本案例客户名已匿名处理；所有数据均来自真实项目复盘，口径与数字未做修饰，可在咨询访谈中核证。</p>
+      <p class="anon-note">本案例保持匿名。原文数值为第一方自述，非独立审计；本页不披露身份，也不承诺提供保密材料核证。</p>
     </section>
 
     <section>
-      <h2>关键数据</h2>
+      <h2>原文数据与口径</h2><p class="metric-note">第一方自述 · 非独立审计 · 目标不等于成果 / <span lang="en">Self-reported; targets are not outcomes.</span></p>
       <div class="stats"><table><tbody>
         <tr><td>PH 发布日 24 小时票数</td><td class="v">1,800（badge 后被收回）</td></tr>
-        <tr><td>控速红线</td><td class="v">≤100 票/小时</td></tr>
+        <tr><td>原作者控速判断（非已核验规则）</td><td class="v">≤100 票/小时</td></tr>
         <tr><td>LinkedIn 实测</td><td class="v">$60 → 2 个付费用户</td></tr>
         <tr><td>渠道纪律</td><td class="v">每周按 CAC 排序砍渠道</td></tr>
       </tbody></table></div>
@@ -268,13 +269,26 @@
 
     <section>
       <h2>结果与沉淀</h2>
-      <p class="body">这一役让「上票控速红线」（≤100 票/小时）从建议变成铁律：票数可以买到，节奏失控就归零。 真正留下来的资产，是那套每周按 CAC 排序砍渠道的漏斗纪律。</p>
+      <p class="body">原复盘提出「上票控速红线」（≤100 票/小时），但本页不将其认定为平台规则或安全阈值：不能把购票或控速当成有效、合规的发布方法。 真正留下来的资产，是那套每周按 CAC 排序砍渠道的漏斗纪律。</p>
     </section>
 
-    <section>
-      <div class="cta-block">
-        <p>想把这套打法用在你的项目上？单次咨询、增长陪跑或 AI 增长员工搭建包。</p>
-        <a class="btn" href="/services/">查看咨询服务 &rarr;</a>
+<section class="case-next" id="next-step" aria-labelledby="next-title">
+      <h2 id="next-title">下一步：选择资料或咨询 <span lang="en">Next steps</span></h2>
+      <p>资料包与咨询分开购买。下方链接仅打开官网说明，点击不等于购买，也不会完成付款。</p>
+      <p lang="en">The resource bundle and consulting are sold separately. Links open official information only; clicking is not a purchase or payment.</p>
+      <div class="next-grid">
+        <article class="next-card">
+          <h3>24 份资料包 · ¥599 <span lang="en">24-resource bundle · CNY 599</span></h3>
+          <p>想自行学习与复用？联系 Wild，微信：<strong class="contact-id">staywildgrow</strong>，确认目录与购买方式。</p>
+          <p lang="en">For self-study resources, contact Wild on WeChat: <strong>staywildgrow</strong> to confirm contents and purchase arrangements. Consulting is not included.</p>
+          <div class="next-links"><a href="https://gingiris.com/zh/learning#bundle">查看中文资料说明 →</a><a href="https://gingiris.com/en/learning#bundle" lang="en">Bundle details in English →</a></div>
+        </article>
+        <article class="next-card">
+          <h3>针对你的项目咨询 <span lang="en">Project-specific consulting</span></h3>
+          <p>需要讨论适用性、指标与执行？联系 Iris，微信：<strong class="contact-id">15290810236</strong>，另行确认范围与报价。</p>
+          <p lang="en">Contact Iris on WeChat: <strong>15290810236</strong> to discuss scope and a separate quote. Buying the bundle does not book a consultation.</p>
+          <div class="next-links"><a href="https://gingiris.com/zh/services">查看中文咨询说明 →</a><a href="https://gingiris.com/en/services" lang="en">Consulting details in English →</a></div>
+        </article>
       </div>
     </section>
 
@@ -284,8 +298,8 @@
           <a class="rel-card" href="/skills/product-hunt-launch/"><span>Product Hunt Launch Playbook — Win #1 of the Day</span><span class="arr">&rarr;</span></a>
           <a class="rel-card" href="/skills/b2b-saas-growth/"><span>B2B SaaS Growth — PLG vs SLG Playbook</span><span class="arr">&rarr;</span></a>
           <a class="rel-card" href="/skills/growth-finder/"><span>Growth Finder Playbook</span><span class="arr">&rarr;</span></a>
-          <a class="rel-card" href="/services/"><span>咨询服务 — 把打法装进你的团队</span><span class="arr">&rarr;</span></a>
-          <a class="rel-card" href="/cases/"><span>返回实战案例库（全部 12 篇）</span><span class="arr">&rarr;</span></a>
+          <a class="rel-card" href="/services/"><span>咨询范围与预约规则 / Consultation scope</span><span class="arr">&rarr;</span></a>
+          <a class="rel-card" href="/cases/"><span>返回实战案例库 / All cases</span><span class="arr">&rarr;</span></a>
       </div>
     </section>
 
@@ -295,6 +309,11 @@
     </nav>
   </div>
 
+  <section class="english-summary narrow" lang="en" aria-label="English case summary">
+    <h2>English case summary</h2>
+    <p>This data-agent launch includes a withdrawn badge and a lesson about measuring acquisition instead of applause. Vote counts do not prove durable product demand. Focus on legitimate participation, channel costs and subsequent user behavior rather than attempting to engineer rankings.</p>
+  </section>
+  </main>
   <footer class="site-footer">
     <div class="container">
       <p>
@@ -304,7 +323,7 @@
         <a href="/blog/">Blog</a> ·
         <a href="/services/">咨询服务</a>
       </p>
-      <p style="margin-top:12px">© Iris (生姜iris) · 数据均来自真实项目复盘，可访谈核证</p>
+      <p style="margin-top:12px">© Iris (生姜iris) · 第一方自述 · 非独立审计 · 非效果保证</p>
     </div>
   </footer>
 </body>

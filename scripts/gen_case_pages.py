@@ -12,6 +12,10 @@ Hard rule: no consulting-client project names anywhere — only AFFiNE
 (Iris's own company) may be named. Data lives in _data/cases.yml.
 
 Usage:  python3 scripts/gen_case_pages.py
+
+Legacy bootstrap generator, not the production source of truth. Case HTML is
+now editorially maintained. Refuse to overwrite existing pages; render into a
+separate copy for review when reworking this template.
 """
 import os, json, html, sys
 
@@ -420,7 +424,14 @@ def render_index(cases):
 
 
 def main():
+    if os.path.exists(os.path.join(ROOT, "cases", "index.html")):
+        sys.exit("Refusing to overwrite maintained case pages. Review changes in a separate copy; no files written.")
     cases = load_cases()
+    targets = [os.path.join(ROOT, "cases", c["slug"], "index.html") for c in cases]
+    targets.append(os.path.join(ROOT, "cases", "index.html"))
+    existing = [p for p in targets if os.path.exists(p)]
+    if existing:
+        sys.exit("Refusing to overwrite maintained case pages. Review changes in a separate copy; no files written.")
     out = []
     for i, c in enumerate(cases):
         d = os.path.join(ROOT, "cases", c["slug"])
