@@ -1,0 +1,33 @@
+{% assign cta_locale = 'en' %}
+{% if article_language == 'zh' or article_language == 'zh-CN' %}{% assign cta_locale = 'zh' %}{% endif %}
+<aside class="post-conversion" aria-label="{% if cta_locale == 'zh' %}下一步{% else %}Put this into practice{% endif %}">
+  <h2>{% if cta_locale == 'zh' %}把阅读变成下一步行动{% else %}Put this into practice{% endif %}</h2>
+  <div class="post-conversion-grid">
+    <section class="post-conversion-card">
+      <h3>{% if cta_locale == 'zh' %}想自己动手？{% else %}Prefer to work through it yourself?{% endif %}</h3>
+      <p>{% if cta_locale == 'zh' %}Gingiris 全套资料包：24份文档，¥599。购买请添加 Wild 微信 <strong>staywildgrow</strong>，确认目录与访问方式。资料包不包含单次咨询。{% else %}The Gingiris resource bundle contains 24 documents and costs CNY 599. Add Wild on WeChat: <strong>staywildgrow</strong> to confirm the contents, document languages and access before purchasing. Consultation is not included.{% endif %}</p>
+      <a class="post-conversion-link" data-seo-cta="resource_bundle" href="https://gingiris.com/{{ cta_locale }}/learning#bundle">{% if cta_locale == 'zh' %}查看资料包目录{% else %}Explore the resource bundle{% endif %} →</a>
+    </section>
+    <section class="post-conversion-card">
+      <h3>{% if cta_locale == 'zh' %}需要针对你的情况讨论？{% else %}Want to discuss your specific situation?{% endif %}</h3>
+      <p>{% if cta_locale == 'zh' %}单次线上咨询：30分钟¥800，60分钟¥1500。添加 Iris 微信 <strong>15290810236</strong>，先提交3–5个核心问题并确认时间。默认不包含会前完整材料审阅、后台分析或额外人工书面报告，不保证增长结果。{% else %}Book a focused online consultation: CNY 800 for 30 minutes or CNY 1,500 for 60 minutes. Add Iris on WeChat: <strong>15290810236</strong> and share 3–5 questions to arrange a time. Full pre-session document review, dashboard analysis and an additional written report are not included. Growth outcomes are not guaranteed.{% endif %}</p>
+      <a class="post-conversion-link" data-seo-cta="consultation" href="https://gingiris.com/{{ cta_locale }}/services">{% if cta_locale == 'zh' %}了解单次咨询{% else %}See consultation details{% endif %} →</a>
+    </section>
+  </div>
+</aside>
+<script>
+(function () {
+  document.querySelectorAll('.post-conversion [data-seo-cta]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      try {
+        if (typeof window.gtag === 'function') window.gtag('event', 'seo_cta_click', {
+          cta_type: link.dataset.seoCta,
+          cta_location: 'article_footer',
+          page_path: window.location.pathname,
+          destination: link.href
+        });
+      } catch (_) { /* Measurement must not prevent navigation. */ }
+    });
+  });
+})();
+</script>

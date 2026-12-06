@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'zh-CN' }}" data-theme="light">
+{% assign document_language = page.lang %}{% unless document_language %}{% if page.collection == 'posts' %}{% assign document_language = 'en' %}{% else %}{% assign document_language = 'zh-CN' %}{% endif %}{% endunless %}
+<html lang="{{ document_language }}" data-theme="light">
 <head>
     {%- assign resolved_title = page.seo_title | default: page.title -%}
     {%- assign resolved_description = page.seo_description | default: page.description | default: site.description -%}
@@ -56,7 +57,7 @@
     {% unless page.privacy_strict %}<meta name="twitter:creator" content="@WeiYipei">{% endunless %}
     <meta name="twitter:image" content="{{ og_image }}">
     <meta property="og:site_name" content="Gingiris Growth Tools">
-    <meta property="og:locale" content="{% if page.lang == 'ja' %}ja_JP{% elsif page.lang == 'ko' %}ko_KR{% elsif page.lang == 'en' %}en_US{% else %}zh_CN{% endif %}">
+    <meta property="og:locale" content="{% if document_language == 'ja' %}ja_JP{% elsif document_language == 'ko' %}ko_KR{% elsif document_language == 'en' %}en_US{% else %}zh_CN{% endif %}">
 
     {% if page.layout == 'post' %}
     <!-- Article Schema (GEO/SEO) -->
@@ -464,8 +465,10 @@
                 <span class="logo-sub">Growth Tools</span>
             </a>
             <nav class="nav">
-                <a href="{{ site.baseurl }}/">🛠 {% if page.lang == 'en' %}Tools{% else %}工具库{% endif %}</a>
-                <a href="{{ site.baseurl }}/blog/">📝 Blog</a>
+                <a href="{{ site.baseurl }}/">🛠 {% if document_language == 'en' %}Tools{% else %}工具库{% endif %}</a>
+                {% if page.layout == 'post' or page.url == '/blog/' %}
+                <details class="blog-nav-menu"><summary>📝 Blog ▾</summary><div><a href="{{ site.baseurl }}/blog/">全部文章 / All articles</a>{% include blog-topic-links.html %}</div></details>
+                {% else %}<a href="{{ site.baseurl }}/blog/">📝 Blog</a>{% endif %}
                 <a href="{{ site.baseurl }}/cases/">📚 Cases</a>
                 <a href="{{ site.baseurl }}/services/">🧭 Services</a>
                 <a href="{{ site.baseurl }}/playbook/2b-deals/">📕 Playbook</a>
@@ -478,7 +481,7 @@
 
     <main class="content">
         {{ content }}
-{% if page.layout == 'post' and page.privacy_strict != true %}
+{% if page.layout == 'post' and page.privacy_strict != true and page.collection != 'posts' %}
 
 <!-- ───── 4-Tier CTA Block (auto-applied to every post) ───── -->
 <aside class="cta-block-gingiris" style="
@@ -540,6 +543,9 @@
 
     <footer class="footer">
         <nav class="footer-directory" aria-label="Explore Gingiris Growth Tools">
+            {% if page.layout == 'post' or page.url == '/blog/' %}
+            <section class="footer-blog-topics"><h2>文章主题 / Blog topics</h2>{% include blog-topic-links.html %}</section>
+            {% endif %}
             <section><h2>Free Tools</h2><ul>
                 <li><a href="{{ site.baseurl }}/tools/">All free tools</a></li>
                 <li><a href="{{ site.baseurl }}/tools/github-issue-generator/">GitHub issue generator</a></li>
@@ -549,8 +555,8 @@
             <section><h2>Use Cases</h2><ul>
                 <li><a href="{{ site.baseurl }}/blog/2026/04/02/best-social-media-listening-tools-startups-2026/">Social listening for startups</a></li>
                 <li><a href="{{ site.baseurl }}/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/">Launch on Hacker News</a></li>
-                <li><a href="{{ site.baseurl }}/blog/2026/04/02/github-readme-template-guide/">Write a GitHub README</a></li>
-                <li><a href="{{ site.baseurl }}/blog/2026/03/27/github-star-growth-10-proven-tactics-that-got-us-33k-stars/">Grow GitHub stars</a></li>
+                <li><a href="{{ site.baseurl }}/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">Write a GitHub README</a></li>
+                <li><a href="{{ site.baseurl }}/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">Grow GitHub stars</a></li>
             </ul></section>
             <section><h2>Skills &amp; Playbooks</h2><ul>
                 <li><a href="{{ site.baseurl }}/skills/">All AI agent skills</a></li>

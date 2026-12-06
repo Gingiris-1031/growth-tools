@@ -1,0 +1,137 @@
+/* Article-only brand layer; load after post.html's existing styles. */
+@font-face {
+  font-family: "Gingiris Post Display";
+  src: url("../fonts/JosefinSlab-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+body:has(.gingiris-post) {
+  --bg: #f7faf8;
+  --surface: #fff;
+  --surface-hover: #eef5f2;
+  --border: #d5e4e5;
+  --border-hover: #9bbbc2;
+  --text: #1e2a2d;
+  --text-secondary: #52676b;
+  --text-muted: #607277;
+  --accent: #415f2a;
+  --accent-hover: #30491e;
+  --accent-bg: #edf3e3;
+  --green-light: #edf3e3;
+  --blue-light: #eaf4f6;
+  --post-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --post-display: "Gingiris Post Display", "PingFang SC", "Microsoft YaHei", serif;
+  --post-wash: linear-gradient(125deg, #edf3e3, #eaf4f6);
+  color-scheme: light;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--post-sans);
+}
+body:has(.gingiris-post) .header { height: auto; background: var(--surface); }
+body:has(.gingiris-post) .header-inner { max-width: 1180px; min-height: 68px; flex-wrap: wrap; gap: 12px; padding: 10px 0; }
+body:has(.gingiris-post) .logo { max-width: 100%; }
+body:has(.gingiris-post) .nav { flex-wrap: wrap; font: 500 15px/1.5 var(--post-sans); }
+body:has(.gingiris-post) .nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 12px; border-radius: 999px; }
+body:has(.gingiris-post) .nav a[href$="/blog/"] { background: #c0d696; color: #1e2a2d; }
+body:has(.gingiris-post) .theme-toggle { width: 44px; height: 44px; border-radius: 50%; color: var(--text); }
+body:has(.gingiris-post) .content { width: 100%; max-width: 848px; min-width: 0; padding: 48px 24px 80px; }
+body:has(.gingiris-post) :is(a, button, summary, input):focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+.gingiris-post { width: 100%; max-width: 800px; min-width: 0; margin-inline: auto; font: 400 18px/1.85 var(--post-sans); overflow-wrap: anywhere; }
+.gingiris-post :is(h1, h2, h3, h4, h5, h6, .related-card-title, .gumroad-cta-title) { font-family: var(--post-display); font-weight: 400; color: var(--text); line-height: 1.35; }
+.gingiris-post :is(h1, h2, h3, h4, h5, h6)[id] { scroll-margin-top: 140px; }
+.gingiris-post .breadcrumb { font-size: 14px; line-height: 1.6; }
+.gingiris-post .post-header { padding: clamp(24px, 4vw, 40px); border: 1px solid var(--border); border-radius: 26px; background: var(--post-wash); margin-bottom: 32px; }
+.gingiris-post .post-title { font-size: clamp(32px, 4vw, 48px); letter-spacing: -.015em; margin-bottom: 20px; }
+.gingiris-post .post-eyebrow { color: var(--accent); letter-spacing: .12em; }
+.gingiris-post .post-eyebrow-dot { background: var(--accent); box-shadow: none; border-radius: 50%; }
+.gingiris-post .post-meta { gap: 8px; font-size: 14px; line-height: 1.6; }
+.gingiris-post .tag { background: var(--surface); color: var(--accent); border: 1px solid var(--border); border-radius: 999px; padding: 3px 10px; }
+.gingiris-post .post-desc { font: 400 18px/1.8 var(--post-sans); color: var(--text-secondary); }
+.gingiris-post .post-rule { width: 88px; background: linear-gradient(90deg, #c0d696, #b0d5df); }
+.gingiris-post .post-content { min-width: 0; font: inherit; color: var(--text); }
+.gingiris-post .post-content :is(p, li, ul, ol, blockquote) { font-size: inherit; line-height: 1.85; }
+.gingiris-post .post-content :is(p, ul, ol) { margin-bottom: 24px; }
+.gingiris-post .post-content :is(ul, ol) { padding-left: 1.5em; }
+.gingiris-post .post-content h1 { font-size: 36px; }
+.gingiris-post .post-content h2 { font-size: 30px; margin: 48px 0 18px; }
+.gingiris-post .post-content h3 { font-size: 25px; margin: 36px 0 14px; }
+.gingiris-post .post-content :is(h4, h5, h6) { font-size: 21px; margin: 28px 0 12px; }
+.gingiris-post .post-content a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+.gingiris-post a:hover { color: var(--accent-hover); }
+.gingiris-post .post-content blockquote { padding: 18px 24px; margin: 28px 0; border-left: 4px solid #9bbbc2; border-radius: 0 14px 14px 0; background: var(--blue-light); color: var(--text-secondary); }
+.gingiris-post .post-content blockquote > :last-child { margin-bottom: 0; }
+.gingiris-post .post-content :is(img, video, iframe, svg) { max-width: 100%; }
+.gingiris-post .post-content :is(img, video) { height: auto; border-radius: 14px; }
+.gingiris-post .post-content figure { max-width: 100%; margin: 28px 0; }
+.gingiris-post .post-content figcaption { font-size: 14px; color: var(--text-secondary); }
+.gingiris-post .post-content hr { border: 0; border-top: 1px solid var(--border); margin: 36px 0; }
+.gingiris-post .post-content code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; background: var(--surface-hover); color: var(--text); overflow-wrap: anywhere; }
+.gingiris-post .post-content :is(pre, .highlight) { max-width: 100%; min-width: 0; }
+.gingiris-post .post-content pre { overflow-x: auto; padding: 20px; margin: 24px 0; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); color: var(--text); font-size: 15px; line-height: 1.7; white-space: pre; overflow-wrap: normal; }
+.gingiris-post .post-content pre code { font-size: inherit; white-space: pre; word-break: normal; overflow-wrap: normal; padding: 0; border: 0; background: none; }
+.gingiris-post .post-content table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 16px; line-height: 1.65; }
+.gingiris-post .post-content :is(th, td) { min-width: 120px; padding: 12px 16px; border-color: var(--border); vertical-align: top; }
+.gingiris-post .post-content th { background: var(--blue-light); color: var(--text); }
+.gingiris-post .post-content tbody tr:nth-child(even) { background: var(--surface); }
+
+/* Keep inline display:none until the original TOC script finds enough headings. */
+.gingiris-post .toc-inline { background: var(--surface); border-radius: 16px; font-size: 15px; }
+.gingiris-post .toc-inline summary { min-height: 44px; padding-block: 8px; }
+.gingiris-post .toc-float { left: calc(50% - 640px); top: 132px; width: 208px; max-height: calc(100vh - 156px); max-height: calc(100dvh - 156px); padding: 16px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); scrollbar-width: thin; overflow-wrap: anywhere; }
+.gingiris-post .toc-float::-webkit-scrollbar { display: block; width: 5px; }
+.gingiris-post .toc-float::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 5px; }
+.gingiris-post .toc-link { padding-block: 5px; line-height: 1.55; }
+.gingiris-post .toc-link:is(:hover, .toc-active) { color: var(--accent); border-left-color: var(--accent); }
+.gingiris-post :is(.author-box, .related-card, .post-conversion-card) { min-width: 0; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+.gingiris-post .author-info { min-width: 0; }
+.gingiris-post .author-bio { font-size: 15px; line-height: 1.8; }
+.gingiris-post .related-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+.gingiris-post .related-card-title { font-size: 21px; }
+.gingiris-post :is(.post-conversion, .gumroad-cta) { padding: clamp(20px, 4vw, 32px); margin: 48px 0 36px; border: 1px solid var(--border); border-radius: 24px; background: var(--post-wash); color: var(--text); box-shadow: none; }
+.gingiris-post .post-conversion-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; margin-top: 20px; }
+.gingiris-post .post-conversion-card { display: flex; flex-direction: column; gap: 12px; padding: 22px; color: var(--text); font-size: 16px; line-height: 1.75; }
+.gingiris-post .post-conversion-card > :last-child { margin-bottom: 0; }
+.gingiris-post :is(.post-conversion-link, .gumroad-btn) { display: inline-flex; align-items: center; justify-content: center; align-self: flex-start; max-width: 100%; min-height: 44px; padding: 10px 18px; border: 1px solid #a1ba79; border-radius: 999px; background: #c0d696; color: #1e2a2d; font: 600 15px/1.6 var(--post-sans); white-space: normal; text-decoration: none; }
+.gingiris-post .post-conversion-card .post-conversion-link { margin-top: auto; }
+.gingiris-post :is(.post-conversion-link, .gumroad-btn):hover { background: #d0e3af; color: #1e2a2d; }
+.gingiris-post .gumroad-cta-left { min-width: 0; }
+.gingiris-post .gumroad-cta-badge { color: var(--accent); }
+.gingiris-post .gumroad-cta-desc { color: var(--text-secondary); }
+.gingiris-post .post-footer { font-size: 15px; }
+
+[data-theme="dark"] body:has(.gingiris-post), body[data-theme="dark"]:has(.gingiris-post) {
+  --bg: #142024; --surface: #1e2d31; --surface-hover: #293d42;
+  --border: #3c545b; --border-hover: #739097;
+  --text: #eff5f1; --text-secondary: #c2d4d7; --text-muted: #a4bfc4;
+  --accent: #c0d696; --accent-hover: #d8e9ba; --accent-bg: #30432e;
+  --green-light: #30432e; --blue-light: #233b43;
+  --post-wash: linear-gradient(125deg, #25372d, #23373d);
+  color-scheme: dark;
+}
+[data-theme="dark"] body:has(.gingiris-post) .logo-img,
+body[data-theme="dark"]:has(.gingiris-post) .logo-img { background: #f7faf8; border-radius: 6px; padding: 3px; }
+
+@media (max-width: 768px) {
+  body:has(.gingiris-post) .header { position: relative; padding: 0 16px; }
+  body:has(.gingiris-post) .header-inner { gap: 10px; }
+  body:has(.gingiris-post) .logo { margin-right: auto; }
+  body:has(.gingiris-post) .nav { order: 3; width: 100%; overflow: visible; white-space: normal; gap: 4px; }
+  body:has(.gingiris-post) .nav a { font-size: 14px; padding: 8px 10px; }
+  body:has(.gingiris-post) .content { padding: 28px 16px 56px; }
+  .gingiris-post { font-size: 16px; }
+  .gingiris-post .post-header { padding: 24px 20px; border-radius: 20px; }
+  .gingiris-post .post-desc { font-size: 16px; }
+  /* Existing template heading sizes are !important; match only those overrides. */
+  .gingiris-post .post-content h1 { font-size: 28px !important; }
+  .gingiris-post .post-content h2 { font-size: 25px !important; }
+  .gingiris-post .post-content h3 { font-size: 22px !important; }
+  .gingiris-post :is(h1, h2, h3, h4, h5, h6)[id] { scroll-margin-top: 24px; }
+  .gingiris-post .post-content pre { padding: 16px; font-size: 13px; }
+  .gingiris-post .post-content table { font-size: 14px; }
+  .gingiris-post .post-content blockquote { padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(.gingiris-post), body:has(.gingiris-post) *, body:has(.gingiris-post) *::before, body:has(.gingiris-post) *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}

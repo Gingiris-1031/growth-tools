@@ -25,8 +25,9 @@ layout: default
 
 {% assign words = content | number_of_words %}
 {% assign reading_time = words | divided_by: 200 | plus: 1 %}
+{% assign article_language = page.lang %}{% unless article_language %}{% if page.collection == 'posts' %}{% assign article_language = 'en' %}{% else %}{% assign article_language = 'zh-CN' %}{% endif %}{% endunless %}
 
-<article class="post">
+<article class="post gingiris-post">
     <!-- Breadcrumb Nav -->
     <nav aria-label="Breadcrumb" class="breadcrumb">
       <ol>
@@ -54,19 +55,28 @@ layout: default
 
     <!-- TOC: collapsible on mobile/tablet (hidden until JS confirms ≥3 headings) -->
     <details class="toc-inline" id="toc-details" style="display:none">
-        <summary>📋 {% if page.lang == 'en' %}Table of Contents{% else %}目录 / Table of Contents{% endif %}</summary>
+        <summary>📋 {% if article_language == 'en' %}Table of Contents{% elsif article_language == 'ja' %}目次{% elsif article_language == 'ko' %}목차{% else %}目录{% endif %}</summary>
         <nav id="toc-inline-nav"></nav>
     </details>
 
     <!-- TOC: fixed sidebar on wide desktop (≥1440px) -->
     <nav class="toc-float" id="toc-float" style="display:none" aria-label="Table of contents">
-        <p class="toc-label">{% if page.lang == 'en' %}Contents{% else %}目录{% endif %}</p>
+        <p class="toc-label">{% if article_language == 'en' %}Contents{% elsif article_language == 'ja' %}目次{% elsif article_language == 'ko' %}목차{% else %}目录{% endif %}</p>
         <div id="toc-float-nav"></div>
     </nav>
 
     <div class="post-content">
-        {{ content }}
+        {% assign opening_heading = content | split: '</h1>' | first %}
+        {% assign opening_text = opening_heading | strip_html | strip %}
+        {% if opening_heading contains '<h1' and opening_text == page.title %}
+          {% assign duplicate_heading = opening_heading | append: '</h1>' %}
+          {{ content | remove_first: duplicate_heading }}
+        {% else %}{{ content }}{% endif %}
     </div>
+
+    {% if page.collection == 'posts' and page.privacy_strict != true %}
+    {% include post-conversion.html %}
+    {% endif %}
 
     <!-- Gumroad CTA (shown when post has gumroad_url in front matter) -->
     {% if page.gumroad_url %}
@@ -90,7 +100,7 @@ layout: default
         <div class="author-avatar">🌱</div>
         <div class="author-info">
             <div class="author-name">Iris</div>
-            <p class="author-bio">AFFiNE 前 COO，带领产品从 0 到 60k+ GitHub Stars，30 次 Product Hunt #1。现专注开源 SaaS 出海增长咨询，服务全球华人创始人。</p>
+            <p class="author-bio">{% if article_language == 'zh-CN' or article_language == 'zh' %}AFFiNE 前 COO，分享开源产品、产品发布与出海增长的实战经验。{% else %}Former AFFiNE COO. Iris shares first-hand experience in open-source products, product launches and international growth.{% endif %}</p>
             <div class="author-links">
                 <a href="https://twitter.com/WeiYipei" target="_blank" rel="noopener">𝕏 @WeiYipei</a>
                 <a href="https://gingiris.com" target="_blank" rel="noopener">gingiris.com →</a>
@@ -103,6 +113,7 @@ layout: default
     {% unless page.privacy_strict %}
     {% assign relatedPosts = "" | split: "" %}
     {% for post in site.posts %}
+      {% assign related_language = post.lang | default: 'en' %}
       {% unless post.url == page.url %}
         {% assign commonTags = 0 %}
         {% for tag in page.tags %}
@@ -110,7 +121,7 @@ layout: default
             {% assign commonTags = commonTags | plus: 1 %}
           {% endif %}
         {% endfor %}
-        {% if commonTags >= 1 %}
+        {% if commonTags >= 1 and related_language == article_language %}
           {% assign relatedPosts = relatedPosts | push: post %}
         {% endif %}
       {% endunless %}
@@ -119,7 +130,7 @@ layout: default
 
     {% if relatedPosts.size > 0 %}
     <section class="related-posts">
-        <h3 class="related-title">相关文章</h3>
+        <h3 class="related-title">{% if article_language == 'zh-CN' or article_language == 'zh' %}相关文章{% elsif article_language == 'ja' %}関連記事{% elsif article_language == 'ko' %}관련 글{% else %}Related reading{% endif %}</h3>
         <div class="related-grid">
             {% for post in relatedPosts %}
             <a href="{{ post.url | relative_url }}" class="related-card">
@@ -134,7 +145,7 @@ layout: default
 
     <footer class="post-footer">
         <p>—</p>
-        {% if page.privacy_strict %}<p>Published by <a href="{{ site.baseurl }}/">Gingiris Growth Tools</a></p>{% else %}<p>作者: <a href="https://twitter.com/WeiYipei">@Iris</a> · 更多增长工具: <a href="{{ site.baseurl }}/">Growth Tools</a></p>{% endif %}
+        {% if page.privacy_strict %}<p>Published by <a href="{{ site.baseurl }}/">Gingiris Growth Tools</a></p>{% else %}<p>{% if article_language == 'en' %}By{% else %}作者:{% endif %} <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="{{ site.baseurl }}/">Growth Tools</a></p>{% endif %}
     </footer>
 </article>
 
@@ -196,6 +207,11 @@ layout: default
 
   // ── Active highlight with IntersectionObserver ──────────────────
   if (!window.IntersectionObserver) return;
+  if (tocFloat) {
+    new IntersectionObserver(function(entries) {
+      tocFloat.style.visibility = entries[0].isIntersecting ? 'visible' : 'hidden';
+    }).observe(content);
+  }
   var observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
       var id = entry.target.id;
@@ -525,3 +541,5 @@ layout: default
   color: var(--text-secondary);
 }
 </style>
+<link rel="stylesheet" href="{{ '/assets/css/post-brand.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/blog-navigation.css' | relative_url }}">

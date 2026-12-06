@@ -5,6 +5,7 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/blog-brand.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/blog-navigation.css' | relative_url }}">
 <div class="gingiris-blog">
 
 {% assign featured_slugs = "i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks,product-hunt-launch-playbook-the-definitive-guide-30x-1-winner,how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study" | split: "," %}
@@ -55,6 +56,11 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
 </nav>
 <p class="blog-language-note">按文章主要语言分组；中文文章请前往 Gingiris Insights。部分英文文章包含中文案例摘录，不代表已有完整译文。</p>
 <p id="languageCount" role="status" aria-live="polite"></p>
+<nav class="blog-topic-hubs" aria-label="主题指南 / Topic guides">
+  <h2>按目标开始 / Start with your goal</h2>
+  <p>从主指南或工具开始，再探索相关文章。 / Start with a core guide or tool.</p>
+  <div>{% include blog-topic-links.html %}</div>
+</nav>
 <!-- Tag Filter -->
 <details class="blog-topic-filter">
 <summary>按主题筛选 / Filter by topic</summary>
