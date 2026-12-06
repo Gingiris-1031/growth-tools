@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Developer Community Directory 2026 | Gingiris Growth Tools</title>
-  <meta name="description" content="177+ developer communities with direct join links — Discord, Reddit, Slack, Meetup. AI, Data Science, Vibe Coding, SaaS. Find your first 1,000 users.">
+  <meta name="description" content="Browse community and discovery resources for AI, developer tools, vibe coding and SaaS. Filter by topic and inspect each destination's participation rules before joining.">
   <meta name="keywords" content="developer community, discord servers, open source community, AI community, vibe coding community, startup community">
   <link rel="canonical" href="https://tools.gingiris.com/communities/">
-  <meta property="og:title" content="Developer Community Directory 2026 | 180+ Communities">
-  <meta property="og:description" content="177+ developer communities with direct join links. AI, Data Science, Vibe Coding, SaaS & more.">
+  <meta property="og:title" content="Developer Community Directory 2026 | Gingiris">
+  <meta property="og:description" content="Filter community and discovery resources by topic. Links include community sites, third-party directories and reading material; check destination rules.">
   <meta property="og:url" content="https://tools.gingiris.com/communities">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
@@ -94,8 +94,17 @@
     @media(max-width:640px){
       .hero h1{font-size:1.5rem}
       .hero-stats{gap:1rem}
-      .cm-grid{grid-template-columns:1fr}
+      .cm-grid{grid-template-columns:minmax(0,1fr)}
+      .header-inner{flex-wrap:wrap;min-width:0}
+      .breadcrumb{order:3;flex-basis:100%;flex-wrap:wrap}
+      .cm-card,.cm-head{min-width:0}
+      .cm-head{flex-wrap:wrap}
+      .cm-name{white-space:normal;overflow-wrap:anywhere}
+      .cm-members{white-space:normal}
     }
+    .cm-grid>*{min-width:0}.cm-desc{overflow-wrap:anywhere}
+    #emptyState{max-width:1052px;margin:20px auto;padding:24px;border:1px solid var(--border);border-radius:16px}
+    #emptyState button{margin-top:12px;padding:10px 18px;border-radius:24px;border:1px solid var(--border);cursor:pointer}
   </style>
 </head>
 <body>
@@ -117,27 +126,28 @@
 
   <section class="hero">
     <h1>Developer Community Directory</h1>
-    <p>Find communities where your target users already hang out. All links verified — click to join directly.</p>
+    <p>Explore communities and discovery resources relevant to your audience. Links may lead to a community, a directory or an article. Check rules and availability at the destination; inclusion does not imply permission to promote.</p>
     <div class="hero-stats">
-      <div class="hero-stat"><span class="hero-stat-num">177+</span><span class="hero-stat-label">Communities</span></div>
+      <div class="hero-stat"><span class="hero-stat-num" id="resourceTotal">—</span><span class="hero-stat-label">Listed resources</span></div>
       <div class="hero-stat"><span class="hero-stat-num">4</span><span class="hero-stat-label">Categories</span></div>
-      <div class="hero-stat"><span class="hero-stat-num">Direct</span><span class="hero-stat-label">Join Links</span></div>
-      <div class="hero-stat"><span class="hero-stat-num">Free</span><span class="hero-stat-label">No Signup</span></div>
+      <div class="hero-stat"><span class="hero-stat-num">External</span><span class="hero-stat-label">Destination links</span></div>
+      <div class="hero-stat"><span class="hero-stat-num">Free</span><span class="hero-stat-label">Browse this directory</span></div>
     </div>
   </section>
 
   <div class="search-wrap">
-    <input type="text" class="search-input" id="searchInput" placeholder="🔍  Search communities by name, platform, or description...">
+    <input type="search" class="search-input" id="searchInput" aria-label="Search listed resources" placeholder="Search by name, platform, or description...">
   </div>
 
   <div class="filter-bar">
     <button class="filter-btn active" data-filter="all">All</button>
-    <button class="filter-btn" data-filter="ai">💡 AI & LLM (24)</button>
-    <button class="filter-btn" data-filter="dev">📊 Data & Dev (36)</button>
-    <button class="filter-btn" data-filter="vibecoding">⌨️ Vibe Coding (78)</button>
-    <button class="filter-btn" data-filter="saas">🚀 SaaS & E-comm (42)</button>
-    <span class="filter-count" id="filterCount">Showing 177 communities</span>
+    <button class="filter-btn" data-filter="ai">AI & LLM</button>
+    <button class="filter-btn" data-filter="dev">Data & Dev</button>
+    <button class="filter-btn" data-filter="vibecoding">Vibe Coding</button>
+    <button class="filter-btn" data-filter="saas">SaaS & E-comm</button>
+    <span class="filter-count" id="filterCount" role="status" aria-live="polite"></span>
   </div>
+  <div id="emptyState" hidden><p>No matching resources. Try another keyword or reset all filters.</p><button type="button" id="resetFilters">Reset search and filters</button></div>
 
   
     <section class="section" data-cat="ai-llm">
@@ -2208,15 +2218,16 @@ The premier community for AI influencers/ A</p>
     </section>
 
   <footer class="footer">
-    <p>Updated weekly · Data curated in-house · Built by <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="https://tools.gingiris.com">More Growth Tools</a></p>
+    <p>Resource availability, membership figures and promotion rules are not verified in real time. Check each destination before participating.</p>
+    <p>Built by <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="https://tools.gingiris.com">More Growth Tools</a></p>
   </footer>
 
   <script>
     // Theme
     var toggle = document.getElementById('themeToggle');
     var root = document.documentElement;
-    function setTheme(t){root.setAttribute('data-theme',t);localStorage.setItem('theme',t);toggle.textContent=t==='dark'?'☀️':'🌙';}
-    var saved=localStorage.getItem('theme');
+    function setTheme(t){root.setAttribute('data-theme',t);try{localStorage.setItem('theme',t);}catch(e){}toggle.textContent=t==='dark'?'☀️':'🌙';}
+    var saved=null;try{saved=localStorage.getItem('theme');}catch(e){}
     var prefersDark=window.matchMedia('(prefers-color-scheme: dark)').matches;
     setTheme(saved||(prefersDark?'dark':'light'));
     toggle.addEventListener('click',function(){setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark');});
@@ -2225,11 +2236,20 @@ The premier community for AI influencers/ A</p>
     var cards = Array.from(document.querySelectorAll('.cm-card'));
     var sections = Array.from(document.querySelectorAll('.section[data-cat]'));
     var currentFilter = 'all';
+    var groups = {ai:['ai-llm','ai-creative'],dev:['data','dev'],vibecoding:['vibe'],saas:['saas','ecom']};
+    document.getElementById('resourceTotal').textContent = cards.length;
+    document.querySelectorAll('.filter-btn').forEach(function(btn){
+      var key=btn.dataset.filter;
+      var count=sections.reduce(function(total,sec){return total+((key==='all'||groups[key].includes(sec.dataset.cat))?sec.querySelectorAll('.cm-card').length:0);},0);
+      btn.textContent=btn.textContent.replace(/\s*\(\d+\)$/,'')+' ('+count+')';
+      btn.setAttribute('aria-pressed',String(key==='all'));
+    });
 
     document.querySelectorAll('.filter-btn').forEach(function(btn){
       btn.addEventListener('click',function(){
-        document.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active');});
+        document.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active');b.setAttribute('aria-pressed','false');});
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed','true');
         currentFilter = btn.dataset.filter;
         applyFilters();
       });
@@ -2237,26 +2257,30 @@ The premier community for AI influencers/ A</p>
 
     var searchInput = document.getElementById('searchInput');
     searchInput.addEventListener('input', applyFilters);
+    document.getElementById('resetFilters').addEventListener('click',function(){searchInput.value='';document.querySelector('[data-filter="all"]').click();searchInput.focus();});
 
     function applyFilters(){
       var query = searchInput.value.toLowerCase().trim();
       var visible = 0;
       sections.forEach(function(sec){
-        var catMatch = currentFilter === 'all' || sec.dataset.cat === currentFilter;
-        if(!catMatch){sec.classList.add('hidden');return;}
+        var catMatch = currentFilter === 'all' || groups[currentFilter].includes(sec.dataset.cat);
         var secCards = sec.querySelectorAll('.cm-card');
         var secVisible = 0;
         secCards.forEach(function(card){
           var text = card.textContent.toLowerCase();
-          var show = !query || text.includes(query);
+          var show = catMatch && (!query || text.includes(query));
           card.classList.toggle('hidden', !show);
           if(show) secVisible++;
         });
         sec.classList.toggle('hidden', secVisible === 0);
+        var count=sec.querySelector('.section-count');
+        if(count)count.textContent=secVisible+' / '+secCards.length+' resources';
         visible += secVisible;
       });
-      document.getElementById('filterCount').textContent = 'Showing ' + visible + ' communities';
+      document.getElementById('filterCount').textContent = 'Showing ' + visible + ' of ' + cards.length + ' listed resources';
+      document.getElementById('emptyState').hidden=visible!==0;
     }
+    applyFilters();
   </script>
 </body>
 </html>
