@@ -542,35 +542,7 @@
     </main>
 
     <footer class="footer">
-        <nav class="footer-directory" aria-label="Explore Gingiris Growth Tools">
-            {% if page.layout == 'post' or page.url == '/blog/' %}
-            <section class="footer-blog-topics"><h2>文章主题 / Blog topics</h2>{% include blog-topic-links.html %}</section>
-            {% endif %}
-            <section><h2>Free Tools</h2><ul>
-                <li><a href="{{ site.baseurl }}/tools/">All free tools</a></li>
-                <li><a href="{{ site.baseurl }}/tools/github-issue-generator/">GitHub issue generator</a></li>
-                <li><a href="{{ site.baseurl }}/tools/github-readme-generator/">GitHub README generator</a></li>
-                <li><a href="{{ site.baseurl }}/tools/ph-comment-generator/">Product Hunt comment generator</a></li>
-            </ul></section>
-            <section><h2>Use Cases</h2><ul>
-                <li><a href="{{ site.baseurl }}/blog/2026/04/02/best-social-media-listening-tools-startups-2026/">Social listening for startups</a></li>
-                <li><a href="{{ site.baseurl }}/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/">Launch on Hacker News</a></li>
-                <li><a href="{{ site.baseurl }}/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">Write a GitHub README</a></li>
-                <li><a href="{{ site.baseurl }}/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">Grow GitHub stars</a></li>
-            </ul></section>
-            <section><h2>Skills &amp; Playbooks</h2><ul>
-                <li><a href="{{ site.baseurl }}/skills/">All AI agent skills</a></li>
-                <li><a href="{{ site.baseurl }}/skills/seo-geo/">SEO/GEO agent skill</a></li>
-                <li><a href="{{ site.baseurl }}/skills/competitor-research/">Competitor research skill</a></li>
-                <li><a href="{{ site.baseurl }}/playbook/2b-deals/">B2B deal playbook</a></li>
-            </ul></section>
-            <section><h2>Cases &amp; Services</h2><ul>
-                <li><a href="{{ site.baseurl }}/cases/">All growth cases</a></li>
-                <li><a href="{{ site.baseurl }}/cases/attribution-over-applause/">Growth attribution case</a></li>
-                <li><a href="{{ site.baseurl }}/services/">Advisory services</a></li>
-                <li><a href="{{ site.baseurl }}/partnership/">Partnerships</a></li>
-            </ul></section>
-        </nav>
+        {% include footer-directory.html %}
         <p>© {{ 'now' | date: "%Y" }} <a href="https://gingiris.com">Gingiris</a>{% unless page.privacy_strict %} · Built by <a href="https://twitter.com/WeiYipei">@Iris</a>{% endunless %} · <a href="{{ site.baseurl }}/partnership/">Partners</a></p>
     </footer>
 

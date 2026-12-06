@@ -1,0 +1,21 @@
+{% assign nav_locale = 'en' %}{% if document_language == 'zh-CN' or document_language == 'zh' %}{% assign nav_locale = 'zh' %}{% endif %}
+<nav class="footer-directory footer-directory-refined" aria-label="{% if nav_locale == 'zh' %}站点导航{% else %}Explore Gingiris{% endif %}">
+{% for group in site.data.footer_navigation %}
+  <section><h2>{{ group[nav_locale] }}</h2><ul>
+  {% for link in group.links %}
+    {% assign nav_url = link.url %}{% if nav_locale == 'zh' %}{% assign nav_url = nav_url | replace: 'gingiris.com/en/', 'gingiris.com/zh/' %}{% endif %}
+    <li><a href="{{ nav_url }}">{{ link[nav_locale] }}</a></li>
+  {% endfor %}
+  </ul></section>
+{% endfor %}
+</nav>
+<style>
+.footer .footer-directory-refined { max-width: 1120px; margin: 0 auto 32px; gap: 28px 32px; grid-template-columns: repeat(5,minmax(0,1fr)); text-align: left; }
+.footer .footer-directory-refined h2 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; font-size: 14px; font-weight: 600; line-height: 1.4; letter-spacing: .02em; margin: 0 0 12px; color: var(--text); }
+.footer .footer-directory-refined ul { margin: 0; padding: 0; list-style: none; }
+.footer .footer-directory-refined li { margin: 0; }
+.footer .footer-directory-refined a { display: block; padding: 7px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; font-size: 14px; line-height: 1.6; font-weight: 400; color: var(--text-secondary); overflow-wrap: anywhere; }
+.footer .footer-directory-refined a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width:1000px) { .footer .footer-directory-refined { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media(max-width:640px) { .footer .footer-directory-refined { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 20px; } .footer .footer-directory-refined a { min-height: 44px; } }
+</style>

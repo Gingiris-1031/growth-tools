@@ -7,6 +7,8 @@
       <h3>{% if cta_locale == 'zh' %}想自己动手？{% else %}Prefer to work through it yourself?{% endif %}</h3>
       <p>{% if cta_locale == 'zh' %}Gingiris 全套资料包：24份文档，¥599。购买请添加 Wild 微信 <strong>staywildgrow</strong>，确认目录与访问方式。资料包不包含单次咨询。{% else %}The Gingiris resource bundle contains 24 documents and costs CNY 599. Add Wild on WeChat: <strong>staywildgrow</strong> to confirm the contents, document languages and access before purchasing. Consultation is not included.{% endif %}</p>
       <a class="post-conversion-link" data-seo-cta="resource_bundle" href="https://gingiris.com/{{ cta_locale }}/learning#bundle">{% if cta_locale == 'zh' %}查看资料包目录{% else %}Explore the resource bundle{% endif %} →</a>
+      <button type="button" class="post-conversion-link wild-copy" data-locale="{{ cta_locale }}">{% if cta_locale == 'zh' %}复制 Wild 微信：staywildgrow{% else %}Copy Wild’s WeChat: staywildgrow{% endif %}</button>
+      <p class="wild-copy-status" role="status" aria-live="polite"></p>
     </section>
     <section class="post-conversion-card">
       <h3>{% if cta_locale == 'zh' %}需要针对你的情况讨论？{% else %}Want to discuss your specific situation?{% endif %}</h3>
@@ -17,6 +19,19 @@
 </aside>
 <script>
 (function () {
+  document.querySelectorAll('.wild-copy').forEach(function (button) {
+    button.addEventListener('click', async function () {
+      var status = button.parentElement.querySelector('.wild-copy-status');
+      try {
+        if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('Clipboard unavailable');
+        await navigator.clipboard.writeText('staywildgrow');
+        status.textContent = button.dataset.locale === 'zh' ? '已复制。请打开微信搜索并添加 Wild；复制不代表已添加好友。' : 'Copied. Open WeChat, search for staywildgrow and add Wild. Copying does not add a contact.';
+        try { if (typeof window.gtag === 'function') window.gtag('event', 'wechat_copy_success', {contact_role: 'bundle_sales', cta_location: 'article_footer', page_path: window.location.pathname}); } catch (_) {}
+      } catch (_) {
+        status.textContent = button.dataset.locale === 'zh' ? '无法自动复制，请手动复制微信号：staywildgrow' : 'Please copy the WeChat ID manually: staywildgrow';
+      }
+    });
+  });
   document.querySelectorAll('.post-conversion [data-seo-cta]').forEach(function (link) {
     link.addEventListener('click', function () {
       try {

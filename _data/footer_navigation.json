@@ -1,0 +1,132 @@
+[
+  {
+    "en": "Blog topics",
+    "zh": "文章主题",
+    "links": [
+      {
+        "en": "Open-source growth",
+        "zh": "开源增长",
+        "url": "/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/"
+      },
+      {
+        "en": "Product launches",
+        "zh": "产品发布",
+        "url": "/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/"
+      },
+      {
+        "en": "SEO / GEO",
+        "zh": "SEO / GEO",
+        "url": "/skills/seo-geo/"
+      },
+      {
+        "en": "Customer research",
+        "zh": "用户研究",
+        "url": "https://gingiris.com/en/insights/customer-interview-template-startups"
+      },
+      {
+        "en": "Content systems",
+        "zh": "内容系统",
+        "url": "https://gingiris.com/en/insights/train-ai-brand-voice"
+      }
+    ]
+  },
+  {
+    "en": "Free tools",
+    "zh": "免费工具",
+    "links": [
+      {
+        "en": "All tools",
+        "zh": "全部工具",
+        "url": "/tools/"
+      },
+      {
+        "en": "GitHub issue generator",
+        "zh": "GitHub Issue 生成器",
+        "url": "/tools/github-issue-generator/"
+      },
+      {
+        "en": "GitHub README generator",
+        "zh": "README 生成器",
+        "url": "/tools/github-readme-generator/"
+      },
+      {
+        "en": "Product Hunt comment generator",
+        "zh": "Product Hunt 评论生成器",
+        "url": "/tools/ph-comment-generator/"
+      }
+    ]
+  },
+  {
+    "en": "Launch & growth",
+    "zh": "发布与增长",
+    "links": [
+      {
+        "en": "Social listening",
+        "zh": "社媒聆听",
+        "url": "/blog/2026/04/02/best-social-media-listening-tools-startups-2026/"
+      },
+      {
+        "en": "Launch on Hacker News",
+        "zh": "Hacker News 发布",
+        "url": "/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/"
+      },
+      {
+        "en": "Write a better README",
+        "zh": "写好 GitHub README",
+        "url": "/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/"
+      }
+    ]
+  },
+  {
+    "en": "Skills & resources",
+    "zh": "技能与资料",
+    "links": [
+      {
+        "en": "All AI agent skills",
+        "zh": "全部 AI Skills",
+        "url": "/skills/"
+      },
+      {
+        "en": "SEO/GEO skill",
+        "zh": "SEO/GEO 技能",
+        "url": "/skills/seo-geo/"
+      },
+      {
+        "en": "Competitor research skill",
+        "zh": "竞品研究技能",
+        "url": "/skills/competitor-research/"
+      },
+      {
+        "en": "24-document bundle · CNY 599",
+        "zh": "24份资料包 · ¥599",
+        "url": "https://gingiris.com/en/learning#bundle"
+      }
+    ]
+  },
+  {
+    "en": "Cases & consultation",
+    "zh": "案例与咨询",
+    "links": [
+      {
+        "en": "Growth cases",
+        "zh": "增长案例",
+        "url": "/cases/"
+      },
+      {
+        "en": "Attribution case study",
+        "zh": "增长归因案例",
+        "url": "/cases/attribution-over-applause/"
+      },
+      {
+        "en": "Book a consultation",
+        "zh": "预约单次咨询",
+        "url": "https://gingiris.com/en/services"
+      },
+      {
+        "en": "Partnerships",
+        "zh": "合作伙伴",
+        "url": "/partnership/"
+      }
+    ]
+  }
+]
