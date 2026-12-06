@@ -1,0 +1,45 @@
+---
+layout: skill-case
+title: 把访谈观察转成可复测的需求交接
+description: 原始观察与解法分开；保留反例与帮助状态；任务不提示按钮；回访未冒充已发送。
+lang: zh-CN
+permalink: /zh/skills/examples/gr-user-interview/
+canonical_url: https://tools.gingiris.com/zh/skills/examples/gr-user-interview/
+bilingual_en: https://tools.gingiris.com/skills/examples/gr-user-interview/
+bilingual_zh: https://tools.gingiris.com/zh/skills/examples/gr-user-interview/
+directory: /skills/zh/
+other_language: /skills/examples/gr-user-interview/
+readme: https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-user-interview/README.zh-CN.md
+---
+
+> 本例所有人物、产品、输入和数字均为教学重构，非客户业绩。用于展示交付与判断，不是已执行的真实运营。
+
+## 原始观察（教学虚构）
+
+| ID | 参与者行为 | 主持人帮助 |
+|---|---|---|
+| O1 | 新用户在结果页寻找导出，未找到 | 指向“更多”后完成 |
+| O2 | 新用户自行打开“更多”并导出 | 无 |
+| O3 | 新用户说“我以为这里不能下载”，停止操作 | 访谈结束，未提示 |
+
+## 需求交接卡
+
+问题：首次看到结果页的人可能无法识别导出入口。证据 O1/O3；反例 O2 表明并非所有人都受阻。当前只观察三人，不报告总体发生率。
+
+受阻价值：无法拿走已生成的报告。类别：核心任务的可发现性。优先级：先于增加新的导出格式，因为现有功能尚有找不到的证据；仍需产品负责人确认资源。
+
+候选方案 A：把导出动作显式展示；B：保留菜单但修改标签。没有证据证明哪个更好。拟由设计负责人给两版原型，研究负责人安排复测；角色待团队指派，不冒充实际承诺。
+
+## 复测任务与验收
+
+任务：“你需要把这份报告交给一位不使用本产品的同事，请按你的习惯完成。”不在任务中说“点击导出”。
+
+先用与本轮相近的新用户检查一个原型；记录独立/提示后/未完成、寻找路径、版本和帮助原话。小批量三人是本次资源上限，不是统计充分性标准。如果仍出现无法识别入口，回到路径与标签检查；没有出现只记“本轮未观察到”，不记问题永久解决。
+
+## 回访草稿
+
+“上次你在报告交接这一步遇到了阻碍。我们准备了一个新的入口原型，想请你用同样任务再试一次；是否愿意参加由你决定。这次测试不要求购买，也可以中途停止。”
+
+状态：需求与复测草案完成；尚未改产品、招募或发送消息。
+
+[返回使用指南](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-user-interview/README.zh-CN.md)

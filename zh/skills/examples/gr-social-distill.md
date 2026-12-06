@@ -1,0 +1,55 @@
+---
+layout: skill-case
+title: 把一篇文章改成两个平台能直接审阅的草稿
+description: 两平台都有完整成稿；人数和提示状态不变；归属清楚；不把草稿当已发布。
+lang: zh-CN
+permalink: /zh/skills/examples/gr-social-distill/
+canonical_url: https://tools.gingiris.com/zh/skills/examples/gr-social-distill/
+bilingual_en: https://tools.gingiris.com/skills/examples/gr-social-distill/
+bilingual_zh: https://tools.gingiris.com/zh/skills/examples/gr-social-distill/
+directory: /skills/zh/
+other_language: /skills/examples/gr-social-distill/
+readme: https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-social-distill/README.zh-CN.md
+---
+
+> 本例所有人物、产品、输入和数字均为教学重构，非客户业绩。用于展示交付与判断，不是已执行的真实运营。
+
+## 供稿与任务
+
+教学供稿 S1（虚构作者“记录者”，2026-12-01）：团队安排了五次导出任务观察。三人没有找到入口，其中两人在主持人提示后完成。团队把“更多”改成“导出报告”，尚未复测。作者认为先观察真实任务，比先询问是否喜欢一个功能更有用。
+
+仅做两份中文草稿。不将第三方经历改成第一人称；五人不是总体比例，也不能证明改名有效。
+
+## X 单帖成稿
+
+一份小样本观察里，5 人中有 3 人没找到导出入口，其中 2 人是在提示后才完成。团队随后改了入口名称，但还没复测。
+
+这个案例值得借鉴的，是把“用户说懂了”和“能独立完成”分开记录。改名是否有效，要回到同一个任务再看。
+
+## LinkedIn 成稿
+
+“我知道怎么用了”和“我能自己完成”，往往是两种证据。
+
+记录者分享的一次小样本观察中，团队请五位参与者执行导出任务。三人没找到入口；其中两人在主持人提示后完成。团队随后把“更多”改成“导出报告”，还没有进行复测。
+
+如果记录表里只有“完成／未完成”，被帮助后完成的两次操作就可能掩盖入口问题。我更愿意给表里多留一列：完成前是否得到提示，提示发生在哪一步。
+
+下一次研究可以沿用同一个任务，分别记录独立完成、提示后完成和未完成；同时保留产品版本与参与者背景。这样，团队才知道要改的是入口表达、操作路径，还是对任务本身的理解。
+
+五个人不能代表全部用户。改了名称也不等于问题已经解决。这个案例能支持的下一步，是一次有记录的复测。
+
+## 改编账本
+
+| 处理 | X | LinkedIn |
+|---|---|---|
+| 保留 | 人数、帮助状态、尚未复测 | 同左，并解释记录方法 |
+| 新增 | 读者可借鉴的判断 | 三种完成状态的记录建议 |
+| 不新增 | 效果、客户身份 | 转化率、因果结论 |
+
+新增内容是编辑建议，不冒充供稿结论。图像不是本次请求；没有把帖子称为已完成轮播图。
+
+## 交接
+
+核对作者及公开权限后，由用户审阅平台编辑器中的实际长度。当前状态：两份草稿完成，未发布、未记录流量。
+
+[返回使用指南](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-social-distill/README.zh-CN.md)

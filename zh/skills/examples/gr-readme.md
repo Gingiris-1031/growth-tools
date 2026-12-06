@@ -1,0 +1,72 @@
+---
+layout: skill-case
+title: 让读者看见首次成功结果，再决定安装
+description: 首屏回答用途、输入和结果；安装与执行区分；示例程序不冒充技能内置；效果不夸大。
+lang: zh-CN
+permalink: /zh/skills/examples/gr-readme/
+canonical_url: https://tools.gingiris.com/zh/skills/examples/gr-readme/
+bilingual_en: https://tools.gingiris.com/skills/examples/gr-readme/
+bilingual_zh: https://tools.gingiris.com/zh/skills/examples/gr-readme/
+directory: /skills/zh/
+other_language: /skills/examples/gr-readme/
+readme: https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-readme/README.zh-CN.md
+---
+
+> 本例所有人物、产品、输入和数字均为教学重构，非客户业绩。用于展示交付与判断，不是已执行的真实运营。
+
+## 产品事实卡（教学虚构）
+
+假想项目CsvCheck有 `check.py`，读取本地CSV，检查必需列；Python3.11，无第三方依赖。返回缺少的列名；不改输入文件。没有UI、托管版、自动修复或真实用户数据。下述命令是该假想项目的文档示例，不是本Skill自带程序。
+
+## 改写前
+
+“强大、灵活、智能的数据质量平台，重塑你的工作流。”读者不知道输入什么、会得到什么。
+
+## 完整README核心稿
+
+### CsvCheck
+
+在上传前，检查CSV是否缺少必需列。
+
+适合需要交接CSV的小团队。输入一个本地文件和列名，得到缺失列报告；工具不修改文件。
+
+### 开始
+
+需要Python3.11。获取本项目源码后运行：
+
+```bash
+python3 check.py sample.csv --required email,name
+```
+
+示例输入：
+
+```csv
+email
+person@example.invalid
+```
+
+预期输出：
+
+```text
+Missing required columns: name
+```
+
+### 适用范围
+
+检查表头是否包含指定列，不检查邮箱真实性，不补齐缺失数据，不上传到云服务。对共享文件，先确认你有权处理其中的信息。
+
+### 出错时
+
+文件不存在：确认路径；缺列：回到数据源补齐或调整真实需求；参数报错：查看本项目帮助。不要为了通过检查给每行填假数据。
+
+## 验收记录
+
+| 内容 | 事实卡支持 | 状态 |
+|---|---|---|
+| 输入、命令、预期结果 | 给定的假想接口 | 文档示例，未执行真实软件 |
+| 离线、不改文件 | 给定约束 | 上线前仍需实际测试 |
+| 云服务、自动修复 | 不存在 | 不写 |
+
+真实项目应在隔离目录跑最短命令，比较输入哈希并检查输出，再将“预期输出”改为带版本的已验证记录。Logo、徽章和Star入口不能替代这一步。
+
+[返回使用指南](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-readme/README.zh-CN.md)

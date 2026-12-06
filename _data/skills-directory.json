@@ -73,8 +73,8 @@
       "social"
     ],
     "routing": false,
-    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-social-distill/examples/worked-example.md",
-    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-social-distill/examples/worked-example.zh-CN.md"
+    "case_en": "/skills/examples/gr-social-distill/",
+    "case_zh": "/zh/skills/examples/gr-social-distill/"
   },
   {
     "slug": "gr-brand-voice-calibration",
@@ -99,7 +99,9 @@
       "social",
       "xiaohongshu"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gr-brand-voice-calibration/",
+    "case_zh": "/zh/skills/examples/gr-brand-voice-calibration/"
   },
   {
     "slug": "gr-wechat-editorial",
@@ -123,7 +125,9 @@
     "categories": [
       "social"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gr-wechat-editorial/",
+    "case_zh": "/zh/skills/examples/gr-wechat-editorial/"
   },
   {
     "slug": "gr-opc-service-validation",
@@ -198,8 +202,8 @@
       "research"
     ],
     "routing": false,
-    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-competitor/examples/worked-example.md",
-    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-competitor/examples/worked-example.zh-CN.md"
+    "case_en": "/skills/examples/gr-competitor/",
+    "case_zh": "/zh/skills/examples/gr-competitor/"
   },
   {
     "slug": "gr-user-interview",
@@ -224,8 +228,8 @@
       "research"
     ],
     "routing": false,
-    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-user-interview/examples/worked-example.md",
-    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-user-interview/examples/worked-example.zh-CN.md"
+    "case_en": "/skills/examples/gr-user-interview/",
+    "case_zh": "/zh/skills/examples/gr-user-interview/"
   },
   {
     "slug": "gingiris-user-interview",
@@ -250,7 +254,9 @@
       "research",
       "launch"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gingiris-user-interview/",
+    "case_zh": "/zh/skills/examples/gingiris-user-interview/"
   },
   {
     "slug": "gingiris-ugc-matrix",
@@ -326,8 +332,8 @@
       "opensource"
     ],
     "routing": false,
-    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-readme/examples/worked-example.md",
-    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-readme/examples/worked-example.zh-CN.md"
+    "case_en": "/skills/examples/gr-readme/",
+    "case_zh": "/zh/skills/examples/gr-readme/"
   },
   {
     "slug": "gr-backlinks",
@@ -351,7 +357,9 @@
     "categories": [
       "seo"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gr-backlinks/",
+    "case_zh": "/zh/skills/examples/gr-backlinks/"
   },
   {
     "slug": "oss-growth-attribution",
@@ -667,7 +675,9 @@
     "categories": [
       "seo"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gr-seo-patrol/",
+    "case_zh": "/zh/skills/examples/gr-seo-patrol/"
   },
   {
     "slug": "gr-geo-cite",
@@ -691,7 +701,9 @@
     "categories": [
       "seo"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gr-geo-cite/",
+    "case_zh": "/zh/skills/examples/gr-geo-cite/"
   },
   {
     "slug": "ai-launch-playbook",
@@ -934,7 +946,9 @@
       "social",
       "seo"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gr-blog-post/",
+    "case_zh": "/zh/skills/examples/gr-blog-post/"
   },
   {
     "slug": "gr-seo-geo-agent",
@@ -958,7 +972,9 @@
     "categories": [
       "seo"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gr-seo-geo-agent/",
+    "case_zh": "/zh/skills/examples/gr-seo-geo-agent/"
   },
   {
     "slug": "aso-playbook",
@@ -1295,7 +1311,9 @@
     "categories": [
       "seo"
     ],
-    "routing": false
+    "routing": false,
+    "case_en": "/skills/examples/gingiris-seo-geo-agent/",
+    "case_zh": "/zh/skills/examples/gingiris-seo-geo-agent/"
   },
   {
     "slug": "gingiris-kol-outreach",
@@ -1618,8 +1636,8 @@
       "research"
     ],
     "routing": false,
-    "case_en": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-competitor-research/examples/worked-example.md",
-    "case_zh": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-competitor-research/examples/worked-example.zh-CN.md"
+    "case_en": "/skills/examples/gr-competitor-research/",
+    "case_zh": "/zh/skills/examples/gr-competitor-research/"
   },
   {
     "slug": "solopreneur-coach-skill",
