@@ -3,322 +3,10 @@ layout: default
 title: "Partners | Gingiris Growth Tools"
 description: "Trusted partners and collaborators in SEO, AI tools, and startup growth. Outbound links marked with rel=sponsored or nofollow for full transparency."
 canonical_url: https://tools.gingiris.com/partnership
+lang: en
 ---
 
-<style>
-  .partners-page {
-    max-width: 860px;
-    margin: 0 auto;
-    padding: 48px 24px 120px;
-  }
-
-  /* Breadcrumb */
-  .breadcrumb-nav {
-    font-size: 13px;
-    color: var(--text-secondary);
-    margin-bottom: 36px;
-  }
-  .breadcrumb-nav a { color: var(--text-secondary); text-decoration: none; }
-  .breadcrumb-nav a:hover { color: var(--text); }
-  .breadcrumb-nav span { margin: 0 6px; color: var(--text-muted); }
-
-  /* Header */
-  .partners-header { margin-bottom: 20px; }
-  .partners-header h1 {
-    font-size: 32px;
-    font-weight: 800;
-    color: var(--text);
-    margin: 0 0 12px;
-    letter-spacing: -0.5px;
-  }
-  .partners-header p {
-    font-size: 15px;
-    color: var(--text-secondary);
-    max-width: 560px;
-    line-height: 1.65;
-    margin: 0;
-  }
-  .transparency-note {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--green-light);
-    border: 1px solid rgba(90,144,96,0.2);
-    border-radius: 8px;
-    padding: 8px 14px;
-    font-size: 13px;
-    color: var(--accent);
-    margin-top: 16px;
-    font-weight: 500;
-  }
-  .transparency-note svg { flex-shrink: 0; opacity: 0.8; }
-  .transparency-note code {
-    font-family: inherit;
-    font-weight: 600;
-    background: none;
-    border: none;
-    padding: 0;
-    color: var(--accent);
-    font-size: 13px;
-  }
-
-  /* Divider */
-  .section-divider {
-    border: none;
-    border-top: 1px solid var(--border);
-    margin: 36px 0;
-  }
-
-  /* Section label */
-  .section-label {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 16px;
-  }
-
-  /* Partner cards */
-  .partner-card {
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 28px;
-    display: flex;
-    gap: 20px;
-    align-items: flex-start;
-    margin-bottom: 16px;
-    transition: box-shadow 0.18s, border-color 0.18s;
-    background: var(--surface);
-  }
-  .partner-card:hover {
-    box-shadow: 0 4px 24px rgba(0,0,0,0.07);
-    border-color: var(--border-hover);
-  }
-  .partner-card.featured {
-    border-color: var(--accent);
-    background: var(--surface);
-  }
-
-  .partner-logo {
-    width: 72px;
-    height: 72px;
-    border-radius: 14px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 32px;
-    flex-shrink: 0;
-    overflow: hidden;
-    padding: 8px;
-    box-sizing: border-box;
-  }
-  .partner-logo img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    border-radius: 6px;
-    image-rendering: -webkit-optimize-contrast;
-  }
-
-  .partner-body { flex: 1; min-width: 0; }
-
-  .partner-meta {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 6px;
-  }
-  .featured-badge {
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.8px;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--green-light);
-    padding: 2px 8px;
-    border-radius: 4px;
-  }
-  .partner-category {
-    font-size: 11px;
-    color: var(--text-muted);
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
-  }
-
-  .partner-name {
-    font-size: 17px;
-    font-weight: 700;
-    color: var(--text);
-    margin: 0 0 6px;
-  }
-  .partner-desc {
-    font-size: 14px;
-    color: var(--text-secondary);
-    line-height: 1.6;
-    margin: 0 0 16px;
-  }
-
-  .partner-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-bottom: 16px;
-  }
-  .tag {
-    font-size: 11px;
-    color: var(--text-secondary);
-    background: var(--surface-hover);
-    border: 1px solid var(--border);
-    padding: 3px 9px;
-    border-radius: 20px;
-    font-weight: 500;
-  }
-
-  .partner-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    color: #fff;
-    background: var(--accent);
-    padding: 8px 16px;
-    border-radius: 8px;
-    text-decoration: none;
-    transition: background 0.15s;
-  }
-  .partner-cta:hover { background: var(--accent-hover); }
-  .partner-cta svg { width: 13px; height: 13px; }
-
-  /* Become a partner section */
-  .become-partner {
-    margin-top: 48px;
-    background: linear-gradient(135deg, #1a3020 0%, #2d4a30 55%, #243d28 100%);
-    border-radius: 16px;
-    padding: 40px 36px;
-    color: #fff;
-    border: 1px solid rgba(143,186,122,0.2);
-    box-shadow: 0 4px 24px rgba(45,74,48,0.15);
-  }
-  .become-partner h2 {
-    font-size: 24px;
-    font-weight: 800;
-    margin: 0 0 10px;
-    color: #fff;
-  }
-  .become-partner p {
-    font-size: 15px;
-    color: rgba(255,255,255,0.72);
-    margin: 0 0 24px;
-    line-height: 1.6;
-    max-width: 480px;
-  }
-  .become-partner-criteria {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 16px;
-    margin-bottom: 28px;
-  }
-  .criteria-item {
-    display: flex;
-    gap: 10px;
-    align-items: flex-start;
-  }
-  .criteria-icon {
-    font-size: 18px;
-    line-height: 1;
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-  .criteria-text {
-    font-size: 13px;
-    color: rgba(255,255,255,0.75);
-    line-height: 1.5;
-  }
-  .criteria-text strong {
-    display: block;
-    color: #fff;
-    font-weight: 600;
-    margin-bottom: 2px;
-  }
-  .cta-contact {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 14px;
-    font-weight: 600;
-    color: #111;
-    background: #fff;
-    padding: 10px 22px;
-    border-radius: 8px;
-    text-decoration: none;
-    transition: opacity 0.15s;
-  }
-  .cta-contact:hover { opacity: 0.88; }
-
-  /* ── Stats banner (shared with index) ──────────────────────────── */
-  .stats-banner {
-    background: linear-gradient(135deg, #1a3020 0%, #2d4a30 55%, #243d28 100%);
-    border-radius: 14px;
-    padding: 24px 28px 18px;
-    margin-bottom: 32px;
-    color: #fff;
-    border: 1px solid rgba(143,186,122,0.25);
-    box-shadow: 0 4px 24px rgba(45,74,48,0.18);
-  }
-  .stats-top {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-    margin-bottom: 18px;
-  }
-  .stats-author { display: flex; align-items: center; gap: 12px; }
-  .stats-avatar {
-    width: 40px; height: 40px; border-radius: 50%;
-    background: linear-gradient(135deg, #8fba7a, #a8ccd8);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 18px; flex-shrink: 0;
-  }
-  .stats-author-info { line-height: 1.4; }
-  .stats-author-name { font-size: 14px; font-weight: 700; color: #fff; }
-  .stats-author-bio { font-size: 12px; color: rgba(255,255,255,0.55); }
-  .stats-numbers { display: flex; gap: 20px; flex-wrap: wrap; }
-  .stat-item { text-align: center; }
-  .stat-value { font-size: 20px; font-weight: 800; color: #fff; line-height: 1; display: block; }
-  .stat-label { font-size: 11px; color: rgba(255,255,255,0.5); margin-top: 3px; display: block; }
-  .stats-repos {
-    border-top: 1px solid rgba(255,255,255,0.1);
-    padding-top: 14px;
-    display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
-  }
-  .stats-repos-label {
-    font-size: 11px; color: rgba(255,255,255,0.4); font-weight: 600;
-    letter-spacing: 0.5px; text-transform: uppercase; margin-right: 4px;
-  }
-  .repo-link {
-    display: inline-flex; align-items: center; gap: 5px;
-    font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.85);
-    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
-    padding: 4px 11px; border-radius: 20px; text-decoration: none;
-    transition: background 0.15s;
-  }
-  .repo-link:hover { background: rgba(255,255,255,0.16); color: #fff; }
-  .repo-link svg { width: 12px; height: 12px; opacity: 0.7; }
-
-  @media (max-width: 600px) {
-    .partners-header h1 { font-size: 28px; }
-    .partner-card { flex-direction: column; gap: 14px; }
-    .become-partner { padding: 28px 20px; }
-    .stats-top { flex-direction: column; }
-    .stats-numbers { gap: 14px; }
-  }
-</style>
+<link rel="stylesheet" href="{{ '/assets/css/partnership-brand.css' | relative_url }}">
 
 <!-- Schema: ItemList of partners -->
 <script type="application/ld+json">
@@ -340,138 +28,109 @@ canonical_url: https://tools.gingiris.com/partnership
 </script>
 
 <div class="partners-page">
-
-  <!-- Breadcrumb -->
-  <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-    <a href="/">Home</a>
-    <span>/</span>
-    <span>Partners</span>
-  </nav>
-
-  <!-- Stats Banner -->
-  <div class="stats-banner">
-    <div class="stats-top">
-      <div class="stats-author">
-        <div class="stats-avatar">🌱</div>
-        <div class="stats-author-info">
-          <div class="stats-author-name">Iris · Gingiris</div>
-          <div class="stats-author-bio">Former AFFiNE COO · Open source growth consultant</div>
-        </div>
-      </div>
-      <div class="stats-numbers">
-        <div class="stat-item">
-          <span class="stat-value">60k</span>
-          <span class="stat-label">GitHub Stars</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-value">30x</span>
-          <span class="stat-label">PH #1</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-value">200+</span>
-          <span class="stat-label">Countries</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-value">100+</span>
-          <span class="stat-label">Tools</span>
-        </div>
-      </div>
-    </div>
-    <div class="stats-repos">
-      <span class="stats-repos-label">Free Playbooks</span>
-      <a href="https://tools.gingiris.com/skills/" target="_blank" class="repo-link">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-        🚀 Launch Playbook
-      </a>
-      <a href="https://tools.gingiris.com/skills/" target="_blank" class="repo-link">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-        ⭐ OSS Growth
-      </a>
-      <a href="https://tools.gingiris.com/skills/" target="_blank" class="repo-link">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-        💼 B2B Growth
-      </a>
-      <a href="https://tools.gingiris.com/blog" class="repo-link">
-        📝 Blog
-      </a>
-    </div>
+  <div class="partners-languages" role="group" aria-label="Page language / 页面语言" hidden>
+    <button type="button" lang="en" data-partners-language="en" aria-pressed="true" aria-controls="partners-en">English</button>
+    <button type="button" lang="zh-CN" data-partners-language="zh-CN" aria-pressed="false" aria-controls="partners-zh-CN">中文</button>
   </div>
 
-  <!-- Header -->
-  <header class="partners-header">
-    <h1>Partners</h1>
-    <p>Trusted collaborators in SEO, AI tools, and startup growth. These are tools and creators I've personally used or worked with.</p>
-    <div class="transparency-note">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
-      Outbound links on this page use <code>rel="nofollow sponsored"</code> for full transparency.
-    </div>
-  </header>
+  {% assign partner_languages = 'en,zh-CN' | split: ',' %}
+  {% for partner_language in partner_languages %}
+  {% if partner_language == 'en' %}
+    {% assign home_label = 'Home' %}
+    {% assign page_heading = 'Partners' %}
+    {% assign intro = "Trusted collaborators in SEO, AI tools, and startup growth. These are tools and creators I've personally used or worked with." %}
+    {% assign disclosure = 'Partner links are marked' %}
+    {% assign featured_label = 'Featured partner' %}
+    {% assign category = 'SEO · AI Tools · Growth' %}
+    {% assign partner_description = 'SEO guides, curated AI tools directory, and growth marketing strategies — built by Kostja for AI and SaaS companies looking to scale organic traffic. Practical, data-driven resources covering everything from link building to AI-assisted content.' %}
+    {% assign tags = 'SEO,AI Tools Directory,Growth Marketing,SaaS' | split: ',' %}
+    {% assign visit_label = 'Visit Alignify' %}
+    {% assign new_tab_label = 'opens in a new tab' %}
+    {% assign contact_heading = 'Become a Partner' %}
+    {% assign contact_description = "I partner with tools, creators, and platforms that help startups grow globally. Quality over quantity — I only list resources I'd genuinely recommend." %}
+    {% assign tool_heading = 'Useful tools' %}
+    {% assign tool_description = 'Growth, SEO, developer marketing, or go-to-market tools' %}
+    {% assign content_heading = 'Quality content' %}
+    {% assign content_description = 'Blogs, newsletters, or playbooks for startup founders' %}
+    {% assign global_heading = 'Global focus' %}
+    {% assign global_description = 'Especially international / go-global oriented' %}
+    {% assign contact_label = 'Get in touch' %}
+  {% else %}
+    {% assign home_label = '首页' %}
+    {% assign page_heading = '合作伙伴' %}
+    {% assign intro = '在 SEO、AI 工具与创业增长领域值得信赖的合作伙伴。这里收录的工具与创作者，都是我亲自使用过或合作过的。' %}
+    {% assign disclosure = '合作伙伴链接均标注' %}
+    {% assign featured_label = '精选合作伙伴' %}
+    {% assign category = 'SEO · AI 工具 · 增长' %}
+    {% assign partner_description = 'Alignify 由 Kostja 创建，为希望提升自然流量的 AI 与 SaaS 公司提供 SEO 指南、精选 AI 工具目录和增长营销策略。内容注重实用与数据，涵盖链接建设、AI 辅助内容创作等主题。' %}
+    {% assign tags = 'SEO,AI 工具目录,增长营销,SaaS' | split: ',' %}
+    {% assign visit_label = '访问 Alignify' %}
+    {% assign new_tab_label = '在新标签页打开' %}
+    {% assign contact_heading = '成为合作伙伴' %}
+    {% assign contact_description = '我与帮助创业公司拓展全球市场的工具、创作者和平台合作。重质不重量，只收录我真心愿意推荐的资源。' %}
+    {% assign tool_heading = '实用工具' %}
+    {% assign tool_description = '增长、SEO、开发者营销或市场进入工具' %}
+    {% assign content_heading = '优质内容' %}
+    {% assign content_description = '面向创业者的博客、通讯或实战指南' %}
+    {% assign global_heading = '全球视野' %}
+    {% assign global_description = '尤其关注国际化与出海方向' %}
+    {% assign contact_label = '联系我' %}
+  {% endif %}
 
-  <hr class="section-divider">
+  <div id="partners-{{ partner_language }}" lang="{{ partner_language }}" data-partners-view{% unless partner_language == 'en' %} hidden{% endunless %}>
+    <nav class="partners-breadcrumb" aria-label="{% if partner_language == 'en' %}Breadcrumb{% else %}面包屑导航{% endif %}">
+      <a href="/">{{ home_label }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ page_heading }}</span>
+    </nav>
 
-  <!-- Featured partners -->
-  <div class="section-label">Featured Partners</div>
+    <header class="partners-header">
+      <h1>{{ page_heading }}</h1>
+      <p>{{ intro }}</p>
+      <p class="partners-disclosure">{{ disclosure }} <code>rel="nofollow sponsored"</code>{% if partner_language == 'en' %}.{% else %}。{% endif %}</p>
+    </header>
 
-  <!-- Alignify -->
-  <div class="partner-card featured">
-    <div class="partner-logo">
-      <img src="https://www.google.com/s2/favicons?domain=alignify.co&sz=128" alt="Alignify logo"
-           onerror="this.style.display='none';this.parentElement.textContent='📈'">
-    </div>
-    <div class="partner-body">
-      <div class="partner-meta">
-        <span class="featured-badge">Featured</span>
-        <span class="partner-category">SEO · AI Tools · Growth</span>
-      </div>
-      <h2 class="partner-name">Alignify</h2>
-      <p class="partner-desc">
-        SEO guides, curated AI tools directory, and growth marketing strategies — built by Kostja for AI and SaaS companies looking to scale organic traffic. Practical, data-driven resources covering everything from link building to AI-assisted content.
-      </p>
-      <div class="partner-tags">
-        <span class="tag">SEO</span>
-        <span class="tag">AI Tools Directory</span>
-        <span class="tag">Growth Marketing</span>
-        <span class="tag">SaaS</span>
-      </div>
-      <a href="https://alignify.co" rel="nofollow sponsored" target="_blank" class="partner-cta">
-        Visit Alignify
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    <article class="partner-card" aria-labelledby="alignify-{{ partner_language }}">
+      <div class="partner-meta"><span class="featured-badge">{{ featured_label }}</span><span>{{ category }}</span></div>
+      <h2 id="alignify-{{ partner_language }}">Alignify</h2>
+      <p>{{ partner_description }}</p>
+      <ul class="partner-tags" aria-label="{% if partner_language == 'en' %}Topics{% else %}主题{% endif %}">
+        {% for tag in tags %}<li>{{ tag }}</li>{% endfor %}
+      </ul>
+      <a href="https://alignify.co" rel="nofollow sponsored noopener" target="_blank" class="partner-cta">
+        {{ visit_label }} <span aria-hidden="true">↗</span><span class="partners-sr-only"> ({{ new_tab_label }})</span>
       </a>
-    </div>
+    </article>
+
+    <section class="become-partner" aria-labelledby="contact-{{ partner_language }}">
+      <h2 id="contact-{{ partner_language }}">{{ contact_heading }}</h2>
+      <p>{{ contact_description }}</p>
+      <ul class="partner-criteria">
+        <li><h3>{{ tool_heading }}</h3><p>{{ tool_description }}</p></li>
+        <li><h3>{{ content_heading }}</h3><p>{{ content_description }}</p></li>
+        <li><h3>{{ global_heading }}</h3><p>{{ global_description }}</p></li>
+      </ul>
+      <a href="https://x.com/WeiYipei" rel="nofollow noopener" target="_blank" class="partner-cta partner-contact">
+        {{ contact_label }} <span aria-hidden="true">↗</span><span class="partners-sr-only"> ({{ new_tab_label }})</span>
+      </a>
+    </section>
   </div>
-
-  <!-- Become a partner -->
-  <div class="become-partner">
-    <h2>Become a Partner</h2>
-    <p>I partner with tools, creators, and platforms that help startups grow globally. Quality over quantity — I only list resources I'd genuinely recommend.</p>
-
-    <div class="become-partner-criteria">
-      <div class="criteria-item">
-        <div class="criteria-icon">🛠</div>
-        <div class="criteria-text">
-          <strong>Useful tools</strong>
-          Growth, SEO, developer marketing, or go-to-market tools
-        </div>
-      </div>
-      <div class="criteria-item">
-        <div class="criteria-icon">✍️</div>
-        <div class="criteria-text">
-          <strong>Quality content</strong>
-          Blogs, newsletters, or playbooks for startup founders
-        </div>
-      </div>
-      <div class="criteria-item">
-        <div class="criteria-icon">🌍</div>
-        <div class="criteria-text">
-          <strong>Global focus</strong>
-          Especially international / go-global oriented
-        </div>
-      </div>
-    </div>
-
-    <a href="https://x.com/WeiYipei" rel="nofollow" target="_blank" class="cta-contact">
-      Get in touch →
-    </a>
-  </div>
-
+  {% endfor %}
 </div>
+
+<script>
+(() => {
+  const page = document.querySelector('.partners-page');
+  const controls = page.querySelector('.partners-languages');
+  const buttons = controls.querySelectorAll('button');
+  const views = page.querySelectorAll('[data-partners-view]');
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const language = button.dataset.partnersLanguage;
+      views.forEach(view => { view.hidden = view.lang !== language; });
+      buttons.forEach(item => {
+        item.setAttribute('aria-pressed', String(item === button));
+      });
+    });
+  });
+  controls.hidden = false;
+})();
+</script>
