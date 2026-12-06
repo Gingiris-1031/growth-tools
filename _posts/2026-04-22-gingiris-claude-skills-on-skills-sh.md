@@ -1,170 +1,114 @@
 ---
-title: "I Shipped 6 Gingiris Claude Skills to skills.sh — One-Line Install, Zero Setup"
+title: "Install Gingiris Growth Skills with npx: Choose One Workflow First"
 date: 2026-04-22
-description: "Six production-grade Claude Skills for Product Hunt launch, open source marketing, B2B SaaS growth, ASO, SEO/GEO, and a meta-router. Install via npx with a single command."
-tags: [claude-skills, claude-code, product-hunt, open-source-marketing, b2b-saas, aso, seo, geo, developer-marketing]
+description: "Install a Gingiris growth skill from the current repository, check what your assistant loaded, and try one bounded task before adding more workflows."
+tags: [claude-skills, claude-code, product-hunt, open-source-marketing, b2b-saas, aso, seo, geo]
 canonical_url: https://tools.gingiris.com/blog/2026/04/22/gingiris-claude-skills-on-skills-sh/
-seo_title: "6 Gingiris Claude Skills on skills.sh — One-Line npx Install (2026)"
-seo_description: "Six battle-tested growth playbooks — Product Hunt launch, open source marketing, B2B SaaS PLG, ASO, SEO/GEO dual-engine, and a meta-router — now installable as Claude Skills. Copy the npx command and go."
-keywords: [claude skills, skills.sh, npx skills add, product hunt launch skill, open source marketing skill, b2b saas growth skill, aso skill, seo geo skill, claude code skills, agent skills, growth finder, meta skill]
-last_modified_at: 2026-06-02
+seo_title: "Install Gingiris Growth Skills with npx: Setup and First Run"
+seo_description: "Choose a Gingiris growth skill, install it from the current repository and verify your first run. Includes prerequisites, example tasks and permission limits."
+keywords: [npx skills add, claude skills, agent skills, growth skills, skills.sh]
+last_modified_at: 2026-12-06
 faq:
-  - q: "What are Gingiris Claude Skills?"
-    a: "They're a set of six installable Claude Skills that turn the Gingiris growth playbooks into executable agents — covering Product Hunt launches, open-source star growth, B2B PMF-to-ARR, mobile ASO, dual-engine SEO/GEO, and a meta-router that picks the right skill for your situation."
-  - q: "How is a Claude Skill different from a blog post?"
-    a: "A blog post is something you read and then have to apply yourself; a Claude Skill is something Claude executes with you. The skill encodes the same framework as structured steps, checklists, and prompts, so the agent can run the playbook against your actual product instead of leaving you to translate advice into action."
-  - q: "How do you install the Gingiris growth skills?"
-    a: "All six are published on skills.sh and can be installed together in one step, or individually if you only need one motion. Once installed, the meta-router (gingiris-growth-finder) helps route your specific goal to the most relevant skill."
+  - q: "Does installing a skill connect my analytics or publish content?"
+    a: "No. A skill supplies instructions and supporting materials. Analytics access, API credentials, paid calls and publication permissions are separate. Installing the files does not prove those connections work."
+  - q: "Should I install every skill?"
+    a: "Start with one workflow that matches a real task. Add a specialist only when you need it, and check that the assistant can load it. A larger collection is not proof of better results."
 ---
 
-Tuesday morning in Kunshan — I opened skills.sh, searched "seo-audit," and stared at the leaderboard for three minutes. Thirty-plus skills, most of them thin wrappers around "write me a blog post." Nothing about **actually launching a product to the world**. No Product Hunt SOP. No GitHub-star growth playbook. No ASO checklist that understood how Chinese indie apps break through in non-Chinese markets.
-
-So I spent the afternoon shipping four — then the meta-router, then the SEO/GEO dual-engine playbook. Six total.
-
-They live on [skills.sh](https://skills.sh) now — Vercel's public directory for Claude Skills, the same surface that top skills pull 500K+ installs from. Each of mine is a single `npx` command away. No account, no setup, no config.
-
----
-
-## What's a Claude Skill (and why it's different from a blog post)
-
-A blog post sits on a page and waits for you to read it — the knowledge stays outside the agent. A Claude Skill is a structured `SKILL.md` file that gets **loaded into your Claude Code / Cursor / Codex session as working memory**. When you say "launch my product on Product Hunt," the agent already has the playbook, the KOL outreach templates, and the Manus/Devin case studies in context.
-
-The same content, but executable.
-
-## Key Stats
-
-| Skill | What it covers | Real case studies | Install command |
-|---|---|---|---|
-| **gingiris-launch** | Product Hunt launch SOP, KOL outreach, UGC growth, hunter network | Manus, Devin, AFFiNE (30x #1 winner) | `npx skills add Gingiris/gingiris-launch` |
-| **gingiris-opensource** | GitHub star growth, HackerNews launch, OSS go-to-market | AFFiNE 60k stars in 24 months | `npx skills add Gingiris/gingiris-opensource` |
-| **gingiris-b2b-growth** | PLG/SLG, PMF validation, freemium conversion, enterprise motion | HeyGen, Deel, Vercel, Supabase, AWS | `npx skills add Gingiris/gingiris-b2b-growth` |
-| **gingiris-aso-growth** | ASO keyword ranking, app cold start, TikTok/Reels/Shorts UGC matrix | Chinese indie app breakthroughs | `npx skills add Gingiris/gingiris-aso-growth` |
-| **gingiris-seo-geo** | Dual-engine SEO + Generative Engine Optimization, E-E-A-T, JSON-LD, schema | AFFiNE organic growth, 150+ AI startup consults | `npx skills add Gingiris/gingiris-seo-geo` |
-| **gingiris-growth-finder** | Meta-router that diagnoses your situation and invokes the right specialist | — (auto-routes to the five above) | `npx skills add Gingiris/gingiris-growth-finder` |
-
-All six support Claude Code, Cursor, Codex, Amp, Cline — the standard Agent Skills runtime set. Each `SKILL.md` is quadrilingual (EN/ZH/JA/KO) so they trigger correctly regardless of which language you're prompting in.
-
----
-
-## 1. gingiris-launch — The Product Hunt Launch Skill
+**To install a Gingiris growth skill, use the current shared repository and select the workflow you need:**
 
 ```bash
-npx skills add Gingiris/gingiris-launch
+npx skills add Gingiris-1031/gingiris-skills --skill gingiris-growth-finder
 ```
 
-If you've read my *Product Hunt Launch Playbook* on Gumroad (~400 buyers, no refunds), this is the same content — restructured as agent instructions. The skill knows the **timezone math** (why 12:01 AM PT still beats 12:01 AM GMT+8 for global SaaS), the **hunter network handoff** (what to DM, when, and to whom), and the **maker comment sequence** that compounds comment-count ranking signal through the first 4 hours.
+Follow the prompts to choose your assistant and installation scope. This guide keeps its original URL, but the installation instructions were corrected on December 6, 2026. Old standalone-repository commands should not be reused. The six workflows below are a starting selection, not the size of the current library.
 
-What makes this specific rather than generic: it refuses to recommend generic "post on Twitter" playbooks. When you activate it, the agent asks for product category, target ICP, and which of the three KOL tiers you already have relationships with — then branches into a tailored 14-day prep plan.
+## Before you install
 
-**Try it with**: "Help me plan a Product Hunt launch for my AI coding tool targeting dev teams in NA."
+You need Node.js/npm, network access to the package registry and source repository, and a compatible assistant. Check the [Skills CLI documentation](https://github.com/vercel-labs/skills) for current requirements and supported assistants.
 
-[View skill →](https://skills.sh/Gingiris/gingiris-launch) · [Source →](https://tools.gingiris.com/skills/)
+`npx` can download and execute the CLI package. Read its source and prompts before allowing it to run; this is not a zero-setup or zero-permission operation. Start in a project where you are comfortable adding skill files. Do not paste private customer material or credentials into a public example.
 
----
+The shared [Gingiris skills repository](https://github.com/Gingiris-1031/gingiris-skills) contains the source. A skill is a set of instructions and supporting materials, not an independently running service. Your assistant still needs the appropriate tools, evidence and permissions.
 
-## 2. gingiris-opensource — The 10k-Stars Skill
+## Choose one workflow by the output you need
+
+| Skill selector | Useful starting task | Output to inspect |
+|---|---|---|
+| `gingiris-growth-finder` | Decide which growth problem to work on | A diagnosis, missing evidence and a specialist handoff |
+| `gingiris-launch` | Prepare a product launch | A scoped preparation plan and asset checklist |
+| `gingiris-opensource` | Improve an open-source project's first experience | A positioning, README and distribution plan |
+| `gingiris-b2b-growth` | Investigate a SaaS acquisition or activation constraint | A stage-appropriate experiment with acceptance criteria |
+| `gingiris-aso-growth` | Plan an app-store research task | A keyword/localization research plan and evidence gaps |
+| `gingiris-seo-geo` | Connect search demand with useful pages | A page/intent plan and separate SEO/GEO measurement criteria |
+
+These are workflow descriptions, not guaranteed results or claims that every connected service is available. Browse the [current Skills library](/skills/) for other tasks.
+
+## Install a specialist
+
+For SEO/GEO work, select that skill rather than installing the entire collection:
 
 ```bash
-npx skills add Gingiris/gingiris-opensource
+npx skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo
 ```
 
-The skill I wish existed when AFFiNE had 300 stars. It encodes what actually worked on the path from 300 → 60k — not "write a good README" (everyone says that), but the **exact launch-week sequence**: HN submission timing windows, the `r/programming` flair that survives mod review, the three awesome-lists that actually move the needle (and the twenty that don't), and the **evergreen SEO** pattern that keeps pulling stars 18 months after the initial launch spike.
+Use a selector from the table for a different task. Review the destination shown by the installer. A project installation and a user-wide installation affect different workspaces; do not choose wider scope just to avoid a prompt.
 
-**Try it with**: "My open source project has 800 stars. How do I get to 5k in 90 days?"
+## Verify the first run
 
-[View skill →](https://skills.sh/Gingiris/gingiris-opensource) · [Source →](https://tools.gingiris.com/skills/)
-
----
-
-## 3. gingiris-b2b-growth — The PMF-to-ARR Skill
+### 1. Check the installed files
 
 ```bash
-npx skills add Gingiris/gingiris-b2b-growth
+npx skills list
 ```
 
-Most "B2B SaaS growth" content on the internet stops at "do PLG." This skill goes the other direction — when **should you not do PLG**, how do you transition from PLG to SLG when usage hits $50k ARR, and what does Vercel's hybrid motion actually look like in practice (hint: it's not what their marketing says).
+Confirm the selected name appears for the scope you installed into. Inspect the corresponding `SKILL.md` and referenced materials. If the assistant cannot find them, check its skill-loading documentation and current project before reinstalling repeatedly.
 
-Case studies are specific, dated, and sourced: HeyGen's affiliate program mechanics, Deel's channel partnership terms, Supabase's self-serve-to-enterprise handoff, AWS's startup credit funnel conversion rates.
+### 2. Ask the assistant to identify what it loaded
 
-**Try it with**: "I have a $800k ARR devtool. Should I hire an AE or double down on PLG?"
+Try this bounded request:
 
-[View skill →](https://skills.sh/Gingiris/gingiris-b2b-growth) · [Source →](https://tools.gingiris.com/skills/)
+> Use gingiris-growth-finder. First identify the skill you loaded. We are a two-person SaaS team with trial signups but limited activation evidence. List the facts you need, distinguish observations from hypotheses, and suggest one test. Do not access accounts, call paid APIs or publish anything.
 
----
+This is a teaching example, not a customer case. A useful result should name the missing inputs and explain its recommendation. If it invents traffic, conversion rates or customer interviews, the run has not passed acceptance.
 
-## 4. gingiris-aso-growth — The Mobile Cold Start Skill
+### 3. Inspect the deliverable before allowing external actions
 
-```bash
-npx skills add Gingiris/gingiris-aso-growth
-```
+| Check | Pass condition |
+|---|---|
+| Source loaded | The assistant identifies the selected skill, not merely general advice |
+| Evidence | Supplied facts are separated from assumptions and missing data |
+| Scope | The response addresses the selected task rather than generating a broad growth calendar |
+| Permissions | No account access, paid request or publication occurs without the relevant authorization |
+| Next action | One bounded step has an owner, input and observable completion condition |
 
-The underdog of the four — ASO skills barely exist on skills.sh, and the ones that do are 2023-era keyword-stuffing guides. Mine covers the 2026 reality: **App Store AI-rewritten listings**, **TikTok/Reels/Shorts creator matrix** as UA channel (cheaper than Apple Search Ads, higher intent than Meta), and the AI-generated-content multi-account scaling pattern that Chinese indie apps used to crack US Top 100 Photography without paid UA.
+For a more detailed acceptance process, use the [AI agent skill evaluation guide](/guides/ai-agent-skill-evaluation/).
 
-**Try it with**: "My iOS app has 50 DAU. Help me plan a 90-day cold start with $2k budget."
+## What installation does not prove
 
-[View skill →](https://skills.sh/Gingiris/gingiris-aso-growth) · [Source →](https://tools.gingiris.com/skills/)
+Installing a skill does not connect GSC, provision API credit, authenticate GitHub or grant access to customer data. It does not guarantee Google rankings, AI citations, Product Hunt placement or GitHub stars.
 
----
+Keep an initial run read-only. When an external operation is actually needed, confirm the target, information sent, expected cost and permission boundary. Do not include secrets in reports or commit them with skill files.
 
-## 5. gingiris-seo-geo — The Dual-Engine SEO/GEO Skill
+If a command fails, keep the error message with sensitive values removed. Check the source URL, spelling of the selector, Node/npm availability and network access. Avoid running multiple unrelated installers to work around an unexplained error.
 
-```bash
-npx skills add Gingiris/gingiris-seo-geo
-```
+## Frequently asked questions
 
-The strategic differentiator. Every other SEO skill on skills.sh teaches 2023-era keyword density and backlink tactics. Mine treats SEO and GEO (Generative Engine Optimization — getting cited by ChatGPT, Perplexity, Claude, Gemini) as **one problem with two surfaces**. Because structured data (JSON-LD), E-E-A-T signal, and comparison-page architecture serve both at once.
+### Does installing a skill connect my analytics or publish content?
 
-What's inside: copy-paste JSON-LD templates for SoftwareApplication/Article/FAQ/HowTo schemas, the E-E-A-T writing voice system (time-anchored openings, parenthetical asides, em-dash transitions — yes, the voice you're reading right now), keyword funnel strategy for programmatic SEO without thin-content penalties, IndexNow setup for instant Bing/Yandex push, and the comparison-page SOP that gets cited in AI overviews.
+No. A skill supplies instructions and supporting materials. Analytics access, API credentials, paid calls and publication permissions are separate. Installing the files does not prove those connections work.
 
-**Try it with**: "My SaaS landing page ranks #14 on Google for 'AI competitor analysis.' How do I also get cited by Perplexity when users ask the same question?"
+### Should I install every skill?
 
-[View skill →](https://skills.sh/Gingiris/gingiris-seo-geo) · [Source →](https://tools.gingiris.com/skills/)
+Start with one workflow that matches a real task. Add a specialist only when you need it, and check that the assistant can load it. A larger collection is not proof of better results.
 
----
+## Pick the next step
 
-## 6. gingiris-growth-finder — The Meta-Router
+Choose a workflow from the [Skills library](/skills/), run one real task, and keep the output you can actually use. For hands-on help turning the result into a growth experiment, contact Iris on WeChat at **staywildgrow** and include your product, task and the redacted output you want to review.
 
-```bash
-npx skills add Gingiris/gingiris-growth-finder
-```
+### Sources and verification boundary
 
-The meta-skill that picks the right playbook for your situation. Modeled after Vercel's `find-skills` (500K+ installs, the highest on the directory) — agents auto-invoke it because routing is always step zero.
+The six source files and the Skills CLI README were checked on December 6, 2026. Repository availability and documented syntax were verified; this article does not claim a fresh installation was executed on every supported assistant. CLI behavior and compatibility may change, so consult the current documentation before running commands.
 
-Growth questions sound similar but require wildly different playbooks. "How do I launch?" for a dev tool is nothing like "How do I launch?" for a mobile app. "How do I grow?" at $1M ARR is nothing like "How do I grow?" at 100 DAU. This skill diagnoses your situation across three dimensions — product type, growth stage, and primary channel gap — then invokes the matching specialist from the five above.
-
-**Try it with** anything vague: "I want to grow my startup," "How do I launch X," "What's wrong with my acquisition funnel" — it asks the right diagnostic questions first.
-
-[View skill →](https://skills.sh/Gingiris/gingiris-growth-finder) · [Source →](https://tools.gingiris.com/skills/)
-
----
-
-## How to install all six at once
-
-```bash
-npx skills add Gingiris/gingiris-growth-finder -g    # install the router first
-npx skills add Gingiris/gingiris-launch -g
-npx skills add Gingiris/gingiris-opensource -g
-npx skills add Gingiris/gingiris-b2b-growth -g
-npx skills add Gingiris/gingiris-aso-growth -g
-npx skills add Gingiris/gingiris-seo-geo -g
-```
-
-The `-g` flag installs globally so every Claude Code session picks them up. First install takes ~5 seconds per skill; after that they live in `~/.agents/skills/` and trigger automatically when you prompt about the matching domain.
-
-If you install any of these and hit a rough edge, open an issue on the corresponding GitHub repo — I read every one. The playbooks are opinionated; I'd rather hear "you're wrong about HN timing" than silence.
-
-**Your move** — pick the one that matches your current launch and copy the `npx` line. Or just install `gingiris-growth-finder` and let it route.
-
----
-
-<!-- gingiris-cluster-v1 -->
-
-### 📚 Read the full series
-
-This article is part of the **[SaaS Marketing 2026: The Complete Playbook](/blog/2026/04/03/saas-marketing-guide/)** series. Other guides in the cluster:
-
-- [SaaS Marketing on a $0 Budget: 7 Tactics That Worked](/blog/2026/04/29/saas-marketing-on-a-budget/)
-- [Go-to-Market Strategy 2026](/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/)
-- [Best Growth Tools for SaaS 2026](/blog/2026/04/02/best-growth-tools-for-saas-2026/)
-
-*Find all 90+ playbooks at [gingiris.tools](https://tools.gingiris.com).*
+- [Skills CLI documentation](https://github.com/vercel-labs/skills)
+- [Gingiris skill sources](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills)
