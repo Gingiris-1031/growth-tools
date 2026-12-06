@@ -80,6 +80,30 @@
 .gingiris-directory .tool-card { min-width: 0; overflow-wrap: anywhere; }
 .gingiris-directory .filters { flex-wrap: wrap; }
 .gingiris-directory .content-header { gap: 16px; flex-wrap: wrap; }
+.gingiris-directory :is(.header-links, nav[aria-label="Language"], .logo-sub, .stats-banner, .clawhub-banner, .footer, .category-item) {
+  font-family: "Gingiris Display", "Gingiris CJK", "PingFang SC", serif;
+  font-weight: 400;
+}
+.gingiris-directory nav[aria-label="Language"] { background: #eef6f3 !important; border-color: #d5e4e5 !important; }
+.gingiris-directory nav[aria-label="Language"] a { color: #415f2a !important; font-weight: 400 !important; }
+.gingiris-directory .header-links { font-size: 16px; }
+.gingiris-directory .header-links a { font-weight: 400; }
+.gingiris-directory .stats-banner { background: linear-gradient(125deg, #edf3e3, #eaf4f6); border: 1px solid var(--border); color: var(--text); border-radius: 22px; box-shadow: var(--shadow-sm); }
+.gingiris-directory :is(.stats-author-name, .stats-text strong, .stat-value) { color: var(--text); font-weight: 400; }
+.gingiris-directory .stats-author-name { font-size: 21px; }
+.gingiris-directory :is(.stats-author-bio, .stats-text, .stat-label, .stats-repos-label) { color: var(--text-secondary); font-size: 15px; font-weight: 400; }
+.gingiris-directory .stats-repos { border-color: var(--border); }
+.gingiris-directory :is(.repo-link, .badge) { background: var(--surface); border: 1px solid var(--border); color: var(--text); font-size: 15px; font-weight: 400; }
+.gingiris-directory .repo-link:hover { background: var(--surface-hover); color: var(--text); }
+.gingiris-directory .clawhub-banner { border-radius: 22px; padding: 22px 24px; margin-bottom: 24px; background: var(--surface); border: 1px solid var(--border); }
+.gingiris-directory .clawhub-header { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.gingiris-directory .clawhub-title { font-size: 23px; font-weight: 400; }
+.gingiris-directory .clawhub-subtitle { font-size: 16px; line-height: 1.65; font-weight: 400; }
+.gingiris-directory .clawhub-cta { display: inline-flex; padding: 8px 14px; border: 1px solid #c5e0e7; border-radius: 999px; background: #eaf4f6; white-space: normal; font-size: 16px; font-weight: 400; color: #285d70; }
+.gingiris-directory .skill-card { display: flex; flex-direction: column; gap: 8px; padding: 16px; background: var(--bg); border: 1px solid var(--border); border-radius: 16px; min-width: 0; }
+.gingiris-directory .skill-card-name { font-size: 19px; line-height: 1.45; font-weight: 400; }
+.gingiris-directory .skill-installs { font-size: 15px; line-height: 1.6; font-weight: 400; color: var(--text-secondary); background: none; padding: 0; }
+.gingiris-directory .clawhub-skills { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
 .gingiris-directory .category-item { border-radius: 12px; }
 .gingiris-directory .category-item.active { background: #e5eed6; color: #30491e; }
 .gingiris-directory :is(a, button, input):focus-visible { outline: 3px solid #557628; outline-offset: 3px; }
@@ -104,6 +128,7 @@
   --accent: #c0d696; --accent-bg: #30432e; --green-light: #30432e;
 }
 [data-theme="dark"] .gingiris-directory .header { background: rgba(20,32,36,.96); }
+[data-theme="dark"] .gingiris-directory .stats-banner { background: linear-gradient(125deg, #25372d, #23373d); }
 [data-theme="dark"] .gingiris-directory .header-links .submit-btn { background: #c0d696; color: #1e2a2d; }
 [data-theme="dark"] .gingiris-directory .logo-img { background: #f7faf8; border-radius: 6px; padding: 3px; height: 32px; }
 [data-theme="dark"] .gingiris-directory .hero { background: linear-gradient(125deg, #20332c, #142024); }
