@@ -1,0 +1,98 @@
+/* Directory-only brand layer. Keep skill layouts and functional tool UIs independent. */
+@font-face {
+  font-family: "Gingiris Display";
+  src: url("/assets/fonts/JosefinSlab-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gingiris CJK";
+  src: url("/assets/fonts/LXGWWenKai-Skills.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+.gingiris-directory {
+  --bg: #f7faf8;
+  --surface: #fff;
+  --surface-hover: #eef5f2;
+  --border: #d5e4e5;
+  --border-hover: #9bbbc2;
+  --text: #1e2a2d;
+  --text-secondary: #52676b;
+  --text-muted: #607277;
+  --accent: #415f2a;
+  --accent-hover: #30491e;
+  --accent-bg: #edf3e3;
+  --green-light: #edf3e3;
+  --blue-light: #eaf4f6;
+  --shadow-sm: 0 3px 12px rgba(49,77,83,.04);
+  --shadow-md: 0 12px 30px rgba(49,77,83,.09);
+}
+.gingiris-directory .header { background: rgba(252,254,253,.96); }
+.gingiris-directory .header-links a,
+.gingiris-directory .lang-switch,
+.gingiris-directory .theme-toggle { border-radius: 999px; }
+.gingiris-directory .search-box input { border-radius: 999px; min-height: 40px; }
+.gingiris-directory .hero {
+  background: radial-gradient(ellipse at 85% 25%, rgba(176,213,223,.52), transparent 55%),
+    linear-gradient(125deg, #eef4e4, #f8fbf7 65%, #edf6f8);
+  border-bottom: 1px solid var(--border);
+}
+.gingiris-directory .hero-title {
+  font-family: "Gingiris Display", "Gingiris CJK", "PingFang SC", serif;
+  font-size: clamp(32px, 4.3vw, 54px);
+  font-weight: 400;
+  line-height: 1.18;
+  color: var(--text);
+  max-width: 880px;
+}
+.gingiris-directory .hero-accent {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: #415f2a;
+}
+.gingiris-directory .hero-eyebrow { color: #415f2a; }
+.gingiris-directory .hero-dot { background: #6c873e; box-shadow: none; border-radius: 50%; }
+.gingiris-directory .hero-sub { color: var(--text-secondary); font-size: clamp(16px, 1.5vw, 18px); line-height: 1.75; }
+.gingiris-directory .hero-btn { border-radius: 999px; min-height: 44px; }
+.gingiris-directory .hero-btn-primary { background: #1e2a2d; color: #fff; box-shadow: none; }
+.gingiris-directory .hero-btn-primary:hover { background: #32464c; box-shadow: var(--shadow-md); }
+.gingiris-directory .hero-btn-ghost { background: #fff; color: #1e2a2d; border: 1px solid #9bbbc2; }
+.gingiris-directory .hero-btn-ghost:hover { background: #eaf4f6; }
+.gingiris-directory .hero-trust,
+.gingiris-directory .hero-trust strong { color: var(--text-secondary); }
+.gingiris-directory .tool-card { border-radius: 20px; }
+.gingiris-directory .category-item { border-radius: 12px; }
+.gingiris-directory .category-item.active { background: #e5eed6; color: #30491e; }
+.gingiris-directory :is(a, button, input):focus-visible { outline: 3px solid #557628; outline-offset: 3px; }
+.gingiris-directory #tools { scroll-margin-top: 76px; }
+@media (max-width: 768px) {
+  .gingiris-directory .header { height: auto; padding: 10px 16px; position: relative; }
+  .gingiris-directory .header-inner { flex-wrap: wrap; gap: 10px; padding: 0; }
+  .gingiris-directory .logo { margin-right: auto; }
+  .gingiris-directory .theme-toggle { order: 2; width: 40px; height: 40px; }
+  .gingiris-directory .lang-switch { order: 1; min-height: 40px; display: inline-flex; align-items: center; }
+  .gingiris-directory .search-box { order: 3; flex: 1 0 100%; max-width: none; width: 100%; }
+  .gingiris-directory .search-box input { width: 100%; min-width: 0; }
+  .gingiris-directory .header-links { order: 4; flex: 1 0 100%; width: 100%; gap: 6px; }
+  .gingiris-directory .header-links a { min-height: 40px; display: inline-flex; align-items: center; padding: 6px 10px; }
+  .gingiris-directory #tools { scroll-margin-top: 12px; }
+}
+/* Preserve the existing dark-mode control, with explicitly paired foregrounds. */
+[data-theme="dark"] .gingiris-directory {
+  --bg: #142024; --surface: #1e2d31; --surface-hover: #293d42;
+  --border: #3c545b; --border-hover: #739097; --text: #eff5f1;
+  --text-secondary: #c2d4d7; --text-muted: #a4bfc4;
+  --accent: #c0d696; --accent-bg: #30432e; --green-light: #30432e;
+}
+[data-theme="dark"] .gingiris-directory .header { background: rgba(20,32,36,.96); }
+[data-theme="dark"] .gingiris-directory .header-links .submit-btn { background: #c0d696; color: #1e2a2d; }
+[data-theme="dark"] .gingiris-directory .logo-img { background: #f7faf8; border-radius: 6px; padding: 3px; height: 32px; }
+[data-theme="dark"] .gingiris-directory .hero { background: linear-gradient(125deg, #20332c, #142024); }
+[data-theme="dark"] .gingiris-directory :is(.hero-accent, .hero-eyebrow) { color: #c0d696; }
+[data-theme="dark"] .gingiris-directory .hero-btn-primary { background: #c0d696; color: #1e2a2d; }
+[data-theme="dark"] .gingiris-directory .hero-btn-ghost { background: #263b41; color: #eff5f1; }
+[data-theme="dark"] .gingiris-directory .category-item.active { background: #30432e; color: #d5e7b4; }
+@media (prefers-reduced-motion: reduce) {
+  .gingiris-directory *, .gingiris-directory *::before, .gingiris-directory *::after { transition: none !important; scroll-behavior: auto !important; }
+}
