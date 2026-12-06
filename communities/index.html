@@ -106,6 +106,10 @@
     #emptyState{max-width:1052px;margin:20px auto;padding:24px;border:1px solid var(--border);border-radius:16px}
     #emptyState button{margin-top:12px;padding:10px 18px;border-radius:24px;border:1px solid var(--border);cursor:pointer}
   </style>
+  <link rel="stylesheet" href="/assets/css/community-brand.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://tools.gingiris.com/communities/#page","url":"https://tools.gingiris.com/communities/","name":"Developer Community Directory","inLanguage":"en","description":"Community and discovery resources for AI, developer tools, vibe coding and SaaS. Check each destination's participation rules."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Gingiris Tools","item":"https://tools.gingiris.com/"},{"@type":"ListItem","position":2,"name":"Community Directory","item":"https://tools.gingiris.com/communities/"}]}]}
+  </script>
 </head>
 <body>
   <header class="header">
@@ -2217,6 +2221,13 @@ The premier community for AI influencers/ A</p>
       </div>
     </section>
 
+  <section class="community-next section" aria-labelledby="community-next-title">
+    <h2 id="community-next-title">Found a relevant community? Plan your next step.</h2>
+    <p>Check the community rules and contribute something useful before promoting a product. Directory inclusion does not grant permission to post.</p>
+    <p>For reusable growth workflows, explore the <strong>24-document bundle · RMB 599</strong>. Purchase from Wild on WeChat: <strong>staywildgrow</strong>. Confirm the contents and document language before buying.</p>
+    <div class="community-next-links"><a href="https://gingiris.com/en/learning#bundle">Explore the resource bundle →</a><a href="https://gingiris.com/en/services">Consultation scope →</a></div>
+    <p>Consultations are sold separately. To book a single consultation, contact Iris on WeChat: <strong>15290810236</strong>. Buying resources does not book consultation time.</p>
+  </section>
   <footer class="footer">
     <p>Resource availability, membership figures and promotion rules are not verified in real time. Check each destination before participating.</p>
     <p>Built by <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="https://tools.gingiris.com">More Growth Tools</a></p>
@@ -2229,7 +2240,7 @@ The premier community for AI influencers/ A</p>
     function setTheme(t){root.setAttribute('data-theme',t);try{localStorage.setItem('theme',t);}catch(e){}toggle.textContent=t==='dark'?'☀️':'🌙';}
     var saved=null;try{saved=localStorage.getItem('theme');}catch(e){}
     var prefersDark=window.matchMedia('(prefers-color-scheme: dark)').matches;
-    setTheme(saved||(prefersDark?'dark':'light'));
+    setTheme(saved==='dark'?'dark':'light');
     toggle.addEventListener('click',function(){setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark');});
 
     // Filter
