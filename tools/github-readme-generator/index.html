@@ -6,8 +6,8 @@
     
     <title>Free GitHub README Generator (No Signup)</title>
     <meta name="title" content="GitHub README Generator: Editable Markdown Drafts (Free, No Signup)">
-    <meta name="description" content="Create an editable GitHub README with supplied facts and exact installation commands. Free, no signup; missing details remain TODOs.">
-    <meta name="keywords" content="github readme template, readme generator, github profile readme, readme markdown, open source readme">
+    <meta name="description" content="Free GitHub README generator: turn your project facts into an editable README.md template with badges, quick start and contributing sections. No signup; missing details stay TODO.">
+    <meta name="keywords" content="github readme generator, readme generator, readme template, github readme template, readme.md generator, open source readme">
     <meta name="author" content="Gingiris">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tools.gingiris.com/tools/github-readme-generator/">
@@ -42,6 +42,54 @@
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "author": { "@type": "Organization", "name": "Gingiris", "url": "https://tools.gingiris.com/" }
     }
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this GitHub README generator free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It runs in your browser with no signup and no API key. Nothing is uploaded or executed; you copy or download the generated README.md."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the generated README include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A title and one-line description, optional badges, table of contents, hero image placeholder, quick start with the commands you supply, features, AI-agent install instructions, contributing, license and star history. Anything you do not supply stays marked TODO."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it as a README template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Leave fields blank to get a structured README template with TODO placeholders, or pick a ready-made template by project type from the 12 GitHub README template examples."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work for GitHub profile READMEs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is built for project READMEs. For a profile README, use the profile template (template 12) in the GitHub README template guide and add it to a repository named after your username."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will the generator verify my install commands?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Commands are never inferred from the repository name and are not executed. Run every command on a clean machine before publishing."
+      }
+    }
+  ]
+}
     </script>
     
     <style>
@@ -115,6 +163,14 @@
         /* Sections */
         .features, .sections, .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
         .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+        .guide-answer { font-size: 16px; line-height: 1.7; margin-bottom: 20px; }
+        .guide-steps { padding-left: 22px; line-height: 1.7; margin-bottom: 28px; }
+        .guide-steps li { margin-bottom: 8px; }
+        .guide-sub { font-size: 19px; font-weight: 700; margin: 28px 0 12px; }
+        .sections p { line-height: 1.7; }
+        .faq-item { border: 1px solid var(--border, #e5e7eb); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+        .faq-item summary { cursor: pointer; font-weight: 600; }
+        .faq-item p { margin-top: 8px; }
         .section-title { font-size: 26px; font-weight: 700; margin-bottom: 28px; letter-spacing: -0.2px; }
         .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
         .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; transition: border-color 0.15s; }
@@ -358,6 +414,28 @@
         </div>
     </section>
     
+    <section class="sections" id="how-to">
+        <div class="section-label">Guide</div>
+        <h2 class="section-title">How to Generate a GitHub README</h2>
+        <p class="guide-answer"><strong>To generate a GitHub README, enter your repository name, a one-line tagline, a short description, your real install command and key features, choose the sections you need, then click Generate and copy the markdown into <code>README.md</code>.</strong> Review the draft on GitHub and replace every TODO before you publish.</p>
+        <ol class="guide-steps">
+            <li><strong>Describe the project.</strong> Name what it is, who it is for and the pain it removes in 12 words or fewer.</li>
+            <li><strong>Add verified commands.</strong> Paste install and run commands you have tested; leave them blank to get a TODO.</li>
+            <li><strong>Pick sections.</strong> Badges, table of contents, hero image, AI-agent install, contributing and star history are optional.</li>
+            <li><strong>Generate, copy, preview.</strong> Paste into <code>README.md</code>, preview on GitHub, then replace placeholders with real screenshots.</li>
+        </ol>
+        <h3 class="guide-sub">Prefer a ready-made README template?</h3>
+        <p>Copy one of the <a href="/blog/2026/04/02/github-readme-template-guide/">12 GitHub README template examples</a> by project type: minimal, open-source app, npm package, Python package, CLI tool, API service, AI agent / MCP server, ML research, mobile app, monorepo, internal project and GitHub profile. Then check the result against the <a href="/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">8-point README best-practices checklist</a>.</p>
+        <h3 class="guide-sub">FAQ</h3>
+        <div class="faq-list">
+            <details class="faq-item"><summary>Is this GitHub README generator free?</summary><p>Yes. It runs in your browser with no signup and no API key. Nothing is uploaded or executed; you copy or download the generated README.md.</p></details>
+            <details class="faq-item"><summary>What does the generated README include?</summary><p>A title and one-line description, optional badges, table of contents, hero image placeholder, quick start with the commands you supply, features, AI-agent install instructions, contributing, license and star history. Anything you do not supply stays marked TODO.</p></details>
+            <details class="faq-item"><summary>Can I use it as a README template?</summary><p>Yes. Leave fields blank to get a structured README template with TODO placeholders, or pick a ready-made template by project type from the 12 GitHub README template examples.</p></details>
+            <details class="faq-item"><summary>Does it work for GitHub profile READMEs?</summary><p>It is built for project READMEs. For a profile README, use the profile template (template 12) in the GitHub README template guide and add it to a repository named after your username.</p></details>
+            <details class="faq-item"><summary>Will the generator verify my install commands?</summary><p>No. Commands are never inferred from the repository name and are not executed. Run every command on a clean machine before publishing.</p></details>
+        </div>
+    </section>
+
     <section class="related">
         <div class="section-label">More Tools</div>
         <h2 class="section-title">Related Growth Tools</h2>
