@@ -15,7 +15,7 @@ keywords: [github star growth, github stars, open source marketing, developer ma
 
 **GitHub star growth** is easier to talk about than to engineer. In 2026, the repos that keep compounding stars usually do not win because they shout louder. They win because the project is understandable in seconds, the launch sequence is deliberate, and every spike gets turned into search, community, and contributor trust. If your repo quality is improving but star velocity is flat, the problem is usually packaging and distribution, not code output.
 
-If you want the deeper systems behind this, start with the **[Gingiris Open Source Playbook](https://tools.gingiris.com/skills/)**. It pairs well with **[Gingiris Launch](https://tools.gingiris.com/skills/)** for launch timing and **[Gingiris B2B Growth](https://tools.gingiris.com/skills/)** if your repo also supports product demand generation.
+If you want the deeper systems behind this, start with the **[GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/)**. It pairs well with **[Gingiris Launch](https://tools.gingiris.com/skills/)** for launch timing and **[Gingiris B2B Growth](https://tools.gingiris.com/skills/)** if your repo also supports product demand generation.
 
 ## TL;DR
 

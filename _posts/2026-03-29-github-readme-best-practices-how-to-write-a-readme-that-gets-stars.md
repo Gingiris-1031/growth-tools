@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "GitHub README Best Practices: 8-Point Checklist (2026)"
-seo_title: "GitHub README Best Practices: 8-Point Checklist"
+seo_title: "GitHub README Best Practices: 8-Point Checklist + Template"
 seo_description: "Use this 8-point GitHub README checklist to clarify value, show a demo, shorten setup, document trust signals, and help developers evaluate your project."
 date: 2026-03-29
 canonical_url: https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
 description: "An 8-point GitHub README checklist for clearer value, visual proof, quick start, documentation, trust, and contribution paths."
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-07
 faq:
   - q: "What should a GitHub README include?"
     a: "A high-converting GitHub README should include: (1) A one-line description that clearly explains what the project does and for whom. (2) A visual demo (GIF, screenshot, or video) showing the product working. (3) Quick install/setup instructions (under 5 commands). (4) A features list with the most compelling capabilities. (5) Links to documentation, live demo, and contributing guide. (6) Badges (stars, license, build status) for social proof. The goal: a developer should understand the project's value and know how to try it within 30 seconds."
@@ -283,14 +283,15 @@ A great README doesn't just document — it sells.
 
 ## Free Resources
 
-- 📚 [Open Source Marketing Playbook](https://tools.gingiris.com/skills/) — How to grow GitHub stars
-- 📚 [Product Hunt Launch Guide](https://tools.gingiris.com/skills/) — Launch strategy from 30x #1 winner
+- 📚 [GitHub Stars Growth Playbook](https://tools.gingiris.com/skills/github-star-growth/) — What to do after the README converts
+- 📚 [Product Hunt Launch Guide](https://tools.gingiris.com/skills/product-hunt-launch/) — Launch strategy from 30x #1 winner
+- 📦 [Gingiris growth bundle](https://gingiris.com/en/learning#bundle) — 24 launch and growth documents (CNY 599); purchase through Wild on WeChat: staywildgrow
 
 ---
 
 **Questions?** Drop a comment or reach out on [Twitter @WeiYipei](https://x.com/WeiYipei).
 
-*This guide is part of the [Gingiris Open Source Playbook](https://tools.gingiris.com/skills/) — battle-tested strategies from 60k+ GitHub stars.*
+*This guide is part of the [GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/) — battle-tested strategies from 60k+ GitHub stars.*
 
 ---
 

@@ -22,7 +22,7 @@ faq:
 
 **GitHub star growth** is rarely about luck. In 2026, the repos that keep compounding stars usually do three things well: they make the project legible in seconds, they sequence launches instead of doing one noisy push, and they convert short spikes into evergreen discovery. If your repo is useful but growth feels flat, the fix is usually distribution design, not more random posting.
 
-If you want a deeper system for this, start with the **[Gingiris Open Source Playbook](https://tools.gingiris.com/skills/)**. It pairs well with **[Gingiris Launch](https://tools.gingiris.com/skills/)** when you want to connect repo growth with launch timing.
+If you want a deeper system for this, start with the **[GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/)**. It pairs well with **[Gingiris Launch](https://tools.gingiris.com/skills/)** when you want to connect repo growth with launch timing.
 
 ## TL;DR
 
@@ -67,7 +67,7 @@ A README should not try to answer every question at once. It should move the rig
 - quick start or live demo link
 - community proof, such as stars, users, or testimonials
 
-For maintainers building repeatable repo assets, the **[Gingiris Open Source Playbook](https://tools.gingiris.com/skills/)** has practical guidance on README framing, community proof, and distribution.
+For maintainers building repeatable repo assets, the **[GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/)** has practical guidance on README framing, community proof, and distribution.
 
 > 💡 **Related:** [GitHub README Best Practices: How to Write a README That Gets Stars](/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/) — block-by-block breakdown of high-converting README structure with the 30-second readability test.
 

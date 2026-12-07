@@ -218,7 +218,7 @@ Drop a comment below with your biggest challenge — I read everything.
 
 - [How We Grew AFFiNE from 0 to 60K Stars: The Full Playbook](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [Product Hunt Launch Playbook: Definitive Guide (30x #1)](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/)
-- [GitHub Star Growth: 10 Proven Tactics](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
+- [GitHub Star Growth: 10 Proven Tactics](https://tools.gingiris.com/blog/2026/03/27/github-star-growth-10-proven-tactics-that-got-us-33k-stars/)
 - [Reddit Marketing Without Getting Banned](https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/)
 - [Open Source Marketing: The Complete 2026 Guide](https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/)
 

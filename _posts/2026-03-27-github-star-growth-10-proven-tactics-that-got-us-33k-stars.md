@@ -215,7 +215,8 @@ The compound effect: well-maintained repos attract contributors, and contributor
 ## Related Resources
 
 - [AFFiNE GitHub Stars: The Full 0-to-60K Story](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
-- [Open Source Launch Marketing Playbook](https://tools.gingiris.com/skills/)
+- [GitHub Stars Growth Playbook: 300+ Stars a Month](https://tools.gingiris.com/skills/github-star-growth/)
+- [Open Source Launch Marketing Playbook](https://tools.gingiris.com/skills/open-source-marketing/)
 
 ---
 

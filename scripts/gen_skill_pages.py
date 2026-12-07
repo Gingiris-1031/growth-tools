@@ -101,6 +101,15 @@ def render(s):
     package_footer = (f'<a href="https://huggingface.co/datasets/Gingiris/{s["hf"]}" target="_blank" rel="noopener">Hugging Face</a>'
                       if s.get("hf_available", True) else
                       f'<a href="https://github.com/{s["install"]}/tree/main/skills/{s["install_skill"]}" target="_blank" rel="noopener">Source package</a>')
+    answer_html = f'\n      <p class="body">{s["answer"]}</p>' if s.get("answer") else ""
+    bundle_html = ""
+    if s.get("bundle_cta"):
+        bundle_html = f"""    <section class="gingiris-bundle-cta" aria-label="Gingiris growth bundle" style="margin:28px 0;padding:24px;background:#f5f8ef;color:#171c15;border:1px solid #c0d696;border-radius:16px">
+      <h2 style="margin-top:0">{s['bundle_cta']['title']}</h2>
+      <p class="body">{s['bundle_cta']['text']} Check the catalog, then contact Wild on WeChat <strong>staywildgrow</strong> to purchase. Viewing the catalog does not complete a purchase.</p>
+      <p><a data-seo-cta="resource_bundle" href="https://gingiris.com/en/learning#bundle" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{{cta_type:'resource_bundle',cta_location:'skill_page',page_path:location.pathname,destination:'https://gingiris.com/en/learning#bundle'}});" style="display:inline-block;padding:10px 16px;background:#c0d696;color:#171c15;border-radius:8px;font-weight:600">View the complete collection →</a></p>
+    </section>
+"""
     companion_html = ""
     if s.get('companion_skill'):
         c = s['companion_skill']
@@ -259,6 +268,7 @@ def render(s):
     .meta-install {{ font-size:13px; max-width:100%; overflow-x:auto; }}
   }}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-QKPQFJD1FH");</script>
 </head>
 <body>
   <nav class="site-nav">
@@ -301,7 +311,7 @@ def render(s):
     </section>
 
     <section>
-      <h2>What this is</h2>
+      <h2>What this is</h2>{answer_html}
       <p class="body">{s['what']}</p>{notice_html}
     </section>
 
@@ -346,7 +356,7 @@ def render(s):
     </section>
 
 {companion_html}
-    <section>
+{bundle_html}    <section>
       <h2>Related playbooks</h2>
       <div class="rel-grid">
 {related}
