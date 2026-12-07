@@ -54,3 +54,4 @@ html[data-theme="dark"] body :is(.category-item.active,.filter-btn.active,.btn-p
 html[data-theme="dark"] body{background:#000!important;color:#fff}
 html body :is(h1,h2,h3,h4),html body :is(h1,h2,h3,h4) *{-webkit-text-fill-color:currentColor!important}
 html[data-theme="dark"] body :is(.logo-img,.logo img,.vis-logo-dark){background:none!important;padding:0!important;border-radius:0!important}
+html[data-theme="dark"] body :is(.filter-btn.active,.category-item.active){background:var(--vis-green)!important;border-color:var(--vis-green)!important}
