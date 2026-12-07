@@ -456,11 +456,11 @@ Hardware used: GPU_TYPE, training time TIME.
 ## Citation
 
 ```bibtex
-@article{{KEY,
-  title  = {{TITLE}},
-  author = {{AUTHORS}},
-  year   = {{YEAR}}
-}}
+@article{KEY,
+  title  = {TITLE},
+  author = {AUTHORS},
+  year   = {YEAR}
+}
 ```
 ~~~
 
