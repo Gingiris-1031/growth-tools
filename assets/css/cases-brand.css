@@ -18,6 +18,7 @@
 :is(.cases-page, .case-directory) .site-nav { position: relative; padding: 12px 0; background: #fff; border-bottom: 1px solid var(--border); }
 :is(.cases-page, .case-directory) .site-nav :is(.container, .nav-inner) { display: flex; flex-wrap: wrap; gap: 12px 24px; height: auto; justify-content: space-between; align-items: center; }
 :is(.cases-page, .case-directory) .site-nav .logo { font: 600 20px/1.5 system-ui, sans-serif; color: var(--text); text-decoration: none; }
+:is(.cases-page, .case-directory) .site-nav .logo img { display: block; width: 140px; height: 40px; object-fit: contain; }
 :is(.cases-page, .case-directory) .site-nav .nav-links { display: flex; flex-wrap: wrap; gap: 4px; max-width: 100%; white-space: normal; overflow: visible; }
 :is(.cases-page, .case-directory) .site-nav .nav-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; font-size: 14px; border-radius: 999px; color: var(--text); }
 :is(.cases-page, .case-directory) .nav-links a[href="/cases/"] { background: #c0d696; }
@@ -25,8 +26,8 @@
 :is(.cases-page, .case-directory) .hero { text-align: left; padding: 32px 24px 8px; }
 :is(.cases-page, .case-directory) .hero > .container { padding: clamp(24px, 4vw, 44px); border: 1px solid var(--border); border-radius: 28px; background: linear-gradient(125deg, #edf3e3, #eaf4f6); }
 :is(.cases-page, .case-directory) :is(h1, h2, h3) { font-family: "Gingiris Cases Display", "PingFang SC", "Microsoft YaHei", serif; font-weight: 400; line-height: 1.4; letter-spacing: 0; }
-:is(.cases-page, .case-directory) .hero h1 { font-size: clamp(30px, 4.5vw, 48px); line-height: 1.35; letter-spacing: 0; margin: 0 0 20px; font-weight: 400; }
-:is(.cases-page, .case-directory) .hero :is(.tag-line, .lead) { max-width: 780px; margin: 0 0 22px; font-size: 18px; line-height: 1.85; }
+:is(.cases-page, .case-directory) .hero h1 { font-size: clamp(28px, 3.5vw, 40px); line-height: 1.35; letter-spacing: 0; margin: 0 0 18px; font-weight: 400; }
+:is(.cases-page, .case-directory) .hero :is(.tag-line, .lead) { max-width: 780px; margin: 0 0 16px; font-size: 16px; line-height: 1.7; }
 :is(.cases-page, .case-directory) .case-meta { justify-content: flex-start; }
 :is(.cases-page, .case-directory) :is(.credentials, .meta) { color: var(--text-secondary); line-height: 1.8; }
 :is(.cases-page, .case-directory) section { padding-top: 36px; }
@@ -62,7 +63,7 @@
 :is(.cases-page, .case-directory) .case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 :is(.cases-page, .case-directory) .case-card { min-width: 0; padding: 28px; gap: 14px; border-top: 5px solid #b0d5df; }
 :is(.cases-page, .case-directory) .case-card:nth-child(2n) { border-top-color: #c0d696; }
-:is(.cases-page, .case-directory) .case-card .cc-title { font-family: "Gingiris Cases Display", "PingFang SC", serif; font-size: 25px; font-weight: 400; line-height: 1.5; }
+:is(.cases-page, .case-directory) .case-card .cc-title { font-family: "Gingiris Cases Display", "PingFang SC", serif; font-size: 24px; font-weight: 400; line-height: 1.4; }
 :is(.cases-page, .case-directory) .case-card :is(.cc-sum, .cc-stat) { font-size: 16px; line-height: 1.8; }
 :is(.cases-page, .case-directory) :is(.rel-card, .pn-nav a) { min-width: 0; padding: 20px; }
 :is(.cases-page, .case-directory) .site-footer { border-top: 1px solid var(--border); margin-top: 48px; line-height: 1.9; }
@@ -82,7 +83,8 @@
   .cases-page .case-evidence { width: calc(100% - 32px); padding: 22px; }
   .case-workflow > main > section.narrow, .case-workflow > main > div.narrow { width: calc(100% - 32px); }
   .cases-page .pn-nav .spacer { display: none; }
-  :is(.cases-page, .case-directory) .case-card { padding: 24px; }
+  :is(.cases-page, .case-directory) .case-card { padding: 20px; }
+  :is(.cases-page, .case-directory) .case-card .cc-title { font-size: 22px; }
   :is(.cases-page, .case-directory) .next-card { padding: 20px; }
   .case-workflow .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .case-workflow :is(.architecture, .takeaways, .compare) { grid-template-columns: minmax(0, 1fr); }
@@ -90,4 +92,18 @@
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   :is(.cases-page, .case-directory) * { transition: none; }
+}
+[data-case-lang][hidden] { display: none !important; }
+[data-case-switch] { font: inherit; font-size: 14px; min-height: 44px; padding: 8px 14px; border: 1px solid currentColor; border-radius: 999px; color: var(--text, #1e3033); background: var(--bg, #fff); cursor: pointer; }
+[data-case-switch][aria-pressed="true"] { background: #c0d696; color: #172b22; }
+[data-case-switch]:focus-visible { outline: 3px solid #497d8c; outline-offset: 3px; }
+.case-language-controls { display: flex; gap: 8px; padding-block: 12px; }
+:is(.cases-page, .case-directory) :is(.cta, .cta-block, .case-next) h2 { font-size: 22px; line-height: 1.4; margin: 0 0 14px; }
+:is(.cases-page, .case-directory) :is(.cta, .cta-block, .case-next) p { font-size: 15px; line-height: 1.65; margin: 0 0 14px; }
+:is(.cases-page, .case-directory) :is(.cta, .cta-block, .case-next) .bundle-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; }
+.case-directory .evidence-note { font-size: 14px; line-height: 1.7; }
+/* The complete English reader is available through the language switch. */
+[data-case-lang="zh"] [lang="en"] { display: none !important; }
+@media (max-width: 760px) {
+  :is(.cases-page, .case-directory) :is(.cta, .cta-block, .case-next) h2 { font-size: 20px; }
 }

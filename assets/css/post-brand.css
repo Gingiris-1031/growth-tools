@@ -101,6 +101,16 @@ body:has(.gingiris-post) :is(a, button, summary, input):focus-visible { outline:
 .gingiris-post .gumroad-cta-desc { color: var(--text-secondary); }
 .gingiris-post .post-footer { font-size: 15px; }
 
+/* CTA-only type scale; article titles and .post-content typography stay unchanged. */
+.gingiris-post .post-conversion :is(h2, h3),
+.gingiris-post .gumroad-cta-title { font-size: 22px; line-height: 1.4; }
+.gingiris-post .post-conversion-card,
+.gingiris-post .post-conversion p,
+.gingiris-post .gumroad-cta-desc { font-size: 15px; }
+.gingiris-post .post-conversion .wild-copy-status,
+.gingiris-post .post-conversion small,
+.gingiris-post .gumroad-cta-badge { font-size: 14px; }
+
 [data-theme="dark"] body:has(.gingiris-post), body[data-theme="dark"]:has(.gingiris-post) {
   --bg: #142024; --surface: #1e2d31; --surface-hover: #293d42;
   --border: #3c545b; --border-hover: #739097;
@@ -131,6 +141,8 @@ body[data-theme="dark"]:has(.gingiris-post) .logo-img { background: #f7faf8; bor
   .gingiris-post .post-content pre { padding: 16px; font-size: 13px; }
   .gingiris-post .post-content table { font-size: 14px; }
   .gingiris-post .post-content blockquote { padding: 16px; }
+  .gingiris-post .post-conversion :is(h2, h3),
+  .gingiris-post .gumroad-cta-title { font-size: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
   body:has(.gingiris-post), body:has(.gingiris-post) *, body:has(.gingiris-post) *::before, body:has(.gingiris-post) *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }

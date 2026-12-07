@@ -62,6 +62,12 @@
 .partners-page .partner-criteria h3 { margin-bottom: 10px; }
 .partners-page .partner-criteria p { margin: 0; font-size: 14px; }
 .partners-page .partners-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+/* CTA cards only: preserve the page introduction and other long-form typography. */
+.partners-page :is(.partner-card, .become-partner) :is(h2, h3) { font-size: 22px; line-height: 1.4; }
+.partners-page :is(.partner-card, .become-partner) > p { font-size: 15px; }
+.partners-page :is(.partners-disclosure, .partner-meta, .partner-tags li, .partner-criteria p) { font-size: 14px; }
+.partners-page .partners-languages button { font-size: 15px; }
+.partners-page .partner-cta { max-width: 100%; min-height: 44px; font-size: 15px; }
 [data-theme="dark"] .partners-page {
   --partners-text: #eff5f1;
   --partners-muted: #c2d4d7;
@@ -73,4 +79,5 @@
 @media (max-width: 600px) {
   .partners-page .partner-criteria { grid-template-columns: 1fr; gap: 20px; }
   .partners-page h2 { font-size: 27px; }
+  .partners-page :is(.partner-card, .become-partner) :is(h2, h3) { font-size: 20px; }
 }

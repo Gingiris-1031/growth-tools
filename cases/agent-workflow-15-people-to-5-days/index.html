@@ -63,17 +63,22 @@ section{padding:42px 0 0}.section-head{margin-bottom:18px}.section-head .kicker{
 <link rel="stylesheet" href="/assets/css/cases-brand.css">
 </head>
 <body class="cases-page case-workflow">
-<a class="skip-link" href="#case-content">跳到案例正文 / Skip to case</a>
-<nav class="site-nav"><div class="container nav-inner"><a class="logo" href="/">Gingiris<span>.</span></a><div class="nav-links"><a href="/blog/">Blog</a><a href="/tools/">Free Tools</a><a href="/cases/" aria-current="page">Cases</a><a href="/services/">Services</a><a href="/skills/">Skills</a></div></div></nav>
-
-<main id="case-content" tabindex="-1">
+<a data-case-lang="zh" lang="zh-CN" class="skip-link" href="#case-content">跳到案例正文 / Skip to case</a>
+<a data-case-lang="en" lang="en" hidden class="skip-link" href="#en-case-content">Skip to case content</a>
+<nav data-case-lang="zh" lang="zh-CN" class="site-nav"><div class="container nav-inner"><a class="logo" href="/"><img src="https://gingiris.com/brand/logo-primary.webp" width="140" height="40" alt="Gingiris"></a><div class="nav-links"><a href="/blog/">文章</a><a href="/tools/">工具</a><a href="/cases/" aria-current="page">案例</a><a href="/services/">咨询</a><a href="/skills/">Skills</a></div></div></nav>
+<nav data-case-lang="en" lang="en" hidden class="site-nav"><div class="container nav-inner"><a class="logo" href="/"><img src="https://gingiris.com/brand/logo-primary.webp" width="140" height="40" alt="Gingiris"></a><div class="nav-links"><a href="/blog/">Blog</a><a href="/tools/">Free Tools</a><a href="/cases/?lang=en" aria-current="page">Cases</a><a href="/services/">Services</a><a href="/skills/">Skills</a></div></div></nav>
+<div class="container case-language-controls" role="group" aria-label="页面语言 / Page language">
+  <button type="button" data-case-switch="zh" aria-pressed="true" lang="zh-CN">中文</button>
+  <button type="button" data-case-switch="en" aria-pressed="false" lang="en">English</button>
+</div>
+<main data-case-lang="zh" lang="zh-CN" id="case-content" tabindex="-1">
   <div class="container"><nav class="crumbs"><a href="/">Home</a> / <a href="/cases/">实战案例库</a> / Agent 工作流规模化</nav></div>
 
   <details class="case-evidence narrow">
     <summary>第一方自述 · 阅读数据口径 / <span lang="en">Self-reported · Evidence notes</span></summary>
     <p>本页保留原始案例叙述与数值，属于第一方自述（self-reported），未经独立审计，不是效果保证。作者履历、比较基准与因果判断同样未在此独立验证。计划、目标与已报告结果必须分开理解；匿名不代表可反向识别，也不新增或证明客户关系。</p>
     <p>本页来自会议中的第一方经验陈述（self-reported），不是已核验的 Gingiris 客户交付证明。15 人、3–4 周、1 名策略师、5 天及成本下降两个数量级均非独立审计结果，不代表通用提效保证。</p>
-    <p lang="en">First-party, self-reported claims; not independently audited and not a guarantee. Plans are not achieved results. Anonymity is preserved; inclusion does not establish a client relationship. The case body remains in Chinese; these English reading notes and next steps are not a full translation.</p>
+    <p lang="en">First-party, self-reported claims; not independently audited and not a guarantee. Plans are not achieved results. Anonymity is preserved; inclusion does not establish a client relationship. Use the language buttons to read the complete Chinese text or its full English adaptation; the evidence limitations apply to both.</p>
   </details>
   <header class="hero">
     <div class="container">
@@ -154,12 +159,95 @@ section{padding:42px 0 0}.section-head{margin-bottom:18px}.section-head .kicker{
       </div>
     </section>
 </div>
-  <section class="english-summary narrow" lang="en" aria-label="English case summary">
-    <h2>English case summary</h2>
-    <p>This case examines a shift from project-based marketing analysis toward a skill-and-harness workflow with human review. The reported time and staffing comparison is contextual, not a controlled productivity study. Assess input quality, review effort and delivery scope before applying the workflow.</p>
-  </section>
   </main>
+<main data-case-lang="en" lang="en" hidden id="en-case-content" tabindex="-1">
+  <div class="container"><nav class="crumbs"><a href="/">Home</a> / <a href="/cases/?lang=en">Growth field notes</a> / Scaling an agent workflow</nav></div>
 
-<footer class="site-footer"><div class="container footer-inner"><span>© 2026 Gingiris Growth Tools</span><div class="footer-links"><a href="/cases/">更多案例</a><a href="/skills/">全部 Skills</a><a href="/services/">增长服务</a></div></div></footer>
+  <details class="case-evidence narrow">
+    <summary>Self-reported · Evidence notes</summary>
+    <p>This page retains the original case account and figures as first-party, self-reported claims. They are not independently audited or a guarantee of results. The author's background, comparison benchmarks and causal interpretations have not been independently verified here either. Distinguish plans and targets from reported outcomes. Anonymity is preserved; inclusion does not add to or establish a client relationship.</p>
+    <p>This page draws on first-party experience reported in a meeting, not verified evidence of a Gingiris client delivery. The figures—15 people, 3–4 weeks, one strategist, 5 days and a two-orders-of-magnitude cost reduction—are unaudited and do not guarantee general productivity gains.</p>
+    <p>Use the language buttons to read the complete Chinese text or its full English adaptation; the evidence limitations apply to both.</p>
+  </details>
+  <header class="hero">
+    <div class="container">
+      <span class="eyebrow">AI agents · Delivery retrospective</span>
+      <h1>From 15 people over 3–4 weeks<br>to <em>one strategist over 5 days</em></h1>
+      <p class="lead">Not another layer of prompting: divide expert judgment into Skills, and put positive and negative examples, acceptance criteria, memory and feedback into a Harness.</p>
+      <p class="meta">Feishu meeting notes, 2026-05-10 · Reported experience · Not a randomized controlled study</p>
+      <div class="stats">
+        <div class="stat"><b>15 people</b><span>Original project team size</span></div>
+        <div class="stat"><b>3–4 weeks</b><span>Original delivery cycle</span></div>
+        <div class="stat"><b>1 + AI</b><span>Strategist and system</span></div>
+        <div class="stat"><b>5 days</b><span>Reported first-pass acceptance</span></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="narrow">
+    <div class="section-head"><span class="kicker">Before → After</span><h2>Shorten information gathering, then encode expert judgment in the system</h2><p>Early automation only made research faster. Scaling remained difficult because reports still depended on a small number of experts repeatedly analyzing, charting and reworking the material.</p></div>
+    <div class="compare">
+      <article class="panel before"><h3>Before: project-based delivery</h3><ul><li>Manual browsing of Xiaohongshu took about 10 days to 2 weeks</li><li>Even when research took only a few hours, people still had to produce the report</li><li>A high-quality presentation reportedly required about 15 people and 3–4 weeks</li><li>Staffing and training costs increased roughly in proportion to the number of clients</li></ul></article>
+      <div class="arrow">→</div>
+      <article class="panel after"><h3>After: Skills + Harness</h3><ul><li>Separate general-purpose Skills from client-specific Skills</li><li>Let the system select and combine Skills for the task</li><li>Retain the strategist's high-value judgment and final acceptance review</li><li>Reuse the insight process, corrections and feedback</li></ul></article>
+    </div>
+  </section>
+
+  <section class="narrow">
+    <div class="section-head"><span class="kicker">Architecture</span><h2>Three changes intended to support scaling</h2></div>
+    <div class="architecture">
+      <article class="arch-card"><span class="num">1</span><h3>Create Skills with testable acceptance criteria</h3><p>Split creator selection, market analysis, audience identification, content recommendations and advertising recommendations into single-responsibility modules.</p></article>
+      <article class="arch-card"><span class="num">2</span><h3>Build the Harness</h3><p>Maintain positive and negative examples, boundaries, acceptance criteria, memory, evaluation sets and an observable feedback loop.</p></article>
+      <article class="arch-card"><span class="num">3</span><h3>Keep human approval gates</h3><p>AI handles repetitive steps; the strategist handles ambiguity, risk and final quality. Do not assume AI is a zero-cost replacement for that work.</p></article>
+    </div>
+  </section>
+
+  <section class="narrow">
+    <div class="section-head"><span class="kicker">Reported Outcomes</span><h2>Outcomes reported in the meeting</h2></div>
+    <div class="results">
+      <div class="result-row"><b>5 days, accepted on the first pass</b><p>The account describes a presentation project that previously required about 15 people and 3–4 weeks being completed by one strategist working with an AI system.</p></div>
+      <div class="result-row"><b>&lt; 1 day</b><p>The speaker reported that a competitor analysis and advertising recommendations could be delivered in less than one day.</p></div>
+      <div class="result-row"><b>Two orders of magnitude</b><p>The meeting account reported a service-cost reduction of two orders of magnitude compared with the earlier delivery approach.</p></div>
+      <div class="result-row"><b>2–3 months</b><p>Professional strategists still needed time to learn and migrate the workflow. Process change cannot be evaluated using model-call time alone.</p></div>
+    </div>
+  </section>
+
+  <section class="narrow">
+    <div class="evidence"><div class="icon">⚠️</div><div><h2>Evidence limitations</h2><p>These figures come from experience shared in a meeting, not an independent audit. The account suggests that Skills + Harness can reduce delivery time and marginal human effort for particular marketing tasks. It does not disclose consistently defined error rates, model costs, retry rates or long-term client retention, and cannot be generalized into a guarantee for every industry.</p></div></div>
+  </section>
+
+  <section class="narrow">
+    <div class="section-head"><span class="kicker">What To Reuse</span><h2>Reuse the validation method, not the headline numbers</h2></div>
+    <div class="takeaways">
+      <article class="takeaway"><b>Record a human baseline first</b><p>Compare success rate, turnaround time, human hours, cost, retries and serious errors on the same set of real tasks.</p></article>
+      <article class="takeaway"><b>Start with one agent and multiple Skills</b><p>Move to multiple agents only when observed data establishes a need for more throughput or separation of expertise.</p></article>
+      <article class="takeaway"><b>Add failures to the regression set</b><p>Distinguish data, tool, reasoning and acceptance problems. Change the corresponding layer rather than continually adding more instructions to the prompt.</p></article>
+      <article class="takeaway"><b>Keep approval for high-risk actions</b><p>Publishing, payments, deletion, external sending and low-confidence decisions require explicit human approval gates and rollback arrangements.</p></article>
+    </div>
+    <div class="cta"><div><h2>Turn your expert workflow into an evaluable system</h2><p>Install the Agent Workflow Playbook for the Skill contract, Harness, evaluation and deployment checklists.</p></div><a class="btn" href="https://clawhub.ai/gingiris-1031/agent-workflow-playbook" target="_blank" rel="noopener">View the Skill →</a></div>
+    <p class="source"><strong>Source material:</strong> Feishu meeting notes, “Analysis of AI Agent Implementation Challenges and Attempts to Scale,” 2026-05-10. To protect the parties involved, this page retains only the workflow and quantitative conclusions.</p>
+  </section>
+<div class="narrow">
+    <section class="case-next" id="en-next-step" aria-labelledby="en-next-title">
+      <h2 id="en-next-title">Next step: resources or consulting</h2>
+      <p>The bundle and consulting are sold separately. The links below open official information; clicking is not a purchase and does not complete payment.</p>
+      <div class="next-grid">
+        <article class="next-card">
+          <h3>24-document bundle · CNY 599</h3>
+          <p>Want resources for self-study and reuse? Contact Wild on WeChat: <strong class="contact-id">staywildgrow</strong> to confirm the contents and purchase arrangements. Consulting is not included.</p>
+          <div class="next-links"><a href="https://gingiris.com/zh/learning#bundle">Read the bundle information in Chinese →</a><a href="https://gingiris.com/en/learning#bundle" lang="en">Bundle details in English →</a></div>
+        </article>
+        <article class="next-card">
+          <h3>Consulting for your project</h3>
+          <p>Need to discuss fit, metrics and execution? Contact Iris on WeChat: <strong class="contact-id">15290810236</strong> to agree the scope and a separate quote. Buying the bundle does not book a consultation.</p>
+          <div class="next-links"><a href="https://gingiris.com/zh/services">Read the consulting information in Chinese →</a><a href="https://gingiris.com/en/services" lang="en">Consulting details in English →</a></div>
+        </article>
+      </div>
+    </section>
+</div>
+  </main>
+<footer data-case-lang="zh" lang="zh-CN" class="site-footer"><div class="container footer-inner"><span>© 2026 Gingiris Growth Tools</span><div class="footer-links"><a href="/cases/">更多案例</a><a href="/skills/">全部 Skills</a><a href="/services/">增长服务</a></div></div></footer>
+<footer data-case-lang="en" lang="en" hidden class="site-footer"><div class="container footer-inner"><span>© 2026 Gingiris Growth Tools</span><div class="footer-links"><a href="/cases/?lang=en">More cases</a><a href="/skills/">All Skills</a><a href="/services/">Growth services</a></div></div></footer>
+<script src="/assets/js/cases-language.js" defer></script>
 </body>
 </html>

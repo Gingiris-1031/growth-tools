@@ -14,6 +14,7 @@
 .services-page .site-nav { border-bottom: 1px solid var(--border); background: var(--surface); }
 .services-page .nav-inner { max-width: 1200px; margin: auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; }
 .services-page .logo { color: var(--text); font-size: 18px; font-weight: 700; text-decoration: none; }
+.services-page .logo img { display: block; width: 140px; height: 40px; object-fit: contain; }
 .services-page .nav-links { display: flex; flex-wrap: wrap; gap: 4px; }
 .services-page .nav-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; color: var(--muted); font-size: 14px; text-decoration: none; border-radius: 999px; }
 .services-page .nav-links a[aria-current] { background: #c0d696; color: #1e2a2d; }
@@ -54,6 +55,16 @@
 .services-page .resource-links a { padding-block: 10px; min-height: 44px; }
 .services-page .site-footer { padding: 32px 24px; border-top: 1px solid var(--border); text-align: center; font-size: 14px; }
 .services-page .site-footer a { display: inline-block; padding-block: 8px; }
+/* CTA typography only: keep article, scope, booking and hero text at their original sizes. */
+.services-page :is(.card, .contact-panel, .bundle-panel) :is(h2, h3) { font-size: 22px; line-height: 1.4; }
+.services-page :is(.card, .contact-panel, .bundle-panel) :is(h2, h3) span { font-size: inherit; }
+.services-page :is(.card, .contact-panel, .bundle-panel) > p:not(.price):not(.eyebrow) { font-size: 15px; }
+.services-page .contact-panel .btn ~ p:not(.price):not(.eyebrow),
+.services-page .bundle-panel > .eyebrow { font-size: 14px; }
+.services-page :is(.contact-panel, .bundle-panel) p > a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  padding-block: 8px; font-size: 14px; max-width: 100%;
+}
 @media (max-width: 600px) {
   .services-page .services-content { padding: 24px 16px 48px; }
   .services-page .nav-inner { padding-inline: 16px; }
@@ -61,4 +72,5 @@
   .services-page .nav-links a { padding-inline: 10px; }
   .services-page .card-grid { grid-template-columns: 1fr; }
   .services-page h2 { font-size: 27px; }
+  .services-page :is(.card, .contact-panel, .bundle-panel) :is(h2, h3) { font-size: 20px; }
 }

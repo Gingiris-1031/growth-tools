@@ -267,21 +267,40 @@
 </style>
 </head>
 <body class="case-directory">
-  <nav class="site-nav">
+<a data-case-lang="zh" lang="zh-CN" class="skip-link" href="#case-content">跳到案例正文 / Skip to case</a>
+<a data-case-lang="en" lang="en" hidden class="skip-link" href="#en-case-content">Skip to case content</a>
+<nav data-case-lang="zh" lang="zh-CN" class="site-nav">
     <div class="container">
-      <a href="/" class="logo">Gingiris</a>
+      <a href="/" class="logo"><img src="https://gingiris.com/brand/logo-primary.webp" width="140" height="40" alt="Gingiris"></a>
       <div class="nav-links">
-        <a href="/blog/">文章 / Blog</a>
-        <a href="/tools/">工具 / Tools</a>
-        <a href="https://gingiris.com/zh/learning#bundle">资料包 / Guides</a>
+        <a href="/blog/">文章</a>
+        <a href="/tools/">工具</a>
+        <a href="https://gingiris.com/zh/learning#bundle">资料包</a>
         <a href="/skills/">Skills</a>
-        <a href="/cases/" aria-current="page">案例 / Cases</a>
-        <a href="/services/">咨询 / Services</a>
+        <a href="/cases/" aria-current="page">案例</a>
+        <a href="/services/">咨询</a>
       </div>
     </div>
   </nav>
-
-  <div class="container">
+<nav data-case-lang="en" lang="en" hidden class="site-nav">
+    <div class="container">
+      <a href="/" class="logo"><img src="https://gingiris.com/brand/logo-primary.webp" width="140" height="40" alt="Gingiris"></a>
+      <div class="nav-links">
+        <a href="/blog/">Blog</a>
+        <a href="/tools/">Tools</a>
+        <a href="https://gingiris.com/en/learning#bundle">Guides</a>
+        <a href="/skills/">Skills</a>
+        <a href="/cases/?lang=en" aria-current="page">Cases</a>
+        <a href="/services/">Services</a>
+      </div>
+    </div>
+  </nav>
+<div class="container case-language-controls" role="group" aria-label="页面语言 / Page language">
+  <button type="button" data-case-switch="zh" aria-pressed="true" lang="zh-CN">中文</button>
+  <button type="button" data-case-switch="en" aria-pressed="false" lang="en">English</button>
+</div>
+<main data-case-lang="zh" lang="zh-CN" id="case-content" tabindex="-1">
+<div class="container">
     <nav class="crumbs"><a href="/">Home</a> / 实战案例库</nav>
   </div>
 
@@ -389,7 +408,7 @@
 
     <section>
       <div class="cta-block">
-        <h2>把案例变成下一步行动 / Put the ideas to work</h2>
+        <h2>把案例变成下一步行动</h2>
         <p>先看目录，再决定是否购买：24 份出海增长文档，全套 ¥599。购买请加 Wild 微信 <strong>staywildgrow</strong>，留言「599资料包」。</p>
         <p lang="en">Review the collection before buying: 24 growth guides for RMB 599. Contact Wild on WeChat: <strong>staywildgrow</strong>, and mention “599 resource pack”.</p>
         <div class="bundle-links"><a class="btn" href="https://gingiris.com/zh/learning#bundle">查看中文目录 →</a><a class="btn" href="https://gingiris.com/en/learning#bundle" lang="en">Explore the collection →</a></div>
@@ -398,8 +417,113 @@
       </div>
     </section>
   </div>
+</main>
+<main data-case-lang="en" lang="en" hidden id="en-case-content" tabindex="-1">
+<div class="container">
+    <nav class="crumbs"><a href="/">Home</a> / Growth field notes</nav>
+  </div>
 
-  <footer class="site-footer">
+  <header class="hero">
+    <div class="container narrow">
+      <h1>Growth field notes</h1>
+      <p class="tag-line">Explore concrete problems, execution choices and retrospectives—not just headline numbers. These cases and experimental plans cover open-source growth, product launches, channel attribution and commercialization.</p>
+      <p class="credentials">By <strong>Iris Wei</strong> · Former AFFiNE COO</p>
+    </div>
+  </header>
+
+  <div class="container narrow">
+    <aside class="evidence-note"><p><strong>Evidence and limits of use</strong>: Unless another public source is provided, case figures are first-party, self-reported claims, not independently audited results. Planned budgets, registrations and growth targets are not achieved outcomes. An anonymous example does not establish a paid client relationship or guarantee that its results can be reproduced.</p></aside>
+    <nav class="topic-nav" aria-label="Case topics"><a href="#en-open-source">Open-source growth</a><a href="#en-launches">Launches and attribution</a><a href="#en-commercial">Commercialization</a><a href="#en-workflow">AI workflows</a></nav>
+    <section>
+      <div class="case-grid">
+        <a class="case-card" id="en-open-source" href="/cases/open-source-60k-stars-origin/?lang=en">
+          <span class="cc-cat">Open-source growth · 2022–2024</span>
+          <span class="cc-title">AFFiNE: the starting point for the approach—reportedly from 0 to 60K stars in 24 months</span>
+          <span class="cc-sum">The original campaign combined differentiated positioning, a README-to-website journey, nearly 100 user interviews and collaboration with a prominent Product Hunt hunter.</span>
+          <span class="cc-stat">Reported: 60K+ stars over 24 months<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" id="en-launches" href="/cases/15k-budget-4m-impressions/?lang=en">
+          <span class="cc-cat">Launch campaign · 2024</span>
+          <span class="cc-title">An AI website builder: a reported $15K budget and 4 million impressions</span>
+          <span class="cc-sum">A retrospective on a coordinated creator launch: budget allocation and channel selection, without treating a single case as proof that one channel is universally better.</span>
+          <span class="cc-stat">Reported: 4 million impressions in 5 days<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/music-model-6k-stars-week1/?lang=en">
+          <span class="cc-cat">Open-source launch · 2026</span>
+          <span class="cc-title">An open-source music model: reportedly almost 6,000 stars in its first week</span>
+          <span class="cc-sum">The account describes using a perceived competitor crisis as a content hook and coordinating four channels within a short launch window. The competitor claim is not independently verified here.</span>
+          <span class="cc-stat">Reported first week: ~6,000 stars<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/ai-twin-10k-stars-3-weeks/?lang=en">
+          <span class="cc-cat">Open-source launch · 2025</span>
+          <span class="cc-title">An open-source AI digital-twin project: reportedly over 10K stars in three weeks</span>
+          <span class="cc-sum">How do you explain an unfamiliar concept? Let creators experience their own digital twin first—the product becomes the introduction.</span>
+          <span class="cc-stat">Reported: 10K stars in 3 weeks<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/vote-pacing-lesson/?lang=en">
+          <span class="cc-cat">Launch campaign · Channel attribution · 2025</span>
+          <span class="cc-title">A data-agent product: lessons from 1,800 votes and a withdrawn badge</span>
+          <span class="cc-sum">A retrospective on a reported first-place badge withdrawal following vote removal. The lasting lesson is a weekly discipline of reviewing channels by acquisition cost.</span>
+          <span class="cc-stat">Reported: 1,800 votes in 24h; badge withdrawn<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/quote-stacking-700k/?lang=en">
+          <span class="cc-cat">Open-source launch · Channel attribution · 2025</span>
+          <span class="cc-title">An open-source AI memory framework: a reported 700,000 impressions on one post</span>
+          <span class="cc-sum">A review of content distribution and channel attribution. Impressions are not visits, registrations or revenue.</span>
+          <span class="cc-stat">Reported: ~700,000 impressions on one post<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" id="en-commercial" href="/cases/b2b-0-to-500k-arr/?lang=en">
+          <span class="cc-cat">B2B commercialization · 2025</span>
+          <span class="cc-title">An open-source multi-agent framework company: self-reported ARR from $0 to $500K</span>
+          <span class="cc-sum">An approach to familiar B2B problems: payment structure, statements of work, change control and a structured breakdown of a $1M KPI.</span>
+          <span class="cc-stat">ARR $0 → $500K<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/launch-cac-6-dollars/?lang=en">
+          <span class="cc-cat">Launch campaign · Channel attribution · 2025</span>
+          <span class="cc-title">An expert-agent platform: reported launch acquisition cost of $6.25 per registration</span>
+          <span class="cc-sum">Work backwards from launch-day traffic goals: set the overall target, then define the specific activities required from each channel.</span>
+          <span class="cc-stat">Reported acquisition cost: $6.25/registration<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/anti-paid-growth-plan/?lang=en">
+          <span class="cc-cat">Growth strategy · 2025</span>
+          <span class="cc-title">An AI product community: a plan targeting 500,000 registrations with a CNY 1 million budget</span>
+          <span class="cc-sum">Five low-marginal-cost growth engines proposed as an alternative to paid acquisition, with quality guardrails taking priority over the North Star metric.</span>
+          <span class="cc-stat">Target acquisition cost: CNY 2.0<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/apache-project-campaign/?lang=en">
+          <span class="cc-cat">Enterprise open source · 2024–2025</span>
+          <span class="cc-title">An Apache-ecosystem data catalog project: an enterprise open-source launch campaign</span>
+          <span class="cc-sum">Coordinate comparison articles, use cases, customer context and a README landing page. Disclose sponsorships; do not treat paid links as a search-ranking strategy.</span>
+          <span class="cc-stat">Reported: +401 stars in 10 days<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/attribution-over-applause/?lang=en">
+          <span class="cc-cat">Channel attribution · Developer growth · 2025–2026</span>
+          <span class="cc-title">An AI testing tool: using traffic attribution to cut ineffective channels</span>
+          <span class="cc-sum">Use GitHub Insights to examine channel differences and reallocate resources. Conclusions are limited to this case's measurement window and definitions.</span>
+          <span class="cc-stat">Reported: 70 pull requests in one day<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" href="/cases/1k-launch-recipe/?lang=en">
+          <span class="cc-cat">Growth strategy · Launch recipe · 2025–2026</span>
+          <span class="cc-title">An AI game-creation platform for teenagers: a launch recipe at the $1,000 level</span>
+          <span class="cc-sum">A four-channel budget plan with separate tracking links. Test hypotheses against actual registrations and costs; budget forecasts are not achieved results.</span>
+          <span class="cc-stat">Budget and registration hypotheses—read the retrospective<span class="arr">&rarr;</span></span>
+        </a>
+        <a class="case-card" id="en-workflow" href="/cases/agent-workflow-15-people-to-5-days/?lang=en"><span class="cc-cat">AI workflows</span><span class="cc-title">Connecting meetings, cases and content into a workflow</span><span class="cc-en" lang="en">An AI workflow retrospective: examine the process, human review and limits behind the reported productivity figures.</span><span class="cc-stat">Read the process and its limits →</span></a>
+      </div>
+    </section>
+
+    <section>
+      <div class="cta-block">
+        <h2>Turn the case into a next step</h2>
+        <p>Review the contents before deciding to buy: 24 international growth documents, CNY 599 for the complete bundle. To discuss a purchase, contact Wild on WeChat: <strong>staywildgrow</strong>, and mention “599 resource pack”.</p>
+        <div class="bundle-links"><a class="btn" href="https://gingiris.com/zh/learning#bundle">View the Chinese contents →</a><a class="btn" href="https://gingiris.com/en/learning#bundle" lang="en">Explore the collection →</a></div>
+        <p>Consulting is purchased separately. Contact Iris on WeChat: <strong>15290810236</strong>. Adding a contact does not confirm a booking or payment.</p>
+        <div class="bundle-links"><a href="https://gingiris.com/zh/services">Consultation scope and booking rules</a><a href="https://gingiris.com/en/services" lang="en">Consultation scope and booking</a></div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer data-case-lang="zh" lang="zh-CN" class="site-footer">
     <div class="container">
       <p>
         <a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">Hugging Face</a> ·
@@ -411,5 +535,18 @@
       <p style="margin-top:12px">© Iris · Gingiris · 第一方复盘 / Self-reported field notes</p>
     </div>
   </footer>
+<footer data-case-lang="en" lang="en" hidden class="site-footer">
+    <div class="container">
+      <p>
+        <a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">Hugging Face</a> ·
+        <a href="https://dev.to/iris1031" target="_blank" rel="noopener">Dev.to</a> ·
+        <a href="https://x.com/WeiYipei" target="_blank" rel="noopener">X / Twitter</a> ·
+        <a href="/blog/">Blog</a> ·
+        <a href="/services/">Consulting services</a>
+      </p>
+      <p style="margin-top:12px">© Iris · Gingiris · Self-reported field notes</p>
+    </div>
+  </footer>
+<script src="/assets/js/cases-language.js" defer></script>
 </body>
 </html>

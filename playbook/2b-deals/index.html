@@ -249,6 +249,12 @@
   .deals-page .tier.featured { border-color:#a1ba79; box-shadow:none; }
   .deals-page .btn { background:#c0d696; color:#1e2a2d; border:1px solid #a1ba79; border-radius:999px; min-height:44px; }
   .deals-page .btn:hover { background:#d0e3af; }
+  .deals-page .logo img { width:140px; height:40px; object-fit:contain; }
+  .deals-page .tier .t-name { font-size:22px; line-height:1.4; }
+  .deals-page .tier p:not(.t-price):not(.t-name) { font-size:15px; line-height:1.65; }
+  .deals-page .btn { font-size:15px; cursor:pointer; }
+  .deals-page .bundle-actions { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0; }
+  .deals-page .bundle-copy-status { font-size:14px; line-height:1.6; }
   .deals-page .site-nav .container { flex-wrap:wrap; gap:12px; }
   .deals-page .site-nav .nav-links { flex-wrap:wrap; gap:8px 18px; white-space:normal; overflow:visible; }
   .deals-page .site-nav a { display:inline-flex; align-items:center; min-height:44px; }
@@ -262,6 +268,7 @@
   .deals-page .english-guide li { margin:8px 0; }
   .deals-page .english-guide .preview-box { margin-top:20px; }
   @media (max-width:640px) {
+    .deals-page .tier .t-name { font-size:20px; }
     .deals-page .site-nav { position:static; }
     .deals-page [id] { scroll-margin-top:20px; }
     .deals-page .hero > .container { padding:24px 20px; }
@@ -272,7 +279,7 @@
 <body class="deals-page">
   <nav class="site-nav">
     <div class="container">
-      <a href="/" class="logo">Gingiris Growth Tools</a>
+      <a href="/" class="logo"><img src="https://gingiris.com/brand/logo-primary.webp" width="140" height="40" alt="Gingiris"></a>
       <div class="nav-links">
         <a href="/blog/">Blog</a>
         <a href="/tools/">Free Tools</a>
@@ -297,7 +304,8 @@
       <p class="core-line">签合同只是一半，全额收回款才是另一半。</p>
       <p class="tag-line">先讲一个真实场景（已脱敏）：某开源 Multi-Agent 框架团队，学术声誉很好，签下一家企业客户。活干完了，功能全部交付——<strong>尾款拖了三个月</strong>。对接的高管每次都说「在走流程」。复盘发现问题不在客户「坏」，而在合同里没给自己留任何结构性筹码：功能一次性交付完毕、没有违约金条款、变更全靠口头、验收标准没进合同。客户不着急付款，因为<strong>他没有任何理由着急</strong>。这份 SOP 解决一件事：把「催款靠脸皮」变成「收款靠结构」。</p>
       <p class="credentials">Gingiris · 2B 实操预览 / B2B practical preview</p>
-      <p class="source-note">本页保留实操内容；完整目录、组合与购买说明统一见 <a href="https://gingiris.com/zh/learning">Gingiris 官方知识库</a>。</p>
+      <p class="source-note">本页是免费实操预览。完整版《2B 打单与交付实战 SOP》包含在 <strong>¥599／24 份文档的 Gingiris 全套资料包</strong>中，不需要再单独购买这本手册。资料包不包含 Iris 的咨询。</p>
+      <div class="bundle-actions"><a class="btn" data-bundle-cta="catalog" href="https://gingiris.com/zh/learning#bundle">查看 ¥599 全套目录 →</a><a href="#pricing">购买方式与咨询区别</a></div>
     </div>
   </header>
 
@@ -373,14 +381,15 @@
     </section>
 
     <section id="pricing">
-      <h2>完整资料与咨询 · 分开选择</h2>
+      <h2>获取完整版：¥599 全套资料包</h2>
       <div class="tier-grid">
         <div class="tier featured">
-          <p class="t-name">出海实战指南 · 全套知识库</p>
+          <p class="t-name">24 份出海增长文档 · 全套资料包</p>
           <p class="t-price">¥599</p>
-          <p class="t-sub">包含「2B 生意起步」资料包，已购全套无需重复购买。</p>
+          <p class="t-sub">包含本页手册完整版及其他增长指南。已购全套无需重复购买；咨询另购。</p>
           <p>购买找 <strong>Wild</strong> · 微信 <strong>staywildgrow</strong>，留言「599资料包」。最新目录与选购说明以官网为准；小报童合作课程另购，不包含本 2B 资料。</p>
-          <div class="t-cta"><a class="btn" href="https://gingiris.com/zh/learning">查看官方目录与购买说明 &rarr;</a></div>
+          <div class="t-cta bundle-actions"><button type="button" class="btn" data-bundle-copy="zh">复制 Wild 微信 · 购买 ¥599 资料包</button><a data-bundle-cta="catalog" href="https://gingiris.com/zh/learning#bundle">先看完整目录 →</a></div>
+          <p class="bundle-copy-status" role="status" aria-live="polite"></p>
         </div>
         <div class="tier">
           <p class="t-name">单独预约 · 顾问咨询</p>
@@ -418,7 +427,8 @@
 
   <section class="container narrow english-guide" id="en-guide" lang="en" aria-labelledby="en-heading">
     <h2 id="en-heading">B2B deal closing &amp; delivery: practical preview</h2>
-    <p class="body">For technical founders, open-source commercialization teams, and first-time sales or delivery leads. This page keeps the practical preview; the <a href="https://gingiris.com/en/learning">official knowledge base</a> owns the current catalog and purchase terms. Xiaobaotong is a separate course, not the source of this B2B material.</p>
+    <p class="body">For technical founders, open-source commercialization teams, and first-time sales or delivery leads. Read the practical preview here for free. The full B2B deal and delivery SOP is one of the <strong>24 documents in the CNY 599 Gingiris resource bundle</strong>—there is no need to buy this guide again if you own the bundle. Iris’s consultations and the Xiaobaotong course are separate purchases.</p>
+    <div class="bundle-actions"><a class="btn" data-bundle-cta="catalog" href="https://gingiris.com/en/learning#bundle">Explore the CNY 599 bundle →</a></div>
     <div class="preview-box">
       <h3>Why payment structure matters</h3>
       <p>The Chinese preview describes an anonymized team that delivered the work but waited three months for final payment. Delivery was completed at once, changes were verbal, and acceptance criteria were not in the contract. The lesson is to agree scope, acceptance, and payment milestones before signing—not to treat collection as an afterthought. This is a process example, not a revenue or collection guarantee.</p>
@@ -464,10 +474,11 @@
     <h3>Resources and consulting are separate</h3>
     <div class="tier-grid">
       <div class="tier featured">
-        <p class="t-name">Complete knowledge base</p>
+        <p class="t-name">Complete bundle · 24 growth documents</p>
         <p class="t-price">RMB 599</p>
         <p>Includes the B2B Business Starter pack. If you already own the complete collection, do not buy it again. For purchases, contact <strong>Wild</strong> on WeChat: <strong>staywildgrow</strong>, and mention “599 resource pack”.</p>
-        <div class="t-cta"><a class="btn" href="https://gingiris.com/en/learning">Official contents &amp; purchase details &rarr;</a></div>
+        <div class="t-cta bundle-actions"><button type="button" class="btn" data-bundle-copy="en">Copy Wild’s WeChat · CNY 599 bundle</button><a data-bundle-cta="catalog" href="https://gingiris.com/en/learning#bundle">Review all contents →</a></div>
+        <p class="bundle-copy-status" role="status" aria-live="polite"></p>
       </div>
       <div class="tier">
         <p class="t-name">Separate consultation</p>
@@ -496,5 +507,6 @@
   </footer>
 
 
+<script src="/assets/js/playbook-bundle.js" defer></script>
 </body>
 </html>
