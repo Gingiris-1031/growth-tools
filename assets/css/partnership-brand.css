@@ -1,4 +1,10 @@
-/* Partnership body only: no shared layout or navigation overrides. */
+/* Partnership-scoped body and navigation; other shared-layout pages are unchanged. */
+@media (max-width:640px) {
+  body:has(.partners-page) .header { height:auto; position:relative; }
+  body:has(.partners-page) .header-inner { flex-wrap:wrap; gap:10px; padding-block:12px; }
+  body:has(.partners-page) .nav { flex:1 0 100%; order:3; width:100%; display:flex; flex-wrap:wrap; overflow:visible; white-space:normal; }
+  body:has(.partners-page) .nav a { min-height:44px; display:inline-flex; align-items:center; padding:8px 10px; font-size:14px; }
+}
 @font-face {
   font-family: "Gingiris Partners Display";
   src: url("../fonts/JosefinSlab-Regular.woff2") format("woff2");

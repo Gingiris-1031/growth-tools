@@ -118,7 +118,7 @@
   .gingiris-directory .lang-switch { order: 1; min-height: 40px; display: inline-flex; align-items: center; }
   .gingiris-directory .search-box { order: 3; flex: 1 0 100%; max-width: none; width: 100%; }
   .gingiris-directory .search-box input { width: 100%; min-width: 0; }
-  .gingiris-directory .header-links { order: 4; flex: 1 0 100%; width: 100%; gap: 6px; }
+  .gingiris-directory .header-links { order: 4; flex: 1 0 100%; width: 100%; gap: 6px; flex-wrap: wrap; overflow: visible; white-space: normal; }
   .gingiris-directory .header-links a { min-height: 40px; display: inline-flex; align-items: center; padding: 6px 10px; }
   .gingiris-directory #tools { scroll-margin-top: 12px; }
 }

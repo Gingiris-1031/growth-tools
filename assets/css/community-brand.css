@@ -28,11 +28,13 @@ body{font-size:16px;line-height:1.75}
 .cm-head{flex-wrap:wrap;gap:10px}.cm-name{font-size:16px;white-space:normal;overflow-wrap:anywhere;line-height:1.5}
 .cm-platform,.cm-members{font-size:13px;white-space:normal}.cm-desc{font-size:14px;line-height:1.7;display:block;overflow:visible;-webkit-line-clamp:unset}
 .footer{font-size:14px;line-height:1.8;background:var(--surface)}
-.community-next{padding:28px;border:1px solid var(--border);border-radius:24px;background:var(--green-light);max-width:1052px}
-.community-next h2{font:400 30px/1.4 "Gingiris Display",Georgia,serif;margin-bottom:16px}
-.community-next p{margin-block:14px;color:var(--text-secondary)}
+.community-next{padding:28px;border:1px solid var(--border);border-radius:24px;background:var(--surface);max-width:1052px}
+.community-next h2{font:400 22px/1.4 "Gingiris Display",Georgia,serif;margin-bottom:16px}
+.community-next p{margin-block:14px;color:var(--text-secondary);font-size:15px;line-height:1.65}
 .community-next-links{display:flex;flex-wrap:wrap;gap:12px;margin-block:20px}
 .community-next-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border:1px solid var(--border);border-radius:999px;background:var(--brand-green);color:#1e2a2d}
+.community-next-links a:first-child{background:var(--text);color:var(--surface);font-size:15px}
+.community-next-links a:last-child{background:transparent;color:var(--text-secondary);border-color:transparent;font-size:14px;text-decoration:underline}
 @media(max-width:1100px){.community-next{margin-inline:16px}}
 a,button,input{touch-action:manipulation}
 :is(a,button,input):focus-visible{outline:3px solid #528495;outline-offset:4px}

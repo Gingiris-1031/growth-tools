@@ -7,6 +7,11 @@
 }
 .services-page { --bg: #f7faf8; --surface: #fff; --text: #1e2a2d; --muted: #52676b; --border: #d5e4e5; --accent: #415f2a; --wash: linear-gradient(125deg, #edf3e3, #eaf4f6); margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.8 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; -webkit-font-smoothing: antialiased; overflow-wrap: anywhere; }
 .services-page * { box-sizing: border-box; }
+.services-page [hidden] { display: none !important; }
+.services-page .services-language { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; max-width: 908px; margin: 24px auto 0; padding-inline: 24px; }
+.services-page [data-services-switch] { min-height: 44px; padding: 8px 18px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--text); font-family: inherit; font-size: 15px; font-weight: 500; line-height: 1.6; cursor: pointer; }
+.services-page [data-services-switch][aria-pressed="true"] { background: #c0d696; border-color: #a1ba79; }
+.services-page [data-services-switch]:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .services-page a { color: var(--accent); text-underline-offset: 4px; }
 .services-page a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .services-page .skip-link { position: absolute; top: -100px; left: 16px; padding: 12px; background: var(--surface); z-index: 20; }
@@ -46,7 +51,7 @@
 .services-page .steps li { padding: 0 0 18px 8px; }
 .services-page .steps li::marker { color: var(--accent); }
 .services-page .steps p { margin: 8px 0 0; }
-.services-page #contact { scroll-margin-top: 24px; }
+.services-page :is(#contact, #en-contact) { scroll-margin-top: 24px; }
 .services-page .contact-id { font-size: 20px; }
 .services-page .contact-id strong, .services-page .bundle-panel strong { user-select: all; }
 .services-page .email { margin-top: 16px; }
@@ -67,6 +72,7 @@
 }
 @media (max-width: 600px) {
   .services-page .services-content { padding: 24px 16px 48px; }
+  .services-page .services-language { padding-inline: 16px; }
   .services-page .nav-inner { padding-inline: 16px; }
   .services-page .nav-links { width: 100%; }
   .services-page .nav-links a { padding-inline: 10px; }

@@ -52,7 +52,7 @@
 :is(.cases-page, .case-directory) :is(.case-next, .cta-block, .cta) { margin-top: 32px; padding: clamp(22px, 3vw, 32px); background: #eaf4f6; color: var(--text); border: 1px solid var(--border); border-radius: 24px; text-align: left; }
 :is(.cases-page, .case-directory) :is(.cta, .cta-block) p { color: var(--text-secondary); }
 :is(.cases-page, .case-directory) .case-next > p { margin-bottom: 16px; }
-:is(.cases-page, .case-directory) .next-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 24px; }
+:is(.cases-page, .case-directory) .next-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 24px; }
 :is(.cases-page, .case-directory) .next-card { min-width: 0; padding: 24px; background: #fff; border: 1px solid var(--border); border-radius: 20px; }
 :is(.cases-page, .case-directory) .next-card h3 { font-size: 23px; margin-bottom: 16px; }
 :is(.cases-page, .case-directory) .case-next :is(h2,h3) span { display: block; font-size: .8em; margin-top: 8px; }
@@ -104,6 +104,18 @@
 .case-directory .evidence-note { font-size: 14px; line-height: 1.7; }
 /* The complete English reader is available through the language switch. */
 [data-case-lang="zh"] [lang="en"] { display: none !important; }
+[data-case-lang="en"] :is([lang="zh"], [lang="zh-CN"], [data-case-link-lang="zh"]) { display: none !important; }
+/* One primary bundle recommendation; consultation remains a separate purchase. */
+:is(.cases-page, .case-directory) .next-card--bundle { border-top: 4px solid #415f2a; }
+:is(.cases-page, .case-directory) :is(.next-card--consulting, .consulting-secondary) { padding: 14px 0 0; background: transparent; border: 0; border-top: 1px solid #9bbbc2; border-radius: 0; }
+:is(.cases-page, .case-directory) .consulting-secondary { margin-top: 20px; }
+:is(.cases-page, .case-directory) .next-card--consulting h3 { font: 500 16px/1.5 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; margin: 0 0 6px; }
+:is(.cases-page, .case-directory) :is(.next-card--consulting, .consulting-secondary) p { font-size: 14px; line-height: 1.6; margin: 0 0 6px; }
+:is(.cases-page, .case-directory) :is(.next-card--consulting, .consulting-secondary) a { display: inline-flex; align-items: center; min-height: 44px; padding: 4px 0; border: 0; border-radius: 0; background: transparent; color: var(--text-secondary); font-size: 14px; font-weight: 400; text-decoration: underline; }
+:is(.cases-page, .case-directory) .consulting-secondary .bundle-links { margin-top: 0; }
+/* Preserve the workflow Skill link as supporting reading, not another sales CTA. */
+.cases-page .cta.supporting-resource { padding: 16px 0; background: transparent; border: 0; border-radius: 0; }
+.cases-page .cta.supporting-resource a.btn { padding-inline: 0; background: transparent; border: 0; border-radius: 0; text-decoration: underline; }
 @media (max-width: 760px) {
   :is(.cases-page, .case-directory) :is(.cta, .cta-block, .case-next) h2 { font-size: 20px; }
 }

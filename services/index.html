@@ -94,101 +94,171 @@
 <link rel="stylesheet" href="/assets/css/services-brand.css">
 </head>
 <body class="services-page">
-  <a class="skip-link" href="#main">跳至正文 / Skip to content</a>
-  <nav class="site-nav" aria-label="Main navigation">
+  <a class="skip-link" data-services-lang="zh" lang="zh-CN" href="#main">跳至正文</a>
+  <nav class="site-nav" data-services-lang="zh" lang="zh-CN" aria-label="主导航">
     <div class="nav-inner">
       <a href="/" class="logo"><img src="https://gingiris.com/brand/logo-primary.webp" width="140" height="40" alt="Gingiris"></a>
-      <div class="nav-links">
-        <a href="/blog/">Blog</a><a href="/tools/">Free Tools</a>
-        <a href="/cases/">Cases</a><a href="/services/" aria-current="page">Services</a>
-        <a href="/playbook/2b-deals/">Playbook</a><a href="/skills/">Skills</a>
-        <a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">HuggingFace ↗</a>
-      </div>
+      <div class="nav-links"><a href="/blog/">文章</a><a href="/tools/">免费工具</a><a href="/cases/">案例</a><a href="/services/" aria-current="page">咨询服务</a><a href="/playbook/2b-deals/">实战手册</a><a href="/skills/">Skills</a><a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">Hugging Face ↗</a></div>
     </div>
   </nav>
-  <main id="main" class="services-content">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>顾问服务 · Services</span></nav>
+  <a class="skip-link" data-services-lang="en" lang="en" hidden href="#en-main">Skip to content</a>
+  <nav class="site-nav" data-services-lang="en" lang="en" hidden aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/" class="logo"><img src="https://gingiris.com/brand/logo-primary.webp" width="140" height="40" alt="Gingiris"></a>
+      <div class="nav-links"><a href="/blog/">Blog</a><a href="/tools/">Free Tools</a><a href="/cases/?lang=en">Cases</a><a href="/services/?lang=en" aria-current="page">Services</a><a href="/playbook/2b-deals/">Playbook</a><a href="/skills/">Skills</a><a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">Hugging Face ↗</a></div>
+    </div>
+  </nav>
+  <div class="services-language" role="group" aria-label="阅读语言 / Reading language" hidden>
+    <button type="button" data-services-switch="zh" aria-pressed="true" aria-controls="main" lang="zh-CN">中文</button>
+    <button type="button" data-services-switch="en" aria-pressed="false" aria-controls="en-main" lang="en">English</button>
+  </div>
+  <main id="main" class="services-content" data-services-lang="zh" lang="zh-CN" tabindex="-1">
+    <nav class="crumbs" aria-label="面包屑导航"><a href="/">首页</a><span>/</span><span>顾问服务</span></nav>
     <header class="hero">
-      <p class="eyebrow" lang="en">GROWTH ADVISORY · IRIS WEI</p>
-      <h1>从一个明确问题开始<span lang="en">Start with one clear question</span></h1>
+      <p class="eyebrow">增长咨询 · IRIS WEI</p>
+      <h1>从一个明确问题开始</h1>
       <p>与 Iris（生姜）进行一次专注的对话，梳理出海增长、发布节奏、开源运营或创始人叙事中的具体问题。</p>
-      <p lang="en">A focused conversation with Iris Wei about a specific question in global growth, launch planning, open-source operations, or founder positioning.</p>
-      <a class="btn" href="#contact">联系 Iris · Contact Iris →</a>
+      <a class="btn" href="#contact">联系 Iris →</a>
     </header>
-
     <section aria-labelledby="consultation-title">
-      <h2 id="consultation-title">单次咨询 <span lang="en">One-off consultation</span></h2>
+      <h2 id="consultation-title">单次咨询</h2>
       <p>同一项咨询服务，两种时长。支持中文和英文沟通。</p>
-      <p lang="en">One advisory service, two session lengths. Available in Chinese and English.</p>
       <div class="card-grid">
         <article class="card">
-          <h3>30 分钟 <span lang="en">30 minutes</span></h3>
+          <h3>30 分钟</h3>
           <p class="price">¥800 <small>CNY</small></p>
           <p>聚焦一个明确问题，讨论方向、优先级或决策选项。</p>
-          <p lang="en">For one focused question about direction, priorities, or decision options.</p>
-          <a class="btn" href="#contact">预约 30 分钟 · Book 30 min</a>
+          <a class="btn" href="#contact">预约 30 分钟</a>
         </article>
         <article class="card">
-          <h3>60 分钟 <span lang="en">60 minutes</span></h3>
+          <h3>60 分钟</h3>
           <p class="price">¥1,500 <small>CNY</small></p>
           <p>为背景更复杂的问题留出空间，在一次对话中充分梳理。</p>
-          <p lang="en">More room to unpack a question with broader context in one conversation.</p>
-          <a class="btn" href="#contact">预约 60 分钟 · Book 60 min</a>
+          <a class="btn" href="#contact">预约 60 分钟</a>
         </article>
       </div>
     </section>
-
     <section class="scope-panel" aria-labelledby="scope-title">
-      <h2 id="scope-title">咨询边界 <span lang="en">What is included</span></h2>
+      <h2 id="scope-title">咨询边界</h2>
       <p>服务为所选时长的咨询对话；会后仅提供<strong>会议录像与 AI 纪要</strong>。</p>
-      <p lang="en">The service is a consultation for the selected duration. Follow-up materials are limited to the <strong>meeting recording and AI-generated notes</strong>.</p>
       <p>不包含代执行、代运营、额外调研、定制方案或报告，也不承诺增长结果。</p>
-      <p lang="en">Execution, managed operations, additional research, custom plans, and reports are not included. Growth outcomes are not guaranteed.</p>
     </section>
-
     <section aria-labelledby="booking-title">
-      <h2 id="booking-title">如何预约 <span lang="en">How to book</span></h2>
-      <ol class="steps">
-        <li><strong>说明问题 · <span lang="en">Share your question</span></strong><p>准备项目背景、当前问题和希望讨论的决策。<br><span lang="en">Share your project context, current question, and the decision you want to discuss.</span></p></li>
-        <li><strong>确认时长与范围 · <span lang="en">Agree on scope</span></strong><p>联系 Iris，确认咨询范围、30 或 60 分钟时长及预约时间，再确认支付安排。<br><span lang="en">Contact Iris to agree on scope, session length, and availability before arranging payment.</span></p></li>
-        <li><strong>进行咨询 · <span lang="en">Have the conversation</span></strong><p>会后提供会议录像与 AI 纪要，便于回顾讨论内容。<br><span lang="en">Receive the meeting recording and AI-generated notes afterward to revisit the discussion.</span></p></li>
-      </ol>
+      <h2 id="booking-title">如何预约</h2>
+      <ol class="steps"><li><strong>说明问题</strong><p>准备项目背景、当前问题和希望讨论的决策。</p></li><li><strong>确认时长与范围</strong><p>联系 Iris，确认咨询范围、30 或 60 分钟时长及预约时间，再确认支付安排。</p></li><li><strong>进行咨询</strong><p>会后提供会议录像与 AI 纪要，便于回顾讨论内容。</p></li></ol>
     </section>
-
     <section id="contact" class="contact-panel" aria-labelledby="contact-title">
-      <h2 id="contact-title">联系 Iris <span lang="en">Contact Iris</span></h2>
-      <p class="contact-id">微信 / WeChat: <strong>15290810236</strong></p>
+      <h2 id="contact-title">联系 Iris</h2>
+      <p class="contact-id">微信: <strong>15290810236</strong></p>
       <p>备注「咨询」，并简单说明你的项目、问题和希望预约的时长。</p>
-      <p lang="en">Add Iris on WeChat with the note “Consultation”, your project context, question, and preferred session length.</p>
-      <a class="btn" href="mailto:iris.wei@gingiris.com?subject=Consultation">邮件联系 · Email Iris ↗</a>
+      <a class="btn" href="mailto:iris.wei@gingiris.com?subject=Consultation">邮件联系 ↗</a>
       <p class="email"><a href="mailto:iris.wei@gingiris.com">iris.wei@gingiris.com</a></p>
       <p>付款完成后才正式锁定预约；添加好友不代表预约成功。完整范围、改期与付款规则以官网为准。</p>
-      <p lang="en">Payment confirms the agreed appointment; adding a contact is not a confirmed booking. See the official site for scope, payment and rescheduling terms.</p>
-      <p><a href="https://gingiris.com/zh/services">官网咨询说明</a> · <a href="https://gingiris.com/en/services" lang="en">Official consultation details</a></p>
+      <p><a href="https://gingiris.com/zh/services">官网咨询说明</a></p>
     </section>
-
     <aside class="bundle-panel" aria-labelledby="bundle-title">
-      <p class="eyebrow">独立资料产品 · <span lang="en">SEPARATE RESOURCE PRODUCT</span></p>
-      <h2 id="bundle-title">出海资料包 <span lang="en">Global growth resource bundle</span></h2>
+      <p class="eyebrow">独立资料产品</p>
+      <h2 id="bundle-title">出海资料包</h2>
       <p><strong>24 份文档 · ¥599</strong>。资料包与咨询分开购买，不包含 Iris 咨询。</p>
-      <p lang="en"><strong>24 documents · CNY 599.</strong> Purchased separately; Iris consultation is not included.</p>
       <p>资料包请联系 Wild，微信：<strong>staywildgrow</strong>。</p>
-      <p lang="en">For the bundle, contact Wild on WeChat: <strong>staywildgrow</strong>.</p>
-      <p><a href="https://gingiris.com/zh/learning#bundle">官网资料目录与购买说明</a> · <a href="https://gingiris.com/en/learning#bundle" lang="en">Official contents and purchase details</a></p>
+      <p><a href="https://gingiris.com/zh/learning#bundle">官网资料目录与购买说明</a></p>
     </aside>
-
     <section aria-labelledby="resources-title">
-      <h2 id="resources-title">先了解方法 <span lang="en">Explore the approach</span></h2>
-      <div class="resource-links">
-        <a href="/skills/">免费 Skills · Free skills →</a>
-        <a href="/cases/">实战案例 · Case studies →</a>
-        <a href="/blog/">增长文章 · Growth articles →</a>
-      </div>
+      <h2 id="resources-title">先了解方法</h2>
+      <div class="resource-links"><a href="/skills/">免费 Skills →</a><a href="/cases/">实战案例 →</a><a href="/blog/">增长文章 →</a></div>
     </section>
   </main>
-  <footer class="site-footer">
-    <p><a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">Hugging Face</a> · <a href="https://dev.to/iris1031" target="_blank" rel="noopener">Dev.to</a> · <a href="https://x.com/WeiYipei" target="_blank" rel="noopener">X / Twitter</a> · <a href="/blog/">Blog</a></p>
-    <p>© Iris (生姜iris) · <a href="mailto:iris.wei@gingiris.com">iris.wei@gingiris.com</a></p>
+  <main id="en-main" class="services-content" data-services-lang="en" lang="en" hidden tabindex="-1">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Advisory services</span></nav>
+    <header class="hero">
+      <p class="eyebrow">GROWTH ADVISORY · IRIS WEI</p>
+      <h1>Start with one clear question</h1>
+      <p>A focused conversation with Iris Wei about a specific question in global growth, launch planning, open-source operations, or founder positioning.</p>
+      <a class="btn" href="#en-contact">Contact Iris →</a>
+    </header>
+    <section aria-labelledby="en-consultation-title">
+      <h2 id="en-consultation-title">One-off consultation</h2>
+      <p>One advisory service, two session lengths. Available in Chinese and English.</p>
+      <div class="card-grid">
+        <article class="card">
+          <h3>30 minutes</h3>
+          <p class="price">¥800 <small>CNY</small></p>
+          <p>For one focused question about direction, priorities, or decision options.</p>
+          <a class="btn" href="#en-contact">Book 30 min</a>
+        </article>
+        <article class="card">
+          <h3>60 minutes</h3>
+          <p class="price">¥1,500 <small>CNY</small></p>
+          <p>More room to unpack a question with broader context in one conversation.</p>
+          <a class="btn" href="#en-contact">Book 60 min</a>
+        </article>
+      </div>
+    </section>
+    <section class="scope-panel" aria-labelledby="en-scope-title">
+      <h2 id="en-scope-title">What is included</h2>
+      <p>The service is a consultation for the selected duration. Follow-up materials are limited to the <strong>meeting recording and AI-generated notes</strong>.</p>
+      <p>Execution, managed operations, additional research, custom plans, and reports are not included. Growth outcomes are not guaranteed.</p>
+    </section>
+    <section aria-labelledby="en-booking-title">
+      <h2 id="en-booking-title">How to book</h2>
+      <ol class="steps"><li><strong>Share your question</strong><p>Share your project context, current question, and the decision you want to discuss.</p></li><li><strong>Agree on scope</strong><p>Contact Iris to agree on scope, session length (30 or 60 minutes), and availability before arranging payment.</p></li><li><strong>Have the conversation</strong><p>Receive the meeting recording and AI-generated notes afterward to revisit the discussion.</p></li></ol>
+    </section>
+    <section id="en-contact" class="contact-panel" aria-labelledby="en-contact-title">
+      <h2 id="en-contact-title">Contact Iris</h2>
+      <p class="contact-id">WeChat: <strong>15290810236</strong></p>
+      <p>Add Iris on WeChat with the note “Consultation”, your project context, question, and preferred session length.</p>
+      <a class="btn" href="mailto:iris.wei@gingiris.com?subject=Consultation">Email Iris ↗</a>
+      <p class="email"><a href="mailto:iris.wei@gingiris.com">iris.wei@gingiris.com</a></p>
+      <p>Payment confirms the agreed appointment; adding a contact is not a confirmed booking. See the official site for scope, payment and rescheduling terms.</p>
+      <p><a href="https://gingiris.com/en/services">Official consultation details</a></p>
+    </section>
+    <aside class="bundle-panel" aria-labelledby="en-bundle-title">
+      <p class="eyebrow">SEPARATE RESOURCE PRODUCT</p>
+      <h2 id="en-bundle-title">Global growth resource bundle</h2>
+      <p><strong>24 documents · CNY 599.</strong> Purchased separately; Iris consultation is not included.</p>
+      <p>For the bundle, contact Wild on WeChat: <strong>staywildgrow</strong>.</p>
+      <p><a href="https://gingiris.com/en/learning#bundle">Official contents and purchase details</a></p>
+    </aside>
+    <section aria-labelledby="en-resources-title">
+      <h2 id="en-resources-title">Explore the approach</h2>
+      <div class="resource-links"><a href="/skills/">Free skills →</a><a href="/cases/?lang=en">Case studies →</a><a href="/blog/">Growth articles →</a></div>
+    </section>
+  </main>
+  <footer class="site-footer" data-services-lang="zh" lang="zh-CN">
+    <p><a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">Hugging Face</a> · <a href="https://dev.to/iris1031" target="_blank" rel="noopener">Dev.to</a> · <a href="https://x.com/WeiYipei" target="_blank" rel="noopener">X / Twitter</a> · <a href="/blog/">文章</a></p>
+    <p>© Iris（生姜iris） · <a href="mailto:iris.wei@gingiris.com">iris.wei@gingiris.com</a></p>
   </footer>
+  <footer class="site-footer" data-services-lang="en" lang="en" hidden>
+    <p><a href="https://huggingface.co/datasets/Gingiris" target="_blank" rel="noopener">Hugging Face</a> · <a href="https://dev.to/iris1031" target="_blank" rel="noopener">Dev.to</a> · <a href="https://x.com/WeiYipei" target="_blank" rel="noopener">X / Twitter</a> · <a href="/blog/">Blog</a></p>
+    <p>© Iris Wei · <a href="mailto:iris.wei@gingiris.com">iris.wei@gingiris.com</a></p>
+  </footer>
+  <script>
+  (() => {
+    const blocks = [...document.querySelectorAll('[data-services-lang]')];
+    const buttons = [...document.querySelectorAll('[data-services-switch]')];
+    function select(language, updateURL) {
+      const lang = language === 'en' ? 'en' : 'zh';
+      blocks.forEach(block => { block.hidden = block.dataset.servicesLang !== lang; });
+      buttons.forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.servicesSwitch === lang)); });
+      document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+      const url = new URL(location.href);
+      const fragment = url.hash.slice(1).replace(/^en-/, '');
+      const localizedID = (lang === 'en' ? 'en-' : '') + fragment;
+      const target = fragment && document.getElementById(localizedID);
+      const remapHash = target && url.hash !== '#' + localizedID;
+      if (remapHash) url.hash = localizedID;
+      if (updateURL) {
+        if (lang === 'en') url.searchParams.set('lang', 'en');
+        else url.searchParams.delete('lang');
+      }
+      if (updateURL || remapHash) history.replaceState(null, '', url);
+      if (remapHash) target.scrollIntoView({block: 'start'});
+    }
+    buttons.forEach(button => { button.addEventListener('click', () => select(button.dataset.servicesSwitch, true)); });
+    select(new URL(location.href).searchParams.get('lang'), false);
+    document.querySelector('.services-language').hidden = false;
+    window.addEventListener('popstate', () => select(new URL(location.href).searchParams.get('lang'), false));
+  })();
+  </script>
 </body>
 </html>

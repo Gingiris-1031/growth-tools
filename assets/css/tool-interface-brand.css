@@ -1,0 +1,18 @@
+/* Functional tools: shared brand surface, without changing tool logic. */
+@font-face{font-family:"Gingiris Tool Display";src:url("/assets/fonts/JosefinSlab-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{--bg:#f7faf8;--surface:#fff;--surface-hover:#eef5f2;--border:#d5e4e5;--border-hover:#9bbbc2;--text:#1e2a2d;--text-secondary:#52676b;--text-muted:#607277;--accent:#415f2a;--accent-hover:#30491e;--accent-light:#edf3e3;--accent-mid:#c0d696}
+[data-theme="dark"]{--bg:#142024;--surface:#1e2d31;--surface-hover:#293d42;--border:#3c545b;--border-hover:#739097;--text:#eff5f1;--text-secondary:#c2d4d7;--text-muted:#a4bfc4;--accent:#c0d696;--accent-hover:#d3e6b4;--accent-light:#30432e}
+.header,[data-theme="dark"] .header{background:var(--surface)}
+.logo-img{height:30px;width:auto;max-width:160px}
+[data-theme="dark"] .logo-img{background:#f7faf8;border-radius:6px;padding:3px}
+.hero h1{font-family:"Gingiris Tool Display","PingFang SC",serif;font-weight:400;font-size:clamp(28px,3.5vw,40px);line-height:1.3;letter-spacing:0}
+.hero p{font-size:16px;line-height:1.7}
+.hero-badge{border-color:var(--border-hover)}
+:is(.btn,.btn-start,.theme-toggle){min-height:44px;border-radius:999px}
+.btn-start,.btn-continue{background:var(--text);color:var(--surface)}
+.btn-start:hover,.btn-continue:hover{background:var(--text-secondary);box-shadow:none;transform:none}
+:is(.diag-wrap,.stat-card,.action-card,.tool-card){border-radius:20px}
+.opt-btn.selected{box-shadow:0 0 0 2px var(--border-hover)}
+.action-num{border-color:var(--border-hover)}
+:is(a,button,input,textarea,select):focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
