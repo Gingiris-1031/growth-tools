@@ -524,13 +524,19 @@
 - slug: github-star-growth
   hf: gingiris-github-star-growth
   install: Gingiris-1031/gingiris-skills
-  title: "GitHub Growth Skill: Releases and Developer Adoption"
-  h1: "GitHub Star Sustained Growth Playbook"
+  title: "GitHub Stars Growth Playbook: 300+ Stars a Month (AFFiNE 0→60K)"
+  h1: "GitHub Stars Growth Playbook"
   tagline: "The monthly operating cadence that adds 300+ GitHub stars — content, community, events, contributors."
-  meta_description: "Improve repository readiness, plan releases and track developer adoption. Separate GitHub stars from installations, active users and qualified feedback."
-  keywords: "GitHub star growth, sustained star growth, 300 stars per month, contributor system, ambassador program, open source community, Reddit OSS, Hacker News stars, developer community growth"
+  meta_description: "A GitHub stars growth playbook from AFFiNE's 0 to 60K run: the monthly cadence of content, Reddit, Hacker News, events and contributors that adds 300+ stars."
+  keywords: "GitHub stars growth, GitHub star growth, how to get more GitHub stars, sustained star growth, 300 stars per month, contributor system, ambassador program, open source community, Reddit OSS, Hacker News stars, developer community growth"
   software_description: "Sustained GitHub-star growth SOP for adding 300+ stars per month: a content rhythm (8–12 pieces/month), Reddit/Hacker News/Discord community operations, event-driven growth (AMAs, meetups, hackathons), and a contributor + ambassador ladder. Validated taking AFFiNE 0→60K and Client Project A 0→10K stars."
   app_category: DeveloperApplication
+  answer: "<strong>GitHub stars growth is the result of a repeatable system, not a single launch:</strong> a README that converts visitors, a weekly Reddit rhythm, one or two Hacker News submissions a month, monthly events, and a contributor ladder that turns users into promoters. AFFiNE used this system to grow from 0 to 60K stars without buying any. The day-by-day launch story is in the <a href=\"/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/\">AFFiNE 0→60K GitHub stars case study</a>, README fixes are in <a href=\"/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/\">GitHub README best practices</a>, and measurement is in <a href=\"/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/\">GitHub stars history tracking</a>."
+  bundle_cta:
+    title: "Want the full open-source marketing manual?"
+    text: "The Open-Source Project Integrated Marketing Action Manual is the complete 0→10K GitHub stars playbook behind AFFiNE's launch: Reddit, Hacker News and GitHub community SOPs plus the content distribution workflow."
+    url: "https://gingiris.gumroad.com/l/vhmkew"
+    button: "Get the manual on Gumroad →"
   what: "Going viral once is luck; <strong>adding 300+ stars every month is a system</strong>. This is the monthly operating cadence — content rhythm, community operations, event-driven spikes, and a contributor ladder — validated taking AFFiNE 0→60K and a client project 0→10K."
   takeaways:
     - "Target a repeatable <strong>300 stars/month</strong> cadence, not one-off viral spikes."
@@ -597,7 +603,7 @@
     - ["Community &amp; Ambassador Program Playbook", "/skills/community-ambassador/"]
     - ["Product Hunt Launch Playbook — Win #1 of the Day", "/skills/product-hunt-launch/"]
   install_skill: gingiris-github-star-growth
-  updated: '2026-11-11'
+  updated: '2026-12-07'
   usage:
     inputs: Repository URL, release history, audience, contribution and usage evidence.
     outputs: A repository-readiness review, release plan and adoption tracking checklist.

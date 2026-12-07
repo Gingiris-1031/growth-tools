@@ -191,7 +191,7 @@ Before adopting an open source project:
 | Category | Article |
 |----------|---------|
 | 📖 | [How to Get More GitHub Stars: 0 to 60K](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
-| 📖 | [10 Proven Star Growth Tactics](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
+| 📖 | [10 Proven Star Growth Tactics](https://tools.gingiris.com/blog/2026/03/27/github-star-growth-10-proven-tactics-that-got-us-33k-stars/) |
 | 📖 | [GitHub README Best Practices](https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/) |
 | 📖 | [I Led AFFiNE from 0 to 60K Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
 | 📖 | [AFFiNE GitHub Stars: Day-by-Day Timeline](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |

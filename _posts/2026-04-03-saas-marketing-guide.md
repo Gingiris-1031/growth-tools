@@ -21,13 +21,15 @@ faq:
     a: "Five zero-budget SaaS marketing tactics that actually move the needle: (1) Founder-led content — write 2-3 deeply useful posts per week on LinkedIn or X about problems your customers face. (2) Public building in communities where your customers already are (relevant subreddits, Slack groups, Discord servers) — share what you're learning, not what you're selling. (3) SEO content targeting bottom-of-funnel keywords ('alternatives to X', 'X vs Y', 'how to do Z'). (4) Cold outreach with high personalization — 30 well-researched messages per week beats 1,000 generic ones. (5) Partnerships with non-competing tools that share your ICP — co-host a webinar, swap newsletter mentions, build an integration. The pattern: trade your time and expertise for distribution while you can't trade money for it."
 gumroad_url: "https://gingiris.gumroad.com/l/zaarq"
 gumroad_title: "AI Global B2B Product Full-Lifecycle Growth Guide"
-gumroad_desc: "AI B2B 产品出海全生命周期增长手册。从 GTM 策略、渠道打法、定价到 ARR 规模化的完整可执行框架。"
-last_modified_at: 2026-08-04
+gumroad_desc: "The full-lifecycle growth manual for AI B2B products going global: GTM strategy, channel playbooks, pricing and ARR scaling."
+last_modified_at: 2026-12-07
 ---
 
 **SaaS marketing is the system for acquiring, activating, retaining, and expanding subscription-software customers.** The right sequence is stage-dependent: before product-market fit, use interviews and direct outreach; after repeatable activation, add founder content, SEO, community, and launches; only scale paid acquisition when retention and customer lifetime value can support it. This guide maps those decisions from pre-PMF through $100K+ MRR.
 
 > **The operating rule:** choose one primary acquisition channel for the next 90 days, pair it with one retention loop, and measure activation, payback period, and net revenue retention before adding another channel.
+
+**Need the full GTM manual?** The [AI Global B2B Product Full-Lifecycle Growth Guide](https://gingiris.gumroad.com/l/zaarq) covers GTM strategy, channel playbooks, pricing and ARR scaling step by step.
 
 It was a Wednesday morning in March 2026. I was on Google Meet with a founder who'd just raised $400K seed. He had one question: *"What should I spend my marketing budget on?"*
 

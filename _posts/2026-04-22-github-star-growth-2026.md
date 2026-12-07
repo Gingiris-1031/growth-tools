@@ -52,7 +52,7 @@ Most READMEs try to explain everything. The better approach is to make the first
 
 A repo visitor should not need to scroll deeply to decide whether the project is worth starring.
 
-If you want examples of strong open source positioning, the **[Gingiris Open Source Playbook](https://tools.gingiris.com/skills/)** is a solid reference for repo narrative, launch framing, and community distribution.
+If you want examples of strong open source positioning, the **[GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/)** is a solid reference for repo narrative, launch framing, and community distribution.
 
 ## 2. Treat Launches as a Sequence, Not a Single Post
 

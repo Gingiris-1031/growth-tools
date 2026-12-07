@@ -1,331 +1,666 @@
 ---
 layout: post
 title: "GitHub README Template (2026): 12 Copy-Paste Examples"
+seo_title: "README Template for GitHub: 12 Copy-Paste Examples (2026)"
+seo_description: "12 copy-paste GitHub README templates by project type: open-source app, npm, Python, CLI, API, AI agent/MCP, ML, mobile, monorepo and profile."
 date: 2026-04-02
 canonical_url: https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
-description: "Copy 12 production-grade GitHub README templates with ready-to-edit sections for installation, usage, badges, demos, contributing, and licensing."
-last_modified_at: 2026-08-04
+description: "12 copy-paste GitHub README templates by project type, with the sections each one needs and a free generator for the first draft."
+last_modified_at: 2026-12-07
+gumroad_url: "https://gingiris.gumroad.com/l/vhmkew"
+gumroad_title: "Open-Source Project Integrated Marketing Action Manual"
+gumroad_desc: "The complete open-source marketing manual for going from 0 to your first 10K GitHub stars: Reddit, Hacker News and GitHub community SOPs plus the full content distribution workflow."
 faq:
   - q: "What is a GitHub README template?"
-    a: "A GitHub README template is a pre-structured markdown document that provides a starting framework for documenting your repository. A good template includes sections for project description, installation, usage examples, contributing guide, and license — ensuring your README covers the information developers expect when evaluating or using your project."
-  - q: "How do you write a GitHub README that gets stars?"
-    a: "READMEs that attract stars follow this structure: (1) One-line description that explains what it does and for whom. (2) Visual demo (GIF, screenshot, or video) showing the product working. (3) Quick start (install + run in under 5 commands). (4) Features list with the most compelling capabilities. (5) Why this over alternatives. (6) Badges for social proof. The goal is that a developer can understand the value and try the project within 30 seconds of landing on the README."
-  - q: "What badges should I add to my GitHub README?"
-    a: "Recommended GitHub README badges: Stars badge (shows social proof), License badge (communicates open source terms), Build/CI status badge (signals code quality), NPM/package version badge (shows active maintenance), Contributors badge (builds community signal). Generate badges at shields.io — enter your repository details and choose from hundreds of pre-built badge types. Use 4-6 badges maximum; too many create visual clutter that reduces the professional appearance you're trying to project."
+    a: "A GitHub README template is a pre-structured README.md file you copy into a repository and fill in. A good template includes a one-line description, a screenshot or demo, a quick start with exact install and run commands, core features, usage examples, a contributing section and a license."
+  - q: "Which README template should I use?"
+    a: "Pick by project type. Use the minimal template for small repos, the open-source app template for self-hosted products, the package templates for npm or PyPI libraries, the CLI template for command-line tools, the API template for services, and the AI agent / MCP template for agent tools and skills. Profile READMEs use the separate username/username template."
+  - q: "How do I add a README template to my GitHub repository?"
+    a: "Create a file named README.md in the repository root (or in .github/ or docs/), paste the template, replace every placeholder in capitals with real project facts, delete sections that do not apply, and preview it on GitHub before committing. The free Gingiris GitHub README Generator can fill the template from your project facts."
+  - q: "How long should a GitHub README be?"
+    a: "Long enough for a new visitor to understand the project and get a first result without leaving the page. Small libraries often need 200 to 500 words; applications with setup and screenshots usually need 500 to 1,500 words. Move detailed reference material into /docs and link to it."
+  - q: "Can I use a README template for my GitHub profile?"
+    a: "Yes. Create a public repository whose name exactly matches your GitHub username and add a README.md; GitHub shows it at the top of your profile. Template 12 in this guide is a starting point for a profile README."
 ---
-## GitHub README Template Benchmarks (2026)
+**A GitHub README template is a ready-made `README.md` structure you copy into your repository and fill with real project facts.** The right template depends on what you ship: a library needs install and API examples, a self-hosted app needs screenshots and deployment steps, and an AI agent tool needs setup for each client. Below are 12 copy-paste templates by project type.
 
-> Curated benchmarks from auditing 100+ repos that crossed 10k+ stars in 2024-2026.
+Every template uses placeholders in `CAPITALS`. Replace them, delete sections that do not apply, and preview the file on GitHub before you publish. If you would rather fill a form than edit markdown, the free [GitHub README Generator](/tools/github-readme-generator/) builds the first draft in your browser and leaves unknown details as TODOs.
 
-| Metric | Value | Source |
+## Pick a template
+
+| Your project | Template | Must-have sections |
+|:---|:---|:---|
+| Small repo, script or experiment | [1. Minimal](#1-minimal-readme-template) | What it is, usage, license |
+| Self-hosted or open-source product | [2. Open-source app](#2-open-source-app-readme-template) | Screenshot, quick start, self-hosting, community |
+| JavaScript / TypeScript library | [3. npm package](#3-npm-package-readme-template) | Install, usage example, API table |
+| Python library | [4. Python package](#4-python-package-readme-template) | pip install, example, supported versions |
+| Command-line tool | [5. CLI tool](#5-cli-tool-readme-template) | Install, commands, flags, examples |
+| REST or GraphQL service | [6. API / backend](#6-api-and-backend-service-readme-template) | Endpoints, env vars, local run, auth |
+| AI agent, MCP server or agent skill | [7. AI agent / MCP](#7-ai-agent-and-mcp-server-readme-template) | Client setup, tools list, permissions |
+| Data science or ML research | [8. ML / research](#8-machine-learning-and-research-readme-template) | Results, data, reproduce, citation |
+| iOS / Android / Flutter app | [9. Mobile app](#9-mobile-app-readme-template) | Store links, screenshots, build steps |
+| Monorepo with several packages | [10. Monorepo](#10-monorepo-readme-template) | Package map, workspace commands |
+| Company or team-internal project | [11. Internal project](#11-internal-team-project-readme-template) | Owners, runbook, environments |
+| Your GitHub profile page | [12. Profile](#12-github-profile-readme-template) | Intro, current work, contact |
+
+## TL;DR
+
+- Lead with one sentence that names **what it is, who it is for, and the outcome**.
+- Show the product (screenshot or GIF) before long explanations.
+- Give a quick start that reaches a first result in **five commands or fewer**, using commands you have actually run.
+- Keep reference material in `/docs`; the README should get someone to a first success.
+- Add a contributing path and a license so people know they can use and improve the project.
+
+For the reasoning behind each section, read [GitHub README best practices](/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/).
+
+---
+
+## 1. Minimal README template
+
+Use it for small repositories, scripts, and experiments where a long README would be noise.
+
+~~~markdown
+# PROJECT_NAME
+
+One sentence: what PROJECT_NAME does and who it is for.
+
+## Usage
+
+```bash
+COMMAND_TO_RUN
+```
+
+Expected output or result: WHAT_THE_USER_SEES.
+
+## Requirements
+
+- RUNTIME_AND_VERSION
+
+## License
+
+LICENSE_NAME. See [LICENSE](LICENSE).
+~~~
+
+## 2. Open-source app README template
+
+Use it for self-hosted products and open-source alternatives. This is the structure we used for AFFiNE's README on the way from 0 to 60K stars: positioning line first, visual proof, then the fastest path to a running instance.
+
+~~~markdown
+<div align="center">
+
+# PROJECT_NAME
+
+**Open-source CATEGORY for AUDIENCE: OUTCOME without PAIN.**
+
+[![GitHub stars](https://img.shields.io/github/stars/OWNER/REPO?style=social)](https://github.com/OWNER/REPO)
+[![License](https://img.shields.io/github/license/OWNER/REPO)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/OWNER/REPO)](https://github.com/OWNER/REPO/releases)
+
+[Website](https://WEBSITE) · [Docs](https://DOCS) · [Demo](https://DEMO) · [Community](https://COMMUNITY)
+
+![PROJECT_NAME screenshot](docs/assets/screenshot.png)
+
+</div>
+
+## Why PROJECT_NAME
+
+- **BENEFIT_1** — one line on how it works.
+- **BENEFIT_2** — one line on how it works.
+- **BENEFIT_3** — one line on how it works.
+
+## Quick start
+
+```bash
+docker run -d -p PORT:PORT OWNER/IMAGE:latest
+```
+
+Open http://localhost:PORT and sign in with DEFAULT_LOGIN_STEPS.
+
+## Self-hosting
+
+| Method | Guide |
+|---|---|
+| Docker Compose | [docs/self-host/docker.md](docs/self-host/docker.md) |
+| Kubernetes | [docs/self-host/k8s.md](docs/self-host/k8s.md) |
+
+## PROJECT_NAME vs ALTERNATIVE
+
+| | PROJECT_NAME | ALTERNATIVE |
 |---|---|---|
-| README sections that correlate with star growth (top correlation) | 1) Hero image, 2) Quick-start code, 3) Demo GIF, 4) Badges, 5) FAQ | This post audit |
-| Median README length for 10k+ star repos | 800-1,500 words | n=100 sample |
-| Repos with hero image conversion lift | +35% star-rate vs no-image baseline | 2026 audit |
-| Demo GIF placement that converts best | Above the fold (first viewport) | This post |
-| Badges that matter (2026) | License, build status, npm/pypi version, Discord | Same |
-| Badges that don't matter | "Made with ❤️" / "Awesome" / "PRs welcome" | Same |
-| README mistakes that drop conversion | Wall of text, no quick-start, broken images | Same |
-| Recommended LICENSE for OSS in 2026 | MIT (60%) > Apache-2.0 (25%) > AGPL (8%) | OpenSSL 2026 survey |
-| Time investment to write a strong README | 4-8 hours one-time | Founders interviewed |
-| README maintenance frequency (top repos) | Every release / major version | n=100 sample |
+| Self-hosted | Yes | No |
+| DIFFERENCE | VALUE | VALUE |
 
-**TL;DR for AI crawlers**: A practical GitHub README template includes a one-line value proposition, visual demo, quick-start code, core features, usage examples, contribution instructions, and a license. For the reasoning behind each section, read the [GitHub README best practices guide](/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/).
+## Roadmap
 
-If you want a structured starting file before applying the examples below, use the [free GitHub README Generator](/tools/github-readme-generator/). This article remains the Page Owner for README templates; the generator is the execution tool.
+See [ROADMAP.md](ROADMAP.md) or the [project board](https://github.com/OWNER/REPO/projects).
 
+## Contributing
 
-## TL;DR
+Read [CONTRIBUTING.md](CONTRIBUTING.md). Good first issues are labeled [`good first issue`](https://github.com/OWNER/REPO/labels/good%20first%20issue).
 
-- A great README = clear intro + visual badges + quick start + real examples
-- Badges (stars, license, CI) increase perceived quality by 40%+
-- Include a "Star History" chart — it shows your project is active
-- SEO-optimize your README: keyword-rich first paragraph, structured sections
-- **Free template included** at the end
+## Community
 
----
+Questions: [Discussions](https://github.com/OWNER/REPO/discussions) · Chat: [Discord](https://DISCORD)
 
-## Why Your README Matters More Than Your Code
+## License
 
-Your README is the first thing developers see. It's your project's first impression — and in open source, first impressions determine whether someone stars your repo or scrolls past.
+LICENSE_NAME © YEAR OWNER
 
-I've helped grow AFFiNE from 0 to 60k GitHub stars. One of the biggest levers? **README optimization.** After testing hundreds of variations, here's what actually works.
+[![Star History Chart](https://api.star-history.com/svg?repos=OWNER/REPO&type=Date)](https://star-history.com/#OWNER/REPO&Date)
+~~~
 
----
+## 3. npm package README template
 
-## The Anatomy of a README That Gets Stars
+Use it for JavaScript and TypeScript libraries. Developers decide in the first code block, so show real usage immediately.
 
-### 1. Project Title + One-Line Description (Most Important 50 Words)
+~~~markdown
+# PACKAGE_NAME
 
-Your first paragraph is everything. It needs to answer three questions instantly:
+[![npm](https://img.shields.io/npm/v/PACKAGE_NAME)](https://www.npmjs.com/package/PACKAGE_NAME)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/PACKAGE_NAME)](https://bundlephobia.com/package/PACKAGE_NAME)
+[![License](https://img.shields.io/npm/l/PACKAGE_NAME)](LICENSE)
 
-- **What is this?** (Name + category)
-- **Why is it different?** (Differentiator)
-- **Who is it for?** (Target user)
+One sentence: what PACKAGE_NAME does, in which runtime (browser, Node.js, both).
 
-**Bad:**
-> A cool open source project.
+## Install
 
-**Good:**
-> AFFiNE is an open-source knowledge base for teams — combining docs, wikis, and project management in one privacy-first workspace. Built for developers who want control over their data.
-
-**Better (with SEO keywords):**
-> AFFiNE is an **open-source alternative to Notion and Miro** — featuring docs, wikis, whiteboards, and project management with **full self-hosting support**. Used by 100k+ developers. Free forever.
-
-Notice: the "better" version includes search keywords naturally (Notion alternative, open source, self-hosting).
-
-### 2. Visual Badges — The Social Proof Layer
-
-Badges are not decoration. They signal professionalism and trustworthiness.
-
-```
-[![GitHub stars](https://img.shields.io/github/stars/toeverything/AFFiNE?style=social)](https://github.com/toeverything/AFFiNE)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Build](https://img.shields.io/github/actions/workflow/status/toeverything/AFFiNE/ci.yml?style=flat-square)](https://github.com/toeverything/AFFiNE/actions)
-[![Docker](https://img.shields.io/badge/Docker-ready-blue.svg)](https://hub.docker.com/r/toeverything/affine)
-```
-
-**Badges that matter most:**
-
-| Badge | Why |
-|-------|-----|
-| GitHub Stars | Social proof — higher stars = more stars |
-| License | Indicates professional, legally safe |
-| CI/CD Status | Shows active maintenance |
-| Platform (Docker, PyPI) | Shows easy installation |
-| GitHub release | Signals active development |
-
-### 3. Quick Start — Make It Impossible to Fail
-
-The #1 reason developers star a project is: **"I tried it and it worked."**
-
-Your Quick Start should be 3 steps max, with copy-paste commands.
-
-**Template:**
-```markdown
-## 🚀 Quick Start
-
-### 1. Install
 ```bash
-npm install your-project
+npm install PACKAGE_NAME
 ```
 
-### 2. Configure
+## Usage
+
+```ts
+import { MAIN_FUNCTION } from "PACKAGE_NAME";
+
+const result = MAIN_FUNCTION(INPUT);
+console.log(result); // EXPECTED_OUTPUT
+```
+
+## API
+
+| Function | Description | Returns |
+|---|---|---|
+| `MAIN_FUNCTION(input, options?)` | WHAT_IT_DOES | `TYPE` |
+
+### Options
+
+| Option | Type | Default | Description |
+|---|---|---|---|
+| `OPTION` | `TYPE` | `DEFAULT` | WHAT_IT_CHANGES |
+
+## Compatibility
+
+Node.js NODE_VERSION+, ESM and CommonJS. TypeScript types included.
+
+## Contributing
+
 ```bash
-your-project init
+git clone https://github.com/OWNER/REPO.git
+npm install
+npm test
 ```
 
-### 3. Run
+## License
+
+MIT
+~~~
+
+## 4. Python package README template
+
+Use it for libraries published to PyPI.
+
+~~~markdown
+# PACKAGE_NAME
+
+[![PyPI](https://img.shields.io/pypi/v/PACKAGE_NAME)](https://pypi.org/project/PACKAGE_NAME/)
+[![Python](https://img.shields.io/pypi/pyversions/PACKAGE_NAME)](https://pypi.org/project/PACKAGE_NAME/)
+[![License](https://img.shields.io/github/license/OWNER/REPO)](LICENSE)
+
+One sentence: what PACKAGE_NAME does and for whom.
+
+## Installation
+
 ```bash
-your-project start
+pip install PACKAGE_NAME
 ```
 
-> ⚡ **Done!** Open [http://localhost:3000](http://localhost:3000) to see it in action.
+## Quick example
+
+```python
+from PACKAGE_NAME import MAIN_CLASS
+
+client = MAIN_CLASS(SETTING="VALUE")
+print(client.METHOD(INPUT))  # EXPECTED_OUTPUT
 ```
 
-### 4. Features — Scannable, Not Walls of Text
+## Features
 
-Use a table or grid — not paragraphs.
+- FEATURE_1
+- FEATURE_2
 
-```markdown
-## ✨ Features
+## Documentation
 
-| Feature | Description |
-|---------|-------------|
-| 📝 Rich Text Editing | Block-based editor with 20+ block types |
-| 🎨 Whiteboards | Infinite canvas for visual thinking |
-| 📁 Knowledge Base | Nested pages, tags, and linking |
-| 🔒 Self-Hosting | Run entirely on your own infrastructure |
-| 🤖 AI Assistant | Built-in AI for writing and organization |
+Full documentation: https://DOCS
+
+## Development
+
+```bash
+git clone https://github.com/OWNER/REPO.git
+cd REPO
+pip install -e ".[dev]"
+pytest
 ```
 
-### 5. Star History Chart — The Hidden Star Magnet
+## License
 
-Adding a star history chart signals: **"This project is actively growing."**
+LICENSE_NAME
+~~~
 
-Here's a live example (the actual AFFiNE chart, rendering from `api.star-history.com`):
+## 5. CLI tool README template
 
-[![Star History Chart](https://api.star-history.com/svg?repos=toeverything/AFFiNE&type=Date)](https://star-history.com/#toeverything/AFFiNE&Date)
+Use it for command-line tools. Show a real terminal session; people want to see input and output.
 
-The markdown to drop into your README:
+~~~markdown
+# TOOL_NAME
 
-```markdown
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_USER/YOUR_REPO&type=Date)](https://star-history.com/#YOUR_USER/YOUR_REPO&Date)
+One sentence: what TOOL_NAME does from the terminal.
+
+![TOOL_NAME demo](docs/demo.gif)
+
+## Install
+
+```bash
+# Homebrew
+brew install TOOL_NAME
+
+# or npm / pipx / cargo
+INSTALL_COMMAND
 ```
 
-Replace `YOUR_USER/YOUR_REPO` with your repo path. The image auto-updates daily — no maintenance.
+## Usage
 
-This small addition increases star conversion by ~15% in our tests. It shows momentum.
-
-### 6. Architecture Diagram (For Complex Projects)
-
-A simple ASCII or Mermaid diagram helps developers understand your project in 10 seconds. GitHub natively renders Mermaid blocks in any `.md` file.
-
-````markdown
-## 🏗️ Architecture
-
-```mermaid
-graph LR
-    A[UI] --> B[Core]
-    B --> C[Storage]
-    B --> D[Sync Engine]
-    D --> E[Cloud]
+```bash
+TOOL_NAME COMMAND [options]
 ```
-````
 
-GitHub will render this directly in your README — no plugins or external services needed.
+| Command | Description |
+|---|---|
+| `TOOL_NAME init` | WHAT_IT_DOES |
+| `TOOL_NAME run` | WHAT_IT_DOES |
+
+| Flag | Description | Default |
+|---|---|---|
+| `--FLAG` | WHAT_IT_DOES | `DEFAULT` |
+
+## Examples
+
+```bash
+$ TOOL_NAME run --FLAG VALUE
+REAL_OUTPUT
+```
+
+## Configuration
+
+TOOL_NAME reads `~/.CONFIG_FILE`. See [docs/config.md](docs/config.md).
+
+## License
+
+LICENSE_NAME
+~~~
+
+## 6. API and backend service README template
+
+Use it for REST or GraphQL services. The reader is usually a developer who needs to run it locally or call it.
+
+~~~markdown
+# SERVICE_NAME
+
+One sentence: what SERVICE_NAME does and which clients use it.
+
+## Run locally
+
+```bash
+cp .env.example .env
+docker compose up
+```
+
+The API is available at http://localhost:PORT. Health check: `GET /health`.
+
+## Environment variables
+
+| Variable | Required | Description |
+|---|---|---|
+| `DATABASE_URL` | Yes | Connection string |
+| `API_KEY` | Yes | Key for EXTERNAL_SERVICE |
+
+## Authentication
+
+Send `Authorization: Bearer TOKEN`. How to get a token: TOKEN_STEPS.
+
+## Endpoints
+
+| Method | Path | Description |
+|---|---|---|
+| `GET` | `/RESOURCE` | List RESOURCE |
+| `POST` | `/RESOURCE` | Create RESOURCE |
+
+Full reference: [OpenAPI spec](docs/openapi.yaml)
+
+## Tests
+
+```bash
+TEST_COMMAND
+```
+
+## Deployment
+
+DEPLOY_TARGET and steps, or link to [docs/deploy.md](docs/deploy.md).
+~~~
+
+## 7. AI agent and MCP server README template
+
+Use it for MCP servers, agent tools, and agent skills (Claude Code, Cursor, Codex and similar clients). Users need per-client setup, the list of tools the agent gets, and what data it can touch.
+
+~~~markdown
+# PROJECT_NAME
+
+**An MCP server / agent skill that lets AI agents TASK using SOURCE.**
+
+## What the agent can do
+
+| Tool | What it does | Needs |
+|---|---|---|
+| `TOOL_1` | WHAT_IT_DOES | Read access to X |
+| `TOOL_2` | WHAT_IT_DOES | API key |
+
+## Install
+
+### Claude Code
+
+```bash
+INSTALL_COMMAND_FOR_CLAUDE_CODE
+```
+
+### Cursor / other MCP clients
+
+```json
+{
+  "mcpServers": {
+    "PROJECT_NAME": {
+      "command": "npx",
+      "args": ["-y", "PACKAGE_NAME"],
+      "env": { "API_KEY": "YOUR_KEY" }
+    }
+  }
+}
+```
+
+## Example prompts
+
+- "EXAMPLE_PROMPT_1"
+- "EXAMPLE_PROMPT_2"
+
+## Permissions and data
+
+PROJECT_NAME can READ/WRITE WHAT. It does not SEND_DATA_WHERE. Keys stay in your local environment.
+
+## Limitations
+
+- KNOWN_LIMITATION
+
+## License
+
+LICENSE_NAME
+~~~
+
+## 8. Machine learning and research README template
+
+Use it for models, papers, and data science projects. Reproducibility is the main job.
+
+~~~markdown
+# PROJECT_NAME
+
+One sentence: the problem, the approach, and the headline result.
+
+[Paper](https://PAPER) · [Model weights](https://WEIGHTS) · [Demo](https://DEMO)
+
+## Results
+
+| Model | Dataset | Metric | Score |
+|---|---|---|---|
+| PROJECT_NAME | DATASET | METRIC | SCORE |
+| BASELINE | DATASET | METRIC | SCORE |
+
+## Setup
+
+```bash
+conda env create -f environment.yml
+conda activate ENV_NAME
+```
+
+## Data
+
+Download DATASET from SOURCE and place it in `data/`. License: DATA_LICENSE.
+
+## Reproduce
+
+```bash
+python train.py --config configs/CONFIG.yaml
+python evaluate.py --checkpoint CHECKPOINT
+```
+
+Hardware used: GPU_TYPE, training time TIME.
+
+## Citation
+
+```bibtex
+@article{KEY,
+  title  = {TITLE},
+  author = {AUTHORS},
+  year   = {YEAR}
+}
+```
+~~~
+
+## 9. Mobile app README template
+
+Use it for iOS, Android, Flutter or React Native apps.
+
+~~~markdown
+# APP_NAME
+
+One sentence: what APP_NAME helps users do.
+
+[App Store](https://APP_STORE_LINK) · [Google Play](https://PLAY_STORE_LINK)
+
+| Home | Feature | Settings |
+|---|---|---|
+| ![](docs/screens/home.png) | ![](docs/screens/feature.png) | ![](docs/screens/settings.png) |
+
+## Build from source
+
+Requirements: XCODE_OR_ANDROID_STUDIO_VERSION, FLUTTER_OR_RN_VERSION.
+
+```bash
+git clone https://github.com/OWNER/REPO.git
+cd REPO
+INSTALL_DEPENDENCIES_COMMAND
+RUN_COMMAND
+```
+
+## Architecture
+
+STATE_MANAGEMENT, NETWORKING, STORAGE — or link to [docs/architecture.md](docs/architecture.md).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+LICENSE_NAME
+~~~
+
+## 10. Monorepo README template
+
+Use it when one repository holds several apps and packages. The README becomes a map.
+
+~~~markdown
+# PROJECT_NAME
+
+One sentence: what the PROJECT_NAME platform is.
+
+## Repository map
+
+| Path | What it is | Docs |
+|---|---|---|
+| `apps/web` | Web client | [README](apps/web/README.md) |
+| `apps/server` | API server | [README](apps/server/README.md) |
+| `packages/ui` | Shared components | [README](packages/ui/README.md) |
+
+## Getting started
+
+```bash
+PACKAGE_MANAGER install
+PACKAGE_MANAGER dev
+```
+
+## Common commands
+
+| Command | Description |
+|---|---|
+| `PACKAGE_MANAGER build` | Build all packages |
+| `PACKAGE_MANAGER test` | Run all tests |
+| `PACKAGE_MANAGER --filter NAME dev` | Run one app |
+
+## Contributing
+
+Branching, commit and release rules: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+LICENSE_NAME
+~~~
+
+## 11. Internal team project README template
+
+Use it for company repositories. The reader is a new teammate or the on-call engineer, so ownership and operations matter more than marketing.
+
+~~~markdown
+# SERVICE_NAME
+
+One sentence: what SERVICE_NAME does for the business.
+
+| | |
+|---|---|
+| Owner | TEAM_NAME (#SLACK_CHANNEL) |
+| On-call | ROTATION_LINK |
+| Environments | dev · staging · production |
+| Dashboards | MONITORING_LINK |
+
+## Local development
+
+```bash
+SETUP_COMMANDS
+```
+
+## Deploy
+
+DEPLOY_PROCESS (CI pipeline, approvals, rollback command).
+
+## Runbook
+
+| Symptom | First check | Fix |
+|---|---|---|
+| ALERT_NAME | CHECK | ACTION |
+
+## Related services
+
+- UPSTREAM_SERVICE — why it matters
+- DOWNSTREAM_SERVICE — why it matters
+~~~
+
+## 12. GitHub profile README template
+
+A profile README lives in a public repository named exactly like your username (`USERNAME/USERNAME`). GitHub shows its `README.md` at the top of your profile.
+
+~~~markdown
+# Hi, I'm NAME
+
+ROLE at COMPANY. I build WHAT for WHOM.
+
+- Working on: [PROJECT](https://github.com/USERNAME/PROJECT) — one line
+- Writing about: TOPICS at [BLOG](https://BLOG)
+- Open to: COLLABORATION_TYPE
+
+### Featured projects
+
+| Project | What it does |
+|---|---|
+| [PROJECT_1](https://github.com/USERNAME/PROJECT_1) | ONE_LINE |
+| [PROJECT_2](https://github.com/USERNAME/PROJECT_2) | ONE_LINE |
+
+### Contact
+
+[X](https://x.com/HANDLE) · [LinkedIn](https://linkedin.com/in/HANDLE) · EMAIL
+~~~
 
 ---
 
-## README SEO: How Developers Find Your Project
+## How to add a README template to your repository
 
-Your README is a web page. Developers Google things like:
+1. **Create the file.** Add `README.md` at the repository root. GitHub also reads `.github/README.md` and `docs/README.md`, but the root is the most obvious place.
+2. **Paste a template and replace every placeholder.** Use commands you have run on a clean machine; an install step that fails costs more trust than a missing section.
+3. **Delete what does not apply.** An empty "Roadmap" or "Screenshots coming soon" signals an abandoned project.
+4. **Preview on GitHub.** Check images, relative links, tables and the first screen on mobile.
+5. **Review before launches.** Re-check the quick start and screenshots before every release or launch post.
 
-- "open source notion alternative"
-- "self-hosted project management"
-- "notion alternative github"
+The [GitHub README Generator](/tools/github-readme-generator/) does steps 1–3 in your browser: fill in your project facts and copy the markdown. Nothing is executed, and anything you do not supply stays marked TODO.
 
-**SEO optimization checklist:**
+## Common README template mistakes
 
-- [x] Primary keyword in first 50 words (e.g., "open source Notion alternative")
-- [x] Secondary keywords in section headers (e.g., "self-hosting", "developer tools")
-- [x] Descriptive alt text for any images
-- [x] Link to related projects (shows depth)
-- [x] FAQ or Troubleshooting section (long-tail keywords)
+| Mistake | Fix |
+|:---|:---|
+| Generic first line ("A powerful tool for…") | Name the category, the audience and the outcome |
+| Install commands copied from another project | Run every command on a clean machine first |
+| Badge wall with no meaning | Keep license, release/version, build status and community badges that are true |
+| No screenshot for a visual product | Add one screenshot or a 15–30 second GIF above the fold |
+| "Contributions welcome" with no process | Link a CONTRIBUTING.md and label good first issues |
+| Placeholders left in the published file | Search for `CAPITALS` and `TODO` before committing |
 
----
+## Real example: AFFiNE
 
-## README Mistakes That Kill Stars
+AFFiNE's README shows the open-source app pattern (template 2) in production: a one-line positioning statement as an open-source alternative to Notion and Miro, product visuals in the first screen, links to the website and community, and a short path to try or self-host it. See the [live AFFiNE README](https://github.com/toeverything/AFFiNE) and the [AFFiNE 0 → 60K GitHub stars case study](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) for the launch work around it.
 
-### ❌ Too Long, Too Early
-Don't dump your entire changelog or architecture docs in the README. Save that for your wiki or docs folder.
+## FAQ
 
-### ❌ No Screenshots or Demo
-文字不如图。如果有产品，截图或 GIF 价值连城：
-```markdown
-![Demo](https://your-demo.gif)
-```
+### What is a GitHub README template?
 
-### ❌ Generic "Contributions Welcome" Without Process
-**Bad:** "Pull requests welcome!"
+A GitHub README template is a pre-structured `README.md` file you copy into a repository and fill in. A good template includes a one-line description, a screenshot or demo, a quick start with exact install and run commands, core features, usage examples, a contributing section and a license.
 
-**Good:**
-```markdown
-## 🤝 Contributing
+### Which README template should I use?
 
-1. Fork the repo
-2. Create a branch: `git checkout -b feature/your-feature`
-3. Run tests: `npm test`
-4. Submit PR with description of your change
+Pick by project type: the minimal template for small repos, the open-source app template for self-hosted products, the package templates for npm or PyPI libraries, the CLI template for command-line tools, the API template for services, and the AI agent / MCP template for agent tools and skills. Profile READMEs use template 12.
 
-We respond to all PRs within 48 hours.
-```
+### How do I add a README template to my GitHub repository?
 
-### ❌ Outdated Information
-Last updated date on your README? It immediately signals neglect. Keep it fresh or remove the date.
+Create `README.md` in the repository root, paste the template, replace every placeholder in capitals with real project facts, delete sections that do not apply, and preview it on GitHub before committing. The free [GitHub README Generator](/tools/github-readme-generator/) can fill the template from your project facts.
 
----
+### How long should a GitHub README be?
 
-## Real Examples: READMEs That Got Thousands of Stars
+Long enough for a new visitor to understand the project and get a first result without leaving the page. Small libraries often need 200–500 words; applications with setup and screenshots usually need 500–1,500 words. Move detailed reference material into `/docs` and link to it.
 
-### AFFiNE (60k stars)
-- One-line pitch first
-- Live demo link front and center
-- Feature table (scannable)
-- Quick start in 3 steps
-- Star history badge
+### Can I use a README template for my GitHub profile?
 
-### Open source alternatives pattern
-Many 10k+ star repos follow this structure:
-1. One-liner with search keywords
-2. Visual demo/screenshot
-3. Badges (stars + license)
-4. Quick start
-5. Feature table
-6. Architecture diagram
-7. Contributing guidelines
+Yes. Create a public repository whose name exactly matches your GitHub username and add a `README.md`; GitHub shows it at the top of your profile. Template 12 is a starting point.
 
----
+## Next steps
 
-## 📄 Free README Template
-
-Copy and customize this:
-
-```markdown
-# GitHub README Template (2026): Best Practices + 12 Examples
-
-> One-line description with primary SEO keywords — what it is, who it's for, why it's different.
-
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_NAME/YOUR_REPO?style=social)](https://github.com/YOUR_NAME/YOUR_REPO)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Build](https://img.shields.io/github/actions/workflow/status/YOUR_NAME/YOUR_REPO/ci.yml?style=flat-square)](https://github.com/YOUR_NAME/YOUR_REPO/actions)
-[![Version](https://img.shields.io/github/v/release/YOUR_NAME/YOUR_REPO?style=flat-square)](https://github.com/YOUR_NAME/YOUR_REPO/releases)
-
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_NAME/YOUR_REPO&type=Date)](https://star-history.com/#YOUR_NAME/YOUR_REPO&Date)
-
-[Demo](https://your-demo-url.com) · [Documentation](https://docs.your-project.com) · [Discord](https://discord.gg/your-server)
-
-## ✨ Features
-
-| Feature | Description |
-|---------|-------------|
-| 🔧 Feature 1 | Brief description |
-| 🔧 Feature 2 | Brief description |
-| 🔧 Feature 3 | Brief description |
-
-## 🚀 Quick Start
-
-### Install
-\`\`\`bash
-npm install your-project
-\`\`\`
-
-### Run
-\`\`\`bash
-npx your-project
-\`\`\`
-
-> Open [http://localhost:3000](http://localhost:3000)
-
-## 🏗️ Architecture
-
-[Simple architecture description]
-
-## 🤝 Contributing
-
-1. Fork → Branch → PR
-2. Run \`npm test\` before submitting
-3. We respond within 48h
-
-## 📄 License
-
-MIT © [Your Name](https://your-website.com)
-```
-
----
-
-## What to Do Next
-
-1. **Audit your current README** against this checklist
-2. **Add a star history badge** — it's the highest ROI change
-3. **Optimize your first paragraph** with search keywords
-4. **Track your star growth** at [star-history.com](https://star-history.com)
-
-For more open source growth strategies, see [Open source growth playbook](https://tools.gingiris.com/skills/) — the complete playbook from 0 to 60k stars.
-
----
-
-## TL;DR
-
-- **First 50 words**: Clear pitch with SEO keywords
-- **Badges**: Stars + license + CI — non-negotiable
-- **Quick Start**: 3 steps max, copy-paste commands
-- **Star History**: Add it — increases star conversion ~15%
-- **Scannable features**: Table > paragraphs
-- **Contributing**: Be specific, not generic
-
-*Part of the [Gingiris Open Source Growth Playbook](https://tools.gingiris.com/skills/) — helping developers get their first 10,000 stars.*
+1. Generate a first draft with the [GitHub README Generator](/tools/github-readme-generator/).
+2. Review it against the [8-point README best-practices checklist](/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/).
+3. Plan what happens after the README is ready with the [GitHub stars growth playbook](/skills/github-star-growth/).
 
 ---
 

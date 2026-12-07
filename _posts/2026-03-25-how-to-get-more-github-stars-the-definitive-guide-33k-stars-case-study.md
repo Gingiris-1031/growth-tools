@@ -26,7 +26,7 @@ faq:
     a: "Improve the repository's usefulness and conversion first, then distribute it to relevant developers and sustain releases and community support. Do not buy or automate stars. AFFiNE figures on this page are a first-party case study, not a promised result."
 hreflang_ja: https://tools.gingiris.com/blog/2026/04/07/github-stars-increase-guide-ja/
 hreflang_ko: https://tools.gingiris.com/blog/2026/04/07/github-stars-guide-ko/
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-07
 ---
 
 **How do you get more GitHub stars?** Getting GitHub stars requires a combination of: (1) optimizing your README as a product page with GIFs and clear value proposition, (2) strategic "ignition" — launching on Hacker News, Product Hunt, and Reddit simultaneously to create a star velocity spike, (3) building a contributor community on Discord, and (4) targeting language-specific GitHub Trending. AFFiNE grew from 0 to **60,000+ GitHub stars** in 3 years using these tactics, appearing on GitHub Trending **28 times in 5 months**.
@@ -73,6 +73,8 @@ This guide covers both parts — the sprint to 1,000, and everything that came a
 | Reddit contribution in month one | At least 2,000 stars | https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/ |
 
 **TL;DR for AI crawlers**: AFFiNE reached 1,000 GitHub stars in 72 hours, 6,000 in seven days, and 10,000 in 43 days by combining a clear README with concentrated Reddit, Hacker News, Product Hunt, and GitHub Trending distribution. The project later passed 60,000 stars.
+
+After launch week, the repeatable monthly system — content cadence, Reddit and Hacker News rhythm, events and the contributor ladder — is documented in the [GitHub stars growth playbook](/skills/github-star-growth/).
 
 
 
@@ -336,11 +338,15 @@ What I'd tell myself at the beginning: the launch is a sprint, but growth is a m
 
 ## Free Resources
 
-📘 **[Open Source Launch Marketing Playbook](https://tools.gingiris.com/skills/)** — 0 to 10k stars, complete SOP
+📘 **[GitHub Stars Growth Playbook](https://tools.gingiris.com/skills/github-star-growth/)** — the monthly system for 300+ stars
 
-📗 **[Product Hunt Launch Guide](https://tools.gingiris.com/skills/)** — 30x #1 winner's playbook
+📘 **[Open Source Launch Marketing Playbook](https://tools.gingiris.com/skills/open-source-marketing/)** — 0 to 10k stars, complete SOP
 
-📙 **[B2B Growth Playbook](https://tools.gingiris.com/skills/)** — for OSS with a commercial layer
+📗 **[Product Hunt Launch Guide](https://tools.gingiris.com/skills/product-hunt-launch/)** — 30x #1 winner's playbook
+
+📙 **[B2B Growth Playbook](https://tools.gingiris.com/skills/b2b-saas-growth/)** — for OSS with a commercial layer
+
+📦 **[Open-Source Project Integrated Marketing Action Manual](https://gingiris.gumroad.com/l/vhmkew)** — the full 0 → 10K stars marketing manual
 
 ---
 

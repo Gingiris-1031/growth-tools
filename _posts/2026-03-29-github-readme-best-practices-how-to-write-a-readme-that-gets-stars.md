@@ -1,13 +1,16 @@
 ---
 layout: post
 title: "GitHub README Best Practices: 8-Point Checklist (2026)"
-seo_title: "GitHub README Best Practices: 8-Point Checklist"
+seo_title: "GitHub README Best Practices: 8-Point Checklist + Template"
 seo_description: "Use this 8-point GitHub README checklist to clarify value, show a demo, shorten setup, document trust signals, and help developers evaluate your project."
 date: 2026-03-29
 canonical_url: https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
 description: "An 8-point GitHub README checklist for clearer value, visual proof, quick start, documentation, trust, and contribution paths."
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-07
+gumroad_url: "https://gingiris.gumroad.com/l/vhmkew"
+gumroad_title: "Open-Source Project Integrated Marketing Action Manual"
+gumroad_desc: "The complete open-source marketing manual for going from 0 to your first 10K GitHub stars: Reddit, Hacker News and GitHub community SOPs plus the full content distribution workflow."
 faq:
   - q: "What should a GitHub README include?"
     a: "A high-converting GitHub README should include: (1) A one-line description that clearly explains what the project does and for whom. (2) A visual demo (GIF, screenshot, or video) showing the product working. (3) Quick install/setup instructions (under 5 commands). (4) A features list with the most compelling capabilities. (5) Links to documentation, live demo, and contributing guide. (6) Badges (stars, license, build status) for social proof. The goal: a developer should understand the project's value and know how to try it within 30 seconds."
@@ -22,7 +25,7 @@ faq:
 
 > **Start here:** copy the checklist below, then ask one developer who has never seen the project to explain what it does and run the quick start. Record where they hesitate. README quality should be judged by comprehension and successful setup—not by star count alone.
 
-Already know the structure you need? Create a first draft with the [GitHub README Generator](/tools/github-readme-generator/), then use this checklist to review the value proposition, visual proof, quick start, and contribution path.
+Already know the structure you need? Create a first draft with the [GitHub README Generator](/tools/github-readme-generator/), then use this checklist to review the value proposition, visual proof, quick start, and contribution path. Need a starting file for a specific project type (npm, Python, CLI, API, AI agent/MCP server, profile)? Copy one of the [12 GitHub README templates](/blog/2026/04/02/github-readme-template-guide/).
 
 | README decision | Recommended standard | Why it matters |
 |:---|:---|:---|
@@ -283,14 +286,15 @@ A great README doesn't just document — it sells.
 
 ## Free Resources
 
-- 📚 [Open Source Marketing Playbook](https://tools.gingiris.com/skills/) — How to grow GitHub stars
-- 📚 [Product Hunt Launch Guide](https://tools.gingiris.com/skills/) — Launch strategy from 30x #1 winner
+- 📚 [GitHub Stars Growth Playbook](https://tools.gingiris.com/skills/github-star-growth/) — What to do after the README converts
+- 📚 [Product Hunt Launch Guide](https://tools.gingiris.com/skills/product-hunt-launch/) — Launch strategy from 30x #1 winner
+- 📦 [Open-Source Project Integrated Marketing Action Manual](https://gingiris.gumroad.com/l/vhmkew) — the full 0 → 10K stars marketing manual
 
 ---
 
 **Questions?** Drop a comment or reach out on [Twitter @WeiYipei](https://x.com/WeiYipei).
 
-*This guide is part of the [Gingiris Open Source Playbook](https://tools.gingiris.com/skills/) — battle-tested strategies from 60k+ GitHub stars.*
+*This guide is part of the [GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/) — battle-tested strategies from 60k+ GitHub stars.*
 
 ---
 

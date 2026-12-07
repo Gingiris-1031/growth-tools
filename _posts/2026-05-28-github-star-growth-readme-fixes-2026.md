@@ -11,7 +11,7 @@ keywords: [github, opensource, seo, growth]
 
 **GitHub star growth** often looks like a distribution problem, but the leak usually starts in the README. If someone lands on your repo from X, Reddit, Product Hunt, or search and still cannot understand the repo in 10 seconds, your **GitHub star growth** will flatten no matter how often you promote it. In 2026, the strongest teams treat the README like a conversion page: clear category, clear proof, clear audience, and a clear next step.
 
-If you want the deeper operating system behind this, start with the **[Gingiris Open Source Playbook](https://tools.gingiris.com/skills/)**. Pair it with **[Gingiris Launch](https://tools.gingiris.com/skills/)** when you need distribution sequencing, **[Gingiris B2B Growth](https://tools.gingiris.com/skills/)** when repo attention needs to turn into pipeline, and **[Gingiris ASO Growth](https://tools.gingiris.com/skills/)** if your product also depends on mobile discovery.
+If you want the deeper operating system behind this, start with the **[GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/)**. Pair it with **[Gingiris Launch](https://tools.gingiris.com/skills/)** when you need distribution sequencing, **[Gingiris B2B Growth](https://tools.gingiris.com/skills/)** when repo attention needs to turn into pipeline, and **[Gingiris ASO Growth](https://tools.gingiris.com/skills/)** if your product also depends on mobile discovery.
 
 ## TL;DR
 
@@ -73,7 +73,7 @@ Built for teams that need repeatable workflows, automation, or observability.
 
 Built for teams that need launch systems, GTM templates, or community growth.
 
-This is one reason **[Gingiris Launch](https://tools.gingiris.com/skills/)** and **[Gingiris Open Source Playbook](https://tools.gingiris.com/skills/)** work well together. One sharpens who the project is for, the other sharpens how it gets discovered.
+This is one reason **[Gingiris Launch](https://tools.gingiris.com/skills/)** and **[GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/)** work well together. One sharpens who the project is for, the other sharpens how it gets discovered.
 
 ## 4. Show Proof Before the Long Feature List
 

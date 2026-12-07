@@ -26,7 +26,7 @@ faq:
     a: "AFFiNE shifted from broadcast to 1-on-1 user conversations after the first ~1,000 stars. Early on, mass distribution wins attention; past the first thousand stars, direct conversations with real users surface the retention and product signals that turn a spike into compounding growth."
 gumroad_url: "https://gingiris.gumroad.com/l/vhmkew"
 gumroad_title: "Open-Source Project Integrated Marketing Action Manual"
-gumroad_desc: "开源项目从 0 到首个 10k Stars 的完整营销手册。含 Reddit、HN、GitHub 社区运营 SOP 和内容分发全流程。"
+gumroad_desc: "The complete open-source marketing manual for going from 0 to your first 10K GitHub stars: Reddit, Hacker News and GitHub community SOPs plus the full content distribution workflow."
 ---
 
 - 🚀 **60,000+ GitHub stars**
@@ -218,7 +218,7 @@ Drop a comment below with your biggest challenge — I read everything.
 
 - [How We Grew AFFiNE from 0 to 60K Stars: The Full Playbook](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [Product Hunt Launch Playbook: Definitive Guide (30x #1)](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/)
-- [GitHub Star Growth: 10 Proven Tactics](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
+- [GitHub Star Growth: 10 Proven Tactics](https://tools.gingiris.com/blog/2026/03/27/github-star-growth-10-proven-tactics-that-got-us-33k-stars/)
 - [Reddit Marketing Without Getting Banned](https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/)
 - [Open Source Marketing: The Complete 2026 Guide](https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/)
 

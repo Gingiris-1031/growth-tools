@@ -20,7 +20,7 @@ faq:
     a: "No. The highest-return open source marketing channels are free: a strong README, coordinated Reddit / Hacker News / Product Hunt launches, GitHub Trending, and genuine community participation. In AFFiNE's case, paid channels underperformed badly — $500 of Twitter ads in 2024 returned roughly 50 stars (0.4x). Distribution effort beats ad spend for open source."
 gumroad_url: "https://gingiris.gumroad.com/l/vhmkew"
 gumroad_title: "Open-Source Project Integrated Marketing Action Manual"
-gumroad_desc: "开源项目从 0 到首个 10k Stars 的完整营销手册。含 Reddit、HN、GitHub 社区运营 SOP 和内容分发全流程。"
+gumroad_desc: "The complete open-source marketing manual for going from 0 to your first 10K GitHub stars: Reddit, Hacker News and GitHub community SOPs plus the full content distribution workflow."
 ---
 
 ## TL;DR

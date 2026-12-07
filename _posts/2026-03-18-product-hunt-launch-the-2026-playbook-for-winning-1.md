@@ -7,7 +7,7 @@ image: "https://tools.gingiris.com/assets/images/blog-product-hunt-launch.jpg"
 description: "30-day PH campaign system: community setup, hunter selection, hour-by-hour launch day execution, and post-launch momentum tactics. From 30x daily #1 experience."
 gumroad_url: "https://gingiris.gumroad.com/l/zxamur"
 gumroad_title: "Product Hunt Launch Action Guide"
-gumroad_desc: "30次 Product Hunt #1 的完整操作手册。覆盖发布前准备、当天执行、评论话术、猎手选择，一步一步可执行。"
+gumroad_desc: "The step-by-step manual behind 30 Product Hunt #1 launches: pre-launch preparation, launch-day execution, comment scripts and hunter selection."
 faq:
   - q: "When is the best time to launch on Product Hunt?"
     a: "12:01 AM Pacific Time on a Tuesday, Wednesday, or Thursday. This gives you the full 24-hour window during peak developer browsing days. For monthly badge hunters, target the 2nd or 3rd week of the month so your launch window captures both a full daily and weekly cycle. Watch hunted.space for 2 weeks before your launch to understand that month's competition level."

@@ -14,7 +14,7 @@ faq:
     a: "GTM strategy creation for startups: Start with your ICP — interview 20 potential customers to understand their workflows, pain points, and buying process. Define your value proposition based on what you learn, not what you assume. Choose 1-2 distribution channels where your ICP already spends time. Set a realistic revenue target for the first 90 days. Execute, measure, and iterate monthly. The mistake most startups make is building a GTM strategy in a vacuum — the best GTM strategies are shaped by real customer conversations, not market research reports."
 gumroad_url: "https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle"
 gumroad_title: "Gingiris Complete Global Launch Playbook Bundle"
-gumroad_desc: "全系出海手册合集，包含 Product Hunt、开源营销、AI B2B 出海的所有操作手册，一次性获取。"
+gumroad_desc: "Every Gingiris launch playbook in one bundle: the Product Hunt, open-source marketing and AI B2B go-global manuals."
 ---
 ## TL;DR
 
