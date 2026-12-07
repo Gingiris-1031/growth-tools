@@ -263,6 +263,24 @@
   .deals-page .bundle-actions a.btn { background:#1e2a2d; color:#fff; }
   .deals-page .consultation-note { font-size:14px; line-height:1.7; color:var(--text-secondary); border-top:1px solid var(--border); padding-top:16px; }
   .deals-page .consultation-note a { text-decoration:underline; text-underline-offset:4px; }
+  .deals-page .tier.bundle-offer { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(240px,1fr); gap:36px; padding:36px; border-color:#aeb7b3; border-radius:24px; }
+  .deals-page .bundle-offer .bundle-eyebrow { margin:0 0 20px; font-size:12px; letter-spacing:.12em; color:var(--text-secondary); }
+  .deals-page .bundle-offer .t-name { margin:0 0 18px; font-family:'Gingiris Deals Display','PingFang SC',serif; font-size:28px; line-height:1.4; }
+  .deals-page .bundle-description { margin:0; max-width:34ch; color:var(--text-secondary); }
+  .deals-page .bundle-purchase { border-left:1px solid #dce2de; padding-left:32px; }
+  .deals-page .bundle-offer .t-price { font-size:48px; line-height:1.1; margin:0 0 12px; color:var(--text); }
+  .deals-page .bundle-offer .bundle-price-label { margin:0; color:var(--text-secondary); font-size:13px; }
+  .deals-page .bundle-offer .bundle-actions { flex-direction:column; align-items:stretch; margin:20px 0 12px; padding:0; }
+  .deals-page .bundle-offer .bundle-actions .btn { padding:12px 18px; font-size:14px; }
+  .deals-page .bundle-offer .bundle-contact { font-size:12px; margin:0; color:var(--text-secondary); }
+  .deals-page .bundle-copy-status:empty { display:none; }
+  .deals-page .bundle-terms { margin:18px 0 0; font-size:13px; line-height:1.7; color:var(--text-secondary); }
+  @media(max-width:720px) {
+    .deals-page .tier.bundle-offer { grid-template-columns:1fr; gap:24px; padding:24px; }
+    .deals-page .bundle-offer .t-name { font-size:25px; }
+    .deals-page .bundle-purchase { border-left:0; border-top:1px solid #dce2de; padding:24px 0 0; }
+    .deals-page .bundle-offer .t-price { font-size:40px; }
+  }
   .deals-page .site-nav .container { flex-wrap:wrap; gap:12px; }
   .deals-page .site-nav .nav-links { flex-wrap:wrap; gap:8px 18px; white-space:normal; overflow:visible; }
   .deals-page .site-nav a { display:inline-flex; align-items:center; min-height:44px; }
@@ -390,16 +408,23 @@
     </section>
 
     <section id="pricing">
-      <h2>获取完整版：¥599 全套资料包</h2>
+      <h2>把这份 SOP 用到你的项目里</h2>
       <div class="tier-grid">
-        <div class="tier featured">
-          <p class="t-name">24 份出海增长文档 · 全套资料包</p>
+        <div class="tier featured bundle-offer">
+          <div>
+            <p class="bundle-eyebrow">GINGIRIS · 知识库</p>
+            <p class="t-name">24 份增长指南，<br>从想法到行动。</p>
+            <p class="bundle-description">本篇《2B 打单与交付实战 SOP》完整版已包含在内。一起获取产品发布、用户研究、内容运营与商业化的实操指南。</p>
+          </div>
+          <div class="bundle-purchase">
           <p class="t-price">¥599</p>
-          <p class="t-sub">包含本页手册完整版及其他增长指南。已购全套无需重复购买；咨询另购。</p>
-          <p>购买找 <strong>Wild</strong> · 微信 <strong>staywildgrow</strong>，留言「599资料包」。最新目录与选购说明以官网为准；小报童合作课程另购，不包含本 2B 资料。</p>
-          <div class="t-cta bundle-actions"><a class="btn" data-bundle-cta="catalog" href="https://gingiris.com/zh/learning#bundle">查看完整资料包 →</a><button type="button" class="btn" data-bundle-copy="zh">复制 Wild 微信</button></div>
+          <p class="bundle-price-label">全套资料包 · 24 份文档</p>
+          <div class="t-cta bundle-actions"><a class="btn" data-bundle-cta="catalog" href="https://gingiris.com/zh/learning#bundle">查看完整目录 →</a><button type="button" class="btn" data-bundle-copy="zh">联系 Wild · 复制微信</button></div>
+          <p class="bundle-contact">微信 staywildgrow · 留言「599资料包」</p>
           <p class="bundle-copy-status" role="status" aria-live="polite"></p>
+          </div>
         </div>
+        <p class="bundle-terms">已购全套无需重复购买。最新目录与选购说明以官网为准。小报童合作课程另购，不包含本 2B 资料。</p>
         <p class="consultation-note">需要针对项目讨论？<a href="https://gingiris.com/zh/services">另行预约 Iris 咨询</a> · 微信 <strong>15290810236</strong>。咨询不包含在资料包中，添加好友不代表预约已确认。</p>
       </div>
       <p class="source-note">官网核对：2026-12-06。此页是实操预览，不单独维护商品权益或交付承诺。</p>
@@ -474,15 +499,23 @@
       </ol>
       <p><strong>Appendices:</strong> A. Twelve pre-signing checks; B. Contract-clause reference for legal review; C. Communication examples for payment collection, scope changes, and negotiation.</p>
     </div>
-    <h3>Resources and consulting are separate</h3>
+    <h3>Put this SOP to work in your business</h3>
     <div class="tier-grid">
-      <div class="tier featured">
-        <p class="t-name">Complete bundle · 24 growth documents</p>
-        <p class="t-price">RMB 599</p>
-        <p>Includes the B2B Business Starter pack. If you already own the complete collection, do not buy it again. For purchases, contact <strong>Wild</strong> on WeChat: <strong>staywildgrow</strong>, and mention “599 resource pack”.</p>
-        <div class="t-cta bundle-actions"><a class="btn" data-bundle-cta="catalog" href="https://gingiris.com/en/learning#bundle">Explore the complete bundle →</a><button type="button" class="btn" data-bundle-copy="en">Copy Wild’s WeChat</button></div>
+      <div class="tier featured bundle-offer">
+        <div>
+          <p class="bundle-eyebrow">GINGIRIS · KNOWLEDGE BASE</p>
+          <p class="t-name">24 growth guides.<br>From ideas to action.</p>
+          <p class="bundle-description">The complete B2B Deals &amp; Delivery SOP is included, alongside practical guides to product launches, user research, content operations and commercialization.</p>
+        </div>
+        <div class="bundle-purchase">
+        <p class="t-price">¥599</p>
+        <p class="bundle-price-label">Complete collection · 24 documents · RMB</p>
+        <div class="t-cta bundle-actions"><a class="btn" data-bundle-cta="catalog" href="https://gingiris.com/en/learning#bundle">Explore the collection →</a><button type="button" class="btn" data-bundle-copy="en">Contact Wild · Copy WeChat</button></div>
+        <p class="bundle-contact">staywildgrow · Mention “599 resource pack”</p>
         <p class="bundle-copy-status" role="status" aria-live="polite"></p>
+        </div>
       </div>
+      <p class="bundle-terms">Already own the collection? No need to buy it again. Check the official catalog for current details. The Xiaobaotong course is a separate purchase and does not include this B2B material.</p>
       <p class="consultation-note">Need project-specific advice? <a href="https://gingiris.com/en/services">Book a separate consultation with Iris</a> · WeChat <strong>15290810236</strong>. Consulting is not included in the bundle. Adding a contact does not confirm a booking.</p>
     </div>
     <h3>Quick answers</h3>
