@@ -77,6 +77,11 @@ html:not([data-theme="dark"]) body:not([data-theme="dark"]) .gingiris-blog .blog
 .gingiris-blog .blog-read-link { display: block; margin-top: auto; color: var(--accent); font-size: 17px; text-decoration: underline; text-underline-offset: 5px; }
 .gingiris-blog :is(.featured-card, .post-card):hover { border-color: var(--border-hover); box-shadow: 0 12px 30px #314d5317; }
 .gingiris-blog .no-results { padding: 40px 16px; text-align: center; color: var(--text-secondary); }
+.gingiris-blog .blog-primary-topics h2 { font: 600 18px/1.5 system-ui, sans-serif; margin: 24px 0 14px; }
+.gingiris-blog .topic-btn { padding: 10px 14px; min-height: 44px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); color: var(--text); font: 15px/1.5 system-ui, sans-serif; cursor: pointer; text-align: start; }
+.gingiris-blog .topic-btn.active { background: #415f2a; border-color: #415f2a; color: #fff; }
+.gingiris-blog .topic-btn:disabled { opacity: .5; cursor: default; }
+.gingiris-blog .topic-btn span { font-size: 13px; }
 [data-theme="dark"] body:has(.gingiris-blog) { --bg: #142024; --surface: #1e2d31; --surface-hover: #293d42; --border: #3c545b; --border-hover: #739097; --text: #eff5f1; --text-secondary: #c2d4d7; --text-muted: #a4bfc4; --accent: #c0d696; }
 [data-theme="dark"] .gingiris-blog .blog-hero { background: linear-gradient(125deg, #25372d, #23373d); }
 @media (max-width: 960px) {

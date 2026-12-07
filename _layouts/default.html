@@ -467,7 +467,7 @@
             <nav class="nav">
                 <a href="{{ site.baseurl }}/">🛠 {% if document_language == 'en' %}Tools{% else %}工具库{% endif %}</a>
                 {% if page.layout == 'post' or page.url == '/blog/' %}
-                <details class="blog-nav-menu"><summary>📝 Blog ▾</summary><div><a href="{{ site.baseurl }}/blog/">全部文章 / All articles</a>{% include blog-topic-links.html %}</div></details>
+                <details class="blog-nav-menu"><summary>📝 Blog ▾</summary><div><a href="{{ site.baseurl }}/blog/">全部文章 / All articles</a>{% for topic in site.data.blog_topics %}<a href="{{ site.baseurl }}/blog/#lang=en&amp;topic={{ topic.id }}">{{ topic.label }}</a>{% endfor %}</div></details>
                 {% else %}<a href="{{ site.baseurl }}/blog/">📝 Blog</a>{% endif %}
                 <a href="{{ site.baseurl }}/cases/">📚 Cases</a>
                 <a href="{{ site.baseurl }}/services/">🧭 Services</a>

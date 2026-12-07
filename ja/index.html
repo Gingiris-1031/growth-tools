@@ -686,6 +686,8 @@
             .header-links .submit-btn { padding: 5px 8px; font-size: 10px; }
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tools-brand.css">
+    <link rel="stylesheet" href="/assets/css/localized-directory-brand.css">
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
     <script>
@@ -695,13 +697,13 @@
       gtag('config', 'G-QKPQFJD1FH');
     </script>
 </head>
-<body>
+<body class="gingiris-directory localized-directory">
 
 <!-- Language banner -->
 <div class="lang-banner">
     🇯🇵 日本語版 &nbsp;|&nbsp;
-    <a href="../">中文版 →</a>
-    <a href="../en/" style="margin-left:8px">English →</a>
+    <a href="../">中国語版 →</a>
+    <a href="../en/" style="margin-left:8px">英語版 →</a>
 </div>
 
 <!-- Header -->
@@ -715,14 +717,14 @@
             <span class="logo-sub">成長ツール集</span>
         </a>
         <div class="search-box">
-            <input type="text" id="searchInput" placeholder="ツールを検索... (例: KOL, Reddit, SEO)">
+            <input type="text" id="searchInput" aria-label="ツールを検索" placeholder="ツールを検索... (例: KOL, Reddit, SEO)">
         </div>
         <nav class="header-links">
             <a href="https://x.com/WeiYipei" class="submit-btn">➕ ツールを追加</a>
-            <a href="/blog/">📝 ブログ</a>
+            <a href="/blog/#lang=ja">📝 ブログ</a>
             <a href="/blog/2026/04/07/github-trending-guide-ja/">🔥 GitHub Trending攻略</a>
             <a href="/blog/2026/04/07/japan-developer-communities-ja/">🇯🇵 日本コミュニティ</a>
-            <a href="/skills/">🤖 Skills</a>
+            <a href="/skills/">🤖 AIスキル</a>
             <a href="/cases/">📚 事例</a>
             <a href="/services/">🧭 サービス</a>
             <a href="/playbook/2b-deals/">📕 有料プレイブック</a>
@@ -734,12 +736,12 @@
 <!-- Hero (above-the-fold) -->
 <section class="hero">
     <div class="hero-inner">
-        <div class="hero-eyebrow"><span class="hero-dot"></span> GINGIRIS · GROWTH TOOLS</div>
+        <div class="hero-eyebrow"><span class="hero-dot"></span> GINGIRIS · 成長ツール集</div>
         <h1 class="hero-title">海外グロースツールを、<span class="hero-accent">ひとつに集約</span></h1>
         <p class="hero-sub">海外ローンチ向けに厳選した100+ツール —— ソーシャルリスニング、KOL管理、Redditグロース、SEO、Product Hunt、UGC。無料プレイブックとワンクリックで導入できるAIエージェントスキル付き。</p>
         <div class="hero-actions">
             <a href="#tools" class="hero-btn hero-btn-primary">すべてのツールを見る →</a>
-            <a href="/blog/" class="hero-btn hero-btn-ghost">📝 ブログを読む</a>
+            <a href="/blog/#lang=ja" class="hero-btn hero-btn-ghost">📝 ブログを読む</a>
         </div>
         <div class="hero-trust">
             <span><strong>100+</strong> 厳選ツール</span>
@@ -778,8 +780,8 @@
                         <span class="stat-label">GitHub Stars</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-value">30x</span>
-                        <span class="stat-label">PH #1</span>
+                        <span class="stat-value">30回</span>
+                        <span class="stat-label">Product Hunt 1位</span>
                     </div>
                     <div class="stat-item">
                         <span class="stat-value">28回</span>
@@ -795,7 +797,7 @@
                 <span class="stats-repos-label">日本語記事</span>
                 <a href="/blog/2026/04/07/github-trending-guide-ja/" class="repo-link">🔥 GitHub Trending 28回登場の戦略</a>
                 <a href="/blog/2026/04/07/japan-developer-communities-ja/" class="repo-link">🇯🇵 日本エンジニアコミュニティ完全ガイド</a>
-                <a href="/blog/" class="repo-link">📝 全記事一覧</a>
+                <a href="/blog/#lang=ja" class="repo-link">📝 全記事一覧</a>
             </div>
         </div>
 
@@ -825,11 +827,11 @@
 <footer class="footer">
     <p>
         <a href="https://twitter.com/WeiYipei">@Iris</a> 制作 ·
-        <a href="https://huggingface.co/Gingiris">Skills</a> ·
+        <a href="https://huggingface.co/Gingiris">AIスキル</a> ·
         <a href="https://gingiris.com">Gingiris</a> ·
-        <a href="/blog/">ブログ</a> ·
-        <a href="/">中文版</a> ·
-        <a href="/en/">English</a>
+        <a href="/blog/#lang=ja">ブログ</a> ·
+        <a href="/">中国語版</a> ·
+        <a href="/en/">英語版</a>
     </p>
 </footer>
 

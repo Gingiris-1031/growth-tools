@@ -1,0 +1,32 @@
+{%- assign topic_id = 'business' -%}
+{%- assign topic_terms = include.post.tags | join: ',' | downcase -%}
+{%- assign category_terms = include.post.categories | join: ',' | downcase -%}
+{%- assign topic_terms = topic_terms | append: ',' | append: category_terms -%}
+{%- assign topic_found = false -%}
+{%- assign title_terms = include.post.slug | downcase -%}
+{%- for topic in site.data.blog_topics -%}
+  {%- assign topic_matches = topic.match | split: ',' -%}
+  {%- for term in topic_matches -%}
+    {%- if title_terms contains term -%}
+      {%- assign topic_id = topic.id -%}
+      {%- assign topic_found = true -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if topic_found -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- unless topic_found -%}
+{%- for topic in site.data.blog_topics -%}
+  {%- assign topic_matches = topic.match | split: ',' -%}
+  {%- for term in topic_matches -%}
+    {%- if topic_terms contains term -%}
+      {%- assign topic_id = topic.id -%}
+      {%- assign topic_found = true -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if topic_found -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- endunless -%}
+{%- if include.post.blog_topic -%}{%- assign topic_id = include.post.blog_topic -%}{%- endif -%}
+{{- topic_id -}}

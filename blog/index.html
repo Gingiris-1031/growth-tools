@@ -62,8 +62,17 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
   <div>{% include blog-topic-links.html %}</div>
 </nav>
 <!-- Tag Filter -->
+<nav class="blog-primary-topics" aria-label="文章主题 / Article topics">
+  <h2>浏览文章主题 / Browse topics</h2>
+  <div class="tag-filter">
+    <button type="button" class="topic-btn active" data-topic="all" aria-pressed="true">全部 / All <span></span></button>
+    {% for topic in site.data.blog_topics %}
+    <button type="button" class="topic-btn" data-topic="{{ topic.id }}" aria-pressed="false">{{ topic.label }} <span></span></button>
+    {% endfor %}
+  </div>
+</nav>
 <details class="blog-topic-filter">
-<summary>按主题筛选 / Filter by topic</summary>
+<summary>更多标签 / More specific tags</summary>
 <div class="tag-filter" id="tagFilter" role="group" aria-label="按主题筛选文章">
   <button class="tag-btn active" data-tag="all" aria-pressed="true">全部</button>
   {% assign sorted_tags = all_tags | sort %}
@@ -82,6 +91,7 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
     {% assign reading_time = words | divided_by: 200 | plus: 1 %}
     <a href="{{ post.url | prepend: site.baseurl }}"
        class="featured-card post-item"
+       data-topic="{% include blog-topic-id.html post=post %}"
        data-language="{{ post.lang | default: 'en' }}"
        data-tags="{{ post.tags | join: ',' }}">
       <div class="featured-card-inner">
@@ -112,7 +122,7 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
     {% for post in regular_posts %}
     {% assign words = post.content | number_of_words %}
     {% assign reading_time = words | divided_by: 200 | plus: 1 %}
-    <article class="post-card post-item" data-language="{{ post.lang | default: 'en' }}" data-tags="{{ post.tags | join: ',' }}">
+    <article class="post-card post-item" data-topic="{% include blog-topic-id.html post=post %}" data-language="{{ post.lang | default: 'en' }}" data-tags="{{ post.tags | join: ',' }}">
       <a href="{{ post.url | prepend: site.baseurl }}">
         <div class="post-card-meta">
           <time class="post-date">{{ post.date | date: "%Y-%m-%d" }}</time>
@@ -147,6 +157,24 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
   var languages = blog.querySelectorAll('.language-btn');
   var activeLanguage = 'en';
   var activeTag = 'all';
+  var topics = blog.querySelectorAll('.topic-btn');
+  var activeTopic = 'all';
+
+  function syncControls() {
+    [[languages, 'language', activeLanguage], [topics, 'topic', activeTopic], [buttons, 'tag', activeTag]].forEach(function (group) {
+      group[0].forEach(function (button) {
+        var selected = button.dataset[group[1]] === group[2];
+        button.classList.toggle('active', selected);
+        button.setAttribute('aria-pressed', String(selected));
+      });
+    });
+  }
+
+  function saveFilter() {
+    var state = new URLSearchParams({lang: activeLanguage, topic: activeTopic});
+    if (activeTag !== 'all') state.set('tag', activeTag);
+    history.replaceState(null, '', location.pathname + location.search + '#' + state.toString());
+  }
 
   function applyFilters() {
     var visible = 0;
@@ -154,6 +182,7 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
     items.forEach(function (item) {
       var tags = item.dataset.tags || '';
       var show = item.dataset.language === activeLanguage &&
+        (activeTopic === 'all' || item.dataset.topic === activeTopic) &&
         (activeTag === 'all' || tags.split(',').indexOf(activeTag) !== -1);
       item.style.display = show ? '' : 'none';
       if (show) {
@@ -165,12 +194,21 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
     noResults.style.display = visible === 0 ? '' : 'none';
     document.getElementById('languageCount').textContent =
       ({en: 'English', ja: '日本語', ko: '한국어'})[activeLanguage] + ' · ' + visible + ' 篇 / articles';
+    topics.forEach(function (button) {
+      var count = Array.from(items).filter(function (item) {
+        return item.dataset.language === activeLanguage && (button.dataset.topic === 'all' || item.dataset.topic === button.dataset.topic);
+      }).length;
+      button.querySelector('span').textContent = '(' + count + ')';
+      button.disabled = count === 0;
+    });
+    syncControls();
   }
 
   languages.forEach(function (btn) {
     btn.addEventListener('click', function () {
       activeLanguage = btn.dataset.language;
       activeTag = 'all';
+      activeTopic = 'all';
       languages.forEach(function (b) {
         b.classList.toggle('active', b === btn);
         b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
@@ -180,6 +218,7 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
         b.setAttribute('aria-pressed', b.dataset.tag === 'all' ? 'true' : 'false');
       });
       applyFilters();
+      saveFilter();
     });
   });
 
@@ -196,8 +235,25 @@ description: 出海增长经验分享、工具测评、SEO/GEO 策略
       btn.setAttribute('aria-pressed', 'true');
 
       applyFilters();
+      saveFilter();
     });
   });
-  applyFilters();
+  topics.forEach(function (button) {
+    button.addEventListener('click', function () {
+      activeTopic = button.dataset.topic;
+      activeTag = 'all';
+      applyFilters();
+      saveFilter();
+    });
+  });
+  function restoreFilter() {
+    var state = new URLSearchParams(location.hash.slice(1));
+    activeLanguage = ['en', 'ja', 'ko'].includes(state.get('lang')) ? state.get('lang') : 'en';
+    activeTopic = Array.from(topics).some(function (b) { return b.dataset.topic === state.get('topic'); }) ? state.get('topic') : 'all';
+    activeTag = Array.from(buttons).some(function (b) { return b.dataset.tag === state.get('tag'); }) ? state.get('tag') : 'all';
+    applyFilters();
+  }
+  window.addEventListener('hashchange', restoreFilter);
+  restoreFilter();
 })();
 </script>

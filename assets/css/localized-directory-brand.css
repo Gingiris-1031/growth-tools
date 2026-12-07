@@ -1,0 +1,65 @@
+/* JA/KO adaptations; colors and shared components come from tools-brand.css. */
+.localized-directory:lang(ja) {
+  --locale-sans: "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --locale-display: "Gingiris Display", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+.localized-directory:lang(ko) {
+  --locale-sans: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --locale-display: "Gingiris Display", "AppleMyungjo", "Batang", serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.gingiris-directory.localized-directory {
+  font-family: Inter, var(--locale-sans);
+}
+.localized-directory :is(.hero-title, #categoryTitle, .tool-name, .header-links,
+  .logo-sub, .stats-banner, .footer, .category-item) {
+  font-family: var(--locale-display);
+}
+.localized-directory :is(.tool-desc, .tool-category, .tool-count, .filter-btn,
+  .price-tag, .tool-link, input, button) {
+  font-family: Inter, var(--locale-sans);
+}
+.localized-directory .hero-title { line-height: 1.4; }
+.localized-directory .lang-banner {
+  background: var(--surface-hover);
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
+  line-height: 1.8;
+}
+.localized-directory .lang-banner a { color: var(--accent); }
+.localized-directory .lang-banner a:hover { color: var(--text); }
+.localized-directory .header { height: auto; }
+.localized-directory .header-inner { flex-wrap: wrap; padding: 12px 0; }
+.localized-directory .logo-img { height: 26px; }
+.localized-directory .search-box { min-width: 160px; max-width: 500px; }
+.localized-directory .header-links {
+  order: 3;
+  flex: 1 0 100%;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-left: 0;
+}
+.localized-directory .header-links a { font-size: 16px; white-space: normal; }
+.localized-directory .header-links .submit-btn {
+  background: var(--accent) !important;
+  color: var(--surface) !important;
+  border-color: var(--accent);
+  font-weight: 400 !important;
+}
+.localized-directory .theme-toggle { margin-left: auto; }
+.localized-directory .sidebar { top: 164px; }
+.localized-directory #tools { scroll-margin-top: 164px; }
+.localized-directory .tool-name { flex-wrap: wrap; }
+.localized-directory .tool-footer { gap: 12px; flex-wrap: wrap; }
+.localized-directory .tool-link:hover { color: var(--text); }
+.localized-directory .guide-banner a:hover { color: var(--text); }
+@media (max-width: 768px) {
+  .localized-directory .main { grid-template-columns: minmax(0, 1fr); padding: 20px 16px 0; }
+  .localized-directory .header-inner { padding: 0; }
+  .localized-directory .header-links { order: 4; }
+  .localized-directory .header-links a { font-size: 14px; }
+  .localized-directory .header-links .submit-btn { font-size: 14px; }
+  .localized-directory .stats-banner { padding: 22px 18px; }
+  .localized-directory #tools { scroll-margin-top: 12px; }
+}

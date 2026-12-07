@@ -1,0 +1,18 @@
+- id: open-source
+  label: 开源与开发者增长 / Open-source growth
+  match: github,opensource,open-source,devrel,developer,community
+- id: launches
+  label: 产品发布 / Product launches
+  match: producthunt,product-hunt,hackernews,hacker-news,launch,go-to-market
+- id: search
+  label: SEO、GEO 与应用增长 / Search & app growth
+  match: seo,geo,aso,app-store,appstore
+- id: research
+  label: 用户与竞品研究 / Customer & competitor research
+  match: interview,research,competitor,competitive,social-listening
+- id: content
+  label: 内容与渠道 / Content & channels
+  match: content,kol,influencer,reddit,email,social,brand
+- id: business
+  label: SaaS 与商业增长 / SaaS & business growth
+  match: saas,b2b,plg,growth,startup,marketing
