@@ -24,7 +24,6 @@
     <meta name="twitter:creator" content="@WeiYipei">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <script type="application/ld+json">
     {
@@ -57,26 +56,26 @@
 <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     :root {
-        --bg: #f8f7f4; --surface: #ffffff; --surface-hover: #f3f2ef;
-        --border: #e8e6e1; --border-hover: #c8c5be;
-        --text: #1a1a1a; --text-secondary: #6b6860; --text-muted: #9b9890;
-        --accent: #E8590C; --accent-hover: #C2410C;
-        --accent-light: #FFF7ED; --accent-mid: #FB923C;
+        --bg: #fff; --surface: #ffffff; --surface-hover: #fff;
+        --border: rgba(0,0,0,.16); --border-hover: rgba(0,0,0,.2);
+        --text: #000; --text-secondary: rgba(0,0,0,.66); --text-muted: rgba(0,0,0,.66);
+        --accent: #000; --accent-hover: #000;
+        --accent-light: rgba(192,214,150,.32); --accent-mid: #000;
         --shadow-sm: 0 1px 3px rgba(0,0,0,0.06); --shadow-md: 0 4px 12px rgba(0,0,0,0.07);
     }
     [data-theme="dark"] {
-        --bg: #0f172a; --surface: #1e293b; --surface-hover: #334155;
-        --border: #334155; --border-hover: #475569;
-        --text: #f8fafc; --text-secondary: #94a3b8; --text-muted: #64748b;
-        --accent-light: rgba(232,89,12,0.1);
+        --bg: #000; --surface: #000; --surface-hover: #000;
+        --border: rgba(255,255,255,.18); --border-hover: rgba(255,255,255,.28);
+        --text: #fff; --text-secondary: rgba(255,255,255,.62); --text-muted: rgba(255,255,255,.62);
+        --accent-light: rgba(0,0,0,0.1);
         --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --shadow-md: 0 4px 12px rgba(0,0,0,0.35);
     }
     body { font-family: 'Inter', -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { color: var(--accent-hover); }
 
-    .header { background: rgba(248,247,244,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 24px; height: 56px; position: sticky; top: 0; z-index: 100; }
-    [data-theme="dark"] .header { background: rgba(15,23,42,0.92); }
+    .header { background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 24px; height: 56px; position: sticky; top: 0; z-index: 100; }
+    [data-theme="dark"] .header { background: rgba(0,0,0,0.92); }
     .header-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 100%; }
     .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; flex-shrink: 0; }
     .logo-img { height: 24px; width: auto; }
@@ -91,7 +90,7 @@
 
     .container { max-width: 800px; margin: 0 auto; padding: 48px 24px; }
     .hero { text-align: center; margin-bottom: 48px; }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--accent-light); border: 1px solid rgba(232,89,12,0.25); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 20px; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--accent-light); border: 1px solid rgba(0,0,0,0.25); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 20px; }
     .hero h1 { font-size: 36px; font-weight: 800; margin-bottom: 16px; letter-spacing: -0.5px; line-height: 1.2; }
     .hero p { font-size: 18px; color: var(--text-secondary); max-width: 560px; margin: 0 auto; }
 
@@ -144,8 +143,8 @@
     .score-label { font-size: 12px; fill: var(--text-muted); }
     .severity-badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 600; margin-top: 8px; }
     .severity-critical { background: rgba(239,68,68,0.1); color: #ef4444; border: 1px solid rgba(239,68,68,0.3); }
-    .severity-risk { background: rgba(234,179,8,0.1); color: #eab308; border: 1px solid rgba(234,179,8,0.3); }
-    .severity-healthy { background: rgba(34,197,94,0.1); color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+    .severity-risk { background: rgba(0,0,0,0.1); color: #000; border: 1px solid rgba(0,0,0,0.3); }
+    .severity-healthy { background: rgba(192,214,150,0.1); color: #000; border: 1px solid rgba(192,214,150,0.3); }
 
     .tags { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 16px 0; }
     .tag { padding: 4px 12px; border-radius: 20px; font-size: 12px; background: var(--surface-hover); border: 1px solid var(--border); color: var(--text-secondary); }
@@ -160,7 +159,7 @@
     .action-section { margin-top: 32px; }
     .action-section h2 { font-size: 20px; font-weight: 700; margin-bottom: 16px; }
     .action-card { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 12px; }
-    .action-num { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent-light); color: var(--accent); font-weight: 700; font-size: 13px; margin-right: 12px; border: 1px solid rgba(232,89,12,0.2); }
+    .action-num { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent-light); color: var(--accent); font-weight: 700; font-size: 13px; margin-right: 12px; border: 1px solid rgba(0,0,0,0.2); }
     .action-title { font-weight: 600; font-size: 15px; display: inline; }
     .action-desc { color: var(--text-secondary); font-size: 14px; margin: 8px 0; }
     .action-remedy { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
@@ -168,15 +167,15 @@
     .skills-section { margin-top: 32px; }
     .skills-section h2 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
     .skills-section .desc { color: var(--text-secondary); font-size: 14px; margin-bottom: 16px; }
-    .code-block { background: #1e293b; border-radius: 10px; padding: 16px 20px; overflow-x: auto; }
-    [data-theme="dark"] .code-block { background: #0f172a; border: 1px solid var(--border); }
-    .code-block pre { font-family: 'SF Mono', 'Fira Code', monospace; font-size: 13px; color: #a5f3fc; white-space: pre; line-height: 1.8; }
+    .code-block { background: #000; border-radius: 10px; padding: 16px 20px; overflow-x: auto; }
+    [data-theme="dark"] .code-block { background: #000; border: 1px solid var(--border); }
+    .code-block pre { font-family: 'SF Mono', 'Fira Code', monospace; font-size: 13px; color: #fff; white-space: pre; line-height: 1.8; }
     .code-note { font-size: 12px; color: var(--text-muted); margin-top: 10px; }
 
     .cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; }
     @media (max-width: 600px) { .cta-grid { grid-template-columns: 1fr; } }
     .cta-card { border-radius: 14px; padding: 28px; text-align: center; }
-    .cta-primary { background: var(--accent-light); border: 1px solid rgba(232,89,12,0.25); }
+    .cta-primary { background: var(--accent-light); border: 1px solid rgba(0,0,0,0.25); }
     .cta-secondary { background: var(--surface-hover); border: 1px solid var(--border); }
     .cta-card h3 { font-size: 17px; font-weight: 700; margin: 12px 0 8px; }
     .cta-card p { font-size: 13px; color: var(--text-secondary); margin-bottom: 16px; }
@@ -209,6 +208,7 @@
     @keyframes cardIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
 </style>
 <link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
 </head>
 <body>
 
@@ -216,7 +216,7 @@
 <header class="header">
   <div class="header-inner">
     <a href="https://tools.gingiris.com/" class="logo">
-      <img src="https://gingiris.com/brand/logo-primary.webp" alt="Gingiris" class="logo-img">
+      <img src="/assets/images/brand/gingiris-logo-color.svg" alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg" alt="" aria-hidden="true" class="logo-img vis-logo-dark">
       <div class="logo-divider"></div>
       <span class="logo-sub">Growth Diagnostic</span>
     </a>

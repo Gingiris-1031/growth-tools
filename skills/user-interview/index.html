@@ -14,7 +14,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tools.gingiris.com/skills/user-interview/">
 <meta property="og:title" content="User Research and Cold-Start Playbook">
@@ -157,11 +157,11 @@
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   :root {
-    --bg:#f8f7f4; --surface:#ffffff; --surface-hover:#f3f2ef;
-    --border:#e8e6e1; --border-hover:#c8c5be;
-    --text:#1a1a1a; --text-secondary:#6b6860; --text-muted:#9b9890;
-    --accent:#16a34a; --accent-hover:#15803d;
-    --code-bg:#1f2937; --code-text:#e5e7eb;
+    --bg:#fff; --surface:#ffffff; --surface-hover:#fff;
+    --border:rgba(0,0,0,.16); --border-hover:rgba(0,0,0,.2);
+    --text:#000; --text-secondary:rgba(0,0,0,.66); --text-muted:rgba(0,0,0,.66);
+    --accent:#000; --accent-hover:#000;
+    --code-bg:#000; --code-text:#fff;
   }
   body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased; }
   .container { max-width:1200px; margin:0 auto; padding:0 24px; }
@@ -184,9 +184,9 @@
   .hero .tag-line { font-size:18px; color:var(--text-secondary); margin:0 auto 28px; max-width:660px; }
   .usage-command { white-space:pre-wrap; overflow-wrap:anywhere; padding:16px; border:1px solid var(--border); border-radius:8px; }
   .meta-install { display:inline-flex; align-items:center; gap:10px; background:var(--code-bg); color:var(--code-text); font-family:'JetBrains Mono',monospace; font-size:15px; padding:12px 14px 12px 20px; border-radius:8px; }
-  .meta-install b { color:#4ade80; font-weight:500; }
-  .copy-btn { background:transparent; border:1px solid #374151; color:var(--code-text); font:inherit; font-size:13px; padding:5px 11px; border-radius:6px; cursor:pointer; transition:background .15s; }
-  .copy-btn:hover { background:#374151; }
+  .meta-install b { color:#000; font-weight:500; }
+  .copy-btn { background:transparent; border:1px solid #000; color:var(--code-text); font:inherit; font-size:13px; padding:5px 11px; border-radius:6px; cursor:pointer; transition:background .15s; }
+  .copy-btn:hover { background:#000; }
   .copy-btn.copied { background:var(--accent); border-color:var(--accent); }
   .credentials { font-size:14px; color:var(--text-muted); margin-top:14px; }
   .credentials strong { color:var(--accent); }
@@ -201,7 +201,7 @@
   .stats tr:last-child td { border-bottom:none; }
   .stats td.v { text-align:right; font-weight:700; }
   /* Key takeaways */
-  .takeaways { background:#f0fdf4; border:1px solid #bbf7d0; border-left:4px solid var(--accent); border-radius:10px; padding:20px 24px; margin-top:8px; }
+  .takeaways { background:rgba(192,214,150,.32); border:1px solid rgba(0,0,0,.16); border-left:4px solid var(--accent); border-radius:10px; padding:20px 24px; margin-top:8px; }
   .takeaways h2 { font-size:15px; text-transform:uppercase; letter-spacing:0.04em; color:var(--accent-hover); margin-bottom:10px; }
   .takeaways ul { margin:0; padding-left:20px; }
   .takeaways li { font-size:15.5px; color:var(--text); padding:5px 0; line-height:1.55; }
@@ -251,6 +251,7 @@
   }
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-QKPQFJD1FH");</script>
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
 </head>
 <body>
   <nav class="site-nav">
@@ -300,7 +301,7 @@
     <section>
       <h2>What this is</h2>
       <p class="body">Plan interviews, Beta tasks and cohort follow-up around observed behavior and adoption barriers. 围绕真实行为与采用障碍，设计访谈、Beta 任务和冷启动用户回访。</p>
-      <p class="body" style="border-left:3px solid #f59e0b;padding-left:12px;margin-top:12px;">Historical case metrics are context, not universal activation or payment benchmarks.</p>
+      <p class="body" style="border-left:3px solid #c0d696;padding-left:12px;margin-top:12px;">Historical case metrics are context, not universal activation or payment benchmarks.</p>
     </section>
 
     <section>
@@ -313,12 +314,12 @@
       </tbody></table></div>
     </section>
 
-<section class="gingiris-open-source-cta" aria-label="Support Gingiris Skills" style="margin:28px 0;padding:26px;background:#f5f8ef;color:#171c15;border:1px solid #c0d696;border-radius:16px;text-align:left">
+<section class="gingiris-open-source-cta" aria-label="Support Gingiris Skills" style="margin:28px 0;padding:26px;background:rgba(192,214,150,.32);color:#000;border:1px solid #c0d696;border-radius:16px;text-align:left">
 <img src="/assets/images/brand/gingiris-wordmark.svg" alt="Gingiris" width="180" style="max-width:100%;height:auto">
 <h2 style="font-size:24px;margin:18px 0 10px">Make your next move.</h2>
 <p>Try one skill on a real task. If it helps, a GitHub star is always welcome.</p>
 <p>带着一个真实问题试用。觉得有帮助，欢迎点个 Star，也欢迎分享使用反馈。</p>
-<p style="display:flex;flex-wrap:wrap;gap:12px"><a href="https://github.com/Gingiris-1031/gingiris-skills" style="padding:10px 16px;background:#c0d696;color:#171c15;border-radius:8px;font-weight:600">Star on GitHub</a><a href="https://gingiris.com" style="padding:10px 16px;color:#171c15;text-decoration:underline">Meet Gingiris</a></p>
+<p style="display:flex;flex-wrap:wrap;gap:12px"><a href="https://github.com/Gingiris-1031/gingiris-skills" style="padding:10px 16px;background:#c0d696;color:#000;border-radius:8px;font-weight:600">Star on GitHub</a><a href="https://gingiris.com" style="padding:10px 16px;color:#000;text-decoration:underline">Meet Gingiris</a></p>
 </section>
 <section id="try-and-install"><h2>Browse, try or install</h2>
       <p class="body">Run these commands in a terminal with Node.js/npm. Give the business task to your AI assistant afterwards. 在终端浏览或安装，再到助手中提交任务。</p>

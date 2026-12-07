@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     <link rel="apple-touch-icon" href="../apple-touch-icon.svg">
-    <meta name="theme-color" content="#16a34a">
+    <meta name="theme-color" content="#ffffff">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>오픈소스 성장 도구 모음 | 100+ Growth Tools — Gingiris 한국어판</title>
@@ -31,34 +31,33 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
-            --bg: #f8f7f4;
+            --bg: #fff;
             --surface: #ffffff;
-            --surface-hover: #f3f2ef;
-            --border: #e8e6e1;
-            --border-hover: #c8c5be;
-            --text: #1a1a1a;
-            --text-secondary: #6b6860;
-            --text-muted: #9b9890;
-            --green: #16a34a;
-            --green-light: #dcfce7;
-            --green-mid: #4ade80;
-            --blue: #5a9ab5;
-            --blue-light: #eaf4f8;
-            --accent: #16a34a;
-            --accent-hover: #15803d;
-            --accent-bg: #dcfce7;
-            --price-free-bg: #dcfce7;
-            --price-free-text: #166534;
-            --price-freemium-bg: #eaf4f8;
-            --price-freemium-text: #2e7da0;
-            --price-paid-bg: #fef3e8;
-            --price-paid-text: #c06a1a;
+            --surface-hover: #fff;
+            --border: rgba(0,0,0,.16);
+            --border-hover: rgba(0,0,0,.2);
+            --text: #000;
+            --text-secondary: rgba(0,0,0,.66);
+            --text-muted: rgba(0,0,0,.66);
+            --green: #000;
+            --green-light: rgba(192,214,150,.32);
+            --green-mid: #000;
+            --blue: #000;
+            --blue-light: rgba(176,213,223,.32);
+            --accent: #000;
+            --accent-hover: #000;
+            --accent-bg: rgba(192,214,150,.32);
+            --price-free-bg: rgba(192,214,150,.32);
+            --price-free-text: #000;
+            --price-freemium-bg: rgba(176,213,223,.32);
+            --price-freemium-text: #000;
+            --price-paid-bg: rgba(192,214,150,.32);
+            --price-paid-text: #000;
             --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
             --shadow-md: 0 4px 12px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.04);
             --shadow-lg: 0 8px 24px rgba(0,0,0,0.09), 0 3px 8px rgba(0,0,0,0.05);
@@ -76,7 +75,7 @@
 
         /* Language banner */
         .lang-banner {
-            background: linear-gradient(90deg, #052e16, #14532d);
+            background: linear-gradient(90deg, #000, #000);
             color: rgba(255,255,255,0.9);
             text-align: center;
             padding: 8px 16px;
@@ -84,18 +83,18 @@
             font-weight: 500;
         }
         .lang-banner a {
-            color: #86efac;
+            color: #000;
             font-weight: 600;
             margin-left: 8px;
         }
-        .lang-banner a:hover { color: #bbf7d0; }
+        .lang-banner a:hover { color: #fff; }
 
         /* Header */
         .header {
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(248, 247, 244, 0.92);
+            background: rgba(255,255,255,0.92);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border);
@@ -154,7 +153,7 @@
         }
 
         .search-box input:focus {
-            border-color: #4ade80;
+            border-color: #c0d696;
             box-shadow: 0 0 0 3px rgba(74,222,128,0.15);
         }
 
@@ -180,7 +179,7 @@
         .submit-btn {
             background: var(--accent-bg) !important;
             color: var(--accent) !important;
-            border: 1px solid rgba(22,163,74,0.2);
+            border: 1px solid rgba(192,214,150,0.2);
             font-weight: 600 !important;
         }
 
@@ -261,7 +260,7 @@
         }
 
         .category-item.active .category-count {
-            background: rgba(22,163,74,0.15);
+            background: rgba(192,214,150,0.15);
             color: var(--accent);
         }
 
@@ -316,34 +315,34 @@
         .hero {
             position: relative;
             background:
-                radial-gradient(1100px 520px at 85% -20%, rgba(22,163,74,0.28), rgba(11,15,14,0) 55%),
-                linear-gradient(158deg, #0b0f0e 0%, #0e1512 100%);
-            border-bottom: 1px solid rgba(74,222,128,0.18);
+                radial-gradient(1100px 520px at 85% -20%, rgba(192,214,150,0.28), rgba(0,0,0,0) 55%),
+                linear-gradient(158deg, #000 0%, #000 100%);
+            border-bottom: 1px solid rgba(192,214,150,0.18);
             overflow: hidden;
         }
         .hero-inner { max-width: 1400px; margin: 0 auto; padding: 60px 24px 52px; }
         .hero-eyebrow {
             display: inline-flex; align-items: center; gap: 8px;
             font-size: 12px; font-weight: 700; letter-spacing: 0.18em;
-            color: #4ade80; text-transform: uppercase; margin-bottom: 18px;
+            color: #000; text-transform: uppercase; margin-bottom: 18px;
         }
         .hero-dot {
             width: 8px; height: 8px; border-radius: 3px;
-            background: #16a34a; box-shadow: 0 0 12px rgba(74,222,128,0.85);
+            background: #000; box-shadow: 0 0 12px rgba(74,222,128,0.85);
         }
         .hero-title {
             font-size: clamp(32px, 5vw, 54px); font-weight: 800;
             line-height: 1.12; letter-spacing: -0.02em;
-            color: #f6faf8; max-width: 820px; margin-bottom: 18px;
+            color: #fff; max-width: 820px; margin-bottom: 18px;
         }
         .hero-accent {
-            background: linear-gradient(90deg, #4ade80, #16a34a);
+            background: linear-gradient(90deg, #c0d696, #000);
             -webkit-background-clip: text; background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         .hero-sub {
             font-size: clamp(15px, 2vw, 19px); line-height: 1.6;
-            color: #9fb3a8; max-width: 640px; margin-bottom: 28px;
+            color: rgba(0,0,0,.62); max-width: 640px; margin-bottom: 28px;
         }
         .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
         .hero-btn {
@@ -352,21 +351,21 @@
             transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
         }
         .hero-btn-primary {
-            background: linear-gradient(135deg, #16a34a, #15803d);
+            background: linear-gradient(135deg, #000, #000);
             color: #fff; box-shadow: 0 6px 20px rgba(22,163,74,0.35);
         }
         .hero-btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 26px rgba(22,163,74,0.45); }
         .hero-btn-ghost {
-            background: rgba(255,255,255,0.06); color: #e8f5e9;
+            background: rgba(255,255,255,0.06); color: #fff;
             border: 1px solid rgba(255,255,255,0.14);
         }
         .hero-btn-ghost:hover { background: rgba(255,255,255,0.12); }
         .hero-trust {
             display: flex; align-items: center; gap: 16px;
-            font-size: 14px; color: #7c8f84; flex-wrap: wrap;
+            font-size: 14px; color: rgba(0,0,0,.66); flex-wrap: wrap;
         }
-        .hero-trust strong { color: #d6e8dd; font-weight: 700; }
-        .hero-trust-sep { width: 4px; height: 4px; border-radius: 50%; background: rgba(124,143,132,0.55); }
+        .hero-trust strong { color: #fff; font-weight: 700; }
+        .hero-trust-sep { width: 4px; height: 4px; border-radius: 50%; background: rgba(0,0,0,0.55); }
         @media (max-width: 600px) {
             .hero-inner { padding: 42px 18px 36px; }
             .hero-actions { gap: 10px; }
@@ -374,7 +373,7 @@
         }
 
         .stats-banner {
-            background: linear-gradient(135deg, #052e16 0%, #14532d 50%, #166534 100%);
+            background: linear-gradient(135deg, #000 0%, #000 50%, #000 100%);
             border-radius: 12px;
             padding: 20px 24px;
             margin-bottom: 20px;
@@ -431,7 +430,7 @@
             display: block;
             font-size: 20px;
             font-weight: 800;
-            color: #86efac;
+            color: #000;
             letter-spacing: -0.5px;
         }
 
@@ -576,28 +575,28 @@
 
         /* Dark mode */
         [data-theme="dark"] {
-            --bg: #111110;
-            --surface: #1c1c1a;
-            --surface-hover: #242422;
-            --border: #2a2a27;
-            --border-hover: #3a3a36;
-            --text: #f0ede8;
-            --text-secondary: #9b9890;
-            --text-muted: #6b6860;
-            --green-light: rgba(74,222,128,0.12);
-            --accent-bg: rgba(22,163,74,0.15);
-            --price-free-bg: rgba(22,163,74,0.15);
-            --price-freemium-bg: rgba(90,154,181,0.15);
-            --price-paid-bg: rgba(192,106,26,0.15);
+            --bg: #000;
+            --surface: #000;
+            --surface-hover: #000;
+            --border: rgba(255,255,255,.18);
+            --border-hover: rgba(255,255,255,.18);
+            --text: #fff;
+            --text-secondary: rgba(255,255,255,.62);
+            --text-muted: rgba(255,255,255,.62);
+            --green-light: rgba(192,214,150,0.12);
+            --accent-bg: rgba(192,214,150,0.15);
+            --price-free-bg: rgba(192,214,150,0.15);
+            --price-freemium-bg: rgba(176,213,223,0.15);
+            --price-paid-bg: rgba(0,0,0,0.15);
         }
 
-        [data-theme="dark"] .header { background: rgba(17,17,16,0.92); }
+        [data-theme="dark"] .header { background: rgba(0,0,0,0.92); }
         [data-theme="dark"] .search-box input { color: var(--text); }
 
         /* Guide banner */
         .guide-banner {
             background: var(--accent-bg);
-            border: 1px solid rgba(22,163,74,0.2);
+            border: 1px solid rgba(192,214,150,0.2);
             border-radius: 8px;
             padding: 10px 16px;
             margin-bottom: 16px;
@@ -666,6 +665,7 @@
       gtag('js', new Date());
       gtag('config', 'G-QKPQFJD1FH');
     </script>
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
 </head>
 <body class="gingiris-directory localized-directory">
 
@@ -681,9 +681,10 @@
 <header class="header">
     <div class="header-inner">
         <a href="/ko/" class="logo">
-            <img src="https://gingiris.com/brand/logo-primary.webp"
+            <img src="/assets/images/brand/gingiris-logo-color.svg"
                  onerror="this.onerror=null;this.style.display='none'"
-                 alt="Gingiris" class="logo-img">
+                 alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg"
+                 alt="" aria-hidden="true" class="logo-img vis-logo-dark">
             <span class="logo-divider"></span>
             <span class="logo-sub">성장 도구 모음</span>
         </a>

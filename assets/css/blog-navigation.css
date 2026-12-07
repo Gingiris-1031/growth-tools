@@ -1,9 +1,9 @@
 .blog-nav-menu { position: relative; }
-.blog-nav-menu summary { cursor: pointer; padding: 10px 12px; border-radius: 999px; background: #c0d696; color: #1e2a2d; list-style: none; }
+.blog-nav-menu summary { cursor: pointer; padding: 10px 12px; border-radius: 999px; background: #c0d696; color: #000; list-style: none; }
 .blog-nav-menu summary::-webkit-details-marker { display: none; }
 .blog-nav-menu > div { position: absolute; top: calc(100% + 8px); left: 0; z-index: 100; width: min(320px, 85vw); padding: 12px; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); box-shadow: 0 14px 32px #1e2a2d18; }
 .blog-nav-menu > div a, .footer-blog-topics > a { display: block; padding: 9px 10px; white-space: normal; font-size: 15px; }
-.blog-nav-menu summary:focus-visible { outline: 3px solid #557628; outline-offset: 3px; }
+.blog-nav-menu summary:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
 .blog-topic-hubs { margin: 24px 0; padding: 24px; border: 1px solid var(--border); border-radius: 22px; background: var(--surface); }
 .blog-topic-hubs h2 { font-size: 24px; font-weight: 400; margin-bottom: 12px; }
 .blog-topic-hubs p { color: var(--text-secondary); font-size: 16px; margin-bottom: 16px; }

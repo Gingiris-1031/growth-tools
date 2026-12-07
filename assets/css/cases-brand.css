@@ -1,16 +1,16 @@
 /* Shared case-directory and case-detail brand layer. No text clamping. */
 @font-face { font-family: "Gingiris Cases Display"; src: url("../fonts/JosefinSlab-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 :is(.cases-page, .case-directory) {
-  --bg: #faf9f5; --surface: #fff; --surface-hover: #eef5f2;
-  --border: #253336; --border-hover: #415f2a; --text: #1e2a2d;
-  --text-secondary: #52676b; --text-muted: #52676b; --secondary: #52676b; --muted: #52676b;
-  --accent: #415f2a; --accent-hover: #314b20; --accent-dark: #415f2a; --accent-soft: #edf3e3;
+  --bg: #fff; --surface: #fff; --surface-hover: #fff;
+  --border: #000; --border-hover: #000; --text: #000;
+  --text-secondary: rgba(0,0,0,.66); --text-muted: rgba(0,0,0,.66); --secondary: rgba(0,0,0,.66); --muted: rgba(0,0,0,.66);
+  --accent: #000; --accent-hover: #000; --accent-dark: #000; --accent-soft: rgba(192,214,150,.32);
   background: var(--bg); color: var(--text); font: 400 16px/1.8 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
   overflow-wrap: anywhere; margin: 0;
 }
 :is(.cases-page, .case-directory) * { box-sizing: border-box; }
 :is(.cases-page, .case-directory) a { text-underline-offset: 4px; }
-:is(.cases-page, .case-directory) :is(a, button, summary):focus-visible { outline: 3px solid #557628; outline-offset: 4px; }
+:is(.cases-page, .case-directory) :is(a, button, summary):focus-visible { outline: 3px solid #000; outline-offset: 4px; }
 :is(.cases-page, .case-directory) .skip-link { position: absolute; top: -160px; left: 16px; padding: 12px 18px; z-index: 50; background: #fff; border: 1px solid var(--border); border-radius: 12px; }
 :is(.cases-page, .case-directory) .skip-link:focus { top: 12px; }
 :is(.cases-page, .case-directory) .container { width: 100%; max-width: 1180px; padding-inline: 24px; margin-inline: auto; }
@@ -25,7 +25,7 @@
 :is(.cases-page, .case-directory) .crumbs { padding-top: 24px; line-height: 1.8; color: var(--text-secondary); }
 :is(.cases-page, .case-directory) .hero { text-align: left; padding: 32px 24px 8px; }
 :is(.cases-page, .case-directory) .hero > .container { padding: clamp(24px, 4vw, 44px); border: 1px solid var(--border); border-radius: 28px; background: #c0d696; }
-:is(.cases-page, .case-directory) :is(.hero, .case-next, .cta, .cta-block) { --text-secondary: #394b40; --text-muted: #394b40; --secondary: #394b40; --muted: #394b40; }
+:is(.cases-page, .case-directory) :is(.hero, .case-next, .cta, .cta-block) { --text-secondary: #000; --text-muted: #000; --secondary: #000; --muted: #000; }
 :is(.cases-page, .case-directory) :is(h1, h2, h3) { font-family: "Gingiris Cases Display", "PingFang SC", "Microsoft YaHei", serif; font-weight: 400; line-height: 1.4; letter-spacing: 0; }
 :is(.cases-page, .case-directory) .hero h1 { font-size: clamp(28px, 3.5vw, 40px); line-height: 1.35; letter-spacing: 0; margin: 0 0 18px; font-weight: 400; }
 :is(.cases-page, .case-directory) .hero :is(.tag-line, .lead) { max-width: 780px; margin: 0 0 16px; font-size: 16px; line-height: 1.7; }
@@ -34,7 +34,7 @@
 :is(.cases-page, .case-directory) section { padding-top: 36px; }
 :is(.cases-page, .case-directory) section h2 { font-size: clamp(24px, 3vw, 30px); font-weight: 400; }
 :is(.cases-page, .case-directory) :is(.stats, .takeaways, .case-card, .rel-card, .pn-nav a, .panel, .arch-card, .takeaway, .stat, .evidence) { border: 1px solid var(--border); border-radius: 22px; }
-.cases-page:not(.case-workflow) .takeaways { background: #edf3e3; padding: 24px 28px; }
+.cases-page:not(.case-workflow) .takeaways { background: rgba(192,214,150,.32); padding: 24px 28px; }
 .cases-page .takeaways li { line-height: 1.85; }
 .cases-page .stats { overflow-x: auto; }
 .cases-page .stats table { table-layout: fixed; width: 100%; }
@@ -44,7 +44,7 @@
 .cases-page .metric-note { margin-bottom: 14px; font-size: 14px; color: var(--text-secondary); }
 .cases-page .step > div { min-width: 0; }
 .cases-page .step-d { line-height: 1.9; }
-.cases-page .case-evidence { width: calc(100% - 48px); padding: 24px 28px; margin-top: 28px; background: #edf3e3; border: 1px solid var(--border); border-radius: 22px; }
+.cases-page .case-evidence { width: calc(100% - 48px); padding: 24px 28px; margin-top: 28px; background: rgba(192,214,150,.32); border: 1px solid var(--border); border-radius: 22px; }
 .cases-page .case-evidence h2 { font-size: 23px; margin-bottom: 12px; }
 .cases-page .case-evidence summary { cursor: pointer; font-size: 14px; color: var(--text-secondary); }
 .cases-page .case-evidence p { font-size: 14px; margin: 10px 0 0; }
@@ -70,8 +70,8 @@
 :is(.cases-page, .case-directory) .site-footer { border-top: 1px solid var(--border); margin-top: 48px; line-height: 1.9; }
 :is(.cases-page, .case-directory) .site-footer a { display: inline-block; padding-block: 10px; }
 .case-workflow > main > section.narrow, .case-workflow > main > div.narrow { width: calc(100% - 48px); }
-.case-workflow .results { background: #edf3e3; border: 1px solid var(--border); border-radius: 22px; color: var(--text); }
-.case-workflow .result-row { border-color: #9bbbc2; }
+.case-workflow .results { background: rgba(192,214,150,.32); border: 1px solid var(--border); border-radius: 22px; color: var(--text); }
+.case-workflow .result-row { border-color: rgba(0,0,0,.2); }
 .case-workflow .result-row b { color: var(--accent); }
 .case-workflow .result-row p { color: var(--text); }
 .case-workflow .cta { flex-wrap: wrap; }
@@ -95,9 +95,9 @@
   :is(.cases-page, .case-directory) * { transition: none; }
 }
 [data-case-lang][hidden] { display: none !important; }
-[data-case-switch] { font: inherit; font-size: 14px; min-height: 44px; padding: 8px 14px; border: 1px solid currentColor; border-radius: 999px; color: var(--text, #1e3033); background: var(--bg, #fff); cursor: pointer; }
-[data-case-switch][aria-pressed="true"] { background: #c0d696; color: #172b22; }
-[data-case-switch]:focus-visible { outline: 3px solid #497d8c; outline-offset: 3px; }
+[data-case-switch] { font: inherit; font-size: 14px; min-height: 44px; padding: 8px 14px; border: 1px solid currentColor; border-radius: 999px; color: var(--text, #000); background: var(--bg, #fff); cursor: pointer; }
+[data-case-switch][aria-pressed="true"] { background: #c0d696; color: #000; }
+[data-case-switch]:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
 .case-language-controls { display: flex; gap: 8px; padding-block: 12px; }
 :is(.cases-page, .case-directory) :is(.cta, .cta-block, .case-next) h2 { font-size: 22px; line-height: 1.4; margin: 0 0 14px; }
 :is(.cases-page, .case-directory) :is(.cta, .cta-block, .case-next) p { font-size: 15px; line-height: 1.65; margin: 0 0 14px; }
@@ -107,8 +107,8 @@
 [data-case-lang="zh"] [lang="en"] { display: none !important; }
 [data-case-lang="en"] :is([lang="zh"], [lang="zh-CN"], [data-case-link-lang="zh"]) { display: none !important; }
 /* One primary bundle recommendation; consultation remains a separate purchase. */
-:is(.cases-page, .case-directory) .next-card--bundle { border-top: 4px solid #415f2a; }
-:is(.cases-page, .case-directory) :is(.next-card--consulting, .consulting-secondary) { padding: 14px 0 0; background: transparent; border: 0; border-top: 1px solid #9bbbc2; border-radius: 0; }
+:is(.cases-page, .case-directory) .next-card--bundle { border-top: 4px solid #000; }
+:is(.cases-page, .case-directory) :is(.next-card--consulting, .consulting-secondary) { padding: 14px 0 0; background: transparent; border: 0; border-top: 1px solid rgba(0,0,0,.2); border-radius: 0; }
 :is(.cases-page, .case-directory) .consulting-secondary { margin-top: 20px; }
 :is(.cases-page, .case-directory) .next-card--consulting h3 { font: 500 16px/1.5 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; margin: 0 0 6px; }
 :is(.cases-page, .case-directory) :is(.next-card--consulting, .consulting-secondary) p { font-size: 14px; line-height: 1.6; margin: 0 0 6px; }

@@ -9,7 +9,7 @@
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="{{ site.baseurl }}/favicon.svg">
     <link rel="apple-touch-icon" href="{{ site.baseurl }}/apple-touch-icon.svg">
-    <meta name="theme-color" content="#16a34a">
+    <meta name="theme-color" content="#ffffff">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ resolved_title }}</title>
     <meta name="description" content="{{ meta_description }}">
@@ -155,43 +155,42 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         /* ── Gingiris Design System ── */
         :root {
-            --bg: #f8f7f4;
+            --bg: #fff;
             --surface: #ffffff;
-            --surface-hover: #f3f2ef;
-            --border: #e8e6e1;
-            --border-hover: #c8c5be;
-            --text: #1a1a1a;
-            --text-secondary: #6b6860;
-            --text-muted: #9b9890;
-            --accent: #5a9060;
-            --accent-hover: #4a7a50;
-            --accent-bg: #eef6eb;
-            --green-light: #eef6eb;
-            --green-mid: #8fba7a;
-            --blue-light: #eaf4f8;
-            --blue-mid: #a8ccd8;
+            --surface-hover: #fff;
+            --border: rgba(0,0,0,.16);
+            --border-hover: rgba(0,0,0,.2);
+            --text: #000;
+            --text-secondary: rgba(0,0,0,.66);
+            --text-muted: rgba(0,0,0,.66);
+            --accent: #000;
+            --accent-hover: #000;
+            --accent-bg: rgba(192,214,150,.32);
+            --green-light: rgba(192,214,150,.32);
+            --green-mid: #000;
+            --blue-light: rgba(176,213,223,.32);
+            --blue-mid: #000;
             --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
             --shadow-md: 0 4px 12px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.04);
         }
 
         [data-theme="dark"] {
-            --bg: #111110;
-            --surface: #1c1c1a;
-            --surface-hover: #242422;
-            --border: #2a2a27;
-            --border-hover: #3a3a36;
-            --text: #f0ede8;
-            --text-secondary: #9b9890;
-            --text-muted: #6b6860;
-            --green-light: rgba(143,186,122,0.12);
-            --accent-bg: rgba(90,144,96,0.15);
+            --bg: #000;
+            --surface: #000;
+            --surface-hover: #000;
+            --border: rgba(255,255,255,.18);
+            --border-hover: rgba(255,255,255,.18);
+            --text: #fff;
+            --text-secondary: rgba(255,255,255,.62);
+            --text-muted: rgba(255,255,255,.62);
+            --green-light: rgba(192,214,150,0.12);
+            --accent-bg: rgba(192,214,150,0.15);
             --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
             --shadow-md: 0 4px 12px rgba(0,0,0,0.35);
         }
@@ -213,7 +212,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(248,247,244,0.92);
+            background: rgba(255,255,255,0.92);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border);
@@ -223,7 +222,7 @@
         }
 
         [data-theme="dark"] .header {
-            background: rgba(17,17,16,0.92);
+            background: rgba(0,0,0,0.92);
         }
 
         .header-inner {
@@ -453,14 +452,16 @@
       gtag('js', new Date());
       gtag('config', 'G-QKPQFJD1FH');
     </script>
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
 </head>
 <body>
     <header class="header">
         <div class="header-inner">
             <a href="{{ site.baseurl }}/" class="logo">
-                <img src="https://gingiris.com/brand/logo-primary.webp"
+                <img src="/assets/images/brand/gingiris-logo-color.svg"
                      onerror="this.onerror=null;this.style.display='none'"
-                     alt="Gingiris" class="logo-img">
+                     alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg"
+                     alt="" aria-hidden="true" class="logo-img vis-logo-dark">
                 <span class="logo-divider"></span>
                 <span class="logo-sub">Growth Tools</span>
             </a>
@@ -488,63 +489,63 @@
   margin: 64px auto 32px;
   max-width: 760px;
   padding: 28px;
-  border: 2px solid #16a34a;
+  border: 2px solid #000;
   border-radius: 16px;
-  background: linear-gradient(135deg, #f0fdf4 0%, #ecfccb 100%);
+  background: linear-gradient(135deg, rgba(192,214,150,.32) 0%, rgba(192,214,150,.32) 100%);
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
 
   <div style="text-align:center; margin-bottom:20px;">
-    <div style="font-size:13px; color:#166534; letter-spacing:1.5px; font-weight:600;">FOUND THIS USEFUL?</div>
-    <h3 style="margin:6px 0 0; color:#14532d; font-size:22px; font-weight:700;">Four ways to go deeper</h3>
+    <div style="font-size:13px; color:#000; letter-spacing:1.5px; font-weight:600;">FOUND THIS USEFUL?</div>
+    <h3 style="margin:6px 0 0; color:#000; font-size:22px; font-weight:700;">Four ways to go deeper</h3>
   </div>
 
   <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap:12px;">
 
     <a href="https://x.com/WeiYipei" target="_blank" rel="noopener"
        onclick="if(typeof gtag!=='undefined')gtag('event','cta_click',{'cta_type':'free_follow','destination':'twitter'});"
-       style="display:block; padding:14px 12px; background:#ffffff; border:1px solid #16a34a; border-radius:8px; text-decoration:none; text-align:center;">
-      <div style="font-size:11px; color:#15803d; font-weight:600;">FREE · WEEKLY</div>
-      <div style="margin-top:4px; color:#14532d; font-weight:700; font-size:15px;">Follow on X</div>
-      <div style="margin-top:4px; color:#365314; font-size:12px;">SEO + going-global threads</div>
+       style="display:block; padding:14px 12px; background:#ffffff; border:1px solid #000; border-radius:8px; text-decoration:none; text-align:center;">
+      <div style="font-size:11px; color:#000; font-weight:600;">FREE · WEEKLY</div>
+      <div style="margin-top:4px; color:#000; font-weight:700; font-size:15px;">Follow on X</div>
+      <div style="margin-top:4px; color:#000; font-size:12px;">SEO + going-global threads</div>
     </a>
 
     <a href="https://tools.gingiris.com/?utm_source=blog_footer&amp;utm_medium=cta&amp;utm_campaign=hub_browse" rel="noopener"
        onclick="if(typeof gtag!=='undefined')gtag('event','cta_click',{'cta_type':'hub_browse','destination':'growth_tools'});"
-       style="display:block; padding:14px 12px; background:#ffffff; border:1px solid #16a34a; border-radius:8px; text-decoration:none; text-align:center;">
-      <div style="font-size:11px; color:#15803d; font-weight:600;">BROWSE · 100+</div>
-      <div style="margin-top:4px; color:#14532d; font-weight:700; font-size:15px;">Growth Tools</div>
-      <div style="margin-top:4px; color:#365314; font-size:12px;">Curated directory · all categories</div>
+       style="display:block; padding:14px 12px; background:#ffffff; border:1px solid #000; border-radius:8px; text-decoration:none; text-align:center;">
+      <div style="font-size:11px; color:#000; font-weight:600;">BROWSE · 100+</div>
+      <div style="margin-top:4px; color:#000; font-weight:700; font-size:15px;">Growth Tools</div>
+      <div style="margin-top:4px; color:#000; font-size:12px;">Curated directory · all categories</div>
     </a>
 
     <a href="https://analook.com?utm_source=gingiris&amp;utm_medium=cta&amp;utm_campaign=blog_footer" target="_blank" rel="noopener"
        onclick="if(typeof gtag!=='undefined')gtag('event','cta_click',{'cta_type':'product_trial','destination':'analook'});"
-       style="display:block; padding:14px 12px; background:#16a34a; border:1px solid #15803d; border-radius:8px; text-decoration:none; text-align:center;">
-      <div style="font-size:11px; color:#bbf7d0; font-weight:600;">TRY · FREE</div>
+       style="display:block; padding:14px 12px; background:#000; border:1px solid #000; border-radius:8px; text-decoration:none; text-align:center;">
+      <div style="font-size:11px; color:#fff; font-weight:600;">TRY · FREE</div>
       <div style="margin-top:4px; color:#ffffff; font-weight:700; font-size:15px;">Analook</div>
-      <div style="margin-top:4px; color:#dcfce7; font-size:12px;">Competitor analysis tool</div>
+      <div style="margin-top:4px; color:#fff; font-size:12px;">Competitor analysis tool</div>
     </a>
 
     {% if document_language == 'zh' or document_language == 'zh-CN' %}
     <a href="https://gingiris.com/zh/learning#bundle" data-seo-cta="resource_bundle"
        onclick="if(typeof gtag!=='undefined')gtag('event','seo_cta_click',{'cta_type':'resource_bundle','cta_location':'site_footer','page_path':location.pathname,'destination':'https://gingiris.com/zh/learning#bundle'});"
-       style="display:block; padding:14px 12px; background:#ffffff; border:1px solid #16a34a; border-radius:8px; text-decoration:none; text-align:center;">
-      <div style="font-size:11px; color:#15803d; font-weight:600;">24 份文档 · ¥599</div>
-      <div style="margin-top:4px; color:#14532d; font-weight:700; font-size:15px;">出海资料包</div>
-      <div style="margin-top:4px; color:#365314; font-size:12px;">加 Wild 微信 staywildgrow 购买</div>
+       style="display:block; padding:14px 12px; background:#ffffff; border:1px solid #000; border-radius:8px; text-decoration:none; text-align:center;">
+      <div style="font-size:11px; color:#000; font-weight:600;">24 份文档 · ¥599</div>
+      <div style="margin-top:4px; color:#000; font-weight:700; font-size:15px;">出海资料包</div>
+      <div style="margin-top:4px; color:#000; font-size:12px;">加 Wild 微信 staywildgrow 购买</div>
     </a>
     {% else %}
     <a href="https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle" target="_blank" rel="noopener" data-seo-cta="gumroad"
        onclick="if(typeof gtag!=='undefined')gtag('event','seo_cta_click',{'cta_type':'gumroad','cta_location':'site_footer','page_path':location.pathname,'destination':this.href});"
-       style="display:block; padding:14px 12px; background:#ffffff; border:1px solid #16a34a; border-radius:8px; text-decoration:none; text-align:center;">
-      <div style="font-size:11px; color:#15803d; font-weight:600;">PAID · PLAYBOOKS</div>
-      <div style="margin-top:4px; color:#14532d; font-weight:700; font-size:15px;">Gumroad</div>
-      <div style="margin-top:4px; color:#365314; font-size:12px;">Launch playbooks &amp; templates</div>
+       style="display:block; padding:14px 12px; background:#ffffff; border:1px solid #000; border-radius:8px; text-decoration:none; text-align:center;">
+      <div style="font-size:11px; color:#000; font-weight:600;">PAID · PLAYBOOKS</div>
+      <div style="margin-top:4px; color:#000; font-weight:700; font-size:15px;">Gumroad</div>
+      <div style="margin-top:4px; color:#000; font-size:12px;">Launch playbooks &amp; templates</div>
     </a>
     {% endif %}
 
   </div>
 
-  <p style="text-align:center; margin:18px 0 0; font-size:12px; color:#365314;">
+  <p style="text-align:center; margin:18px 0 0; font-size:12px; color:#000;">
     Iris — ex-AFFiNE COO · 60k+ GitHub stars · 30x Product Hunt #1 winner
   </p>
 </aside>
