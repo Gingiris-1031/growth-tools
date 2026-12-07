@@ -526,7 +526,6 @@
   install: Gingiris-1031/gingiris-skills
   title: "GitHub Stars Growth Playbook: 300+ Stars a Month (AFFiNE 0→60K)"
   h1: "GitHub Stars Growth Playbook"
-  updated: "2026-12-07"
   tagline: "The monthly operating cadence that adds 300+ GitHub stars — content, community, events, contributors."
   meta_description: "A GitHub stars growth playbook from AFFiNE's 0 to 60K run: the monthly cadence of content, Reddit, Hacker News, events and contributors that adds 300+ stars."
   keywords: "GitHub stars growth, GitHub star growth, how to get more GitHub stars, sustained star growth, 300 stars per month, contributor system, ambassador program, open source community, Reddit OSS, Hacker News stars, developer community growth"
@@ -602,7 +601,7 @@
     - ["Community &amp; Ambassador Program Playbook", "/skills/community-ambassador/"]
     - ["Product Hunt Launch Playbook — Win #1 of the Day", "/skills/product-hunt-launch/"]
   install_skill: gingiris-github-star-growth
-  updated: '2026-11-11'
+  updated: '2026-12-07'
   usage:
     inputs: Repository URL, release history, audience, contribution and usage evidence.
     outputs: A repository-readiness review, release plan and adoption tracking checklist.
