@@ -241,7 +241,7 @@
   body.deals-page { --bg:#faf9f5; --surface:#fff; --surface-hover:#eef5f2; --border:#d5e4e5; --border-hover:#9bbbc2; --text:#1e2a2d; --text-secondary:#52676b; --text-muted:#607277; --accent:#415f2a; --accent-hover:#30491e; overflow-wrap:anywhere; }
   .deals-page .narrow { max-width:860px; }
   .deals-page :is(h1,h2,h3) { font-family:'Gingiris Deals Display','PingFang SC','Microsoft YaHei',serif; font-weight:400; line-height:1.35; }
-  .deals-page .hero > .container { padding:32px 28px; border:1px solid var(--border); border-radius:24px; background:linear-gradient(125deg,#edf3e3,#eaf4f6); }
+  .deals-page .hero > .container { padding:32px 28px; border:1px solid var(--border); border-radius:24px; background:#c0d696; }
   .deals-page .hero { padding-inline:14px; }
   .deals-page .hero .tag-line { font-size:16px; line-height:1.85; }
   .deals-page :is(.preview-box,.toc,.tier,.takeaways) { border-radius:20px; }
@@ -263,7 +263,7 @@
   .deals-page .bundle-actions a.btn { background:#1e2a2d; color:#fff; }
   .deals-page .consultation-note { font-size:14px; line-height:1.7; color:var(--text-secondary); border-top:1px solid var(--border); padding-top:16px; }
   .deals-page .consultation-note a { text-decoration:underline; text-underline-offset:4px; }
-  .deals-page .tier.bundle-offer { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(240px,1fr); gap:36px; padding:36px; background:#edf2e3; border-color:#b7c4a3; border-radius:24px; }
+  .deals-page .tier.bundle-offer { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(240px,1fr); gap:36px; padding:36px; background:#c0d696; border-color:#a1b681; border-radius:24px; }
   .deals-page .bundle-offer .bundle-eyebrow { margin:0 0 20px; font-size:12px; letter-spacing:.12em; color:var(--text-secondary); }
   .deals-page .bundle-offer .t-name { margin:0 0 18px; font-family:'Gingiris Deals Display','PingFang SC',serif; font-size:28px; line-height:1.4; }
   .deals-page .bundle-description { margin:0; max-width:34ch; color:var(--text-secondary); }
@@ -274,6 +274,7 @@
   .deals-page .bundle-offer .bundle-actions .btn { padding:12px 18px; font-size:14px; }
   .deals-page .bundle-offer .bundle-contact { font-size:12px; margin:0; color:var(--text-secondary); }
   .deals-page .bundle-copy-status:empty { display:none; }
+  .deals-page :is(.hero > .container,.bundle-offer) { --text-secondary:#394b40; --text-muted:#394b40; }
   .deals-page .bundle-terms { margin:18px 0 0; font-size:13px; line-height:1.7; color:var(--text-secondary); }
   @media(max-width:720px) {
     .deals-page .tier.bundle-offer { grid-template-columns:1fr; gap:24px; padding:24px; }

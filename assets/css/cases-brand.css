@@ -1,7 +1,7 @@
 /* Shared case-directory and case-detail brand layer. No text clamping. */
 @font-face { font-family: "Gingiris Cases Display"; src: url("../fonts/JosefinSlab-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 :is(.cases-page, .case-directory) {
-  --bg: #f7faf8; --surface: #fff; --surface-hover: #eef5f2;
+  --bg: #faf9f5; --surface: #fff; --surface-hover: #eef5f2;
   --border: #253336; --border-hover: #415f2a; --text: #1e2a2d;
   --text-secondary: #52676b; --text-muted: #52676b; --secondary: #52676b; --muted: #52676b;
   --accent: #415f2a; --accent-hover: #314b20; --accent-dark: #415f2a; --accent-soft: #edf3e3;
@@ -24,7 +24,8 @@
 :is(.cases-page, .case-directory) .nav-links a[href="/cases/"] { background: #c0d696; }
 :is(.cases-page, .case-directory) .crumbs { padding-top: 24px; line-height: 1.8; color: var(--text-secondary); }
 :is(.cases-page, .case-directory) .hero { text-align: left; padding: 32px 24px 8px; }
-:is(.cases-page, .case-directory) .hero > .container { padding: clamp(24px, 4vw, 44px); border: 1px solid var(--border); border-radius: 28px; background: linear-gradient(125deg, #edf3e3, #eaf4f6); }
+:is(.cases-page, .case-directory) .hero > .container { padding: clamp(24px, 4vw, 44px); border: 1px solid var(--border); border-radius: 28px; background: #c0d696; }
+:is(.cases-page, .case-directory) :is(.hero, .case-next, .cta, .cta-block) { --text-secondary: #394b40; --text-muted: #394b40; --secondary: #394b40; --muted: #394b40; }
 :is(.cases-page, .case-directory) :is(h1, h2, h3) { font-family: "Gingiris Cases Display", "PingFang SC", "Microsoft YaHei", serif; font-weight: 400; line-height: 1.4; letter-spacing: 0; }
 :is(.cases-page, .case-directory) .hero h1 { font-size: clamp(28px, 3.5vw, 40px); line-height: 1.35; letter-spacing: 0; margin: 0 0 18px; font-weight: 400; }
 :is(.cases-page, .case-directory) .hero :is(.tag-line, .lead) { max-width: 780px; margin: 0 0 16px; font-size: 16px; line-height: 1.7; }
@@ -43,13 +44,13 @@
 .cases-page .metric-note { margin-bottom: 14px; font-size: 14px; color: var(--text-secondary); }
 .cases-page .step > div { min-width: 0; }
 .cases-page .step-d { line-height: 1.9; }
-.cases-page .case-evidence { width: calc(100% - 48px); padding: 24px 28px; margin-top: 28px; background: #eaf4f6; border: 1px solid var(--border); border-radius: 22px; }
+.cases-page .case-evidence { width: calc(100% - 48px); padding: 24px 28px; margin-top: 28px; background: #edf3e3; border: 1px solid var(--border); border-radius: 22px; }
 .cases-page .case-evidence h2 { font-size: 23px; margin-bottom: 12px; }
 .cases-page .case-evidence summary { cursor: pointer; font-size: 14px; color: var(--text-secondary); }
 .cases-page .case-evidence p { font-size: 14px; margin: 10px 0 0; }
 .cases-page .english-summary { padding: 22px 26px; margin-top: 28px; border: 1px solid var(--border); border-radius: 22px; background: #fff; }
 .cases-page .english-summary h2 { font-size: 23px; margin-bottom: 8px; }
-:is(.cases-page, .case-directory) :is(.case-next, .cta-block, .cta) { margin-top: 32px; padding: clamp(22px, 3vw, 32px); background: #eaf4f6; color: var(--text); border: 1px solid var(--border); border-radius: 24px; text-align: left; }
+:is(.cases-page, .case-directory) :is(.case-next, .cta-block, .cta) { margin-top: 32px; padding: clamp(22px, 3vw, 32px); background: #c0d696; color: var(--text); border: 1px solid var(--border); border-radius: 24px; text-align: left; }
 :is(.cases-page, .case-directory) :is(.cta, .cta-block) p { color: var(--text-secondary); }
 :is(.cases-page, .case-directory) .case-next > p { margin-bottom: 16px; }
 :is(.cases-page, .case-directory) .next-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 24px; }
@@ -69,7 +70,7 @@
 :is(.cases-page, .case-directory) .site-footer { border-top: 1px solid var(--border); margin-top: 48px; line-height: 1.9; }
 :is(.cases-page, .case-directory) .site-footer a { display: inline-block; padding-block: 10px; }
 .case-workflow > main > section.narrow, .case-workflow > main > div.narrow { width: calc(100% - 48px); }
-.case-workflow .results { background: #eaf4f6; border: 1px solid var(--border); border-radius: 22px; color: var(--text); }
+.case-workflow .results { background: #edf3e3; border: 1px solid var(--border); border-radius: 22px; color: var(--text); }
 .case-workflow .result-row { border-color: #9bbbc2; }
 .case-workflow .result-row b { color: var(--accent); }
 .case-workflow .result-row p { color: var(--text); }

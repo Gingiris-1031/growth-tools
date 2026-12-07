@@ -19,7 +19,7 @@
   font-display: swap;
 }
 body:has(.gingiris-blog) {
-  --bg: #f7faf8;
+  --bg: #faf9f5;
   --surface: #fff;
   --surface-hover: #eef5f2;
   --border: #d5e4e5;
@@ -46,9 +46,10 @@ body:has(.gingiris-blog) :is(a, button):focus-visible { outline: 3px solid #5576
   margin-bottom: 32px;
   border: 1px solid var(--border);
   border-radius: 28px;
-  background: radial-gradient(ellipse at 90% 15%, #b0d5df80, transparent 60%), linear-gradient(125deg, #c0d69655, #f8fbf7);
+  background: #c0d696;
 }
 .gingiris-blog .blog-hero-eyebrow { font: 12px/1.5 system-ui, sans-serif; letter-spacing: .16em; color: var(--accent); margin-bottom: 20px; }
+html:not([data-theme="dark"]) body:not([data-theme="dark"]) .gingiris-blog .blog-hero { --text-secondary:#394b40; }
 .gingiris-blog .blog-hero-top { display: flex; align-items: baseline; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; }
 .gingiris-blog h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.25; font-weight: 400; }
 .gingiris-blog .post-count { border: 1px solid var(--border-hover); border-radius: 999px; padding: 4px 12px; font-size: 15px; white-space: nowrap; }

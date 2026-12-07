@@ -7,7 +7,7 @@
 }
 
 body:has(.gingiris-post) {
-  --bg: #f7faf8;
+  --bg: #faf9f5;
   --surface: #fff;
   --surface-hover: #eef5f2;
   --border: #d5e4e5;
@@ -22,7 +22,7 @@ body:has(.gingiris-post) {
   --blue-light: #eaf4f6;
   --post-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   --post-display: "Gingiris Post Display", "PingFang SC", "Microsoft YaHei", serif;
-  --post-wash: linear-gradient(125deg, #edf3e3, #eaf4f6);
+  --post-wash: #c0d696;
   color-scheme: light;
   background: var(--bg);
   color: var(--text);
@@ -99,7 +99,8 @@ body:has(.gingiris-post) :is(a, button, summary, input):focus-visible { outline:
 .gingiris-post .gumroad-cta-badge { color: var(--accent); }
 .gingiris-post .gumroad-cta-desc { color: var(--text-secondary); }
 .gingiris-post .post-footer { font-size: 15px; }
-.gingiris-post .post-conversion { background:var(--surface); }
+.gingiris-post .post-conversion { background:var(--post-wash); }
+html:not([data-theme="dark"]) body:not([data-theme="dark"]) .gingiris-post :is(.post-header,.post-conversion,.gumroad-cta) { --text-secondary:#394b40; --text-muted:#394b40; }
 .gingiris-post .post-conversion h2 { font-size:22px; line-height:1.4; }
 .gingiris-post .post-conversion [data-seo-cta="resource_bundle"] { background:var(--text); color:var(--surface); border-color:var(--text); font-weight:400; }
 @media(max-width:640px){.gingiris-post .post-conversion h2{font-size:20px}}

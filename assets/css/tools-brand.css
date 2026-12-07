@@ -12,7 +12,7 @@
   font-display: swap;
 }
 .gingiris-directory {
-  --bg: #f7faf8;
+  --bg: #faf9f5;
   --surface: #fff;
   --surface-hover: #eef5f2;
   --border: #d5e4e5;
@@ -34,8 +34,7 @@
 .gingiris-directory .theme-toggle { border-radius: 999px; }
 .gingiris-directory .search-box input { border-radius: 999px; min-height: 40px; }
 .gingiris-directory .hero {
-  background: radial-gradient(ellipse at 85% 25%, rgba(176,213,223,.52), transparent 55%),
-    linear-gradient(125deg, #eef4e4, #f8fbf7 65%, #edf6f8);
+  background: #c0d696;
   border-bottom: 1px solid var(--border);
 }
 .gingiris-directory .hero-title {
@@ -52,6 +51,7 @@
   color: #415f2a;
 }
 .gingiris-directory .hero-eyebrow { color: #415f2a; }
+html:not([data-theme="dark"]) body.gingiris-directory:not([data-theme="dark"]) :is(.hero,.stats-banner) { --text-secondary:#394b40; --text-muted:#394b40; }
 .gingiris-directory .hero-dot { background: #6c873e; box-shadow: none; border-radius: 50%; }
 .gingiris-directory .hero-sub { color: var(--text-secondary); font-size: clamp(16px, 1.5vw, 18px); line-height: 1.75; }
 .gingiris-directory .hero-btn { border-radius: 999px; min-height: 44px; }
@@ -90,7 +90,7 @@
 .gingiris-directory nav[aria-label="Language"] a { color: #415f2a !important; font-weight: 400 !important; }
 .gingiris-directory .header-links { font-size: 16px; }
 .gingiris-directory .header-links a { font-weight: 400; }
-.gingiris-directory .stats-banner { background: linear-gradient(125deg, #edf3e3, #eaf4f6); border: 1px solid var(--border); color: var(--text); border-radius: 22px; box-shadow: var(--shadow-sm); }
+.gingiris-directory .stats-banner { background: #c0d696; border: 1px solid var(--border); color: var(--text); border-radius: 22px; box-shadow: var(--shadow-sm); }
 .gingiris-directory :is(.stats-author-name, .stats-text strong, .stat-value) { color: var(--text); font-weight: 400; }
 .gingiris-directory .stats-author-name { font-size: 21px; }
 .gingiris-directory :is(.stats-author-bio, .stats-text, .stat-label, .stats-repos-label) { color: var(--text-secondary); font-size: 15px; font-weight: 400; }

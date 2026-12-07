@@ -9,7 +9,8 @@ body{font-size:16px;line-height:1.75}
 [data-theme="dark"] .logo img{background:#f7faf8;padding:5px 8px;border-radius:10px;box-sizing:content-box}
 .logo-sub,.breadcrumb{font-size:14px;color:var(--text-secondary)}
 .theme-toggle{min-width:44px;min-height:44px;border-radius:50%;color:var(--text);background:var(--surface)}
-.hero{max-width:1052px;margin:32px auto;padding:36px;border:1px solid var(--border);border-radius:28px;background:linear-gradient(120deg,#edf3e3,#eaf4f6);text-align:left}
+.hero{max-width:1052px;margin:32px auto;padding:36px;border:1px solid var(--border);border-radius:28px;background:#c0d696;text-align:left}
+html:not([data-theme="dark"]) body:not([data-theme="dark"]) .hero { --text-secondary:#394b40; }
 [data-theme="dark"] .hero{background:linear-gradient(120deg,#29432e,#213e43)}
 .hero h1{font:400 clamp(30px,4vw,48px)/1.2 "Gingiris Display",Georgia,serif;margin-bottom:18px;max-width:820px;overflow-wrap:anywhere}
 .hero p{font-size:16px;max-width:820px;margin-bottom:24px}
