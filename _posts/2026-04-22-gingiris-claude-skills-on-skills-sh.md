@@ -104,7 +104,7 @@ Start with one workflow that matches a real task. Add a specialist only when you
 
 ## Pick the next step
 
-Choose a workflow from the [Skills library](/skills/), run one real task, and keep the output you can actually use. For hands-on help turning the result into a growth experiment, contact Iris on WeChat at **staywildgrow** and include your product, task and the redacted output you want to review.
+Choose a workflow from the [Skills library](/skills/), run one real task, and keep the output you can actually use. To discuss a separate consultation about turning the result into a growth experiment, contact Iris on WeChat at **15290810236** and include your product, task and the redacted output you want to review. Adding a contact does not confirm a booking. For resource bundle purchases, contact Wild on WeChat at **staywildgrow**; consultation is not included.
 
 ### Sources and verification boundary
 
