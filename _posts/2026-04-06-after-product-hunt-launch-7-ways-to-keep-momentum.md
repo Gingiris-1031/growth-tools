@@ -17,7 +17,10 @@ faq:
     a: "Into owned channels: an email list, a community (Discord/Slack), and content that ranks. The highest-leverage move is capturing emails during the spike so you can re-engage users who won't convert on day one."
 ---
 
-> 📖 **まだローンチ前ですか？** まずはこちらから：[Product Hunt Launch Playbook: 30x #1 Winner's Strategy](https://tools.gingiris.com/blog/2026/03/18/product-hunt-launch-the-2026-playbook-for-winning-1/)
+> 📖 **Haven't launched yet?** Start here: [Product Hunt Launch Playbook: 30x #1 Winner's Strategy](https://tools.gingiris.com/blog/2026/03/18/product-hunt-launch-the-2026-playbook-for-winning-1/)
+
+> 🧭 **Planning your next launch?** Compare [10 Product Hunt alternatives](https://tools.gingiris.com/blog/2026/12/07/product-hunt-alternatives/) by audience, cost and backlink value, then launch on one per week.
+
 
 
 
