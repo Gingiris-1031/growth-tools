@@ -1,15 +1,28 @@
 {% assign cta_locale = 'en' %}
 {% if article_language == 'zh' or article_language == 'zh-CN' %}{% assign cta_locale = 'zh' %}{% endif %}
+{% assign gumroad_href = page.gumroad_url | default: 'https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle' %}
+{% assign gumroad_name = page.gumroad_title | default: 'Gingiris Complete Global Launch Playbook Bundle' %}
+{% assign gumroad_summary = page.gumroad_desc | default: 'Every Gingiris launch playbook in one bundle: the Product Hunt, open-source marketing and AI B2B go-global manuals.' %}
 <aside class="post-conversion" aria-label="{% if cta_locale == 'zh' %}下一步{% else %}Put this into practice{% endif %}">
-  <h2>{% if cta_locale == 'zh' %}Gingiris 整套出海资料{% else %}The complete Gingiris growth bundle{% endif %}</h2>
+  {% if cta_locale == 'zh' %}
+  <h2>Gingiris 整套出海资料</h2>
     <section class="post-conversion-card">
-      <p>{% if cta_locale == 'zh' %}<strong>24份文档 · ¥599</strong>。把阅读变成行动：先看完整目录，确认内容与访问方式，再联系 Wild 购买。微信 <strong>staywildgrow</strong>。{% else %}<strong>24 documents · CNY 599.</strong> Turn these ideas into action. Explore the full collection, check the document languages and access details, then contact Wild to purchase. WeChat: <strong>staywildgrow</strong>.{% endif %}</p>
-      <a class="post-conversion-link" data-seo-cta="resource_bundle" href="https://gingiris.com/{{ cta_locale }}/learning#bundle">{% if cta_locale == 'zh' %}查看整套目录{% else %}View the complete collection{% endif %} →</a>
-      <button type="button" class="post-conversion-link wild-copy" data-locale="{{ cta_locale }}">{% if cta_locale == 'zh' %}复制 Wild 微信：staywildgrow{% else %}Copy Wild’s WeChat: staywildgrow{% endif %}</button>
-      <p class="post-conversion-note">{% if cta_locale == 'zh' %}查看目录或复制微信号不代表购买或付款完成。{% else %}Viewing the catalog or copying the WeChat ID does not complete a purchase or payment.{% endif %}</p>
+      <p><strong>24份文档 · ¥599</strong>。把阅读变成行动：先看完整目录，确认内容与访问方式，再联系 Wild 购买。微信 <strong>staywildgrow</strong>。</p>
+      <a class="post-conversion-link" data-seo-cta="resource_bundle" href="https://gingiris.com/zh/learning#bundle">查看整套目录 →</a>
+      <button type="button" class="post-conversion-link wild-copy" data-locale="zh">复制 Wild 微信：staywildgrow</button>
+      <p class="post-conversion-note">查看目录或复制微信号不代表购买或付款完成。</p>
       <p class="wild-copy-status" role="status" aria-live="polite"></p>
     </section>
-  <p class="post-consultation-note"><a data-seo-cta="consultation" href="https://gingiris.com/{{ cta_locale }}/services">{% if cta_locale == 'zh' %}咨询范围与预约{% else %}Consultation scope and booking{% endif %} →</a> · {% if cta_locale == 'zh' %}Iris 微信 <strong>15290810236</strong>；咨询另购，不包含在资料包内。{% else %}Iris on WeChat: <strong>15290810236</strong>; sold separately, not included in the bundle.{% endif %}</p>
+  <p class="post-consultation-note"><a data-seo-cta="consultation" href="https://gingiris.com/zh/services">咨询范围与预约 →</a> · Iris 微信 <strong>15290810236</strong>；咨询另购，不包含在资料包内。</p>
+  {% else %}
+  <h2>Get the full playbook</h2>
+    <section class="post-conversion-card">
+      <p><strong>{{ gumroad_name }}.</strong> {{ gumroad_summary }}</p>
+      <a class="post-conversion-link" data-seo-cta="gumroad" href="{{ gumroad_href }}" target="_blank" rel="noopener">Get it on Gumroad →</a>
+      <p class="post-conversion-note" lang="zh-CN">中文读者：<a data-seo-cta="resource_bundle" href="https://gingiris.com/zh/learning#bundle">¥599 中文资料包（24 份文档）</a>，加 Wild 微信 <strong>staywildgrow</strong> 购买。</p>
+    </section>
+  <p class="post-consultation-note"><a data-seo-cta="consultation" href="https://gingiris.com/en/services">Consultation scope and booking →</a> · Iris on WeChat: <strong>15290810236</strong>; sold separately, not included in the playbooks.</p>
+  {% endif %}
 </aside>
 <script>
 (function () {

@@ -104,10 +104,11 @@ def render(s):
     answer_html = f'\n      <p class="body">{s["answer"]}</p>' if s.get("answer") else ""
     bundle_html = ""
     if s.get("bundle_cta"):
-        bundle_html = f"""    <section class="gingiris-bundle-cta" aria-label="Gingiris growth bundle" style="margin:28px 0;padding:24px;background:#f5f8ef;color:#171c15;border:1px solid #c0d696;border-radius:16px">
-      <h2 style="margin-top:0">{s['bundle_cta']['title']}</h2>
-      <p class="body">{s['bundle_cta']['text']} Check the catalog, then contact Wild on WeChat <strong>staywildgrow</strong> to purchase. Viewing the catalog does not complete a purchase.</p>
-      <p><a data-seo-cta="resource_bundle" href="https://gingiris.com/en/learning#bundle" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{{cta_type:'resource_bundle',cta_location:'skill_page',page_path:location.pathname,destination:'https://gingiris.com/en/learning#bundle'}});" style="display:inline-block;padding:10px 16px;background:#c0d696;color:#171c15;border-radius:8px;font-weight:600">View the complete collection →</a></p>
+        b = s["bundle_cta"]
+        bundle_html = f"""    <section class="gingiris-bundle-cta" aria-label="Gingiris playbook" style="margin:28px 0;padding:24px;background:#f5f8ef;color:#171c15;border:1px solid #c0d696;border-radius:16px">
+      <h2 style="margin-top:0">{b['title']}</h2>
+      <p class="body">{b['text']}</p>
+      <p><a data-seo-cta="gumroad" href="{b['url']}" target="_blank" rel="noopener" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{{cta_type:'gumroad',cta_location:'skill_page',page_path:location.pathname,destination:'{b['url']}'}});" style="display:inline-block;padding:10px 16px;background:#c0d696;color:#171c15;border-radius:8px;font-weight:600">{b['button']}</a></p>
     </section>
 """
     companion_html = ""

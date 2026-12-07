@@ -18,7 +18,7 @@ faq:
     a: "It is Iris's bilingual shorthand for a Product Hunt launch checklist covering preparation, page assets, compliant promotion, launch-day replies, measurement, and post-launch conversion. It does not promise a ranking and follows Product Hunt's rules against asking for or buying upvotes."
 gumroad_url: "https://gingiris.gumroad.com/l/zxamur"
 gumroad_title: "Product Hunt Launch Action Guide"
-gumroad_desc: "30次 Product Hunt #1 的完整操作手册。覆盖发布前准备、当天执行、评论话术、猎手选择，一步一步可执行。"
+gumroad_desc: "The step-by-step manual behind 30 Product Hunt #1 launches: pre-launch preparation, launch-day execution, comment scripts and hunter selection."
 last_modified_at: 2026-12-07
 ---
 
@@ -37,7 +37,7 @@ Official references: [Product Hunt launch guide](https://help.producthunt.com/en
 
 **Use the checklist:** open the free [Product Hunt Launch skill](https://tools.gingiris.com/skills/product-hunt-launch/) for a task-by-task version. If your positioning or launch plan needs an external review, [contact Iris](https://gingiris.com/en/services).
 
-**Want the full launch documents?** The Product Hunt Launch Action Guide and Global Product Launch Guide are part of the [Gingiris growth bundle](https://gingiris.com/en/learning#bundle) (24 documents, CNY 599). Check the catalog, then contact Wild on WeChat `staywildgrow` to purchase.
+**Want the full launch manual?** The [Product Hunt Launch Action Guide](https://gingiris.gumroad.com/l/zxamur) is the step-by-step manual behind 30 Product Hunt #1 launches: pre-launch preparation, launch-day execution, comment scripts and hunter selection.
 
 > 🎯 **Deep dive**: [Product Hunt Hunter List 2026 — Why Activity Beats Followers](https://tools.gingiris.com/blog/2026/04/28/product-hunt-hunter-list-2026/) — a practical way to evaluate recent activity, category fit, and genuine product interest instead of relying on follower count alone.
 
@@ -315,7 +315,7 @@ PH is worth fighting for because of the badge and the downstream conversion. But
 
 📙 **[B2B SaaS Growth skill](https://tools.gingiris.com/skills/b2b-saas-growth/)** — PLG and SLG strategies
 
-📦 **[Gingiris growth bundle](https://gingiris.com/en/learning#bundle)** — 24 launch and growth documents (CNY 599); purchase through Wild on WeChat: staywildgrow
+📦 **[Product Hunt Launch Action Guide](https://gingiris.gumroad.com/l/zxamur)** — the full step-by-step launch manual
 
 ---
 
@@ -487,7 +487,7 @@ I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 60k+ GitHu
 **Four ways to go deeper:**
 
 1. 💬 **[Book a free 30-min launch review](https://gingiris.com/en/)** — bring your draft tagline, hunter shortlist, or DM template. I personally reply within 24h. No pitch deck needed.
-2. 📦 **Get the full launch documents** in the [Gingiris growth bundle](https://gingiris.com/en/learning#bundle) (24 documents, CNY 599) — purchase through Wild on WeChat: staywildgrow.
+2. 📦 **Get the full launch manual**: the [Product Hunt Launch Action Guide](https://gingiris.gumroad.com/l/zxamur), or every playbook in the [Gingiris Complete Global Launch Playbook Bundle](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle).
 3. ⭐ **Try the free skills**:
    - [Product Hunt Launch](https://tools.gingiris.com/skills/product-hunt-launch/) — launch strategy checklist
    - [GitHub Stars Growth Playbook](https://tools.gingiris.com/skills/github-star-growth/) — GitHub stars + developer marketing

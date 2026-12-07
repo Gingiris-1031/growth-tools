@@ -285,7 +285,7 @@ A great README doesn't just document — it sells.
 
 - 📚 [GitHub Stars Growth Playbook](https://tools.gingiris.com/skills/github-star-growth/) — What to do after the README converts
 - 📚 [Product Hunt Launch Guide](https://tools.gingiris.com/skills/product-hunt-launch/) — Launch strategy from 30x #1 winner
-- 📦 [Gingiris growth bundle](https://gingiris.com/en/learning#bundle) — 24 launch and growth documents (CNY 599); purchase through Wild on WeChat: staywildgrow
+- 📦 [Open-Source Project Integrated Marketing Action Manual](https://gingiris.gumroad.com/l/vhmkew) — the full 0 → 10K stars marketing manual
 
 ---
 

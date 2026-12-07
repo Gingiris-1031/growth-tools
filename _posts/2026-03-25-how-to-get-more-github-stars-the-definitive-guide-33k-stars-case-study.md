@@ -346,7 +346,7 @@ What I'd tell myself at the beginning: the launch is a sprint, but growth is a m
 
 📙 **[B2B Growth Playbook](https://tools.gingiris.com/skills/b2b-saas-growth/)** — for OSS with a commercial layer
 
-📦 **[Gingiris growth bundle](https://gingiris.com/en/learning#bundle)** — 24 launch, community and growth documents (CNY 599); purchase through Wild on WeChat: staywildgrow
+📦 **[Open-Source Project Integrated Marketing Action Manual](https://gingiris.gumroad.com/l/vhmkew)** — the full 0 → 10K stars marketing manual
 
 ---
 
