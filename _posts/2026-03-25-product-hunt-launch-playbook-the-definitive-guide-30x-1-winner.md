@@ -47,6 +47,8 @@ Official references: [Product Hunt launch guide](https://help.producthunt.com/en
 
 > ⏱️ **Deep dive**: [Product Hunt Launch Day Timeline (Hour-by-Hour, PST)](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) — minute-by-minute action map for the 24 hours from 12:01 AM PST to 23:59 PST, including the 14:00 PST peak (~30% of upvotes) and the closing-push window most makers miss.
 
+> 🧭 **Next launches**: [Product Hunt Alternatives (2026): 10 Launch Platforms Compared](https://tools.gingiris.com/blog/2026/12/07/product-hunt-alternatives/): where to launch after Product Hunt, by audience, cost and backlink value.
+
 The first time AFFiNE hit #1 on Product Hunt, I was in a taxi in Singapore at 4 AM, refreshing the leaderboard every 90 seconds.
 
 We were #1 at midnight. By 6 AM we'd dropped to #3. By noon we were back at #1 and stayed there.

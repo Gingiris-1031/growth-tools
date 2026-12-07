@@ -235,7 +235,7 @@ The weekly and monthly badge multipliers (7× and 30× more exposure respectivel
 |----------|---------|
 | 📖 | [Product Hunt: Definitive Guide (30x #1 Winner)](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) |
 | 📖 | [After Product Hunt: 7 Ways to Keep Momentum](https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/) |
-| 📖 | [Product Hunt Launch Checklist](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) |
+| 📖 | [Product Hunt Alternatives: 10 Launch Platforms Compared](https://tools.gingiris.com/blog/2026/12/07/product-hunt-alternatives/) |
 | 📖 | [Reddit Marketing Without Getting Banned](https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/) |
 | 📖 | [AFFiNE GitHub Stars: 0 to 60K](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
 
