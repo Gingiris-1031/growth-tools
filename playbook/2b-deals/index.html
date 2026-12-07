@@ -14,7 +14,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tools.gingiris.com/playbook/2b-deals/">
 <meta property="og:title" content="2B 打单与交付实战 SOP —— 收款保卫战手册">
@@ -129,11 +129,11 @@
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   :root {
-    --bg:#f8f7f4; --surface:#ffffff; --surface-hover:#f3f2ef;
-    --border:#e8e6e1; --border-hover:#c8c5be;
-    --text:#1a1a1a; --text-secondary:#6b6860; --text-muted:#9b9890;
-    --accent:#16a34a; --accent-hover:#15803d;
-    --code-bg:#1f2937; --code-text:#e5e7eb;
+    --bg:#fff; --surface:#ffffff; --surface-hover:#fff;
+    --border:rgba(0,0,0,.16); --border-hover:rgba(0,0,0,.2);
+    --text:#000; --text-secondary:rgba(0,0,0,.66); --text-muted:rgba(0,0,0,.66);
+    --accent:#000; --accent-hover:#000;
+    --code-bg:#000; --code-text:#fff;
   }
   body { font-family:'Inter',-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased; }
   .container { max-width:1200px; margin:0 auto; padding:0 24px; }
@@ -164,7 +164,7 @@
   section p.body { font-size:16px; color:var(--text-secondary); margin-bottom:10px; }
   /* Preview article */
   .preview-box { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:26px 28px; }
-  .preview-box .free-tag { display:inline-block; background:#f0fdf4; border:1px solid #bbf7d0; color:var(--accent-hover); font-size:12px; font-weight:700; padding:3px 10px; border-radius:99px; margin-bottom:12px; text-transform:uppercase; letter-spacing:.04em; }
+  .preview-box .free-tag { display:inline-block; background:rgba(192,214,150,.32); border:1px solid rgba(0,0,0,.16); color:var(--accent-hover); font-size:12px; font-weight:700; padding:3px 10px; border-radius:99px; margin-bottom:12px; text-transform:uppercase; letter-spacing:.04em; }
   .preview-box pre { background:var(--code-bg); color:var(--code-text); font-family:'JetBrains Mono',monospace; font-size:13px; line-height:1.7; padding:16px 18px; border-radius:8px; overflow-x:auto; margin:14px 0; }
   .preview-box ul { margin:8px 0 8px; padding-left:20px; }
   .preview-box li { font-size:15px; color:var(--text-secondary); padding:3px 0; line-height:1.65; }
@@ -186,8 +186,8 @@
   .toc-row .t { color:var(--text); }
   .toc-row .t small { color:var(--text-muted); display:block; font-size:13px; }
   .badge { flex:0 0 auto; font-size:12px; font-weight:700; padding:3px 10px; border-radius:99px; white-space:nowrap; }
-  .badge.free { background:#f0fdf4; border:1px solid #bbf7d0; color:var(--accent-hover); }
-  .badge.paid { background:#fffbeb; border:1px solid #fde68a; color:#b45309; }
+  .badge.free { background:rgba(192,214,150,.32); border:1px solid rgba(0,0,0,.16); color:var(--accent-hover); }
+  .badge.paid { background:rgba(192,214,150,.32); border:1px solid rgba(0,0,0,.16); color:#000; }
   /* Pricing */
   .tier-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
   .tier { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:24px 22px; display:flex; flex-direction:column; }
@@ -202,11 +202,11 @@
   .btn:hover { background:var(--accent-hover); }
   .btn.disabled { background:var(--surface-hover); color:var(--text-muted); border:1px solid var(--border); cursor:not-allowed; }
   .btn.disabled:hover { background:var(--surface-hover); }
-  .earlybird { background:#f0fdf4; border:1px solid #bbf7d0; border-left:4px solid var(--accent); border-radius:10px; padding:18px 22px; margin-top:16px; text-align:center; }
+  .earlybird { background:rgba(192,214,150,.32); border:1px solid rgba(0,0,0,.16); border-left:4px solid var(--accent); border-radius:10px; padding:18px 22px; margin-top:16px; text-align:center; }
   .earlybird p { font-size:15px; color:var(--text); margin-bottom:12px; }
   .earlybird .btn { width:auto; padding:11px 26px; }
   /* Takeaways */
-  .takeaways { background:#f0fdf4; border:1px solid #bbf7d0; border-left:4px solid var(--accent); border-radius:10px; padding:20px 24px; margin-top:8px; }
+  .takeaways { background:rgba(192,214,150,.32); border:1px solid rgba(0,0,0,.16); border-left:4px solid var(--accent); border-radius:10px; padding:20px 24px; margin-top:8px; }
   .takeaways h2 { font-size:15px; text-transform:uppercase; letter-spacing:0.04em; color:var(--accent-hover); margin-bottom:10px; }
   .takeaways ul { margin:0; padding-left:20px; }
   .takeaways li { font-size:15.5px; color:var(--text); padding:5px 0; line-height:1.55; }
@@ -238,17 +238,17 @@
 <style>
   /* Page-scoped brand layer, matching partnership and article surfaces. */
   @font-face { font-family:'Gingiris Deals Display'; src:url('/assets/fonts/JosefinSlab-Regular.woff2') format('woff2'); font-weight:400; font-display:swap; }
-  body.deals-page { --bg:#faf9f5; --surface:#fff; --surface-hover:#eef5f2; --border:#d5e4e5; --border-hover:#9bbbc2; --text:#1e2a2d; --text-secondary:#52676b; --text-muted:#607277; --accent:#415f2a; --accent-hover:#30491e; overflow-wrap:anywhere; }
+  body.deals-page { --bg:#fff; --surface:#fff; --surface-hover:#fff; --border:rgba(0,0,0,.16); --border-hover:rgba(0,0,0,.2); --text:#000; --text-secondary:rgba(0,0,0,.66); --text-muted:rgba(0,0,0,.66); --accent:#000; --accent-hover:#000; overflow-wrap:anywhere; }
   .deals-page .narrow { max-width:860px; }
   .deals-page :is(h1,h2,h3) { font-family:'Gingiris Deals Display','PingFang SC','Microsoft YaHei',serif; font-weight:400; line-height:1.35; }
   .deals-page .hero > .container { padding:32px 28px; border:1px solid var(--border); border-radius:24px; background:#c0d696; }
   .deals-page .hero { padding-inline:14px; }
   .deals-page .hero .tag-line { font-size:16px; line-height:1.85; }
   .deals-page :is(.preview-box,.toc,.tier,.takeaways) { border-radius:20px; }
-  .deals-page .takeaways { background:#edf3e3; border-color:var(--border); }
-  .deals-page .tier.featured { border-color:#a1ba79; box-shadow:none; }
-  .deals-page .btn { background:#c0d696; color:#1e2a2d; border:1px solid #a1ba79; border-radius:999px; min-height:44px; }
-  .deals-page .btn:hover { background:#d0e3af; }
+  .deals-page .takeaways { background:rgba(192,214,150,.32); border-color:var(--border); }
+  .deals-page .tier.featured { border-color:#c0d696; box-shadow:none; }
+  .deals-page .btn { background:#c0d696; color:#000; border:1px solid #c0d696; border-radius:999px; min-height:44px; }
+  .deals-page .btn:hover { background:#c0d696; }
   .deals-page .logo img { width:140px; height:40px; object-fit:contain; }
   .deals-page .tier .t-name { font-size:22px; line-height:1.4; }
   .deals-page .tier p:not(.t-price):not(.t-name) { font-size:15px; line-height:1.65; }
@@ -256,30 +256,30 @@
   .deals-page .bundle-actions { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0; }
   .deals-page .bundle-copy-status { font-size:14px; line-height:1.6; }
   .deals-page .tier-grid { grid-template-columns:minmax(0,1fr); gap:16px; }
-  .deals-page .tier.featured { border:1px solid #b8b8b8; background:#fff; padding:32px; }
-  .deals-page .tier.featured .t-name { color:#1e2a2d; font-weight:400; }
+  .deals-page .tier.featured { border:1px solid rgba(0,0,0,.2); background:#fff; padding:32px; }
+  .deals-page .tier.featured .t-name { color:#000; font-weight:400; }
   .deals-page .tier.featured .t-price { font-family:'Gingiris Deals Display',serif; font-size:32px; font-weight:400; }
-  .deals-page .bundle-actions .btn { display:inline-flex; align-items:center; justify-content:center; width:auto; max-width:100%; background:#fff; color:#1e2a2d; border-color:#253336; font-weight:400; }
-  .deals-page .bundle-actions a.btn { background:#1e2a2d; color:#fff; }
+  .deals-page .bundle-actions .btn { display:inline-flex; align-items:center; justify-content:center; width:auto; max-width:100%; background:#fff; color:#000; border-color:#000; font-weight:400; }
+  .deals-page .bundle-actions a.btn { background:#000; color:#fff; }
   .deals-page .consultation-note { font-size:14px; line-height:1.7; color:var(--text-secondary); border-top:1px solid var(--border); padding-top:16px; }
   .deals-page .consultation-note a { text-decoration:underline; text-underline-offset:4px; }
-  .deals-page .tier.bundle-offer { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(240px,1fr); gap:36px; padding:36px; background:#c0d696; border-color:#a1b681; border-radius:24px; }
+  .deals-page .tier.bundle-offer { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(240px,1fr); gap:36px; padding:36px; background:#c0d696; border-color:#c0d696; border-radius:24px; }
   .deals-page .bundle-offer .bundle-eyebrow { margin:0 0 20px; font-size:12px; letter-spacing:.12em; color:var(--text-secondary); }
   .deals-page .bundle-offer .t-name { margin:0 0 18px; font-family:'Gingiris Deals Display','PingFang SC',serif; font-size:28px; line-height:1.4; }
   .deals-page .bundle-description { margin:0; max-width:34ch; color:var(--text-secondary); }
-  .deals-page .bundle-purchase { border-left:1px solid #dce2de; padding-left:32px; }
+  .deals-page .bundle-purchase { border-left:1px solid rgba(0,0,0,.16); padding-left:32px; }
   .deals-page .bundle-offer .t-price { font-size:48px; line-height:1.1; margin:0 0 12px; color:var(--text); }
   .deals-page .bundle-offer .bundle-price-label { margin:0; color:var(--text-secondary); font-size:13px; }
   .deals-page .bundle-offer .bundle-actions { flex-direction:column; align-items:stretch; margin:20px 0 12px; padding:0; }
   .deals-page .bundle-offer .bundle-actions .btn { padding:12px 18px; font-size:14px; }
   .deals-page .bundle-offer .bundle-contact { font-size:12px; margin:0; color:var(--text-secondary); }
   .deals-page .bundle-copy-status:empty { display:none; }
-  .deals-page :is(.hero > .container,.bundle-offer) { --text-secondary:#394b40; --text-muted:#394b40; }
+  .deals-page :is(.hero > .container,.bundle-offer) { --text-secondary:#000; --text-muted:#000; }
   .deals-page .bundle-terms { margin:18px 0 0; font-size:13px; line-height:1.7; color:var(--text-secondary); }
   @media(max-width:720px) {
     .deals-page .tier.bundle-offer { grid-template-columns:1fr; gap:24px; padding:24px; }
     .deals-page .bundle-offer .t-name { font-size:25px; }
-    .deals-page .bundle-purchase { border-left:0; border-top:1px solid #dce2de; padding:24px 0 0; }
+    .deals-page .bundle-purchase { border-left:0; border-top:1px solid rgba(0,0,0,.16); padding:24px 0 0; }
     .deals-page .bundle-offer .t-price { font-size:40px; }
   }
   .deals-page .site-nav .container { flex-wrap:wrap; gap:12px; }
@@ -303,11 +303,12 @@
     .deals-page .toc-row { padding:14px; align-items:flex-start; flex-wrap:wrap; }
   }
 </style>
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
 </head>
 <body class="deals-page">
   <nav class="site-nav">
     <div class="container">
-      <a href="/" class="logo"><img src="https://gingiris.com/brand/logo-primary.webp" width="140" height="40" alt="Gingiris"></a>
+      <a href="/" class="logo"><img src="/assets/images/brand/gingiris-logo-color.svg" width="140" height="40" alt="Gingiris"><img class="vis-logo-dark" src="/assets/images/brand/gingiris-logo-mono-white.svg" width="140" height="40" alt="" aria-hidden="true"></a>
       <div class="nav-links">
         <a href="/blog/">Blog</a>
         <a href="/tools/">Free Tools</a>

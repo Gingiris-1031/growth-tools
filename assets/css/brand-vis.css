@@ -1,0 +1,56 @@
+/* Gingiris website VIS (Figma: 08｜官网视觉系统). Loaded last on every page. */
+@font-face{font-family:"Gingiris CJK";src:url("/assets/fonts/LXGWWenKai-Skills.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Gingiris Blog CJK";src:url("/assets/fonts/LXGWWenKai-Skills.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Josefin Slab";src:url("/assets/fonts/JosefinSlab-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"LXGW WenKai";src:url("/assets/fonts/LXGWWenKai-Skills.woff2") format("woff2");font-weight:400;font-display:swap}
+
+html:root{
+  --vis-ink:#000;--vis-surface:#fff;--vis-green:#c0d696;--vis-blue:#b0d5df;
+  --vis-muted:rgba(0,0,0,.66);--vis-muted-strong:rgba(0,0,0,.62);--vis-line:rgba(0,0,0,.16);--vis-card-border:rgba(0,0,0,.2);
+  --vis-green-wash:rgba(192,214,150,.32);--vis-blue-wash:rgba(176,213,223,.32);
+  --vis-font:"Josefin Slab","LXGW WenKai","Kaiti SC",STKaiti,KaiTi,"PingFang SC","Hiragino Sans GB",serif;
+  --bg:#fff;--surface:#fff;--surface-2:#fff;--surface-hover:var(--vis-green-wash);
+  --text:#000;--ink:#000;--text-secondary:var(--vis-muted);--text-muted:var(--vis-muted-strong);--muted:var(--vis-muted);--secondary:var(--vis-muted);
+  --border:var(--vis-line);--border-hover:rgba(0,0,0,.46);--line:var(--vis-line);
+  --accent:#000;--accent-hover:rgba(0,0,0,.72);--accent-dark:#000;--accent-mid:var(--vis-green);
+  --accent-bg:var(--vis-green-wash);--accent-soft:var(--vis-green-wash);--accent-light:var(--vis-green-wash);
+  --green:#000;--green-light:var(--vis-green-wash);--green-mid:var(--vis-green);--pink:var(--vis-green);
+  --blue:var(--vis-blue);--blue-light:var(--vis-blue-wash);--blue-mid:var(--vis-blue);
+  --brand-green:var(--vis-green);--brand-blue:var(--vis-blue);--sage:var(--vis-green);--wash:var(--vis-green);--post-wash:var(--vis-green);
+  --orange:#000;--warn:#000;--warn-soft:var(--vis-green-wash);
+  --price-free-bg:var(--vis-green-wash);--price-free-text:#000;
+  --price-freemium-bg:var(--vis-blue-wash);--price-freemium-text:#000;
+  --price-paid-bg:rgba(0,0,0,.06);--price-paid-text:#000;
+  --code-bg:#000;--code-text:#fff;--dark:#000;
+  --partners-text:#000;--partners-surface:#fff;--partners-accent:#000;--partners-border:var(--vis-line);
+  --partners-muted:var(--vis-muted);--partners-panel-muted:var(--vis-muted);--partners-secondary:var(--vis-green-wash);--partners-wash:var(--vis-green);
+  --shadow-sm:none;--shadow-md:none;--shadow-lg:none;
+  --body:var(--vis-font);--post-sans:var(--vis-font);--post-display:var(--vis-font);--blog-font:var(--vis-font);
+  --locale-sans:var(--vis-font);--locale-display:var(--vis-font);
+}
+html[data-theme="dark"]{
+  --vis-ink:#fff;--vis-surface:#000;
+  --vis-muted:rgba(255,255,255,.72);--vis-muted-strong:rgba(255,255,255,.62);--vis-line:rgba(255,255,255,.18);--vis-card-border:rgba(255,255,255,.22);
+  --vis-green-wash:rgba(192,214,150,.16);--vis-blue-wash:rgba(176,213,223,.16);
+  --bg:#000;--surface:#000;--surface-2:#000;--surface-hover:var(--vis-green-wash);
+  --text:#fff;--ink:#fff;--border-hover:rgba(255,255,255,.46);
+  --accent:var(--vis-green);--accent-hover:var(--vis-blue);--accent-dark:var(--vis-green);
+  --green:var(--vis-green);--orange:var(--vis-green);--warn:var(--vis-green);
+  --price-free-text:var(--vis-green);--price-freemium-text:var(--vis-blue);--price-paid-bg:rgba(255,255,255,.08);--price-paid-text:#fff;
+  --code-bg:#000;--code-text:#fff;--dark:#000;
+  --partners-text:#fff;--partners-surface:#000;--partners-accent:var(--vis-green);
+}
+
+html body{font-family:var(--vis-font)!important;background:var(--bg);color:var(--text)}
+body *:not(code):not(pre):not(pre *):not(kbd):not(samp):not([class*="mono"]):not([class*="code"]):not(textarea){font-family:inherit!important}
+body *,body *::before,body *::after{box-shadow:none!important;text-shadow:none!important}
+html body a{color:inherit}
+html body :is(main,article,.content,.post-content,.prose) p a,html body :is(main,article,.content,.post-content,.prose) li a{text-decoration:underline;text-decoration-color:var(--vis-green);text-decoration-thickness:2px;text-underline-offset:3px}
+html body ::selection{background:var(--vis-green);color:#000}
+html body .header{background:rgba(255,255,255,.94)}
+html[data-theme="dark"] body .header{background:rgba(0,0,0,.92)}
+img.vis-logo-dark{display:none!important}html[data-theme="dark"] img.vis-logo-dark{display:inline-block!important}html[data-theme="dark"] img[src*="gingiris-logo-color"]{display:none!important}
+html[data-theme="dark"] body :is(.category-item.active,.filter-btn.active,.btn-primary,.gen-btn,.step-num,.btn-continue,.btn-start,.cta-btn-primary,.github-editor-btn:hover,.copy-btn.copied){color:#000}
+html[data-theme="dark"] body{background:#000!important;color:#fff}
+html body :is(h1,h2,h3,h4),html body :is(h1,h2,h3,h4) *{-webkit-text-fill-color:currentColor!important}
+html[data-theme="dark"] body :is(.logo-img,.logo img,.vis-logo-dark){background:none!important;padding:0!important;border-radius:0!important}

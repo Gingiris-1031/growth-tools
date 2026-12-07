@@ -14,29 +14,28 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@WeiYipei">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     :root{
-      --bg:#f8f7f4;--surface:#fff;--surface-hover:#f3f2ef;
-      --border:#e8e6e1;--border-hover:#c8c5be;
-      --text:#1a1a1a;--text-secondary:#6b6860;--text-muted:#9b9890;
-      --accent:#5a9060;--accent-hover:#4a7a50;
-      --green-light:#eef6eb;
+      --bg:#fff;--surface:#fff;--surface-hover:#fff;
+      --border:rgba(0,0,0,.16);--border-hover:rgba(0,0,0,.2);
+      --text:#000;--text-secondary:rgba(0,0,0,.66);--text-muted:rgba(0,0,0,.66);
+      --accent:#000;--accent-hover:#000;
+      --green-light:rgba(192,214,150,.32);
       --shadow-sm:0 1px 3px rgba(0,0,0,.06);--shadow-md:0 4px 12px rgba(0,0,0,.08);
     }
     [data-theme="dark"]{
-      --bg:#111110;--surface:#1c1c1a;--surface-hover:#242422;
-      --border:#2a2a27;--border-hover:#3a3a36;
-      --text:#f0ede8;--text-secondary:#9b9890;--text-muted:#6b6860;
-      --green-light:rgba(143,186,122,.12);
+      --bg:#000;--surface:#000;--surface-hover:#000;
+      --border:rgba(255,255,255,.18);--border-hover:rgba(255,255,255,.18);
+      --text:#fff;--text-secondary:rgba(255,255,255,.62);--text-muted:rgba(255,255,255,.62);
+      --green-light:rgba(192,214,150,.12);
     }
     body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
     a{color:var(--accent);text-decoration:none}
 
     /* Header */
-    .header{background:rgba(248,247,244,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;padding:.75rem 1.5rem}
-    [data-theme="dark"] .header{background:rgba(17,17,16,.92)}
+    .header{background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;padding:.75rem 1.5rem}
+    [data-theme="dark"] .header{background:rgba(0,0,0,.92)}
     .header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:1rem}
     .logo{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:.95rem;color:var(--text)}
     .logo-sub{color:var(--text-secondary);font-weight:400;font-size:.85rem}
@@ -110,12 +109,13 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://tools.gingiris.com/communities/#page","url":"https://tools.gingiris.com/communities/","name":"Developer Community Directory","inLanguage":"en","description":"Community and discovery resources for AI, developer tools, vibe coding and SaaS. Check each destination's participation rules."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Gingiris Tools","item":"https://tools.gingiris.com/"},{"@type":"ListItem","position":2,"name":"Community Directory","item":"https://tools.gingiris.com/communities/"}]}]}
   </script>
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
 </head>
 <body>
   <header class="header">
     <div class="header-inner">
       <a href="https://tools.gingiris.com" class="logo">
-        <img src="https://gingiris.com/brand/logo-primary.webp" onerror="this.onerror=null;this.style.display='none'" alt="Gingiris" style="height:22px">
+        <img src="/assets/images/brand/gingiris-logo-color.svg" onerror="this.onerror=null;this.style.display='none'" alt="Gingiris" style="height:22px"><img class="vis-logo-dark" src="/assets/images/brand/gingiris-logo-mono-white.svg" alt="" aria-hidden="true" style="height:22px">
         <span class="logo-divider"></span>
         <span class="logo-sub">Growth Tools</span>
       </a>

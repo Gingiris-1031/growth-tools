@@ -1,16 +1,16 @@
 /* Functional tools: shared brand surface, without changing tool logic. */
 @font-face{font-family:"Gingiris Tool Display";src:url("/assets/fonts/JosefinSlab-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-:root{--bg:#f7faf8;--surface:#fff;--surface-hover:#eef5f2;--border:#d5e4e5;--border-hover:#9bbbc2;--text:#1e2a2d;--text-secondary:#52676b;--text-muted:#607277;--accent:#415f2a;--accent-hover:#30491e;--accent-light:#edf3e3;--accent-mid:#c0d696}
-[data-theme="dark"]{--bg:#142024;--surface:#1e2d31;--surface-hover:#293d42;--border:#3c545b;--border-hover:#739097;--text:#eff5f1;--text-secondary:#c2d4d7;--text-muted:#a4bfc4;--accent:#c0d696;--accent-hover:#d3e6b4;--accent-light:#30432e}
+:root{--bg:#fff;--surface:#fff;--surface-hover:#fff;--border:rgba(0,0,0,.16);--border-hover:rgba(0,0,0,.2);--text:#000;--text-secondary:rgba(0,0,0,.66);--text-muted:rgba(0,0,0,.66);--accent:#000;--accent-hover:#000;--accent-light:rgba(192,214,150,.32);--accent-mid:#c0d696}
+[data-theme="dark"]{--bg:#000;--surface:#000;--surface-hover:#000;--border:rgba(255,255,255,.28);--border-hover:rgba(255,255,255,.28);--text:#fff;--text-secondary:rgba(255,255,255,.72);--text-muted:rgba(255,255,255,.62);--accent:#c0d696;--accent-hover:rgba(255,255,255,.72);--accent-light:#000}
 .header,[data-theme="dark"] .header{background:var(--surface)}
 .logo-img{height:30px;width:auto;max-width:160px}
-[data-theme="dark"] .logo-img{background:#f7faf8;border-radius:6px;padding:3px}
+[data-theme="dark"] .logo-img{background:rgba(192,214,150,.16);border-radius:6px;padding:3px}
 .hero h1{font-family:"Gingiris Tool Display","PingFang SC",serif;font-weight:400;font-size:clamp(28px,3.5vw,40px);line-height:1.3;letter-spacing:0}
 .hero p{font-size:16px;line-height:1.7}
 .hero{background:#c0d696;border-radius:24px}
-html:not([data-theme="dark"]) body:not([data-theme="dark"]) .hero{--text-secondary:#394b40;--text-muted:#394b40}
-[data-theme="dark"] .hero{background:#25372d}
-[data-theme="dark"] :is(.btn-primary,.btn-primary:hover,.gen-btn){color:#1e2a2d}
+html:not([data-theme="dark"]) body:not([data-theme="dark"]) .hero{--text-secondary:#000;--text-muted:#000}
+[data-theme="dark"] .hero{background:#000}
+[data-theme="dark"] :is(.btn-primary,.btn-primary:hover,.gen-btn){color:#fff}
 .hero-badge{border-color:var(--border-hover)}
 :is(.btn,.btn-start,.theme-toggle){min-height:44px;border-radius:999px}
 .btn-start,.btn-continue{background:var(--text);color:var(--surface)}

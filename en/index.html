@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     <link rel="apple-touch-icon" href="../apple-touch-icon.svg">
-    <meta name="theme-color" content="#16a34a">
+    <meta name="theme-color" content="#ffffff">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Primary Meta Tags -->
@@ -24,7 +24,6 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -57,33 +56,33 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
-            --bg: #f8f7f4;
+            --bg: #fff;
             --surface: #ffffff;
-            --surface-hover: #f3f2ef;
-            --border: #e8e6e1;
-            --border-hover: #c8c5be;
-            --text: #1a1a1a;
-            --text-secondary: #6b6860;
-            --text-muted: #9b9890;
-            --accent: #5a9060;
-            --accent-hover: #4a7a50;
-            --green: #5a9060;
-            --blue: #3b82f6;
-            --orange: #f97316;
-            --pink: #8fba7a;
+            --surface-hover: #fff;
+            --border: rgba(0,0,0,.16);
+            --border-hover: rgba(0,0,0,.2);
+            --text: #000;
+            --text-secondary: rgba(0,0,0,.66);
+            --text-muted: rgba(0,0,0,.66);
+            --accent: #000;
+            --accent-hover: #000;
+            --green: #000;
+            --blue: #000;
+            --orange: #000;
+            --pink: #000;
             --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
             --shadow-md: 0 4px 12px rgba(0,0,0,0.07);
         }
 
         [data-theme="dark"] {
-            --bg: #111110;
-            --surface: #1c1c1a;
-            --surface-hover: #242422;
-            --border: #2a2a27;
-            --border-hover: #3a3a36;
-            --text: #f0ede8;
-            --text-secondary: #9b9890;
-            --text-muted: #6b6860;
+            --bg: #000;
+            --surface: #000;
+            --surface-hover: #000;
+            --border: rgba(255,255,255,.18);
+            --border-hover: rgba(255,255,255,.18);
+            --text: #fff;
+            --text-secondary: rgba(255,255,255,.62);
+            --text-muted: rgba(255,255,255,.62);
             --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
             --shadow-md: 0 4px 12px rgba(0,0,0,0.35);
         }
@@ -104,7 +103,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(248,247,244,0.92);
+            background: rgba(255,255,255,0.92);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border);
@@ -114,7 +113,7 @@
         }
 
         [data-theme="dark"] .header {
-            background: rgba(17,17,16,0.92);
+            background: rgba(0,0,0,0.92);
         }
 
         .header-inner {
@@ -413,9 +412,9 @@
             font-weight: 500;
         }
         
-        .price-free { background: rgba(34, 197, 94, 0.15); color: var(--green); }
-        .price-freemium { background: rgba(59, 130, 246, 0.15); color: var(--blue); }
-        .price-paid { background: rgba(249, 115, 22, 0.15); color: var(--orange); }
+        .price-free { background: rgba(192,214,150,0.15); color: var(--green); }
+        .price-freemium { background: rgba(176,213,223,0.15); color: var(--blue); }
+        .price-paid { background: rgba(0,0,0,0.15); color: var(--orange); }
         
         .tool-link {
             font-size: 13px;
@@ -432,34 +431,34 @@
         .hero {
             position: relative;
             background:
-                radial-gradient(1100px 520px at 85% -20%, rgba(22,163,74,0.28), rgba(11,15,14,0) 55%),
-                linear-gradient(158deg, #0b0f0e 0%, #0e1512 100%);
-            border-bottom: 1px solid rgba(74,222,128,0.18);
+                radial-gradient(1100px 520px at 85% -20%, rgba(192,214,150,0.28), rgba(0,0,0,0) 55%),
+                linear-gradient(158deg, #000 0%, #000 100%);
+            border-bottom: 1px solid rgba(192,214,150,0.18);
             overflow: hidden;
         }
         .hero-inner { max-width: 1400px; margin: 0 auto; padding: 60px 24px 52px; }
         .hero-eyebrow {
             display: inline-flex; align-items: center; gap: 8px;
             font-size: 12px; font-weight: 700; letter-spacing: 0.18em;
-            color: #4ade80; text-transform: uppercase; margin-bottom: 18px;
+            color: #000; text-transform: uppercase; margin-bottom: 18px;
         }
         .hero-dot {
             width: 8px; height: 8px; border-radius: 3px;
-            background: #16a34a; box-shadow: 0 0 12px rgba(74,222,128,0.85);
+            background: #000; box-shadow: 0 0 12px rgba(74,222,128,0.85);
         }
         .hero-title {
             font-size: clamp(32px, 5vw, 54px); font-weight: 800;
             line-height: 1.12; letter-spacing: -0.02em;
-            color: #f6faf8; max-width: 820px; margin-bottom: 18px;
+            color: #fff; max-width: 820px; margin-bottom: 18px;
         }
         .hero-accent {
-            background: linear-gradient(90deg, #4ade80, #16a34a);
+            background: linear-gradient(90deg, #c0d696, #000);
             -webkit-background-clip: text; background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         .hero-sub {
             font-size: clamp(15px, 2vw, 19px); line-height: 1.6;
-            color: #9fb3a8; max-width: 640px; margin-bottom: 28px;
+            color: rgba(0,0,0,.62); max-width: 640px; margin-bottom: 28px;
         }
         .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
         .hero-btn {
@@ -468,21 +467,21 @@
             transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
         }
         .hero-btn-primary {
-            background: linear-gradient(135deg, #16a34a, #15803d);
+            background: linear-gradient(135deg, #000, #000);
             color: #fff; box-shadow: 0 6px 20px rgba(22,163,74,0.35);
         }
         .hero-btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 26px rgba(22,163,74,0.45); }
         .hero-btn-ghost {
-            background: rgba(255,255,255,0.06); color: #e8f5e9;
+            background: rgba(255,255,255,0.06); color: #fff;
             border: 1px solid rgba(255,255,255,0.14);
         }
         .hero-btn-ghost:hover { background: rgba(255,255,255,0.12); }
         .hero-trust {
             display: flex; align-items: center; gap: 16px;
-            font-size: 14px; color: #7c8f84; flex-wrap: wrap;
+            font-size: 14px; color: rgba(0,0,0,.66); flex-wrap: wrap;
         }
-        .hero-trust strong { color: #d6e8dd; font-weight: 700; }
-        .hero-trust-sep { width: 4px; height: 4px; border-radius: 50%; background: rgba(124,143,132,0.55); }
+        .hero-trust strong { color: #fff; font-weight: 700; }
+        .hero-trust-sep { width: 4px; height: 4px; border-radius: 50%; background: rgba(0,0,0,0.55); }
         @media (max-width: 600px) {
             .hero-inner { padding: 42px 18px 36px; }
             .hero-actions { gap: 10px; }
@@ -490,8 +489,8 @@
         }
 
         .stats-banner {
-            background: linear-gradient(135deg, #1a3020 0%, #2d4a30 55%, #243d28 100%);
-            border: 1px solid rgba(143,186,122,0.25);
+            background: linear-gradient(135deg, #000 0%, #000 55%, #000 100%);
+            border: 1px solid rgba(192,214,150,0.25);
             border-radius: 14px;
             padding: 22px 24px;
             margin-bottom: 24px;
@@ -585,23 +584,25 @@
       gtag('config', 'G-QKPQFJD1FH');
     </script>
     <link rel="stylesheet" href="/assets/css/tools-brand.css">
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
 </head>
 <body class="gingiris-directory">
-<nav aria-label="Language" style="position:sticky;top:0;z-index:100;background:#f0fdf4;border-bottom:1px solid #16a34a;padding:8px 16px;font-size:14px;display:flex;gap:16px;justify-content:center;">
-  <strong style="color:#166534;">🌍</strong>
-  <a href="/" hreflang="zh-CN" style="color:#166534;">中文</a>
-  <a href="/en/" hreflang="en" style="color:#16a34a;font-weight:600;">English</a>
-  <a href="/ja/" hreflang="ja" style="color:#166534;">日本語</a>
-  <a href="/ko/" hreflang="ko" style="color:#166534;">한국어</a>
+<nav aria-label="Language" style="position:sticky;top:0;z-index:100;background:rgba(192,214,150,.32);border-bottom:1px solid #000;padding:8px 16px;font-size:14px;display:flex;gap:16px;justify-content:center;">
+  <strong style="color:#000;">🌍</strong>
+  <a href="/" hreflang="zh-CN" style="color:#000;">中文</a>
+  <a href="/en/" hreflang="en" style="color:#000;font-weight:600;">English</a>
+  <a href="/ja/" hreflang="ja" style="color:#000;">日本語</a>
+  <a href="/ko/" hreflang="ko" style="color:#000;">한국어</a>
 </nav>
 
     <!-- Header -->
     <header class="header">
         <div class="header-inner">
             <a href="/" class="logo">
-                <img src="https://gingiris.com/brand/logo-primary.webp"
+                <img src="/assets/images/brand/gingiris-logo-color.svg"
                      onerror="this.onerror=null;this.style.display='none'"
-                     alt="Gingiris" class="logo-img">
+                     alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg"
+                     alt="" aria-hidden="true" class="logo-img vis-logo-dark">
                 <span class="logo-divider"></span>
                 <span class="logo-sub">Growth Tools</span>
             </a>
