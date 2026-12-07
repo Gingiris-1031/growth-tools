@@ -50,8 +50,12 @@ html body ::selection{background:var(--vis-green);color:#000}
 html body .header{background:rgba(255,255,255,.94)}
 html[data-theme="dark"] body .header{background:rgba(0,0,0,.92)}
 img.vis-logo-dark{display:none!important}html[data-theme="dark"] img.vis-logo-dark{display:inline-block!important}html[data-theme="dark"] img[src*="gingiris-logo-color"]{display:none!important}
-html[data-theme="dark"] body :is(.category-item.active,.filter-btn.active,.btn-primary,.gen-btn,.step-num,.btn-continue,.btn-start,.cta-btn-primary,.github-editor-btn:hover,.copy-btn.copied){color:#000}
+html[data-theme="dark"] body :is(.filter-btn.active,.btn-primary,.gen-btn,.step-num,.btn-continue,.btn-start,.cta-btn-primary,.github-editor-btn:hover,.copy-btn.copied){color:#000}
 html[data-theme="dark"] body{background:#000!important;color:#fff}
 html body :is(h1,h2,h3,h4),html body :is(h1,h2,h3,h4) *{-webkit-text-fill-color:currentColor!important}
 html[data-theme="dark"] body :is(.logo-img,.logo img,.vis-logo-dark){background:none!important;padding:0!important;border-radius:0!important}
-html[data-theme="dark"] body :is(.filter-btn.active,.category-item.active){background:var(--vis-green)!important;border-color:var(--vis-green)!important}
+html[data-theme="dark"] body .filter-btn.active{background:var(--vis-green)!important;border-color:var(--vis-green)!important}
+html body .category-item.active .category-count{color:inherit!important;background:transparent!important}
+html body button:not([class]){background:var(--surface);color:var(--text);border:1px solid var(--vis-card-border);border-radius:999px}
+html[data-theme="dark"] body :is(.price-tag,.clawhub-cta,.ext-badge,.featured-badge){color:#fff!important}
+html[data-theme="dark"] body .header-links .submit-btn{color:#000!important}
