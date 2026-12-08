@@ -6,8 +6,8 @@ seo_description: "12 copy-paste GitHub README templates by project type: open-so
 date: 2026-04-02
 canonical_url: https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
-description: "12 copy-paste GitHub README templates by project type, with the sections each one needs and a free generator for the first draft."
-last_modified_at: 2026-12-07
+description: "12 copy-paste GitHub README templates by project type, a finished example README, README.txt vs README.md, and a free generator for the first draft."
+last_modified_at: 2026-12-08
 gumroad_url: "https://gingiris.gumroad.com/l/vhmkew"
 gumroad_title: "Open-Source Project Integrated Marketing Action Manual"
 gumroad_desc: "The complete open-source marketing manual for going from 0 to your first 10K GitHub stars: Reddit, Hacker News and GitHub community SOPs plus the full content distribution workflow."
@@ -20,6 +20,8 @@ faq:
     a: "Create a file named README.md in the repository root (or in .github/ or docs/), paste the template, replace every placeholder in capitals with real project facts, delete sections that do not apply, and preview it on GitHub before committing. The free Gingiris GitHub README Generator can fill the template from your project facts."
   - q: "How long should a GitHub README be?"
     a: "Long enough for a new visitor to understand the project and get a first result without leaving the page. Small libraries often need 200 to 500 words; applications with setup and screenshots usually need 500 to 1,500 words. Move detailed reference material into /docs and link to it."
+  - q: "What is the difference between README.txt and README.md?"
+    a: "README.txt is plain text; README.md is written in Markdown. GitHub renders README.md with headings, links, tables and images on the repository home page, while a .txt readme is shown as raw text. Use README.md for code repositories and README.txt for downloads or data sets where Markdown is not rendered."
   - q: "Can I use a README template for my GitHub profile?"
     a: "Yes. Create a public repository whose name exactly matches your GitHub username and add a README.md; GitHub shows it at the top of your profile. Template 12 in this guide is a starting point for a profile README."
 ---
@@ -609,6 +611,54 @@ ROLE at COMPANY. I build WHAT for WHOM.
 
 ---
 
+## Example README: what a finished one looks like
+
+A finished README answers four questions in order: what is this, does it work (screenshot or output), how do I run it, and can I use or change it. Here is a short, complete example for a small CLI, with every placeholder replaced:
+
+~~~markdown
+# csvlint
+
+Find broken rows in large CSV files before they break your import.
+
+![csvlint output showing 3 invalid rows](docs/demo.png)
+
+## Install
+
+```bash
+pip install csvlint
+```
+
+## Usage
+
+```bash
+csvlint orders.csv --schema schema.json
+```
+
+Exits with code 1 and prints the line number and reason for each invalid row.
+
+## Contributing
+
+Bug reports and pull requests are welcome. See CONTRIBUTING.md.
+
+## License
+
+MIT
+~~~
+
+`csvlint` here is an illustration, not a real package. For larger projects, start from the template for your project type above.
+
+## README.txt vs README.md
+
+A `README.txt` is a plain-text readme; a `README.md` is the same file written in Markdown. GitHub renders `README.md` with headings, links, tables and images, while a `.txt` file shows as unformatted text. Use `README.md` for GitHub repositories. Plain `README.txt` files still make sense where Markdown is not rendered, such as software downloads, data sets and archives.
+
+| | README.md | README.txt |
+|:---|:---|:---|
+| Format | Markdown (headings, links, images, tables) | Plain text |
+| On GitHub | Rendered on the repository home page | Shown as raw text |
+| Best for | Code repositories, packages, docs | Downloads, data sets, archives |
+
+To convert a `README.txt`, rename it to `README.md`, turn section titles into `##` headings and wrap commands in fenced code blocks.
+
 ## How to add a README template to your repository
 
 1. **Create the file.** Add `README.md` at the repository root. GitHub also reads `.github/README.md` and `docs/README.md`, but the root is the most obvious place.
@@ -652,6 +702,10 @@ Create `README.md` in the repository root, paste the template, replace every pla
 
 Long enough for a new visitor to understand the project and get a first result without leaving the page. Small libraries often need 200–500 words; applications with setup and screenshots usually need 500–1,500 words. Move detailed reference material into `/docs` and link to it.
 
+### What is the difference between README.txt and README.md?
+
+`README.txt` is plain text; `README.md` is written in Markdown. GitHub renders `README.md` with headings, links, tables and images on the repository home page, while a `.txt` readme is shown as raw text. Use `README.md` for code repositories and `README.txt` for downloads or data sets where Markdown is not rendered.
+
 ### Can I use a README template for my GitHub profile?
 
 Yes. Create a public repository whose name exactly matches your GitHub username and add a `README.md`; GitHub shows it at the top of your profile. Template 12 is a starting point.
@@ -660,7 +714,7 @@ Yes. Create a public repository whose name exactly matches your GitHub username 
 
 1. Generate a first draft with the [GitHub README Generator](/tools/github-readme-generator/).
 2. Review it against the [8-point README best-practices checklist](/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/).
-3. Plan what happens after the README is ready with the [GitHub stars growth playbook](/skills/github-star-growth/).
+3. Plan what happens after the README is ready with the [GitHub stars growth playbook](/skills/github-star-growth/), and measure the result with the free [GitHub Star Tracker](/tools/github-star-tracker/).
 
 ---
 

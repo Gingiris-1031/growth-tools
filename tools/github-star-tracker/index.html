@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Star Tracker: Free Star History Chart for Any Repo</title>
+    <meta name="title" content="GitHub Star Tracker: Free Star History Chart for Any Repo">
+    <meta name="description" content="Free GitHub star tracker: enter any repo to see its current stars, a star history chart, stars per day and a repo SEO checklist. Plus the 30 most starred GitHub repositories. No signup.">
+    <meta name="author" content="Gingiris">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tools.gingiris.com/tools/github-star-tracker/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tools.gingiris.com/tools/github-star-tracker/">
+    <meta property="og:title" content="GitHub Star Tracker: Free Star History Chart for Any Repo">
+    <meta property="og:description" content="See any repository's stars, star history and stars per day. Free, no signup.">
+    <meta property="og:image" content="https://tools.gingiris.com/assets/images/blog-github-stars.jpg">
+    <meta property="og:site_name" content="Gingiris Growth Tools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GitHub Star Tracker: Free Star History Chart for Any Repo">
+    <meta name="twitter:description" content="See any repository's stars, star history and stars per day. Free, no signup.">
+    <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/blog-github-stars.jpg">
+    <meta name="twitter:creator" content="@WeiYipei">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QKPQFJD1FH');
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "GitHub Star Tracker",
+        "description": "Check any GitHub repository's current stars, star history chart, stars per day and repository SEO basics.",
+        "url": "https://tools.gingiris.com/tools/github-star-tracker/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Organization", "name": "Gingiris", "url": "https://tools.gingiris.com/" }
+    }
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Is this GitHub star tracker free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in your browser with no signup and calls the GitHub REST API directly. Without a token GitHub allows 60 requests per hour per IP address and one check uses up to 9. The star history chart needs an optional GitHub token, because GitHub requires authentication to page through stargazers."}},
+    {"@type":"Question","name":"How do I see a GitHub repository's star history?","acceptedAnswer":{"@type":"Answer","text":"Enter owner/repo and a GitHub token, then click Track. The tool reads up to 8 evenly spaced pages of the repository's stargazer list with their starred_at timestamps and plots cumulative stars over time, ending at today's total. For very large repositories GitHub may not return deep pages; the chart then uses the points it could read."}},
+    {"@type":"Question","name":"What is the most starred GitHub repository?","acceptedAnswer":{"@type":"Answer","text":"In our snapshot taken on 2026-12-08 from the GitHub search API, codecrafters-io/build-your-own-x had the most stars (567,977), followed by sindresorhus/awesome (549,156) and public-apis/public-apis (503,564). Click Refresh live to load the current top 30."}},
+    {"@type":"Question","name":"Why does my star count differ from star-history.com?","acceptedAnswer":{"@type":"Answer","text":"Both read GitHub data, but sampled charts interpolate between points, and stars can be removed. The current total in this tool comes straight from the repository API, so it matches the number on GitHub."}},
+    {"@type":"Question","name":"How do I get more GitHub stars?","acceptedAnswer":{"@type":"Answer","text":"Make the repository easy to find and to try: a clear About line and topics, a README that shows the product and a one-command quick start, then launch posts on Hacker News, Product Hunt and developer communities. Never buy stars; GitHub's Acceptable Use Policies prohibit inauthentic activity."}}
+  ]
+}
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #fff; --surface: #ffffff; --surface-hover: #fff;
+            --border: rgba(0,0,0,.16); --border-hover: rgba(0,0,0,.2);
+            --text: #000; --text-secondary: rgba(0,0,0,.66); --text-muted: rgba(0,0,0,.66);
+            --accent: #000; --accent-hover: #000;
+            --green-light: rgba(192,214,150,.32); --green-mid: #000;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06); --shadow-md: 0 4px 12px rgba(0,0,0,0.07);
+        }
+        [data-theme="dark"] {
+            --bg: #000; --surface: #000; --surface-hover: #000;
+            --border: rgba(255,255,255,.18); --border-hover: rgba(255,255,255,.18);
+            --text: #fff; --text-secondary: rgba(255,255,255,.62); --text-muted: rgba(255,255,255,.62);
+            --green-light: rgba(192,214,150,0.12);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --shadow-md: 0 4px 12px rgba(0,0,0,0.35);
+        }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; transition: background 0.2s, color 0.2s; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { color: var(--accent-hover); }
+
+        /* Header */
+        .header { background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 24px; height: 56px; position: sticky; top: 0; z-index: 100; transition: background 0.2s; }
+        [data-theme="dark"] .header { background: rgba(0,0,0,0.92); }
+        .header-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 100%; }
+        .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; flex-shrink: 0; }
+        .logo-img { height: 24px; width: auto; }
+        .logo-divider { width: 1px; height: 14px; background: var(--border-hover); }
+        .logo-sub { font-size: 13px; font-weight: 600; color: var(--text-secondary); }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); flex: 1; }
+        .breadcrumb a { color: var(--text-secondary); }
+        .breadcrumb a:hover { color: var(--text); }
+        .breadcrumb span { margin: 0 5px; color: var(--text-muted); }
+        .theme-toggle { width: 32px; height: 32px; border-radius: 7px; border: 1px solid var(--border); background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 15px; transition: background 0.15s; flex-shrink: 0; font-family: inherit; }
+        .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+
+        /* Hero */
+        .hero { max-width: 900px; margin: 0 auto; padding: 56px 24px 48px; text-align: center; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 24px; }
+        .hero h1 { font-size: 40px; font-weight: 800; margin-bottom: 16px; color: var(--text); line-height: 1.2; letter-spacing: -0.5px; }
+        [data-theme="dark"] .hero h1 { background: linear-gradient(135deg, rgba(192,214,150,.16), rgba(255,255,255,.12)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 18px; color: var(--text-secondary); max-width: 600px; margin: 0 auto 32px; }
+        .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+        /* Buttons */
+        .btn { padding: 11px 26px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; transition: all 0.18s; border: none; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+        .btn-primary { background: var(--accent); color: #fff; }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); color: #fff; }
+        .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+        .btn-secondary:hover { border-color: var(--accent); color: var(--text); }
+
+        /* Tool Preview */
+        .tool-preview { max-width: 900px; margin: 0 auto; padding: 0 24px 48px; }
+        .preview-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-md); }
+        .preview-header { background: var(--surface-hover); border-bottom: 1px solid var(--border); padding: 12px 16px; display: flex; align-items: center; gap: 8px; }
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot.red { background: #ff5f56; } .dot.yellow { background: #c0d696; } .dot.green { background: #c0d696; }
+        .preview-body { padding: 20px; }
+        .preview-body img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+
+        /* Stats */
+        .stats { max-width: 900px; margin: 0 auto; padding: 24px 24px 48px; }
+        .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px; text-align: center; box-shadow: var(--shadow-sm); }
+        .stat-num { font-size: 34px; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+        .stat-label { color: var(--text-secondary); font-size: 14px; }
+
+        /* Sections */
+        .features, .sections, .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+        .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+        .guide-answer { font-size: 16px; line-height: 1.7; margin-bottom: 20px; }
+        .guide-steps { padding-left: 22px; line-height: 1.7; margin-bottom: 28px; }
+        .guide-steps li { margin-bottom: 8px; }
+        .guide-sub { font-size: 19px; font-weight: 700; margin: 28px 0 12px; }
+        .sections p { line-height: 1.7; }
+        .faq-item { border: 1px solid var(--border, rgba(0,0,0,.16)); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+        .faq-item summary { cursor: pointer; font-weight: 600; }
+        .faq-item p { margin-top: 8px; }
+        .section-title { font-size: 26px; font-weight: 700; margin-bottom: 28px; letter-spacing: -0.2px; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+        .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; transition: border-color 0.15s; }
+        .feature-card:hover { border-color: var(--accent); }
+        .feature-icon { font-size: 28px; margin-bottom: 12px; }
+        .feature-card h3 { font-size: 16px; font-weight: 650; margin-bottom: 8px; color: var(--text); }
+        .feature-card p { color: var(--text-secondary); font-size: 14px; }
+
+        /* Section list items */
+        .section-list { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+        .section-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; display: flex; align-items: center; gap: 16px; transition: border-color 0.15s; }
+        .section-item:hover { border-color: var(--accent); }
+        .section-icon { font-size: 22px; }
+        .section-name { font-weight: 600; font-size: 15px; color: var(--text); }
+        .section-desc { font-size: 13px; color: var(--text-secondary); }
+
+        /* Related */
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 20px; }
+        .related-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: border-color 0.15s, transform 0.15s; display: block; color: var(--text); text-decoration: none; }
+        .related-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+        .related-card h4 { font-size: 15px; font-weight: 650; margin-bottom: 6px; color: var(--text); }
+        .related-card p { font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
+        .related-link { font-size: 13px; color: var(--accent); font-weight: 500; }
+
+        /* Footer */
+        .footer { border-top: 1px solid var(--border); padding: 20px 24px; text-align: center; color: var(--text-muted); font-size: 13px; }
+        .footer a { color: var(--text-secondary); font-weight: 500; text-decoration: none; }
+        .footer a:hover { color: var(--accent); }
+
+        /* Interactive tool */
+        .tool { max-width: 900px; margin: 0 auto; padding: 0 24px 8px; scroll-margin-top: 70px; }
+        .tool-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-md); padding: 28px; }
+        .tool-card h2 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+        .tool-card .tool-sub { color: var(--text-secondary); font-size: 14px; margin-bottom: 22px; }
+        .tool-form { display: grid; gap: 16px; }
+        .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+        .field input, .field select, .field textarea { width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font-family: inherit; font-size: 14px; transition: border-color 0.15s; }
+        .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+        .field textarea { resize: vertical; min-height: 64px; }
+        .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+        .checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+        .checks label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 500; cursor: pointer; }
+        .checks input { width: auto; }
+        .gen-btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 13px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 0.15s; }
+        .gen-btn:hover { background: var(--accent-hover); }
+        .output { margin-top: 26px; }
+        .output:empty { display: none; }
+        .output-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .output-bar .o-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); }
+        .output-actions { display: flex; gap: 8px; }
+        .copy-btn { background: transparent; border: 1px solid var(--border); border-radius: 6px; padding: 5px 13px; font-size: 12px; cursor: pointer; color: var(--text-secondary); font-family: inherit; transition: all 0.15s; }
+        .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .output pre { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 18px; overflow-x: auto; font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.6; color: var(--text); white-space: pre-wrap; word-break: break-word; max-height: 520px; overflow-y: auto; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 5px; line-height: 1.5; }
+        .field-hint code { background: var(--surface-hover); padding: 1px 5px; border-radius: 4px; font-size: 11px; }
+        .field-hint em { font-style: normal; color: var(--text-secondary); font-weight: 600; }
+        .tips { margin-top: 22px; }
+        .tips:empty { display: none; }
+        .tips-box { background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); border-radius: 10px; padding: 16px 18px; }
+        .tips-box h4 { font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+        .tips-box ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+        .tips-box li { font-size: 13px; color: var(--text-secondary); display: flex; gap: 8px; align-items: flex-start; }
+        .tips-box li .ic { flex-shrink: 0; }
+        @media (max-width: 600px) { .hero h1 { font-size: 28px; } .stats-grid { grid-template-columns: 1fr; } .field-row { grid-template-columns: 1fr; } }
+    </style>
+<link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
+    <style>
+        .st-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 22px; }
+        .st-stat { border: 1px solid var(--border); border-radius: 10px; padding: 14px; text-align: center; }
+        .st-stat b { display: block; font-size: 22px; }
+        .st-stat span { font-size: 12px; color: var(--text-secondary); }
+        .st-chart { margin-top: 18px; border: 1px solid var(--border); border-radius: 10px; padding: 12px; color: var(--text); }
+        .st-chart svg { width: 100%; height: auto; display: block; }
+        .st-note { font-size: 12px; color: var(--text-secondary); margin-top: 8px; }
+        .st-error { margin-top: 18px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; }
+        .rank-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 12px; }
+        .rank-table th, .rank-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+        .rank-table td:nth-child(3) { font-variant-numeric: tabular-nums; }
+        @media (max-width: 600px) { .st-stats { grid-template-columns: 1fr 1fr; } .rank-table td:nth-child(4), .rank-table th:nth-child(4) { display: none; } }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="https://tools.gingiris.com" class="logo">
+                <img src="/assets/images/brand/gingiris-logo-color.svg" onerror="this.onerror=null;this.style.display='none'" alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg" alt="" aria-hidden="true" class="logo-img vis-logo-dark">
+                <span class="logo-divider"></span>
+                <span class="logo-sub">Growth Tools</span>
+            </a>
+            <nav class="breadcrumb">
+                <a href="https://tools.gingiris.com">Home</a>
+                <span>›</span>
+                <a href="https://tools.gingiris.com/tools">Tools</a>
+                <span>›</span>
+                GitHub Star Tracker
+            </nav>
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-badge">⭐ Open Source Tools</div>
+        <h1>GitHub Star Tracker</h1>
+        <p>Check any repository's GitHub stars, see a star history chart and stars per day, and get a quick repo SEO checklist. Free, no signup, runs in your browser.</p>
+        <div class="hero-cta">
+            <a href="#tool" class="btn btn-primary">⭐ Track a Repo</a>
+            <a href="#most-starred" class="btn btn-secondary">🏆 Most Starred Repos</a>
+        </div>
+    </section>
+
+    <section class="tool" id="tool">
+        <div class="tool-card">
+            <h2>Track GitHub Stars</h2>
+            <p class="tool-sub">Uses the GitHub REST API from your browser. Without a token GitHub allows 60 requests per hour per IP; one check uses up to 9.</p>
+            <div class="tool-form">
+                <div class="field">
+                    <label for="stRepo">GitHub repository (owner/name or URL)</label>
+                    <input id="stRepo" type="text" placeholder="e.g. toeverything/AFFiNE" maxlength="140">
+                </div>
+                <div class="field">
+                    <label for="stToken">GitHub token (optional, needed for the star history chart)</label>
+                    <input id="stToken" type="password" placeholder="Fine-grained token with public read access" maxlength="255" autocomplete="off">
+                    <div class="field-hint">GitHub now requires authentication to page through stargazers. The token stays in this tab, is sent only to api.github.com and raises your limit to 5,000 requests per hour. Without it you still get stars, forks and the SEO checklist.</div>
+                </div>
+                <button class="gen-btn" id="stBtn">⭐ Track Stars</button>
+            </div>
+            <div id="stOut" class="output"></div>
+        </div>
+    </section>
+
+    <section class="sections" id="most-starred">
+        <div class="section-label">Ranking</div>
+        <h2 class="section-title">Most Starred GitHub Repositories</h2>
+        <p>Top 30 public repositories by stars from the GitHub search API. Snapshot: <span id="rankDate">2026-12-08</span>. <button class="copy-btn" id="rankRefresh">Refresh live</button></p>
+        <table class="rank-table">
+            <thead><tr><th>#</th><th>Repository</th><th>Stars</th><th>Language</th></tr></thead>
+            <tbody id="rankBody">
+                    <tr><td>1</td><td><a href="https://github.com/codecrafters-io/build-your-own-x" rel="noopener" target="_blank">codecrafters-io/build-your-own-x</a></td><td>567,977</td><td>Markdown</td></tr>
+                    <tr><td>2</td><td><a href="https://github.com/sindresorhus/awesome" rel="noopener" target="_blank">sindresorhus/awesome</a></td><td>549,156</td><td>-</td></tr>
+                    <tr><td>3</td><td><a href="https://github.com/public-apis/public-apis" rel="noopener" target="_blank">public-apis/public-apis</a></td><td>503,564</td><td>Python</td></tr>
+                    <tr><td>4</td><td><a href="https://github.com/morluto/rea" rel="noopener" target="_blank">morluto/rea</a></td><td>492,653</td><td>TypeScript</td></tr>
+                    <tr><td>5</td><td><a href="https://github.com/freeCodeCamp/freeCodeCamp" rel="noopener" target="_blank">freeCodeCamp/freeCodeCamp</a></td><td>460,042</td><td>TypeScript</td></tr>
+                    <tr><td>6</td><td><a href="https://github.com/EbookFoundation/free-programming-books" rel="noopener" target="_blank">EbookFoundation/free-programming-books</a></td><td>403,434</td><td>Python</td></tr>
+                    <tr><td>7</td><td><a href="https://github.com/openclaw/openclaw" rel="noopener" target="_blank">openclaw/openclaw</a></td><td>395,820</td><td>TypeScript</td></tr>
+                    <tr><td>8</td><td><a href="https://github.com/donnemartin/system-design-primer" rel="noopener" target="_blank">donnemartin/system-design-primer</a></td><td>379,645</td><td>Python</td></tr>
+                    <tr><td>9</td><td><a href="https://github.com/nilbuild/developer-roadmap" rel="noopener" target="_blank">nilbuild/developer-roadmap</a></td><td>373,482</td><td>TypeScript</td></tr>
+                    <tr><td>10</td><td><a href="https://github.com/jwasham/coding-interview-university" rel="noopener" target="_blank">jwasham/coding-interview-university</a></td><td>365,488</td><td>-</td></tr>
+                    <tr><td>11</td><td><a href="https://github.com/awesome-selfhosted/awesome-selfhosted" rel="noopener" target="_blank">awesome-selfhosted/awesome-selfhosted</a></td><td>344,180</td><td>-</td></tr>
+                    <tr><td>12</td><td><a href="https://github.com/mattpocock/skills" rel="noopener" target="_blank">mattpocock/skills</a></td><td>342,160</td><td>Shell</td></tr>
+                    <tr><td>13</td><td><a href="https://github.com/vinta/awesome-python" rel="noopener" target="_blank">vinta/awesome-python</a></td><td>338,681</td><td>Python</td></tr>
+                    <tr><td>14</td><td><a href="https://github.com/obra/superpowers" rel="noopener" target="_blank">obra/superpowers</a></td><td>334,523</td><td>Shell</td></tr>
+                    <tr><td>15</td><td><a href="https://github.com/affaan-m/ECC" rel="noopener" target="_blank">affaan-m/ECC</a></td><td>318,627</td><td>JavaScript</td></tr>
+                    <tr><td>16</td><td><a href="https://github.com/deepseek-ai/deepseek-harness" rel="noopener" target="_blank">deepseek-ai/deepseek-harness</a></td><td>292,011</td><td>TypeScript</td></tr>
+                    <tr><td>17</td><td><a href="https://github.com/practical-tutorials/project-based-learning" rel="noopener" target="_blank">practical-tutorials/project-based-learning</a></td><td>291,180</td><td>Python</td></tr>
+                    <tr><td>18</td><td><a href="https://github.com/996icu/996.ICU" rel="noopener" target="_blank">996icu/996.ICU</a></td><td>277,243</td><td>-</td></tr>
+                    <tr><td>19</td><td><a href="https://github.com/NousResearch/hermes-agent" rel="noopener" target="_blank">NousResearch/hermes-agent</a></td><td>269,050</td><td>Python</td></tr>
+                    <tr><td>20</td><td><a href="https://github.com/trimstray/the-book-of-secret-knowledge" rel="noopener" target="_blank">trimstray/the-book-of-secret-knowledge</a></td><td>264,386</td><td>-</td></tr>
+                    <tr><td>21</td><td><a href="https://github.com/torvalds/linux" rel="noopener" target="_blank">torvalds/linux</a></td><td>257,675</td><td>C</td></tr>
+                    <tr><td>22</td><td><a href="https://github.com/react/react" rel="noopener" target="_blank">react/react</a></td><td>252,511</td><td>JavaScript</td></tr>
+                    <tr><td>23</td><td><a href="https://github.com/multica-ai/andrej-karpathy-skills" rel="noopener" target="_blank">multica-ai/andrej-karpathy-skills</a></td><td>239,235</td><td>-</td></tr>
+                    <tr><td>24</td><td><a href="https://github.com/anomalyco/opencode" rel="noopener" target="_blank">anomalyco/opencode</a></td><td>231,659</td><td>TypeScript</td></tr>
+                    <tr><td>25</td><td><a href="https://github.com/TheAlgorithms/Python" rel="noopener" target="_blank">TheAlgorithms/Python</a></td><td>226,691</td><td>Python</td></tr>
+                    <tr><td>26</td><td><a href="https://github.com/firecrawl/firecrawl" rel="noopener" target="_blank">firecrawl/firecrawl</a></td><td>218,022</td><td>TypeScript</td></tr>
+                    <tr><td>27</td><td><a href="https://github.com/yt-dlp/yt-dlp" rel="noopener" target="_blank">yt-dlp/yt-dlp</a></td><td>213,727</td><td>Python</td></tr>
+                    <tr><td>28</td><td><a href="https://github.com/n8n-io/n8n" rel="noopener" target="_blank">n8n-io/n8n</a></td><td>213,427</td><td>TypeScript</td></tr>
+                    <tr><td>29</td><td><a href="https://github.com/ossu/computer-science" rel="noopener" target="_blank">ossu/computer-science</a></td><td>212,358</td><td>HTML</td></tr>
+                    <tr><td>30</td><td><a href="https://github.com/vuejs/vue" rel="noopener" target="_blank">vuejs/vue</a></td><td>211,921</td><td>TypeScript</td></tr>
+            </tbody>
+        </table>
+        <p class="st-note">Many of the top repositories are curated lists and learning resources rather than software, which is why stars alone are a weak signal of adoption.</p>
+    </section>
+
+    <section class="sections" id="how-to">
+        <div class="section-label">Guide</div>
+        <h2 class="section-title">How to Track and Grow GitHub Stars</h2>
+        <p class="guide-answer"><strong>To track a repository's GitHub stars, enter owner/repo above.</strong> The current total comes from the repository API; the history chart samples the stargazer list, where GitHub records when each star was given.</p>
+        <ol class="guide-steps">
+            <li><strong>Baseline.</strong> Record total stars and stars per day before a launch.</li>
+            <li><strong>Launch, then compare.</strong> Check again 24 hours and 7 days after a Hacker News, Product Hunt or Reddit post to see which channel moved the curve.</li>
+            <li><strong>Fix the basics.</strong> The checklist below the chart flags a missing About line, topics, website or license; these decide whether people find the repo in Google and GitHub search. See the <a href="/blog/2026/12/08/github-seo/">GitHub SEO guide</a>.</li>
+            <li><strong>Improve the README.</strong> Draft one with the <a href="/tools/github-readme-generator/">README generator</a> and follow the <a href="/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">README best practices</a>.</li>
+        </ol>
+        <p>The full playbook behind AFFiNE's growth from 0 to 60,000+ stars is in <a href="/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">How to Get GitHub Stars</a>.</p>
+        <h3 class="guide-sub">FAQ</h3>
+        <div class="faq-list">
+            <details class="faq-item"><summary>Is this GitHub star tracker free?</summary><p>Yes. It runs in your browser with no signup and calls the GitHub REST API directly. Without a token GitHub allows 60 requests per hour per IP address and one check uses up to 9. The star history chart needs an optional GitHub token, because GitHub requires authentication to page through stargazers.</p></details>
+            <details class="faq-item"><summary>How do I see a GitHub repository&#x27;s star history?</summary><p>Enter owner/repo and a GitHub token, then click Track. The tool reads up to 8 evenly spaced pages of the repository&#x27;s stargazer list with their starred_at timestamps and plots cumulative stars over time, ending at today&#x27;s total. For very large repositories GitHub may not return deep pages; the chart then uses the points it could read.</p></details>
+            <details class="faq-item"><summary>What is the most starred GitHub repository?</summary><p>In our snapshot taken on 2026-12-08 from the GitHub search API, codecrafters-io/build-your-own-x had the most stars (567,977), followed by sindresorhus/awesome (549,156) and public-apis/public-apis (503,564). Click Refresh live to load the current top 30.</p></details>
+            <details class="faq-item"><summary>Why does my star count differ from star-history.com?</summary><p>Both read GitHub data, but sampled charts interpolate between points, and stars can be removed. The current total in this tool comes straight from the repository API, so it matches the number on GitHub.</p></details>
+            <details class="faq-item"><summary>How do I get more GitHub stars?</summary><p>Make the repository easy to find and to try: a clear About line and topics, a README that shows the product and a one-command quick start, then launch posts on Hacker News, Product Hunt and developer communities. Never buy stars; GitHub&#x27;s Acceptable Use Policies prohibit inauthentic activity.</p></details>
+        </div>
+    </section>
+
+    <section class="related">
+        <div class="section-label">Next Step</div>
+        <h2 class="section-title">Grow the Curve</h2>
+        <div class="related-grid">
+            <a href="/skills/github-star-growth/" class="related-card">
+                <h4>⭐ GitHub Star Growth Skill</h4>
+                <p>The step-by-step star growth workflow for your AI agent, from README to launch week.</p>
+                <span class="related-link">Open the skill →</span>
+            </a>
+            <a href="/tools/github-readme-generator/" class="related-card">
+                <h4>📄 README Generator</h4>
+                <p>Turn your project facts into an editable README.md draft.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="https://gingiris.gumroad.com/l/vhmkew" class="related-card" target="_blank" rel="noopener" data-seo-cta="gumroad" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'gumroad',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">
+                <h4>📚 Open-Source Marketing Manual</h4>
+                <p>The manual behind AFFiNE's 0→60K stars: positioning, README, Reddit, Hacker News and community SOPs.</p>
+                <span class="related-link">Get it on Gumroad →</span>
+            </a>
+        </div>
+        <p>中文读者：完整出海与开源增长资料包见 <a href="https://gingiris.com/zh/learning#bundle" data-seo-cta="resource_bundle" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'resource_bundle',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">Gingiris 学习资料包</a>。</p>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 <a href="https://gingiris.com">Gingiris</a> · Built by <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="https://github.com/Gingiris-1031/growth-tools">GitHub</a></p>
+    </footer>
+    <script>
+        var toggle = document.getElementById('themeToggle');
+        var root = document.documentElement;
+        function setTheme(t) {
+            root.setAttribute('data-theme', t);
+            try { localStorage.setItem('theme', t); } catch (_) { /* Theme still works without storage. */ }
+            toggle.textContent = t === 'dark' ? '☀️' : '🌙';
+        }
+        var saved = null;
+        try { saved = localStorage.getItem('theme'); } catch (_) { /* Use system preference. */ }
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setTheme(saved || (prefersDark ? 'dark' : 'light'));
+        toggle.addEventListener('click', function() { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
+
+
+        var API = 'https://api.github.com';
+        function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function(c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+        function fmt(n) { return Number(n).toLocaleString('en-US'); }
+        function parseRepo(v) {
+            v = (v || '').trim().replace(/^https?:\/\/(www\.)?github\.com\//, '').replace(/\.git$/, '').replace(/[?#].*$/, '').replace(/\/+$/, '');
+            var m = v.match(/^([A-Za-z0-9-]+)\/([A-Za-z0-9_.-]+)/);
+            return m ? m[1] + '/' + m[2] : '';
+        }
+        async function gh(path, accept) {
+            var headers = { 'Accept': accept || 'application/vnd.github+json' };
+            var token = (document.getElementById('stToken').value || '').trim();
+            if (token) headers['Authorization'] = 'Bearer ' + token;
+            var r = await fetch(API + path, { headers: headers });
+            if (r.status === 401) throw new Error(token ? 'GitHub rejected the token. Check that it is valid and not expired.' : 'GitHub requires a token for this request.');
+            if (r.status === 404) throw new Error('Repository not found. Check the owner/name.');
+            if (r.status === 403 || r.status === 429) throw new Error('GitHub API rate limit reached for your IP (60 requests per hour without a token). Try again later.');
+            if (!r.ok) throw new Error('GitHub API error ' + r.status + '.');
+            return r.json();
+        }
+        function chart(points) {
+            var W = 800, H = 260, P = 40;
+            var t0 = points[0][0], t1 = points[points.length - 1][0], maxY = Math.max.apply(null, points.map(function(p) { return p[1]; })) || 1;
+            var x = function(t) { return P + (t1 === t0 ? 0 : (t - t0) / (t1 - t0)) * (W - 2 * P); };
+            var y = function(v) { return H - P - (v / maxY) * (H - 2 * P); };
+            var line = points.map(function(p) { return x(p[0]).toFixed(1) + ',' + y(p[1]).toFixed(1); }).join(' ');
+            var area = P + ',' + (H - P) + ' ' + line + ' ' + x(t1).toFixed(1) + ',' + (H - P);
+            var d = function(t) { return new Date(t).toISOString().slice(0, 10); };
+            return '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Star history chart">' +
+                '<polygon points="' + area + '" fill="#C0D696" fill-opacity="0.45"/>' +
+                '<polyline points="' + line + '" fill="none" stroke="currentColor" stroke-width="2"/>' +
+                '<line x1="' + P + '" y1="' + (H - P) + '" x2="' + (W - P) + '" y2="' + (H - P) + '" stroke="currentColor" stroke-opacity="0.3"/>' +
+                '<text x="' + P + '" y="' + (H - 12) + '" font-size="12" fill="currentColor">' + d(t0) + '</text>' +
+                '<text x="' + (W - P) + '" y="' + (H - 12) + '" font-size="12" text-anchor="end" fill="currentColor">' + d(t1) + '</text>' +
+                '<text x="' + P + '" y="' + (P - 12) + '" font-size="12" fill="currentColor">' + fmt(maxY) + ' stars</text></svg>';
+        }
+        async function track() {
+            var out = document.getElementById('stOut');
+            var repo = parseRepo(document.getElementById('stRepo').value);
+            if (!repo) { out.innerHTML = '<div class="st-error">Enter a repository as owner/name, for example toeverything/AFFiNE.</div>'; return; }
+            out.innerHTML = '<p class="st-note">Loading ' + esc(repo) + '…</p>';
+            if (typeof gtag === 'function') gtag('event', 'tool_run', { tool_name: 'github_star_tracker' });
+            try {
+                var info = await gh('/repos/' + repo);
+                var stars = info.stargazers_count, created = Date.parse(info.created_at), now = Date.now();
+                var points = [[created, 0]];
+                var total = Math.ceil(stars / 100), maxPage = Math.min(total, 400), k = Math.min(8, maxPage), pages = [];
+                for (var i = 0; i < k; i++) { var p = k === 1 ? 1 : Math.round(1 + i * (maxPage - 1) / (k - 1)); if (pages.indexOf(p) < 0) pages.push(p); }
+                var results = await Promise.all(pages.map(function(p) {
+                    return gh('/repos/' + info.full_name + '/stargazers?per_page=100&page=' + p, 'application/vnd.github.star+json').then(function(list) { return [p, list]; }).catch(function() { return [p, null]; });
+                }));
+                var sampled = 0;
+                results.forEach(function(r) {
+                    var list = r[1]; if (!list || !list.length) return; sampled++;
+                    if (total === 1) { list.forEach(function(s, j) { points.push([Date.parse(s.starred_at), j + 1]); }); }
+                    else points.push([Date.parse(list[0].starred_at), (r[0] - 1) * 100 + 1]);
+                });
+                points.push([now, stars]);
+                points.sort(function(a, b) { return a[0] - b[0]; });
+                var ageDays = Math.max(1, (now - created) / 864e5);
+                var last = points.length > 2 ? points[points.length - 2] : points[0];
+                var recent = (stars - last[1]) / Math.max(1, (now - last[0]) / 864e5);
+                var checks = [];
+                var desc = info.description || '';
+                checks.push([desc.length >= 30, desc ? 'About description: ' + desc.length + ' characters. Start it with the category and outcome; Google uses it in the result title.' : 'No About description. Add one sentence with the category keyword.']);
+                var topics = info.topics || [];
+                checks.push([topics.length >= 5, topics.length + ' topics' + (topics.length ? ' (' + topics.slice(0, 6).join(', ') + (topics.length > 6 ? ', …' : '') + ')' : '') + '. GitHub allows up to 20; use the terms developers search for.']);
+                checks.push([!!info.homepage, info.homepage ? 'Website field set.' : 'No website in the About box. Link your docs or landing page.']);
+                checks.push([!!info.license, info.license ? 'License: ' + info.license.spdx_id + '.' : 'No license detected. People cannot safely use the code without one.']);
+                var pushedDays = Math.round((now - Date.parse(info.pushed_at)) / 864e5);
+                checks.push([pushedDays <= 90, 'Last push ' + pushedDays + ' days ago.' + (pushedDays > 90 ? ' Inactive repos lose trust; ship a release or close stale issues.' : '')]);
+                var badge = '[![GitHub stars](https://img.shields.io/github/stars/' + info.full_name + '?style=social)](https://github.com/' + info.full_name + '/stargazers)';
+                out.innerHTML = '<div class="output-bar"><span class="o-label"><a href="' + esc(info.html_url) + '" target="_blank" rel="noopener">' + esc(info.full_name) + '</a></span></div>' +
+                    '<div class="st-stats"><div class="st-stat"><b>' + fmt(stars) + '</b><span>Stars</span></div>' +
+                    '<div class="st-stat"><b>' + fmt(info.forks_count) + '</b><span>Forks</span></div>' +
+                    '<div class="st-stat"><b>' + (stars / ageDays).toFixed(1) + '</b><span>Stars/day (lifetime)</span></div>' +
+                    '<div class="st-stat"><b>' + (sampled ? recent.toFixed(1) : '—') + '</b><span>Stars/day (recent)</span></div></div>' +
+                    (sampled ? '<div class="st-chart">' + chart(points) + '</div>' : '<div class="st-error">Star history needs a GitHub token: GitHub did not return stargazer pages without authentication. Add a token above and track again.</div>') +
+                    '<p class="st-note">Created ' + esc(info.created_at.slice(0, 10)) + '.' + (sampled ? ' Chart uses ' + sampled + ' sampled stargazer page' + (sampled === 1 ? '' : 's') + ' plus today\'s total; lines between points are interpolated.' + (sampled < pages.length ? ' GitHub did not return ' + (pages.length - sampled) + ' of the requested pages; very large repositories often cannot be read deep into the list.' : '') : '') + '</p>' +
+                    '<div class="tips"><div class="tips-box"><h4>Repo SEO checklist</h4><ul>' + checks.map(function(c) { return '<li><span class="ic">' + (c[0] ? '✅' : '⚠️') + '</span><span>' + esc(c[1]) + '</span></li>'; }).join('') + '</ul></div></div>' +
+                    '<div class="output-bar" style="margin-top:18px"><span class="o-label">Stars badge for your README</span><div class="output-actions"><button class="copy-btn" id="stCopy">Copy</button></div></div><pre id="stBadge"></pre>';
+                document.getElementById('stBadge').textContent = badge;
+                document.getElementById('stCopy').onclick = function() { var b = this; navigator.clipboard.writeText(badge).then(function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy'; }, 1400); }, function() { b.textContent = 'Select and copy'; }); };
+            } catch (e) {
+                out.innerHTML = '<div class="st-error">' + esc(e.message) + '</div>';
+            }
+        }
+        document.getElementById('stBtn').addEventListener('click', track);
+        document.getElementById('stRepo').addEventListener('keydown', function(e) { if (e.key === 'Enter') track(); });
+        document.getElementById('rankRefresh').addEventListener('click', async function() {
+            var b = this; b.textContent = 'Loading…';
+            try {
+                var data = await gh('/search/repositories?q=stars:%3E1&sort=stars&order=desc&per_page=30');
+                document.getElementById('rankBody').innerHTML = data.items.map(function(r, i) {
+                    return '<tr><td>' + (i + 1) + '</td><td><a href="' + esc(r.html_url) + '" rel="noopener" target="_blank">' + esc(r.full_name) + '</a></td><td>' + fmt(r.stargazers_count) + '</td><td>' + esc(r.language || '-') + '</td></tr>';
+                }).join('');
+                document.getElementById('rankDate').textContent = 'live, ' + new Date().toISOString().slice(0, 10);
+                b.textContent = 'Refreshed';
+            } catch (e) { b.textContent = 'Refresh failed'; }
+        });
+    </script>
+</body>
+</html>
