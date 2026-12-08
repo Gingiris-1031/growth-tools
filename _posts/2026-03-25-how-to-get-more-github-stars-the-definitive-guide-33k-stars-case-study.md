@@ -367,6 +367,7 @@ What I'd tell myself at the beginning: the launch is a sprint, but growth is a m
 
 ## Key Takeaways
 
+- [GitHub SEO: Rank Your Repo in Google and GitHub Search](https://tools.gingiris.com/blog/2026/12/08/github-seo/)
 - **README is your product page**: add a GIF, one-line pitch, and 3-step Quick Start — AFFiNE saw 2.3x star rate after README optimization
 - **Star velocity matters more than total count** for Trending — 50 stars/day can rank you in language-specific Trending
 - **Multi-channel ignition**: launch on HN + Product Hunt + Reddit simultaneously for compounding effect
