@@ -27,13 +27,13 @@
     - "Marketing = <strong>precise user-channel matching × high-quality content design</strong>: fill the SOP template, turn channels into a named list, ship a 3-piece content pack (one-liner + key features + user cases), 80% reusable / 20% custom."
   stats:
     - ["Product Hunt #1 launches coached", "30+"]
-    - ["AFFiNE GitHub stars driven", "60,000+"]
+    - ["AFFiNE GitHub stars driven", "33,000"]
     - ["GitHub Trending appearances", "28× in 5 months"]
     - ["AI startups consulted on launch", "150+"]
     - ["Typical launch-day upvote uplift", "3–5× vs. uncoordinated"]
     - ["Weekly badge exposure vs. daily", "~7× (monthly ~30×)"]
     - ["Measured launch-day CAC (full UTM attribution)", "$6.25/signup"]
-    - ["Projects advised 2024–2026", "105+"]
+    - ["Projects advised 2024–2026", "80+"]
     - ["Well-run organic launch ROI (self-reported)", "$10-20K → up to ~1M impressions → 1K-10K+ signups"]
     - ["Minimum launch crew (self-reported)", "1 full-time + 1-2 interns"]
   howto:
@@ -76,13 +76,13 @@
     - q: "What if I don't have a big existing audience?"
       a: "That's exactly what this playbook addresses. The KOL outreach and hunter-coordination sections are built specifically for founders launching from zero platform."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — former cofounder/COO of AFFiNE (60K+ GitHub stars, Forbes Asia 30 Under 30). Coached 30+ Product Hunt #1 launches and advised 150+ AI startups on go-to-market."
+      a: "Iris Wei (生姜) — former cofounder/COO of AFFiNE (33K GitHub stars, Forbes Asia 30 Under 30). Coached 30+ Product Hunt #1 launches and advised 150+ AI startups on go-to-market."
     - q: "Which day of the week should I launch?"
       a: "Decide the goal first. Branding → fight the Mon-Wed high-traffic pool (expect to pay). Early customers → Thursday/Friday/Saturday: lower traffic but far weaker competition, and manual community DMs can take a daily #1 with zero ad spend (self-reported)."
     - q: "What if I realize mid-launch that I can't make top 5?"
       a: "Keep supporting users and measuring demos, activation, qualified conversations, and paid conversion. Do not manipulate votes or repeatedly relaunch to chase a badge; follow Product Hunt's current official rules."
   related:
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["B2B SaaS Growth — PLG vs SLG to $10M ARR", "/skills/b2b-saas-growth/"]
     - ["SEO &amp; GEO Dual-Engine Playbook", "/skills/seo-geo/"]
   install_skill: gingiris-launch
@@ -169,7 +169,7 @@
     - q: "What's the single most-missed B2B metric?"
       a: "NRR (net revenue retention). Teams obsess over new ARR while NRR quietly sits below 100% — a leaking bucket. The playbook treats NRR as the primary health metric above raw ARR."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — former cofounder/COO of AFFiNE (60K+ GitHub stars, Forbes Asia 30 Under 30). Advised 150+ AI startups on B2B growth, with 8 documented case studies."
+      a: "Iris Wei (生姜) — former cofounder/COO of AFFiNE (33K GitHub stars, Forbes Asia 30 Under 30). Advised 150+ AI startups on B2B growth, with 8 documented case studies."
     - q: "What signup-to-paid conversion should an AI SaaS hit before scaling?"
       a: "At least 1.5% for ToC AI (good products reach 6-8%) and 10-15%+ for ToB — below the bar, paid traffic burns cash at negative ROI. Of 200+ teams that heard this playbook, fewer than 10 executed it; those reached 4-8%+ conversion and raised more smoothly. One coached ToC product hit ~$5,000 MRR on ~10,000 users after 6 quiet months of conversion grinding."
     - q: "Should I hide pricing until the paid tier is built?"
@@ -179,7 +179,7 @@
   related:
     - ["Product Hunt Launch Playbook — Win #1 of the Day", "/skills/product-hunt-launch/"]
     - ["SEO &amp; GEO Dual-Engine Playbook", "/skills/seo-geo/"]
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
   install_skill: gingiris-b2b-growth
   updated: '2026-11-11'
   usage:
@@ -197,12 +197,12 @@
   install: Gingiris-1031/gingiris-skills
   title: "Open-Source Marketing Skill: Adoption and Community"
   h1: "Open-Source Marketing — GitHub Stars Growth System"
-  tagline: "The staged decision framework used to take AFFiNE from 0 to 60K GitHub stars."
+  tagline: "The staged decision framework used to take AFFiNE from 0 to 33K GitHub stars."
   meta_description: "Review an open-source project, prioritize its README and community channels, and plan adoption experiments that distinguish stars from actual usage."
   keywords: "open source marketing, GitHub stars growth, Show HN, Hacker News launch, Reddit OSS launch, developer marketing, README optimization, GitHub Trending, dev.to, anti star farming"
-  software_description: "Open-source go-to-market system covering pre-launch readiness, the Show HN / Reddit / Product Hunt launch sequence, and a 6-month growth loop. Battle-tested taking AFFiNE 0 → 60K GitHub stars (10K in 43 days, 28 GitHub Trending appearances) plus 150+ dev-tool consultations."
+  software_description: "Open-source go-to-market system covering pre-launch readiness, the Show HN / Reddit / Product Hunt launch sequence, and a 6-month growth loop. Battle-tested taking AFFiNE 0 → 33K GitHub stars (10K in 43 days, 28 GitHub Trending appearances) plus 150+ dev-tool consultations."
   app_category: DeveloperApplication
-  what: "Stars don't come from a great repo — they come from <strong>a great repo placed in front of the right developers, in the right order</strong>. This is the exact staged decision framework used to take AFFiNE from 0 to 60K stars, with 10K reached in 43 days."
+  what: "Stars don't come from a great repo — they come from <strong>a great repo placed in front of the right developers, in the right order</strong>. This is the exact staged decision framework used to take AFFiNE from 0 to 33K stars, with 10K reached in 43 days."
   takeaways:
     - "Stars follow <strong>placement and order</strong>, not repo quality alone — sequence the channels."
     - "<strong>English &gt; multilingual &gt; Chinese-only</strong>: launching an English project to Chinese communities first wastes your best shot."
@@ -212,7 +212,7 @@
     - "<strong>Investors buy star velocity, not count</strong> — AFFiNE's angel took ~400 meetings over a year; the $8M Pre-A closed ~1 month after open-sourcing."
     - "<strong>Reverse-engineer your competitor's launch day</strong> — star-history.com gives you the date, Google advanced search gives you their exact channel list (~40 channels for AppFlowy)."
   stats:
-    - ["AFFiNE GitHub stars (24 months)", "60,000+"]
+    - ["AFFiNE GitHub stars (18 months)", "33,000"]
     - ["Time to first 10K stars", "43 days"]
     - ["GitHub Trending appearances", "28×"]
     - ["Dev-tool startups advised", "150+"]
@@ -255,7 +255,7 @@
     - q: "Which license should I pick?"
       a: "Choose deliberately — MIT maximizes adoption, Apache-2 adds patent protection, AGPL protects against closed-source forks but scares some enterprises. Decide based on whether you plan to monetize a hosted version."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — former cofounder/COO of AFFiNE (60K+ GitHub stars), who led its organic 0 → 60K growth and advised 150+ dev-tool startups."
+      a: "Iris Wei (生姜) — former cofounder/COO of AFFiNE (33K GitHub stars), who led its organic 0 → 33K growth and advised 150+ dev-tool startups."
     - q: "What is the minimum launch kit if I only have one week to prepare?"
       a: "Ship exactly four assets: a one-liner website (headline + subline + GitHub link on the first screen), an illustrated README that lands the value in 30 seconds with a direct star CTA, one 'open source X alternative' benchmark article reused across every channel, and a 4-page minimal dev-docs set (who we are, features, per-OS deploy guides, how to contribute). AFFiNE launched with exactly this in a one-week window."
     - q: "Does open source actually help fundraising?"
@@ -282,7 +282,7 @@
   tagline: "Rank on Google AND get cited by ChatGPT, Perplexity, Claude and Gemini — with one content system."
   meta_description: "Audit website SEO and AI-search discoverability. Build a keyword-to-page map, prioritize technical fixes and create evidence-led content briefs."
   keywords: "SEO, GEO, generative engine optimization, AI search optimization, ChatGPT SEO, Perplexity citation, JSON-LD schema, IndexNow, E-E-A-T, comparison pages, keyword funnel"
-  software_description: "Dual-engine playbook to rank on Google AND get cited by AI search (ChatGPT, Perplexity, Claude, Gemini). Covers the BOFU-first keyword funnel, an E-E-A-T founder-voice writing system, JSON-LD schema templates, IndexNow setup, and the comparison-page SOP. Battle-tested at AFFiNE (60K stars in 24 months) and across 150+ startup consultations."
+  software_description: "Dual-engine playbook to rank on Google AND get cited by AI search (ChatGPT, Perplexity, Claude, Gemini). Covers the BOFU-first keyword funnel, an E-E-A-T founder-voice writing system, JSON-LD schema templates, IndexNow setup, and the comparison-page SOP. Battle-tested at AFFiNE (33K stars in 18 months) and across 150+ startup consultations."
   app_category: DeveloperApplication
   what: "Google ranking and AI-search citation are <strong>two different games with one content system</strong>. SEO rewards backlinks + keywords; GEO rewards structured data + E-E-A-T authenticity. This playbook runs both engines from the same content — so a single page earns Google rankings and shows up inside ChatGPT/Perplexity/Claude answers."
   notice: "<strong>⚠️ Product type note:</strong> This playbook is optimized for <strong>dev tools / OSS / B2B SaaS</strong>. If your product is a <strong>2C consumer app, education platform, or game</strong>, key parameters differ — lower keyword volume threshold (50 vs 300), YMYL E-E-A-T requirements, and different cold-start channels (Reddit communities / 小红书 / TikTok / Quora instead of PH/GitHub/HN). See the 2c-adaptation guide in the skill's references/ folder."
@@ -295,7 +295,7 @@
     - "<strong>Refresh winners annually</strong> — update product and competitor screenshots in every high-ranking article each year; freshness keeps compounding rankings alive."
     - "<strong>Audit before you publish</strong> — get your site to 90+ on an SEO audit tool before producing content, or keywords will not rank."
   stats:
-    - ["Months to 60K stars (AFFiNE, SEO-driven)", "24"]
+    - ["Months to 33K stars (AFFiNE, SEO-driven)", "24"]
     - ["Startup consultations behind the system", "150+"]
     - ["Core principles", "5"]
     - ["Engines optimized from one content set", "Google + 4 AI"]
@@ -339,14 +339,14 @@
     - q: "Do I really need IndexNow?"
       a: "IndexNow is useful when you publish or update URLs because it notifies participating search engines of the change. It does not guarantee crawling, indexing, ranking, or AI citation, so verify each stage separately."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — former cofounder/COO of AFFiNE (60K GitHub stars in 24 months, largely SEO-driven) and advisor to 150+ startups on search and AI-search growth."
+      a: "Iris Wei (生姜) — former cofounder/COO of AFFiNE (33K GitHub stars in 18 months, largely SEO-driven) and advisor to 150+ startups on search and AI-search growth."
     - q: "How fast can zero-budget SEO actually work?"
       a: "At AFFiNE (2022-2023, self-reported), traffic grew ~25x within 3 months of starting SEO and reached ~400-500K monthly impressions with zero paid spend — on a cadence of 4 articles/week (~20/month), each ~1,500 words with images, GIFs and tables, refreshed annually."
     - q: "What does SEO compounding look like in practice?"
       a: "One AFFiNE article held Google positions 3-4 for 'open source notion alternative'. When Notion banned Russian accounts, searches spiked and that single old article automatically captured a wave of Russian users — high-authority pages catch event-driven traffic for free."
   related:
     - ["Growth Finder — diagnose the next growth constraint", "/skills/growth-finder/"]
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["B2B SaaS Growth — PLG vs SLG to $10M ARR", "/skills/b2b-saas-growth/"]
   install_skill: gingiris-seo-geo
   updated: '2026-11-11'
@@ -415,7 +415,7 @@
     - q: "Should I optimize App Store and Google Play the same way?"
       a: "No. App Store rewards precise, weight-first metadata and ignores the long description for ranking; Google Play reads the full long description and factors in Android Vitals performance. Optimize each separately."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — ex-COO of AFFiNE (60K+ GitHub stars), advisor to 150+ AI/mobile startups, compiled from real ASO and UGC-matrix operations."
+      a: "Iris Wei (生姜) — ex-COO of AFFiNE (33K GitHub stars), advisor to 150+ AI/mobile startups, compiled from real ASO and UGC-matrix operations."
   related:
     - ["UGC Matrix Growth Playbook", "/skills/ugc-matrix/"]
     - ["Product Hunt Launch Playbook — Win #1 of the Day", "/skills/product-hunt-launch/"]
@@ -438,7 +438,7 @@
   tagline: "Creator outreach from discovery to ROI, with staged product testing and channel-by-channel response evidence."
   meta_description: "Build creator selection criteria, outreach drafts and deliverable briefs. Track replies, trials, completed testing and conversions as separate stages."
   keywords: "KOL outreach, influencer marketing, KOL pricing, creator partnership, micro-influencer, content package, UTM tracking, KOL ROI, Twitter thread pricing, YouTube sponsorship"
-  software_description: "KOL outreach and influencer-marketing SOP from discovery to ROI tracking: a 3-tier KOL system, platform pricing benchmarks, content-package templates, draft-review process, payment timing, and UTM-based ROI measurement. Battle-tested across 200+ KOL campaigns at AFFiNE (60K stars). Also includes staged product-test invitations and channel-specific response tracking without universal reply-rate claims."
+  software_description: "KOL outreach and influencer-marketing SOP from discovery to ROI tracking: a 3-tier KOL system, platform pricing benchmarks, content-package templates, draft-review process, payment timing, and UTM-based ROI measurement. Battle-tested across 200+ KOL campaigns at AFFiNE (33K stars). Also includes staged product-test invitations and channel-specific response tracking without universal reply-rate claims."
   app_category: BusinessApplication
   what: "Most influencer spend dies because there's no system — no tiering, no pricing benchmark, no UTM tracking. This is the <strong>6-step SOP from discovery to ROI</strong> used across 200+ KOL campaigns, including a 3-tier KOL model and per-platform pricing so you stop overpaying and start measuring."
   takeaways:
@@ -502,7 +502,7 @@
     - q: "How do I actually measure KOL ROI?"
       a: "Give every KOL a unique UTM link, track at minimum to pageview, and compute ROI = (KOL-driven revenue − cost) / cost. Collect 24h/48h/72h performance screenshots for the post-mortem."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — ex-COO of AFFiNE (60K+ GitHub stars), from 200+ KOL campaigns across launch and growth."
+      a: "Iris Wei (生姜) — ex-COO of AFFiNE (33K GitHub stars), from 200+ KOL campaigns across launch and growth."
     - q: "How do I negotiate a KOL's first quote?"
       a: "Counter at roughly 30% of the quote and build campaign momentum — mention that 20+ creators are already in. Overseas creators are mostly individuals or small studios, so negotiate directly rather than through an agency. US-market YouTube above ~$2,000 for a sub-100k channel usually means you didn't negotiate."
     - q: "How do I win top-tier KOLs who don't take sponsorships?"
@@ -512,7 +512,7 @@
   related:
     - ["UGC Matrix Growth Playbook", "/skills/ugc-matrix/"]
     - ["Product Hunt Launch Playbook — Win #1 of the Day", "/skills/product-hunt-launch/"]
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
   updated: '2026-11-11'
   usage:
     inputs: Product, target market, creator criteria, budget and proposed deliverables.
@@ -524,20 +524,20 @@
 - slug: github-star-growth
   hf: gingiris-github-star-growth
   install: Gingiris-1031/gingiris-skills
-  title: "GitHub Stars Growth Playbook: 300+ Stars a Month (AFFiNE 0→60K)"
+  title: "GitHub Stars Growth Playbook: 300+ Stars a Month (AFFiNE 0→33K)"
   h1: "GitHub Stars Growth Playbook"
   tagline: "The monthly operating cadence that adds 300+ GitHub stars — content, community, events, contributors."
-  meta_description: "A GitHub stars growth playbook from AFFiNE's 0 to 60K run: the monthly cadence of content, Reddit, Hacker News, events and contributors that adds 300+ stars."
+  meta_description: "A GitHub stars growth playbook from AFFiNE's 0 to 33K run: the monthly cadence of content, Reddit, Hacker News, events and contributors that adds 300+ stars."
   keywords: "GitHub stars growth, GitHub star growth, how to get more GitHub stars, sustained star growth, 300 stars per month, contributor system, ambassador program, open source community, Reddit OSS, Hacker News stars, developer community growth"
-  software_description: "Sustained GitHub-star growth SOP for adding 300+ stars per month: a content rhythm (8–12 pieces/month), Reddit/Hacker News/Discord community operations, event-driven growth (AMAs, meetups, hackathons), and a contributor + ambassador ladder. Validated taking AFFiNE 0→60K and Client Project A 0→10K stars."
+  software_description: "Sustained GitHub-star growth SOP for adding 300+ stars per month: a content rhythm (8–12 pieces/month), Reddit/Hacker News/Discord community operations, event-driven growth (AMAs, meetups, hackathons), and a contributor + ambassador ladder. Validated taking AFFiNE 0→33K and Client Project A 0→10K stars."
   app_category: DeveloperApplication
-  answer: "<strong>GitHub stars growth is the result of a repeatable system, not a single launch:</strong> a README that converts visitors, a weekly Reddit rhythm, one or two Hacker News submissions a month, monthly events, and a contributor ladder that turns users into promoters. AFFiNE used this system to grow from 0 to 60K stars without buying any. The day-by-day launch story is in the <a href=\"/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/\">AFFiNE 0→60K GitHub stars case study</a>, README fixes are in <a href=\"/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/\">GitHub README best practices</a>, and measurement is in <a href=\"/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/\">GitHub stars history tracking</a>."
+  answer: "<strong>GitHub stars growth is the result of a repeatable system, not a single launch:</strong> a README that converts visitors, a weekly Reddit rhythm, one or two Hacker News submissions a month, monthly events, and a contributor ladder that turns users into promoters. AFFiNE used this system to grow from 0 to 33K stars without buying any. The day-by-day launch story is in the <a href=\"/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/\">AFFiNE 0→33K GitHub stars case study</a>, README fixes are in <a href=\"/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/\">GitHub README best practices</a>, and measurement is in <a href=\"/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/\">GitHub stars history tracking</a>."
   bundle_cta:
     title: "Want the full open-source marketing manual?"
     text: "The Open-Source Project Integrated Marketing Action Manual is the complete 0→10K GitHub stars playbook behind AFFiNE's launch: Reddit, Hacker News and GitHub community SOPs plus the content distribution workflow."
     url: "https://gingiris.gumroad.com/l/vhmkew"
     button: "Get the manual on Gumroad →"
-  what: "Going viral once is luck; <strong>adding 300+ stars every month is a system</strong>. This is the monthly operating cadence — content rhythm, community operations, event-driven spikes, and a contributor ladder — validated taking AFFiNE 0→60K and a client project 0→10K."
+  what: "Going viral once is luck; <strong>adding 300+ stars every month is a system</strong>. This is the monthly operating cadence — content rhythm, community operations, event-driven spikes, and a contributor ladder — validated taking AFFiNE 0→33K and a client project 0→10K."
   takeaways:
     - "Target a repeatable <strong>300 stars/month</strong> cadence, not one-off viral spikes."
     - "<strong>Reddit is the steady workhorse</strong> (2–3 posts/week → direct star conversion); <strong>Hacker News is the spike</strong> (200–500 stars/post)."
@@ -585,13 +585,13 @@
       - "Spreading thin across every channel instead of weighting to Reddit + content."
   faqs:
     - q: "Is 300 stars a month realistic for my project?"
-      a: "It's the validated cadence from coaching Client Project A 0→10K and AFFiNE 0→60K. It requires the full system — 8–12 content pieces, Reddit 2–3×/week, monthly events, and an active contributor ladder — not any single tactic."
+      a: "It's the validated cadence from coaching Client Project A 0→10K and AFFiNE 0→33K. It requires the full system — 8–12 content pieces, Reddit 2–3×/week, monthly events, and an active contributor ladder — not any single tactic."
     - q: "Reddit or Hacker News — which matters more?"
       a: "Both, differently. Reddit is the steady workhorse (2–3 posts/week → direct, repeatable star conversion). Hacker News is the spike (1–2 submissions/month, 200–500 stars per successful post). You need the steady base plus the spikes."
     - q: "How do I turn users into contributors?"
       a: "Run a ladder: label 3–5 Good First Issues weekly with clear scope and mentor responses, reply to PRs within 24h, and promote contributors (Regular → Core → Maintainer) with public Contributor Spotlights."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — ex-COO of AFFiNE (0→60K+ GitHub stars), with the cadence validated on an 8-month client engagement that reached 10K stars."
+      a: "Iris Wei (生姜) — ex-COO of AFFiNE (0→33K GitHub stars), with the cadence validated on an 8-month client engagement that reached 10K stars."
     - q: "Should posts link to my website or the GitHub repo?"
       a: "The repo. AFFiNE routed every channel — Reddit, Twitter, Medium, directories — to the GitHub link so all traffic saw the README's star CTA, then linked each exit page (website, docs, community) back to the repo to close the loop."
     - q: "Does buying stars ever work?"
@@ -599,7 +599,7 @@
     - q: "What's a healthy geographic star distribution?"
       a: "Benchmarked from VSCode, Vue, and AppFlowy: US ~19-21%, China ~19-21%, top EU countries ~10-15% combined. AFFiNE enforced a first-week 'no WeChat Moments' rule to protect it — once China spiked to ~35% in week two, it never came back down."
   related:
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["Community &amp; Ambassador Program Playbook", "/skills/community-ambassador/"]
     - ["Product Hunt Launch Playbook — Win #1 of the Day", "/skills/product-hunt-launch/"]
   install_skill: gingiris-github-star-growth
@@ -677,14 +677,14 @@
     - q: "What makes a strong one-line position?"
       a: "[differentiator] + [vs a known product] + for [specific user/use-case]. It borrows the known product's mental model while staking out your wedge — and it's the foundation every channel's copy reuses."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — ex-COO of AFFiNE (60K+ GitHub stars, 30× Product Hunt #1), advisor to 150+ AI startups on going global."
+      a: "Iris Wei (生姜) — ex-COO of AFFiNE (33K GitHub stars, 30× Product Hunt #1), advisor to 150+ AI startups on going global."
     - q: "When is it safe to scale paid acquisition?"
       a: "Only after signup-to-paid conversion clears the gate — at least 1.5% for ToC AI (good products hit 6-8%), 10-15%+ for ToB AI. Of 100-200+ teams taught this, fewer than 10 fully executed; those reached 4-8%+ conversion. One ToC product hit ~$5,000 MRR on ~10K signups after six quiet months, then scaled and raised smoothly."
     - q: "How much should I localize per market?"
       a: "Use the 80/20 formula: 80% standardized SOP, 20% local adaptation — integrate the local ecosystem, align with local holidays, adapt to culture. And calibrate down: digital maturity in Southeast Asia (even the US/EU) is often lower than expected, while a 24-hour response time is itself a competitive weapon."
   related:
     - ["Product Hunt Launch Playbook — Win #1 of the Day", "/skills/product-hunt-launch/"]
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["User Interview & Beta Testing Playbook", "/skills/user-interview/"]
   install_skill: gingiris-go-global
   updated: '2026-11-11'
@@ -941,7 +941,7 @@
     - q: "How do I structure tiers?"
       a: "Four point-based tiers — Bronze (apply), Silver (≥100/yr), Gold (≥300), Platinum (≥600) — with points from tutorials, videos, talks, translations and referrals, unlocking progressively deeper access."
     - q: "Who built this?"
-      a: "Iris Wei (生姜) — ex-COO of AFFiNE (60K+ GitHub stars), drawing on real ambassador interviews from Notion (20M users), Asana and ClickUp."
+      a: "Iris Wei (生姜) — ex-COO of AFFiNE (33K GitHub stars), drawing on real ambassador interviews from Notion (20M users), Asana and ClickUp."
     - q: "Should ambassadors be paid?"
       a: "Choose the track first. Volunteer ambassadors contribute without mandatory deliverables. Tutorial creators can receive a base fee for agreed content plus a bonus on attributable registrations or payments, using defined settlement rules. Code contributors follow PR review and engineering agreements. The AFFiNE unpaid ambassador example is a volunteer-program case, not a universal no-payment rule."
     - q: "How did Notion pick its first ambassadors?"
@@ -950,7 +950,7 @@
       a: "Notion's model: ~50% affiliate share on converted annual users (industry-high; 10-20% suffices for most products) plus a template economy — custom templates at $300-800 on freelance marketplaces, with top Southeast Asia ambassadors reportedly earning ~SGD 20K/month. Users become a sales force you never put on payroll."
   related:
     - ["GitHub Star Sustained Growth Playbook", "/skills/github-star-growth/"]
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["KOL Outreach &amp; Influencer Marketing", "/skills/kol-outreach/"]
   updated: '2026-11-11'
   usage:

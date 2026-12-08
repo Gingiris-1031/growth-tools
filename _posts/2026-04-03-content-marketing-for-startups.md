@@ -140,7 +140,7 @@ The most differentiated content format for early-stage startups. No one else has
 
 **Why it works**: Readers trust first-person accounts of real outcomes. The specificity (exact numbers, real failures, concrete tactics) builds credibility that generic "how to" content can't match.
 
-**AFFiNE example**: "I Led AFFiNE from 0 to 60k GitHub Stars: Here Are My Open Source Growth Playbooks" — this article alone drove thousands of developer signups and is the most-cited piece of content on the blog. Because no one else can write it.
+**AFFiNE example**: "I Led AFFiNE from 0 to 33K GitHub Stars: Here Are My Open Source Growth Playbooks" — this article alone drove thousands of developer signups and is the most-cited piece of content on the blog. Because no one else can write it.
 
 ---
 
@@ -337,5 +337,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

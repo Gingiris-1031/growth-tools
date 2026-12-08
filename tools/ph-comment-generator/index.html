@@ -166,6 +166,13 @@
 </style>
 <link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
 <link rel="stylesheet" href="/assets/css/brand-vis.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QKPQFJD1FH');
+    </script>
 </head>
 <body>
     <header class="header">
@@ -239,6 +246,8 @@
             <div class="results" id="phResults"></div>
         </div>
     </section>
+
+    <section data-gg-cta data-tool="ph_comment_generator" data-product="zxamur" data-zh="Product Hunt 发布前、发布日和发布后的完整执行清单"></section>
     
     <section class="stats">
         <div class="stats-grid">
@@ -321,11 +330,10 @@
             </a>
             <a href="https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle" class="related-card" target="_blank" rel="noopener" data-seo-cta="gumroad" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'gumroad',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">
                 <h4>📚 Gingiris Launch Playbooks</h4>
-                <p>The Product Hunt, open-source marketing and AI B2B go-global manuals behind 30 Product Hunt #1 launches and AFFiNE's 0→60K stars. Consultation is not included.</p>
+                <p>The Product Hunt, open-source marketing and AI B2B go-global manuals behind 30 Product Hunt #1 launches and AFFiNE's 0→33K stars. Consultation is not included.</p>
                 <span class="related-link">Get the playbooks on Gumroad →</span>
             </a>
         </div>
-        <p>Need separate consultation? <a href="https://gingiris.com/en/services">View consultation scope and booking details</a>. Iris WeChat: 15290810236. Consultation is purchased separately from the guide bundle.</p>
     </section>
     
     <footer class="footer">
@@ -348,6 +356,7 @@
         // ===== PH Comment Generator =====
         function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
         function phGenerate() {
+            if (typeof gtag === 'function') gtag('event', 'tool_run', { tool_name: 'ph_comment_generator' });
             function fact(id, missing) { return document.getElementById(id).value.trim() || '[TODO: ' + missing + ']'; }
             var name = fact('pName', 'product name');
             var desc = fact('pDesc', 'confirmed product description');
@@ -390,5 +399,6 @@
             }
         });
     </script>
+<script src="/assets/js/tool-cta.js" defer></script>
 </body>
 </html>

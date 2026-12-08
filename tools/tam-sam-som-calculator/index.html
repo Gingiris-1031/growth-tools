@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAM SAM SOM Calculator: Free Market Size Calculator for Startups</title>
+    <meta name="title" content="TAM SAM SOM Calculator: Free Market Size Calculator for Startups">
+    <meta name="description" content="Free TAM SAM SOM calculator: estimate total addressable market, serviceable addressable market and serviceable obtainable market bottom-up or top-down, with a sales-capacity check and a worked example.">
+    <meta name="author" content="Gingiris">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tools.gingiris.com/tools/tam-sam-som-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tools.gingiris.com/tools/tam-sam-som-calculator/">
+    <meta property="og:title" content="TAM SAM SOM Calculator: Free Market Size Calculator for Startups">
+    <meta property="og:description" content="Estimate TAM, SAM and SOM bottom-up or top-down, with a sales-capacity check. Free, no signup.">
+    <meta property="og:image" content="https://tools.gingiris.com/assets/images/blog-saas-gtm.jpg">
+    <meta property="og:site_name" content="Gingiris Growth Tools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TAM SAM SOM Calculator: Free Market Size Calculator for Startups">
+    <meta name="twitter:description" content="Estimate TAM, SAM and SOM bottom-up or top-down, with a sales-capacity check. Free, no signup.">
+    <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/blog-saas-gtm.jpg">
+    <meta name="twitter:creator" content="@WeiYipei">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QKPQFJD1FH');
+    </script>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TAM SAM SOM Calculator",
+    "description": "Estimate total addressable market, serviceable addressable market and serviceable obtainable market bottom-up or top-down, with a sales-capacity check.",
+    "url": "https://tools.gingiris.com/tools/tam-sam-som-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "author": {
+        "@type": "Organization",
+        "name": "Gingiris",
+        "url": "https://tools.gingiris.com/"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does TAM mean in business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TAM stands for total addressable market: the yearly revenue a product would earn if every possible customer in the market bought it. It shows how big a business could become, not how much it will sell. Investors read it next to SAM and SOM, which narrow it down to the customers you can reach and win."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between TAM, SAM and SOM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TAM is the whole market for your kind of product. SAM (serviceable addressable market) is the part of TAM your current product, regions, languages and sales channels can serve. SOM (serviceable obtainable market) is the part of SAM you can realistically win, usually over 3 years. Each one is a subset of the one before it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is SAM the serviceable addressable market or the serviceable available market?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both names are used for the same number. Serviceable addressable market and serviceable available market both mean the share of TAM that your product and go-to-market can actually reach today. Pick one term and use it consistently in your deck."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate total addressable market?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bottom-up: count every potential customer and multiply by the average annual revenue per customer, for example 500,000 teams × $1,200 = $600M. Top-down: start from a total category spend in an analyst report. Bottom-up is easier to defend because every input can be checked; top-down is a useful sanity check."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a realistic SOM for a startup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no fixed percentage. Tie SOM to what your team can actually close: new customers per year × 3 years × annual price. If your share-based SOM is larger than that capacity figure, present the capacity figure, or show the hiring and channel plan that makes the higher number possible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the total serviceable market?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Total serviceable market is another name some teams use for SAM: the portion of the total market that your product and channels can serve. It sits between TAM and SOM."
+      }
+    }
+  ]
+}
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #fff; --surface: #ffffff; --surface-hover: #fff;
+            --border: rgba(0,0,0,.16); --border-hover: rgba(0,0,0,.2);
+            --text: #000; --text-secondary: rgba(0,0,0,.66); --text-muted: rgba(0,0,0,.66);
+            --accent: #000; --accent-hover: #000;
+            --green-light: rgba(192,214,150,.32); --green-mid: #000;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06); --shadow-md: 0 4px 12px rgba(0,0,0,0.07);
+        }
+        [data-theme="dark"] {
+            --bg: #000; --surface: #000; --surface-hover: #000;
+            --border: rgba(255,255,255,.18); --border-hover: rgba(255,255,255,.18);
+            --text: #fff; --text-secondary: rgba(255,255,255,.62); --text-muted: rgba(255,255,255,.62);
+            --green-light: rgba(192,214,150,0.12);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --shadow-md: 0 4px 12px rgba(0,0,0,0.35);
+        }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; transition: background 0.2s, color 0.2s; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { color: var(--accent-hover); }
+
+        /* Header */
+        .header { background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 24px; height: 56px; position: sticky; top: 0; z-index: 100; transition: background 0.2s; }
+        [data-theme="dark"] .header { background: rgba(0,0,0,0.92); }
+        .header-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 100%; }
+        .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; flex-shrink: 0; }
+        .logo-img { height: 24px; width: auto; }
+        .logo-divider { width: 1px; height: 14px; background: var(--border-hover); }
+        .logo-sub { font-size: 13px; font-weight: 600; color: var(--text-secondary); }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); flex: 1; }
+        .breadcrumb a { color: var(--text-secondary); }
+        .breadcrumb a:hover { color: var(--text); }
+        .breadcrumb span { margin: 0 5px; color: var(--text-muted); }
+        .theme-toggle { width: 32px; height: 32px; border-radius: 7px; border: 1px solid var(--border); background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 15px; transition: background 0.15s; flex-shrink: 0; font-family: inherit; }
+        .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+
+        /* Hero */
+        .hero { max-width: 900px; margin: 0 auto; padding: 56px 24px 48px; text-align: center; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 24px; }
+        .hero h1 { font-size: 40px; font-weight: 800; margin-bottom: 16px; color: var(--text); line-height: 1.2; letter-spacing: -0.5px; }
+        [data-theme="dark"] .hero h1 { background: linear-gradient(135deg, rgba(192,214,150,.16), rgba(255,255,255,.12)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 18px; color: var(--text-secondary); max-width: 600px; margin: 0 auto 32px; }
+        .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+        /* Buttons */
+        .btn { padding: 11px 26px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; transition: all 0.18s; border: none; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+        .btn-primary { background: var(--accent); color: #fff; }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); color: #fff; }
+        .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+        .btn-secondary:hover { border-color: var(--accent); color: var(--text); }
+
+        /* Tool Preview */
+        .tool-preview { max-width: 900px; margin: 0 auto; padding: 0 24px 48px; }
+        .preview-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-md); }
+        .preview-header { background: var(--surface-hover); border-bottom: 1px solid var(--border); padding: 12px 16px; display: flex; align-items: center; gap: 8px; }
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot.red { background: #ff5f56; } .dot.yellow { background: #c0d696; } .dot.green { background: #c0d696; }
+        .preview-body { padding: 20px; }
+        .preview-body img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+
+        /* Stats */
+        .stats { max-width: 900px; margin: 0 auto; padding: 24px 24px 48px; }
+        .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px; text-align: center; box-shadow: var(--shadow-sm); }
+        .stat-num { font-size: 34px; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+        .stat-label { color: var(--text-secondary); font-size: 14px; }
+
+        /* Sections */
+        .features, .sections, .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+        .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+        .guide-answer { font-size: 16px; line-height: 1.7; margin-bottom: 20px; }
+        .guide-steps { padding-left: 22px; line-height: 1.7; margin-bottom: 28px; }
+        .guide-steps li { margin-bottom: 8px; }
+        .guide-sub { font-size: 19px; font-weight: 700; margin: 28px 0 12px; }
+        .sections p { line-height: 1.7; }
+        .faq-item { border: 1px solid var(--border, rgba(0,0,0,.16)); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+        .faq-item summary { cursor: pointer; font-weight: 600; }
+        .faq-item p { margin-top: 8px; }
+        .section-title { font-size: 26px; font-weight: 700; margin-bottom: 28px; letter-spacing: -0.2px; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+        .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; transition: border-color 0.15s; }
+        .feature-card:hover { border-color: var(--accent); }
+        .feature-icon { font-size: 28px; margin-bottom: 12px; }
+        .feature-card h3 { font-size: 16px; font-weight: 650; margin-bottom: 8px; color: var(--text); }
+        .feature-card p { color: var(--text-secondary); font-size: 14px; }
+
+        /* Section list items */
+        .section-list { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+        .section-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; display: flex; align-items: center; gap: 16px; transition: border-color 0.15s; }
+        .section-item:hover { border-color: var(--accent); }
+        .section-icon { font-size: 22px; }
+        .section-name { font-weight: 600; font-size: 15px; color: var(--text); }
+        .section-desc { font-size: 13px; color: var(--text-secondary); }
+
+        /* Related */
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 20px; }
+        .related-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: border-color 0.15s, transform 0.15s; display: block; color: var(--text); text-decoration: none; }
+        .related-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+        .related-card h4 { font-size: 15px; font-weight: 650; margin-bottom: 6px; color: var(--text); }
+        .related-card p { font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
+        .related-link { font-size: 13px; color: var(--accent); font-weight: 500; }
+
+        /* Footer */
+        .footer { border-top: 1px solid var(--border); padding: 20px 24px; text-align: center; color: var(--text-muted); font-size: 13px; }
+        .footer a { color: var(--text-secondary); font-weight: 500; text-decoration: none; }
+        .footer a:hover { color: var(--accent); }
+
+        /* Interactive tool */
+        .tool { max-width: 900px; margin: 0 auto; padding: 0 24px 8px; scroll-margin-top: 70px; }
+        .tool-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-md); padding: 28px; }
+        .tool-card h2 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+        .tool-card .tool-sub { color: var(--text-secondary); font-size: 14px; margin-bottom: 22px; }
+        .tool-form { display: grid; gap: 16px; }
+        .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+        .field input, .field select, .field textarea { width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font-family: inherit; font-size: 14px; transition: border-color 0.15s; }
+        .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+        .field textarea { resize: vertical; min-height: 64px; }
+        .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+        .checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+        .checks label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 500; cursor: pointer; }
+        .checks input { width: auto; }
+        .gen-btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 13px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 0.15s; }
+        .gen-btn:hover { background: var(--accent-hover); }
+        .output { margin-top: 26px; }
+        .output:empty { display: none; }
+        .output-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .output-bar .o-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); }
+        .output-actions { display: flex; gap: 8px; }
+        .copy-btn { background: transparent; border: 1px solid var(--border); border-radius: 6px; padding: 5px 13px; font-size: 12px; cursor: pointer; color: var(--text-secondary); font-family: inherit; transition: all 0.15s; }
+        .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .output pre { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 18px; overflow-x: auto; font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.6; color: var(--text); white-space: pre-wrap; word-break: break-word; max-height: 520px; overflow-y: auto; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 5px; line-height: 1.5; }
+        .field-hint code { background: var(--surface-hover); padding: 1px 5px; border-radius: 4px; font-size: 11px; }
+        .field-hint em { font-style: normal; color: var(--text-secondary); font-weight: 600; }
+        .tips { margin-top: 22px; }
+        .tips:empty { display: none; }
+        .tips-box { background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); border-radius: 10px; padding: 16px 18px; }
+        .tips-box h4 { font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+        .tips-box ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+        .tips-box li { font-size: 13px; color: var(--text-secondary); display: flex; gap: 8px; align-items: flex-start; }
+        .tips-box li .ic { flex-shrink: 0; }
+        @media (max-width: 600px) { .hero h1 { font-size: 28px; } .stats-grid { grid-template-columns: 1fr; } .field-row { grid-template-columns: 1fr; } }
+    </style>
+<link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
+    <style>
+        .tm-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+        .tm-stat { border: 1px solid var(--border); border-radius: 10px; padding: 14px; text-align: center; }
+        .tm-stat b { display: block; font-size: 24px; }
+        .tm-stat span { font-size: 12px; color: var(--text-secondary); }
+        .tm-viz { margin-top: 18px; border: 1px solid var(--border); border-radius: 10px; padding: 12px; color: var(--text); }
+        .tm-viz svg { width: 100%; max-width: 420px; height: auto; display: block; margin: 0 auto; }
+        .tm-notes { margin-top: 16px; padding-left: 20px; line-height: 1.6; font-size: 14px; }
+        .tm-notes li { margin-bottom: 6px; }
+        .tm-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 24px; }
+        .tm-table th, .tm-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+        .field select { appearance: auto; }
+        @media (max-width: 600px) { .tm-stats { grid-template-columns: 1fr; } .tm-table th:nth-child(3), .tm-table td:nth-child(3) { display: none; } }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="https://tools.gingiris.com" class="logo">
+                <img src="/assets/images/brand/gingiris-logo-color.svg" onerror="this.onerror=null;this.style.display='none'" alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg" alt="" aria-hidden="true" class="logo-img vis-logo-dark">
+                <span class="logo-divider"></span>
+                <span class="logo-sub">Growth Tools</span>
+            </a>
+            <nav class="breadcrumb">
+                <a href="https://tools.gingiris.com">Home</a>
+                <span>›</span>
+                <a href="https://tools.gingiris.com/tools">Tools</a>
+                <span>›</span>
+                TAM SAM SOM Calculator
+            </nav>
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-badge">📊 Startup Tools</div>
+        <h1>TAM SAM SOM Calculator</h1>
+        <p>Size your market in two minutes: total addressable market (TAM), serviceable addressable market (SAM) and serviceable obtainable market (SOM), with a sales-capacity check and a line you can paste into your pitch deck. Free, no signup.</p>
+        <div class="hero-cta">
+            <a href="#tool" class="btn btn-primary">📊 Calculate Market Size</a>
+            <a href="#how-to" class="btn btn-secondary">📘 TAM, SAM, SOM Explained</a>
+        </div>
+    </section>
+
+    <section class="tool" id="tool">
+        <div class="tool-card">
+            <h2>Calculate TAM, SAM and SOM</h2>
+            <p class="tool-sub">Bottom-up by default: customers × annual revenue per customer. Switch to top-down if you start from a market report figure. Everything runs in your browser.</p>
+            <div class="tool-form">
+                <div class="field">
+                    <label for="tmMethod">Method</label>
+                    <select id="tmMethod">
+                        <option value="bottom">Bottom-up: customers × price</option>
+                        <option value="top">Top-down: total market spend from a report</option>
+                    </select>
+                </div>
+                <div class="field-row" id="tmBottom">
+                    <div class="field">
+                        <label for="tmCustomers">Potential customers in the whole market</label>
+                        <input id="tmCustomers" type="text" inputmode="numeric" value="500,000">
+                        <div class="field-hint">Companies or people who could ever buy this kind of product, worldwide.</div>
+                    </div>
+                    <div class="field">
+                        <label for="tmPrice">Annual revenue per customer</label>
+                        <input id="tmPrice" type="text" inputmode="decimal" value="1,200">
+                        <div class="field-hint">Your average yearly contract value (ACV), not list price.</div>
+                    </div>
+                </div>
+                <div class="field" id="tmTop" hidden>
+                    <label for="tmSpend">Total yearly spend on this category</label>
+                    <input id="tmSpend" type="text" inputmode="decimal" value="600,000,000">
+                    <div class="field-hint">Use a figure from an analyst report or public filings and note the source.</div>
+                </div>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="tmSamPct">SAM: share of TAM you can serve today (%)</label>
+                        <input id="tmSamPct" type="text" inputmode="decimal" value="30">
+                        <div class="field-hint">Limited by your languages, regions, segment and sales channel.</div>
+                    </div>
+                    <div class="field">
+                        <label for="tmSomPct">SOM: share of SAM you expect to win in 3 years (%)</label>
+                        <input id="tmSomPct" type="text" inputmode="decimal" value="2">
+                    </div>
+                </div>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="tmCapacity">New customers your team can win per year (optional)</label>
+                        <input id="tmCapacity" type="text" inputmode="numeric" placeholder="e.g. 1,000">
+                        <div class="field-hint">Caps SOM at what your sales and marketing can actually close in 3 years.</div>
+                    </div>
+                    <div class="field">
+                        <label for="tmCur">Currency</label>
+                        <select id="tmCur"><option value="$">USD ($)</option><option value="€">EUR (€)</option><option value="£">GBP (£)</option><option value="¥">CNY (¥)</option></select>
+                    </div>
+                </div>
+                <button class="gen-btn" id="tmBtn">📊 Calculate</button>
+            </div>
+            <div id="tmOut" class="output"></div>
+        </div>
+    </section>
+
+    <section data-gg-cta data-tool="tam_sam_som_calculator" data-product="nxkifd" data-zh="市场规模算清楚之后，出海定位、渠道和发布的完整方法"></section>
+
+    <section class="sections" id="how-to">
+        <div class="section-label">Guide</div>
+        <h2 class="section-title">TAM, SAM and SOM Explained</h2>
+        <p class="guide-answer"><strong>TAM is the yearly revenue if every possible customer bought your product, SAM is the part of TAM your product and channels can reach today, and SOM is the part of SAM you can realistically win in the next 3 years.</strong> Each number sits inside the one before it.</p>
+        <table class="tm-table">
+            <thead><tr><th>Metric</th><th>Stands for</th><th>Question it answers</th><th>Formula (bottom-up)</th></tr></thead>
+            <tbody>
+                <tr><td>TAM</td><td>Total addressable market</td><td>How big could this ever get?</td><td>All potential customers × annual revenue per customer</td></tr>
+                <tr><td>SAM</td><td>Serviceable addressable market</td><td>Who can we sell to with today's product, regions and channels?</td><td>TAM × share that fits your segment and reach</td></tr>
+                <tr><td>SOM</td><td>Serviceable obtainable market</td><td>What can we win in 3 years?</td><td>SAM × expected share, capped by sales capacity</td></tr>
+            </tbody>
+        </table>
+        <h3 class="guide-sub">How to calculate market size, step by step</h3>
+        <ol class="guide-steps">
+            <li><strong>Count customers, not people.</strong> For B2B, count companies that match your buyer profile (size, industry, tech stack). Public sources such as government business registers, LinkedIn company search or GitHub organization counts give a defensible starting number.</li>
+            <li><strong>Price with what customers actually pay.</strong> Use your average annual contract value after discounts. If you have no customers yet, use the price of the closest alternative they pay for today.</li>
+            <li><strong>Cut TAM down to SAM honestly.</strong> Remove regions you do not sell in, languages you do not support, segments your product does not fit, and buyers your channel cannot reach.</li>
+            <li><strong>Set SOM from capacity, not hope.</strong> Multiply the customers your team can win per year by 3 and by your annual price. If that is lower than your share-based SOM, the capacity figure is the one to present.</li>
+            <li><strong>Show your sources.</strong> Write where each number came from on the market slide. A smaller number with a clear method is more credible than a large report figure.</li>
+        </ol>
+        <h3 class="guide-sub">Worked example: a developer tool</h3>
+        <p>Illustrative numbers for an API testing tool sold to software teams:</p>
+        <ul class="guide-steps">
+            <li><strong>TAM:</strong> 500,000 software teams × $1,200 per year = <strong>$600M</strong>.</li>
+            <li><strong>SAM:</strong> 30% are English-speaking teams of 5–50 developers that buy self-serve = <strong>$180M</strong>.</li>
+            <li><strong>SOM:</strong> 2% of SAM in 3 years = <strong>$3.6M</strong>. Capacity check: 1,000 new customers a year × 3 years × $1,200 = $3.6M, so the two methods agree.</li>
+        </ul>
+        <p>Once the numbers hold up, turn them into a launch plan with the <a href="/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/">go-to-market strategy playbook</a> and check demand with the <a href="/blog/2026/04/03/product-market-fit-checklist/">product-market fit checklist</a>.</p>
+        <h3 class="guide-sub">FAQ</h3>
+        <div class="faq-list">
+            <details class="faq-item"><summary>What does TAM mean in business?</summary><p>TAM stands for total addressable market: the yearly revenue a product would earn if every possible customer in the market bought it. It shows how big a business could become, not how much it will sell. Investors read it next to SAM and SOM, which narrow it down to the customers you can reach and win.</p></details>
+            <details class="faq-item"><summary>What is the difference between TAM, SAM and SOM?</summary><p>TAM is the whole market for your kind of product. SAM (serviceable addressable market) is the part of TAM your current product, regions, languages and sales channels can serve. SOM (serviceable obtainable market) is the part of SAM you can realistically win, usually over 3 years. Each one is a subset of the one before it.</p></details>
+            <details class="faq-item"><summary>Is SAM the serviceable addressable market or the serviceable available market?</summary><p>Both names are used for the same number. Serviceable addressable market and serviceable available market both mean the share of TAM that your product and go-to-market can actually reach today. Pick one term and use it consistently in your deck.</p></details>
+            <details class="faq-item"><summary>How do you calculate total addressable market?</summary><p>Bottom-up: count every potential customer and multiply by the average annual revenue per customer, for example 500,000 teams × $1,200 = $600M. Top-down: start from a total category spend in an analyst report. Bottom-up is easier to defend because every input can be checked; top-down is a useful sanity check.</p></details>
+            <details class="faq-item"><summary>What is a realistic SOM for a startup?</summary><p>There is no fixed percentage. Tie SOM to what your team can actually close: new customers per year × 3 years × annual price. If your share-based SOM is larger than that capacity figure, present the capacity figure, or show the hiring and channel plan that makes the higher number possible.</p></details>
+            <details class="faq-item"><summary>What is the total serviceable market?</summary><p>Total serviceable market is another name some teams use for SAM: the portion of the total market that your product and channels can serve. It sits between TAM and SOM.</p></details>
+        </div>
+    </section>
+
+    <section class="related">
+        <div class="section-label">Next Step</div>
+        <h2 class="section-title">From Market Size to Launch</h2>
+        <div class="related-grid">
+            <a href="/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/" class="related-card">
+                <h4>🧭 Go-to-Market Playbook</h4>
+                <p>ICP, positioning, channel mix and a 30/60/90-day plan that starts from your SAM.</p>
+                <span class="related-link">Read the guide →</span>
+            </a>
+            <a href="/tools/growth-diagnostic/" class="related-card">
+                <h4>🫚 Growth Strategy Diagnostic</h4>
+                <p>A 2-minute check of where your growth is stuck, with a personalized action plan.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="https://gingiris.gumroad.com/l/nxkifd" class="related-card" target="_blank" rel="noopener" data-seo-cta="gumroad" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'gumroad',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">
+                <h4>🚀 AI Product Global Launch Guide</h4>
+                <p>The playbook for taking an AI or SaaS product to global users: positioning, channels, launch week and growth loops.</p>
+                <span class="related-link">Get it on Gumroad →</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 <a href="https://gingiris.com">Gingiris</a> · Built by <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="https://github.com/Gingiris-1031/growth-tools">GitHub</a></p>
+    </footer>
+    <script>
+        var toggle = document.getElementById('themeToggle');
+        var root = document.documentElement;
+        function setTheme(t) {
+            root.setAttribute('data-theme', t);
+            try { localStorage.setItem('theme', t); } catch (_) { /* Theme still works without storage. */ }
+            toggle.textContent = t === 'dark' ? '☀️' : '🌙';
+        }
+        var saved = null;
+        try { saved = localStorage.getItem('theme'); } catch (_) { /* Use system preference. */ }
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setTheme(saved || (prefersDark ? 'dark' : 'light'));
+        toggle.addEventListener('click', function() { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
+
+
+        function num(id) { var v = parseFloat(String(document.getElementById(id).value).replace(/[,\s]/g, '')); return isFinite(v) && v >= 0 ? v : NaN; }
+        function money(n, c) {
+            var a = Math.abs(n), u = [[1e12, 'T'], [1e9, 'B'], [1e6, 'M'], [1e3, 'K']];
+            for (var i = 0; i < u.length; i++) if (a >= u[i][0]) return c + (n / u[i][0]).toFixed(n / u[i][0] >= 100 ? 0 : 1).replace(/\.0$/, '') + u[i][1];
+            return c + Math.round(n).toLocaleString('en-US');
+        }
+        function pct(n) { return (n >= 10 ? n.toFixed(0) : n.toFixed(1).replace(/\.0$/, '')) + '%'; }
+        var method = document.getElementById('tmMethod');
+        method.addEventListener('change', function() {
+            var top = method.value === 'top';
+            document.getElementById('tmTop').hidden = !top;
+            document.getElementById('tmBottom').hidden = top;
+        });
+        function calc() {
+            var out = document.getElementById('tmOut'), c = document.getElementById('tmCur').value, top = method.value === 'top';
+            var price = num('tmPrice'), tam = top ? num('tmSpend') : num('tmCustomers') * price;
+            var samPct = num('tmSamPct'), somPct = num('tmSomPct'), cap = num('tmCapacity');
+            if (!isFinite(tam) || !isFinite(samPct) || !isFinite(somPct) || samPct > 100 || somPct > 100) {
+                out.innerHTML = '<ul class="tm-notes"><li>Enter positive numbers, with percentages between 0 and 100.</li></ul>';
+                return;
+            }
+            var sam = tam * samPct / 100, som = sam * somPct / 100, notes = [];
+            if (isFinite(cap) && cap > 0) {
+                if (top || !isFinite(price)) notes.push('The capacity check needs an annual revenue per customer, so it only runs with the bottom-up method.');
+                else {
+                    var capSom = cap * 3 * price;
+                    if (capSom < som) { notes.push('Your team can win about ' + money(capSom, c) + ' in 3 years (' + Math.round(cap).toLocaleString('en-US') + ' customers a year × 3 × ' + money(price, c) + '), less than the ' + money(som, c) + ' share-based SOM. The SOM shown uses the capacity figure.'); som = capSom; }
+                    else notes.push('Capacity check passed: ' + Math.round(cap).toLocaleString('en-US') + ' customers a year can cover this SOM (' + money(capSom, c) + ' over 3 years).');
+                }
+            }
+            var somOfSam = sam ? som / sam * 100 : 0;
+            if (somOfSam > 10) notes.push('SOM is ' + pct(somOfSam) + ' of SAM. A share that high in 3 years needs evidence such as pilots, a waitlist or a distribution partner.');
+            if (samPct > 60) notes.push('SAM is ' + pct(samPct) + ' of TAM. Check that your product, languages, regions and sales channel really reach that much of the market.');
+            if (!top && isFinite(price) && price > 0) notes.push('SOM equals about ' + Math.round(som / price).toLocaleString('en-US') + ' paying customers at ' + money(price, c) + ' a year.');
+            var pitch = 'TAM ' + money(tam, c) + ', SAM ' + money(sam, c) + ' (' + pct(samPct) + ' of TAM), SOM ' + money(som, c) + ' in 3 years (' + pct(somOfSam) + ' of SAM). Method: ' + (top ? 'top-down from category spend' : 'bottom-up, ' + num('tmCustomers').toLocaleString('en-US') + ' customers × ' + money(price, c) + ' per year') + '.';
+            var r2 = tam ? 150 * Math.sqrt(sam / tam) : 0, r3 = tam ? 150 * Math.sqrt(som / tam) : 0;
+            var svg = '<svg viewBox="0 0 420 320" role="img" aria-label="Nested circles showing TAM, SAM and SOM">' +
+                '<circle cx="160" cy="160" r="150" fill="#B0D5DF" fill-opacity=".35" stroke="currentColor" stroke-opacity=".3"/>' +
+                '<circle cx="160" cy="' + (310 - r2) + '" r="' + r2.toFixed(1) + '" fill="#C0D696" fill-opacity=".55" stroke="currentColor" stroke-opacity=".3"/>' +
+                '<circle cx="160" cy="' + (310 - r3) + '" r="' + Math.max(r3, 2).toFixed(1) + '" fill="currentColor" fill-opacity=".75"/>' +
+                '<text x="330" y="40" font-size="14" fill="currentColor">TAM ' + money(tam, c) + '</text>' +
+                '<text x="330" y="' + (310 - 2 * r2 + 24).toFixed(0) + '" font-size="14" fill="currentColor">SAM ' + money(sam, c) + '</text>' +
+                '<text x="330" y="300" font-size="14" fill="currentColor">SOM ' + money(som, c) + '</text></svg>';
+            out.innerHTML = '<div class="tm-stats"><div class="tm-stat"><b>' + money(tam, c) + '</b><span>TAM · total addressable market</span></div>' +
+                '<div class="tm-stat"><b>' + money(sam, c) + '</b><span>SAM · serviceable addressable market</span></div>' +
+                '<div class="tm-stat"><b>' + money(som, c) + '</b><span>SOM · obtainable in 3 years</span></div></div>' +
+                '<div class="tm-viz">' + svg + '</div>' +
+                (notes.length ? '<ul class="tm-notes">' + notes.map(function(n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' : '') +
+                '<div class="output-bar" style="margin-top:18px"><span class="o-label">Pitch deck line</span><div class="output-actions"><button class="copy-btn" id="tmCopy">Copy</button></div></div><pre id="tmPitch"></pre>';
+            document.getElementById('tmPitch').textContent = pitch;
+            document.getElementById('tmCopy').onclick = function() { var b = this; navigator.clipboard.writeText(pitch).then(function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy'; }, 1400); }, function() { b.textContent = 'Select and copy'; }); };
+            if (typeof gtag === 'function') gtag('event', 'tool_run', { tool_name: 'tam_sam_som_calculator', method: top ? 'top_down' : 'bottom_up' });
+        }
+        document.getElementById('tmBtn').addEventListener('click', calc);
+        document.querySelectorAll('#tool input').forEach(function(i) { i.addEventListener('keydown', function(e) { if (e.key === 'Enter') calc(); }); });
+    </script>
+<script src="/assets/js/tool-cta.js" defer></script>
+</body>
+</html>

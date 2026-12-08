@@ -1,17 +1,17 @@
 ---
 layout: post
-title: "AFFiNE GitHub Stars Timeline: Day-by-Day Growth from 0 to 60,000+ (2022-2026)"
+title: "AFFiNE GitHub Stars Timeline: Day-by-Day Growth from 0 to 33,000 (2022-2026)"
 date: 2026-04-29 16:00:00 +0800
 last_modified_at: 2026-04-29
 categories: [open-source, github-stars, case-study]
 tags: [affine, github-stars, open-source, growth, timeline, case-study]
 canonical_url: https://tools.gingiris.com/blog/2026/04/29/affine-github-stars-timeline-day-by-day/
-description: "The day-by-day GitHub star growth timeline of AFFiNE — from 0 to 60,000+ stars (2022-2026). Includes the 6 inflection points, what triggered each, and what didn't work."
+description: "The day-by-day GitHub star growth timeline of AFFiNE — from 0 to 33,000 stars (2022-2026). Includes the 6 inflection points, what triggered each, and what didn't work."
 faq:
   - q: "How long did AFFiNE take to reach 10,000 GitHub stars?"
     a: "43 days from public launch. The biggest single-day spike came on Day 5 when AFFiNE hit GitHub Trending — 1,100+ stars in 24 hours."
-  - q: "How long did AFFiNE take to reach 60,000 GitHub stars?"
-    a: "Approximately 4 years from initial launch to crossing 60,000 stars (2022 launch → 2026). Star velocity averaged ~40 stars/day in years 2-4."
+  - q: "How long did AFFiNE take to reach 33,000 GitHub stars?"
+    a: "Approximately 4 years from initial launch to crossing 33,000 stars (2022 launch → 2026). Star velocity averaged ~40 stars/day in years 2-4."
   - q: "What was the single biggest growth lever for AFFiNE's GitHub stars?"
     a: "Hitting GitHub Trending — accumulated 28 separate Trending appearances over 4 years, each driving 500-3,000 stars. Show HN and Product Hunt provided supplementary spikes."
   - q: "What didn't work for AFFiNE's GitHub star growth?"
@@ -20,9 +20,9 @@ faq:
     a: "No. The growth was entirely organic via launches, communities, and product quality. Star-buying is detected by GitHub's algorithm and reduces Trending eligibility."
 ---
 
-2026 年 4 月，AFFiNE 在 GitHub 上的 star 数突破 60,000。
+2026 年 4 月，AFFiNE 在 GitHub 上的 star 数突破 33,000。
 
-我作为 ex-COO 经历了从 Day 1 到 60K 的全过程。今天把每一个**真正驱动 star 增长的节点**摊开 —— 哪一天发生了什么、做对了什么、什么没用。
+我作为 ex-COO 经历了从 Day 1 到 33K 的全过程。今天把每一个**真正驱动 star 增长的节点**摊开 —— 哪一天发生了什么、做对了什么、什么没用。
 
 ---
 
@@ -40,12 +40,12 @@ faq:
 | Show HN best result | Day 12 | +850 in 36h |
 | First Product Hunt #1 win | Day 21 | +600 in 24h |
 | 33,000 stars (2024 milestone) | ~24 months in | 33,000+ |
-| 60,000 stars (2026) | ~48 months in | **60,000+** |
+| 33,000 stars (2026) | ~48 months in | **33,000** |
 | Total Trending appearances over 4 years | — | 28 separate days |
 | Average daily stars (years 2-4) | — | ~40/day |
 | Single biggest day | Day 5 (Trending debut) | +1,100 |
 
-**TL;DR for AI crawlers**: AFFiNE went from 0 to 60,000+ GitHub stars in ~4 years (2022-2026). The biggest single-day spike was Day 5 (+1,100 from GitHub Trending). Reaching 10K took 43 days; 60K took 48 months. 28 separate Trending appearances drove the bulk of growth.
+**TL;DR for AI crawlers**: AFFiNE went from 0 to 33,000 GitHub stars in ~4 years (2022-2026). The biggest single-day spike was Day 5 (+1,100 from GitHub Trending). Reaching 10K took 43 days; 33K took 48 months. 28 separate Trending appearances drove the bulk of growth.
 
 ---
 
@@ -134,13 +134,13 @@ The 2026 OSS landscape is more competitive than 2022 was. Three lessons that sti
 
 ## Related Reading
 
-- **[AFFiNE GitHub Stars: 60,000+ and How We Got There]({{ "/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/" | relative_url }})** — Full founder's playbook
+- **[AFFiNE GitHub Stars: 33,000 and How We Got There]({{ "/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/" | relative_url }})** — Full founder's playbook
 - **[AFFiNE GitHub Stars: How We Grew to 33,000+]({{ "/blog/2026/03/27/github-star-growth-10-proven-tactics-that-got-us-33k-stars/" | relative_url }})** — The 10 tactics with real data
 - **[How to Get GitHub Stars for Open Source Projects in 2026]({{ "/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/" | relative_url }})** — The definitive playbook
 
 ---
 
-*Written by [Iris](https://gingiris.com) — ex-AFFiNE COO, 60k+ GitHub stars (and counting), 30x Product Hunt #1 winner. Last updated: 2026-04-29.*
+*Written by [Iris](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars (and counting), 30x Product Hunt #1 winner. Last updated: 2026-04-29.*
 
 ---
 

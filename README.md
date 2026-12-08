@@ -31,7 +31,7 @@
 ---
 
 > 💡 **Why Star this?**
-> - **Battle-Tested**: Based on real experience from **AFFiNE (60k+ GitHub stars)** and **30x Product Hunt #1**
+> - **Battle-Tested**: Based on real experience from **AFFiNE (33K GitHub stars)** and **30x Product Hunt #1**
 > - **Free Resources**: 46 SEO-optimized blog posts + 3 free growth tools, all open access
 > - **Constantly Updated**: New articles, tools, and playbooks added regularly
 
@@ -74,7 +74,7 @@ If this resource saves you time or helps you grow — a GitHub Star ⭐ helps ot
 
 ## English
 
-> Author: Iris (生姜iris) | Based on: AFFiNE (60k stars), 30x PH #1, 200+ countries
+> Author: Iris (生姜iris) | Based on: AFFiNE (33K stars), 30x PH #1, 200+ countries
 
 ### What's Inside
 
@@ -95,7 +95,7 @@ If this resource saves you time or helps you grow — a GitHub Star ⭐ helps ot
 | GitHub PR Template Guide | github pr template | [Read →](https://tools.gingiris.com/blog/2026/04/02/github-pr-template-guide/) |
 | GitHub Issue Template Guide | github issue template | [Read →](https://tools.gingiris.com/blog/2026/04/02/github-issue-template-guide/) |
 | Open Source Marketing: The Complete Guide | open source marketing | [Read →](https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/) |
-| I Led AFFiNE from 0 to 60k Stars | — | [Read →](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
+| I Led AFFiNE from 0 to 33K Stars | — | [Read →](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
 
 **Product Launch**
 | Article | Target Keyword | Link |
@@ -148,7 +148,7 @@ If this resource saves you time or helps you grow — a GitHub Star ⭐ helps ot
 
 ## 中文版
 
-> 作者：Iris (生姜iris) | 数据来源：AFFiNE（60k stars）、30次 PH 日榜第一、200+ 国家用户
+> 作者：Iris (生姜iris) | 数据来源：AFFiNE（33K stars）、30次 PH 日榜第一、200+ 国家用户
 
 ### 内容索引
 
@@ -163,7 +163,7 @@ If this resource saves you time or helps you grow — a GitHub Star ⭐ helps ot
 **GitHub & 开源**
 - [如何获得更多 GitHub Stars：33K 案例研究](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [GitHub README 模板完整指南](https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/)
-- [我如何带领 AFFiNE 从 0 到 60k GitHub Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/)
+- [我如何带领 AFFiNE 从 0 到 33K GitHub Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/)
 - [开源营销完整指南](https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/)
 
 **产品发布**
@@ -375,7 +375,7 @@ Want all four playbooks? Get the **Open-Source Project Integrated Marketing Acti
 
 ## About the Author
 
-**Iris (生姜iris)** — Former cofounder & COO of AFFiNE ($10M raised, 60k+ GitHub stars). Led global growth from 0 to millions of users across 200+ countries.
+**Iris (生姜iris)** — Former cofounder & COO of AFFiNE ($10M raised, 33K GitHub stars). Led global growth from 0 to millions of users across 200+ countries.
 
 | Platform | Link |
 |:---------|:-----|

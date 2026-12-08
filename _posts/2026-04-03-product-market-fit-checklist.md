@@ -230,7 +230,7 @@ When you're far from PMF (Ellis score below 20%), consider a structured 6-week s
 
 ## Case Study: How AFFiNE Found Product-Market Fit
 
-AFFiNE is an open-source knowledge management tool (docs, whiteboard, databases in one workspace) that grew from 0 to 60,000+ GitHub stars. Their PMF journey is instructive.
+AFFiNE is an open-source knowledge management tool (docs, whiteboard, databases in one workspace) that grew from 0 to 33,000 GitHub stars. Their PMF journey is instructive.
 
 **The early signal they almost missed**: In the first 4 months, AFFiNE had thousands of GitHub stars but very low activation — people starred the repo but didn't use the product daily. Their Ellis score was in the low 20s.
 
@@ -403,7 +403,7 @@ This article is part of the **[SaaS Marketing 2026: The Complete Playbook](/blog
       "name": "What are real examples of product-market fit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Five concrete examples across stages and segments: (1) Slack — engineering teams stopped using email for internal chat within weeks; week-4 retention curve flattened above 70% in 2014. (2) Figma — designers shared files with collaborators who became users themselves; net dollar retention exceeded 150% by 2019. (3) Notion — early power users built templates and shared them publicly without being asked; organic signups crossed 60% of total acquisition. (4) Linear — engineering leads switched from Jira and posted unprompted comparison threads; sales motion became inbound-only by 2022. (5) AFFiNE (the open-source case I led) — developers starred the repo, forked it, and ran self-hosted instances; GitHub stars grew from 0 to 60,000 in 24 months without paid acquisition. In every case the behavioral signal — users recruiting other users — preceded the metric that PR teams later cited."
+        "text": "Five concrete examples across stages and segments: (1) Slack — engineering teams stopped using email for internal chat within weeks; week-4 retention curve flattened above 70% in 2014. (2) Figma — designers shared files with collaborators who became users themselves; net dollar retention exceeded 150% by 2019. (3) Notion — early power users built templates and shared them publicly without being asked; organic signups crossed 60% of total acquisition. (4) Linear — engineering leads switched from Jira and posted unprompted comparison threads; sales motion became inbound-only by 2022. (5) AFFiNE (the open-source case I led) — developers starred the repo, forked it, and ran self-hosted instances; GitHub stars grew from 0 to 33,000 in 18 months without paid acquisition. In every case the behavioral signal — users recruiting other users — preceded the metric that PR teams later cited."
       }
     },
     {
@@ -430,5 +430,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

@@ -86,7 +86,7 @@ LICENSE_NAME. See [LICENSE](LICENSE).
 
 ## 2. Open-source app README template
 
-Use it for self-hosted products and open-source alternatives. This is the structure we used for AFFiNE's README on the way from 0 to 60K stars: positioning line first, visual proof, then the fastest path to a running instance.
+Use it for self-hosted products and open-source alternatives. This is the structure we used for AFFiNE's README on the way from 0 to 33K stars: positioning line first, visual proof, then the fastest path to a running instance.
 
 ~~~markdown
 <div align="center">
@@ -680,9 +680,14 @@ The [GitHub README Generator](/tools/github-readme-generator/) does steps 1–3 
 | "Contributions welcome" with no process | Link a CONTRIBUTING.md and label good first issues |
 | Placeholders left in the published file | Search for `CAPITALS` and `TODO` before committing |
 
-## Real example: AFFiNE
+## Real examples: AFFiNE, InsForge and Hypit
 
-AFFiNE's README shows the open-source app pattern (template 2) in production: a one-line positioning statement as an open-source alternative to Notion and Miro, product visuals in the first screen, links to the website and community, and a short path to try or self-host it. See the [live AFFiNE README](https://github.com/toeverything/AFFiNE) and the [AFFiNE 0 → 60K GitHub stars case study](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) for the launch work around it.
+AFFiNE's README shows the open-source app pattern (template 2) in production: a one-line positioning statement as an open-source alternative to Notion and Miro, product visuals in the first screen, links to the website and community, and a short path to try or self-host it. See the [live AFFiNE README](https://github.com/toeverything/AFFiNE) and the [AFFiNE 0 → 33K GitHub stars case study](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) for the launch work around it.
+
+Two recent launches I advised use the same first-screen pattern:
+
+- **[InsForge](https://github.com/InsForge/InsForge)**: a one-line category statement, a demo video right under the first heading, and a single line asking visitors to star the repo. The launch reached GitHub Trending and #1 Product of the Day on Product Hunt; the repo had 13.4K stars on Dec 8, 2026.
+- **[Hypit](https://github.com/hypit-ai/hypit)**: the headline "Clone any viral video with AI agents", then Demo and Quickstart links before any detail. The repo had 5,181 stars one day after its Sep 15, 2026 launch and 32.8K on Dec 8, 2026.
 
 ## FAQ
 
@@ -725,7 +730,7 @@ Yes. Create a public repository whose name exactly matches your GitHub username 
 This article is part of the **[How to Get More GitHub Stars: The Definitive Guide](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)** series. Other guides in the cluster:
 
 - [GitHub Star Growth Tactics](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
-- [GitHub README Best Practices: 8 Rules Behind 60K+ Stars](/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/)
+- [GitHub README Best Practices: 8 Rules Behind 33K Stars](/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/)
 - [Developer Community Directory](/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/)
 
 *Find all 90+ playbooks at [gingiris.tools](https://tools.gingiris.com).*

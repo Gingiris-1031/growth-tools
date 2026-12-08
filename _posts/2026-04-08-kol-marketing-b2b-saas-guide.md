@@ -142,6 +142,8 @@ For technical products, start with GitHub, not social media:
 
 ## Measuring KOL Marketing ROI
 
+Before booking, turn each flat-fee quote into an effective CPM (price ÷ expected views × 1,000) and compare it with your paid-ads CPM. The free [CPM calculator](/tools/cpm-calculator/) does this for several creators at once and shows the break-even CPM for your target cost per signup.
+
 B2B KOL marketing is harder to track than performance ads. Here is a framework:
 
 ### Short-Term Metrics (0–3 months)
@@ -213,7 +215,7 @@ For a complete go-to-market framework, explore the [Gingiris B2B Growth Playbook
 
 **KOL ROI 2026 refresh**: micro-influencer (10k-100k) ROI now 3-5x macro (>500k) for B2B SaaS, up from 2-3x in 2025.
 
-*Last updated: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*Last updated: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 
 ---
 

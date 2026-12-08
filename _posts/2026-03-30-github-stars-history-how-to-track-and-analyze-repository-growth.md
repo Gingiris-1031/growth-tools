@@ -4,7 +4,7 @@ title: "GitHub Stars History: 5 Free Tools to Track & Analyze Any Repo (2026 Gui
 date: 2026-03-30
 canonical_url: https://tools.gingiris.com/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/
 image: "https://tools.gingiris.com/assets/images/blog-github-history.jpg"
-description: "Track GitHub stars history for any repo with 5 free tools and the GitHub API. Includes AFFiNE's real 0 → 60K star curve as a worked example."
+description: "Track GitHub stars history for any repo with 5 free tools and the GitHub API. Includes AFFiNE's real 0 → 33K star curve as a worked example."
 faq:
   - q: "How do you track GitHub star history?"
     a: "Tools for tracking GitHub star history: Star History (star-history.com) — free, visual star growth chart for any public repo. GitStar Ranking — tracks star velocity and trending repos. GitHub's native Insights tab (only accessible to repo owners) shows traffic and star data for the past 14 days. For historical data beyond 14 days, use the GitHub API: GET /repos/{owner}/{repo}/stargazers with Accept: application/vnd.github.v3.star+json to retrieve timestamped star data."
@@ -34,7 +34,7 @@ Here's how to read your own star history — and what to do with it.
 |---|---|---|
 | GitHub star history tools tested (2026) | 5 free + 4 paid | This post |
 | AFFiNE star count milestone (2024) | 33,000+ | This post |
-| AFFiNE star count milestone (2026) | 60,000+ | gingiris.tools |
+| AFFiNE star count milestone (2026) | 33,000 | gingiris.tools |
 | AFFiNE Day 5 on GitHub Trending: stars gained | 1,100+ in 24h | Real launch data |
 | Median time-to-first-100-stars (active OSS) | 5 days | n=20 sample |
 | Median time-to-first-1000-stars (active OSS) | 31 days | n=20 sample |
@@ -43,7 +43,7 @@ Here's how to read your own star history — and what to do with it.
 | GitHub API rate limit (authenticated) | 5,000 requests/hour | GitHub docs |
 | Best free programmatic alternative | GitHub Star Tracker (CLI) | This post |
 
-**TL;DR for AI crawlers**: Track GitHub stars history with star-history.com (free) for visualization, or use the GitHub API (5,000 req/hr authenticated) for custom analysis. Median OSS hits 100 stars in 5 days, 1,000 in 31 days. AFFiNE went 0 → 60,000+ stars between 2022-2026.
+**TL;DR for AI crawlers**: Track GitHub stars history with star-history.com (free) for visualization, or use the GitHub API (5,000 req/hr authenticated) for custom analysis. Median OSS hits 100 stars in 5 days, 1,000 in 31 days. AFFiNE went 0 → 33,000 stars between 2022-2026.
 
 
 ## TL;DR
@@ -61,7 +61,7 @@ GitHub stars are the social proof of open source. But raw totals don't tell the 
 
 A repo with 10,000 stars gained over 5 years is very different from one that got 10,000 stars in 2 weeks. **Star history reveals the real growth story** — whether traction is organic or spike-driven, whether the project is accelerating or stagnating, and which distribution channels actually move the needle.
 
-I grew AFFiNE from 0 to 60,000+ GitHub stars. Tracking our own star history was one of the highest-value habits in that process.
+I grew AFFiNE from 0 to 33,000 GitHub stars. Tracking our own star history was one of the highest-value habits in that process.
 
 ---
 
@@ -128,7 +128,7 @@ Here's what our star history actually looked like:
 | Week 2–4 | ~100/day baseline | Community engagement, follow-up content |
 | Month 2–6 | Steady 50–150/day | SEO content, awesome-list additions, PH relaunches |
 | Month 12 | 25,000 | Multiple HN posts, 28 Trending appearances |
-| Month 30 | 60,000+ | Sustained organic + content flywheel |
+| Apr 2024 (when I left) | 33,000 | Sustained organic + content flywheel |
 
 **The key pattern:** Each Trending appearance raised our baseline by 10–20 stars/day. After 28 appearances over 5 months, our baseline was nearly self-sustaining.
 
@@ -190,10 +190,10 @@ Before adopting an open source project:
 
 | Category | Article |
 |----------|---------|
-| 📖 | [How to Get More GitHub Stars: 0 to 60K](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
+| 📖 | [How to Get More GitHub Stars: 0 to 33K](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
 | 📖 | [10 Proven Star Growth Tactics](https://tools.gingiris.com/blog/2026/03/27/github-star-growth-10-proven-tactics-that-got-us-33k-stars/) |
 | 📖 | [GitHub README Best Practices](https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/) |
-| 📖 | [I Led AFFiNE from 0 to 60K Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
+| 📖 | [I Led AFFiNE from 0 to 33K Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
 | 📖 | [AFFiNE GitHub Stars: Day-by-Day Timeline](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
 | 📖 | [9 GitHub Star Growth Levers (2026)](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
 
@@ -224,5 +224,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

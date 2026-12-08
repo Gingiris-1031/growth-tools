@@ -323,5 +323,5 @@ This article is part of the **[How to Get More GitHub Stars: The Definitive Guid
 
 **Reddit conversion benchmark**: 0.3-1.5% post-to-customer for fit subreddits (Q1 2026 sample). r/selfhosted and r/programming consistently outperform r/SaaS.
 
-*Last updated: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*Last updated: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 

@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "Product Hunt 공략법: #1을 30번 달성한 팀의 출시 전략 (2026년)"
+title: "Product Hunt 공략법: 여러 제품으로 #1을 30번 이상 달성한 출시 전략 (2026년)"
 date: 2026-04-07
 lang: ko
 hreflang_en: https://tools.gingiris.com/blog/2026/03/18/product-hunt-launch-the-2026-playbook-for-winning-1/
 hreflang_ja: https://tools.gingiris.com/blog/2026/04/07/product-hunt-strategy-2026-ja/
 canonical_url: https://tools.gingiris.com/blog/2026/04/07/product-hunt-guide-ko/
-description: "Product Hunt에서 #1을 30번 달성한 팀의 실제 전략. 헌터 선정부터 댓글 관리, 출시 후 모멘텀 유지까지 단계별 가이드."
+description: "여러 제품으로 Product Hunt #1을 30번 이상 달성한 실제 전략. 헌터 선정부터 댓글 관리, 출시 후 모멘텀 유지까지 단계별 가이드."
 categories: [producthunt, launch, korean]
 tags: [Product Hunt, 출시, 스타트업, 마케팅]
 last_modified_at: 2026-06-03
@@ -22,17 +22,17 @@ faq:
 
 자정이 지나 #1을 확인하는 순간, 아무도 말을 못 했다.
 
-그게 우리의 15번째 #1이었다. (그리고 마지막이 아니었다 — 결국 30번을 달성했다.)
+그건 시작이었다. 이후 AFFiNE을 포함한 여러 제품으로 통산 30번 이상 #1을 달성했다.
 
 ---
 
-## Key Stats: AFFiNE Product Hunt 성과
+## Key Stats: Iris의 Product Hunt 성과
 
 | 지표 | 수치 |
 |------|------|
-| Product Hunt #1 달성 | 30회 |
+| Product Hunt #1 달성 (여러 제품 합산) | 30회 이상 |
 | 최고 단일 출시 득표 | 1,200+ 업보트 |
-| GitHub 스타 | 60,000+ |
+| GitHub 스타 | 33,000 |
 | GitHub Trending 등장 | 28회 (5개월) |
 | 누적 커뮤니티 팔로워 | 50,000+ |
 
@@ -156,7 +156,7 @@ Product Hunt은 미국 태평양 표준시(PST) 기준 자정 12:00에 새 날�
 
 커뮤니티다.
 
-Product Hunt에서 진짜 이기는 방법은 출시 전 이미 팬을 만들어두는 것이다. 우리가 30번 #1을 달성할 수 있었던 건 출시 때마다 "AFFiNE이 또 새 걸 냈어" 하고 응원해준 커뮤니티가 있었기 때문이다.
+Product Hunt에서 진짜 이기는 방법은 출시 전 이미 팬을 만들어두는 것이다. AFFiNE이 여러 번 #1을 할 수 있었던 건 출시 때마다 "AFFiNE이 또 새 걸 냈어" 하고 응원해준 커뮤니티가 있었기 때문이다.
 
 그 커뮤니티는 Product Hunt 바깥에서 만들어졌다 — Discord, GitHub 이슈, Twitter 스레드, 블로그 댓글에서.
 
@@ -168,7 +168,7 @@ Product Hunt에서 진짜 이기는 방법은 출시 전 이미 팬을 만들어
 
 **2026년 4월 업데이트**: LinkedIn DM 아웃리치가 런칭일 최대 동력 (오픈율 ~60%, 답장율 ~25%).
 
-*최종 업데이트: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*최종 업데이트: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 
 ---
 

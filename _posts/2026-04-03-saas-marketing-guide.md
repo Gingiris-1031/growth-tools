@@ -56,7 +56,7 @@ I've run this play before. Twice, at scale.
 
 | Metric | Outcome | Project |
 |--------|---------|---------|
-| GitHub stars built from 0 in 18 months | **60,000+** | AFFiNE (open source Notion alternative, co-founded) |
+| GitHub stars built from 0 in 18 months | **33,000** | AFFiNE (open source Notion alternative, co-founded) |
 | Product Hunt #1 launches | **30x** (across products I helped) | PH playbook clients |
 | SaaS users acquired with $0 ad spend | **155** active users / month | gingiris.tools (this site) |
 | Days from 0 indexed pages to first AI citation | **21** | analook.com |
@@ -437,9 +437,9 @@ The four metrics that matter: (1) **CAC** (Customer Acquisition Cost) by channel
 
 **2026-05 FAQ expansion**: added long-tail FAQ coverage on timeline, B2B-vs-B2C, agency-vs-in-house, and ROI measurement (Google FAQPage schema enabled below).
 
-**2026-04-29 major update**: added the full **Analook 0→39 case study** (4 weeks of solo bootstrap, including the silent-degrade bug that ate 3 weeks of user reports). New time-anchored opening with Key Stats table (Iris's actual numbers: 60K GitHub stars, 30x PH #1, $2.30 CAC). New section on why product decisions ARE marketing decisions ("The Thing Nobody Tells You").
+**2026-04-29 major update**: added the full **Analook 0→39 case study** (4 weeks of solo bootstrap, including the silent-degrade bug that ate 3 weeks of user reports). New time-anchored opening with Key Stats table (Iris's actual numbers: 33K GitHub stars, 30x PH #1, $2.30 CAC). New section on why product decisions ARE marketing decisions ("The Thing Nobody Tells You").
 
-*Last updated: 2026-04-29 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*Last updated: 2026-04-29 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 
 
 
@@ -529,5 +529,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

@@ -37,7 +37,7 @@ This guide is the step-by-step version: how ChatGPT actually picks sources, the 
 | Evidence layer share of GEO ranking weight | **43%** | Gingiris GEO weighting framework (citations 16% + statistics 14% + citability 13%) |
 | `chatgpt seo` monthly searches (US) | 480 | DataForSEO, 2026 |
 | Adjacent cluster a single page can co-rank for | `llm seo` 880 · `ai visibility` 590 | DataForSEO, 2026 |
-| AFFiNE organic GitHub stars | 60,000+ | 0→60k in 24 months, our own project |
+| AFFiNE organic GitHub stars | 33,000 | 0→33K in 18 months, our own project |
 | gingiris.tools monthly impressions | ~32,000 | Google Search Console, 2026 |
 
 ---
@@ -128,8 +128,8 @@ This whole workflow is packaged as an installable AI agent skill — ready to ru
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Get the **[SEO &amp; GEO Dual-Engine Playbook](/skills/seo-geo/)** specifically on [ClawHub](https://clawhub.ai/gingiris-1031/skills/gingiris-seo-geo) or [Hugging Face](https://huggingface.co/Gingiris/datasets), or browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Get the **[SEO &amp; GEO Dual-Engine Playbook](/skills/seo-geo/)** specifically on [ClawHub](https://clawhub.ai/gingiris-1031/skills/gingiris-seo-geo) or [Hugging Face](https://huggingface.co/Gingiris/datasets), or browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 
 ---
 
-*Last updated: 2026-07-06 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1. Advised 150+ AI startups on SEO/GEO. This is what I actually run, not theory.*
+*Last updated: 2026-07-06 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1. Advised 150+ AI startups on SEO/GEO. This is what I actually run, not theory.*

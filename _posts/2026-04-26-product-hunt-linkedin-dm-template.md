@@ -212,7 +212,7 @@ LinkedIn DM outreach is **the single biggest velocity driver** in 2026. Hunters 
 
 ---
 
-*Written by [Iris](https://gingiris.com) — ex-AFFiNE COO, 60k+ GitHub stars, 30x Product Hunt #1 winner. Last updated: 2026-04-26.*
+*Written by [Iris](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1 winner. Last updated: 2026-04-26.*
 
 ---
 
@@ -239,5 +239,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

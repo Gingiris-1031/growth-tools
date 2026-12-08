@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Metrics Calculator: LTV, CAC, Churn Rate, MRR, ARR and Break-Even</title>
+    <meta name="title" content="SaaS Metrics Calculator: LTV, CAC, Churn Rate, MRR, ARR and Break-Even">
+    <meta name="description" content="Free SaaS metrics calculator: customer lifetime value, CAC, LTV:CAC and payback, churn rate, NRR and GRR, MRR and ARR by plan, MRR growth and quick ratio, and how many customers you need to break even.">
+    <meta name="author" content="Gingiris">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="canonical" href="https://tools.gingiris.com/tools/saas-metrics-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tools.gingiris.com/tools/saas-metrics-calculator/">
+    <meta property="og:title" content="SaaS Metrics Calculator: LTV, CAC, Churn Rate, MRR, ARR and Break-Even">
+    <meta property="og:description" content="Customer lifetime value, CAC payback, churn, NRR, MRR and ARR by plan, and break-even customers in one free calculator. No signup.">
+    <meta property="og:image" content="https://tools.gingiris.com/assets/images/blog-saas-gtm.jpg">
+    <meta property="og:site_name" content="Gingiris Growth Tools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SaaS Metrics Calculator: LTV, CAC, Churn Rate, MRR, ARR and Break-Even">
+    <meta name="twitter:description" content="Customer lifetime value, CAC payback, churn, NRR, MRR and ARR by plan, and break-even customers in one free calculator. No signup.">
+    <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/blog-saas-gtm.jpg">
+    <meta name="twitter:creator" content="@WeiYipei">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QKPQFJD1FH');
+    </script>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SaaS Metrics Calculator",
+    "description": "Calculate customer lifetime value, CAC, LTV:CAC ratio and CAC payback, customer and revenue churn, NRR and GRR, MRR and ARR by plan, MRR growth and quick ratio, and break-even customers and month.",
+    "url": "https://tools.gingiris.com/tools/saas-metrics-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "author": {
+        "@type": "Organization",
+        "name": "Gingiris",
+        "url": "https://tools.gingiris.com/"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tools.gingiris.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://tools.gingiris.com/tools/"},
+    {"@type": "ListItem", "position": 3, "name": "SaaS Metrics Calculator", "item": "https://tools.gingiris.com/tools/saas-metrics-calculator/"}
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do you calculate customer lifetime value (LTV) for a SaaS business?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "LTV = ARPA × gross margin ÷ monthly churn rate. ARPA is the average monthly revenue per account. For example, $100 ARPA at an 80% gross margin and 2% monthly churn gives $100 × 0.8 ÷ 0.02 = $4,000. Leaving out gross margin gives revenue LTV ($5,000 here), which overstates what a customer is worth."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a good LTV to CAC ratio?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A common rule of thumb for SaaS is an LTV:CAC ratio of at least 3:1, so each customer returns three times what it cost to acquire. Below 1:1 you lose money on every customer. A very high ratio, such as 8:1, can mean you are underinvesting in growth. Check CAC payback as well: many SaaS companies aim to recover CAC within 12 months."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do you calculate CAC?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Customer acquisition cost (CAC) = total sales and marketing spend in a period ÷ new customers acquired in that period. Include ad spend, salaries, tools and agency fees. $50,000 of spend that brings 50 new customers is a $1,000 CAC. CAC payback in months = CAC ÷ (ARPA × gross margin)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do you calculate churn rate?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Customer churn rate = customers lost during the period ÷ customers at the start of the period. If you start the month with 1,000 customers and lose 30, churn is 3%. Do not count customers who joined during the period in the denominator. To compare periods, convert with compounding: annual churn = 1 − (1 − monthly churn)^12, so 2% monthly churn is about 21.5% a year, not 24%."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between MRR and ARR?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MRR (monthly recurring revenue) is the recurring subscription revenue you earn each month. ARR (annual recurring revenue) is MRR × 12. Annual plans count as one twelfth of the annual price in MRR, so a $1,200-a-year plan adds $100 MRR. One-time fees, setup fees and usage overages are usually left out of both."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is net revenue retention (NRR)?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "NRR = (starting MRR − churned MRR − contraction MRR + expansion MRR) ÷ starting MRR, measured over the same group of customers. Above 100% means upgrades from existing customers more than make up for the revenue you lose, so you grow even with no new customers. Gross revenue retention (GRR) uses the same formula without expansion, so it can never be above 100%."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many customers do I need to break even?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Break-even customers = (monthly fixed costs + monthly acquisition spend) ÷ (ARPA × gross margin). With $40,000 of fixed costs, no acquisition spend, $100 ARPA and 80% gross margin, you need $40,000 ÷ $80 = 500 customers. Churn decides how long that takes: with a constant churn rate, your customer count levels off at new customers per month ÷ monthly churn, so if that number is below break-even you never get there."
+   }
+  }
+ ]
+}
+    </script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #fff; --surface: #ffffff; --surface-hover: #fff;
+            --border: rgba(0,0,0,.16); --border-hover: rgba(0,0,0,.2);
+            --text: #000; --text-secondary: rgba(0,0,0,.66); --text-muted: rgba(0,0,0,.66);
+            --accent: #000; --accent-hover: #000;
+            --green-light: rgba(192,214,150,.32); --green-mid: #000;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06); --shadow-md: 0 4px 12px rgba(0,0,0,0.07);
+        }
+        [data-theme="dark"] {
+            --bg: #000; --surface: #000; --surface-hover: #000;
+            --border: rgba(255,255,255,.18); --border-hover: rgba(255,255,255,.18);
+            --text: #fff; --text-secondary: rgba(255,255,255,.62); --text-muted: rgba(255,255,255,.62);
+            --green-light: rgba(192,214,150,0.12);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --shadow-md: 0 4px 12px rgba(0,0,0,0.35);
+        }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; transition: background 0.2s, color 0.2s; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { color: var(--accent-hover); }
+
+        /* Header */
+        .header { background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 24px; height: 56px; position: sticky; top: 0; z-index: 100; transition: background 0.2s; }
+        [data-theme="dark"] .header { background: rgba(0,0,0,0.92); }
+        .header-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 100%; }
+        .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; flex-shrink: 0; }
+        .logo-img { height: 24px; width: auto; }
+        .logo-divider { width: 1px; height: 14px; background: var(--border-hover); }
+        .logo-sub { font-size: 13px; font-weight: 600; color: var(--text-secondary); }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); flex: 1; }
+        .breadcrumb a { color: var(--text-secondary); }
+        .breadcrumb a:hover { color: var(--text); }
+        .breadcrumb span { margin: 0 5px; color: var(--text-muted); }
+        .theme-toggle { width: 32px; height: 32px; border-radius: 7px; border: 1px solid var(--border); background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 15px; transition: background 0.15s; flex-shrink: 0; font-family: inherit; }
+        .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+
+        /* Hero */
+        .hero { max-width: 900px; margin: 0 auto; padding: 56px 24px 48px; text-align: center; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 24px; }
+        .hero h1 { font-size: 40px; font-weight: 800; margin-bottom: 16px; color: var(--text); line-height: 1.2; letter-spacing: -0.5px; }
+        [data-theme="dark"] .hero h1 { background: linear-gradient(135deg, rgba(192,214,150,.16), rgba(255,255,255,.12)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 18px; color: var(--text-secondary); max-width: 600px; margin: 0 auto 32px; }
+        .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+        /* Buttons */
+        .btn { padding: 11px 26px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; transition: all 0.18s; border: none; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+        .btn-primary { background: var(--accent); color: #fff; }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); color: #fff; }
+        .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+        .btn-secondary:hover { border-color: var(--accent); color: var(--text); }
+
+        /* Tool Preview */
+        .tool-preview { max-width: 900px; margin: 0 auto; padding: 0 24px 48px; }
+        .preview-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-md); }
+        .preview-header { background: var(--surface-hover); border-bottom: 1px solid var(--border); padding: 12px 16px; display: flex; align-items: center; gap: 8px; }
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot.red { background: #ff5f56; } .dot.yellow { background: #c0d696; } .dot.green { background: #c0d696; }
+        .preview-body { padding: 20px; }
+        .preview-body img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+
+        /* Stats */
+        .stats { max-width: 900px; margin: 0 auto; padding: 24px 24px 48px; }
+        .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px; text-align: center; box-shadow: var(--shadow-sm); }
+        .stat-num { font-size: 34px; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+        .stat-label { color: var(--text-secondary); font-size: 14px; }
+
+        /* Sections */
+        .features, .sections, .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+        .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+        .guide-answer { font-size: 16px; line-height: 1.7; margin-bottom: 20px; }
+        .guide-steps { padding-left: 22px; line-height: 1.7; margin-bottom: 28px; }
+        .guide-steps li { margin-bottom: 8px; }
+        .guide-sub { font-size: 19px; font-weight: 700; margin: 28px 0 12px; }
+        .sections p { line-height: 1.7; }
+        .faq-item { border: 1px solid var(--border, rgba(0,0,0,.16)); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+        .faq-item summary { cursor: pointer; font-weight: 600; }
+        .faq-item p { margin-top: 8px; }
+        .section-title { font-size: 26px; font-weight: 700; margin-bottom: 28px; letter-spacing: -0.2px; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+        .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; transition: border-color 0.15s; }
+        .feature-card:hover { border-color: var(--accent); }
+        .feature-icon { font-size: 28px; margin-bottom: 12px; }
+        .feature-card h3 { font-size: 16px; font-weight: 650; margin-bottom: 8px; color: var(--text); }
+        .feature-card p { color: var(--text-secondary); font-size: 14px; }
+
+        /* Section list items */
+        .section-list { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+        .section-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; display: flex; align-items: center; gap: 16px; transition: border-color 0.15s; }
+        .section-item:hover { border-color: var(--accent); }
+        .section-icon { font-size: 22px; }
+        .section-name { font-weight: 600; font-size: 15px; color: var(--text); }
+        .section-desc { font-size: 13px; color: var(--text-secondary); }
+
+        /* Related */
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 20px; }
+        .related-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: border-color 0.15s, transform 0.15s; display: block; color: var(--text); text-decoration: none; }
+        .related-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+        .related-card h4 { font-size: 15px; font-weight: 650; margin-bottom: 6px; color: var(--text); }
+        .related-card p { font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
+        .related-link { font-size: 13px; color: var(--accent); font-weight: 500; }
+
+        /* Footer */
+        .footer { border-top: 1px solid var(--border); padding: 20px 24px; text-align: center; color: var(--text-muted); font-size: 13px; }
+        .footer a { color: var(--text-secondary); font-weight: 500; text-decoration: none; }
+        .footer a:hover { color: var(--accent); }
+
+        /* Interactive tool */
+        .tool { max-width: 900px; margin: 0 auto; padding: 0 24px 8px; scroll-margin-top: 70px; }
+        .tool-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-md); padding: 28px; }
+        .tool-card h2 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+        .tool-card .tool-sub { color: var(--text-secondary); font-size: 14px; margin-bottom: 22px; }
+        .tool-form { display: grid; gap: 16px; }
+        .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+        .field input, .field select, .field textarea { width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font-family: inherit; font-size: 14px; transition: border-color 0.15s; }
+        .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+        .field textarea { resize: vertical; min-height: 64px; }
+        .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+        .checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+        .checks label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 500; cursor: pointer; }
+        .checks input { width: auto; }
+        .gen-btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 13px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 0.15s; }
+        .gen-btn:hover { background: var(--accent-hover); }
+        .output { margin-top: 26px; }
+        .output:empty { display: none; }
+        .output-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .output-bar .o-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); }
+        .output-actions { display: flex; gap: 8px; }
+        .copy-btn { background: transparent; border: 1px solid var(--border); border-radius: 6px; padding: 5px 13px; font-size: 12px; cursor: pointer; color: var(--text-secondary); font-family: inherit; transition: all 0.15s; }
+        .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .output pre { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 18px; overflow-x: auto; font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.6; color: var(--text); white-space: pre-wrap; word-break: break-word; max-height: 520px; overflow-y: auto; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 5px; line-height: 1.5; }
+        .field-hint code { background: var(--surface-hover); padding: 1px 5px; border-radius: 4px; font-size: 11px; }
+        .field-hint em { font-style: normal; color: var(--text-secondary); font-weight: 600; }
+        .tips { margin-top: 22px; }
+        .tips:empty { display: none; }
+        .tips-box { background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); border-radius: 10px; padding: 16px 18px; }
+        .tips-box h4 { font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+        .tips-box ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+        .tips-box li { font-size: 13px; color: var(--text-secondary); display: flex; gap: 8px; align-items: flex-start; }
+        .tips-box li .ic { flex-shrink: 0; }
+        @media (max-width: 600px) { .hero h1 { font-size: 28px; } .stats-grid { grid-template-columns: 1fr; } .field-row { grid-template-columns: 1fr; } }
+    </style>
+<link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
+    <style>
+        .cp-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 20px; border-bottom: 1px solid var(--border); }
+        .cp-tab { background: transparent; border: none; border-bottom: 2px solid transparent; padding: 10px 14px; font: inherit; font-size: 14px; font-weight: 600; color: var(--text-secondary); cursor: pointer; margin-bottom: -1px; }
+        .cp-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--text); }
+        .cp-tab:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+        .cp-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+        .cp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+        .cp-stat { border: 1px solid var(--border); border-radius: 10px; padding: 14px; text-align: center; }
+        .cp-stat b { display: block; font-size: 22px; word-break: break-word; }
+        .cp-stat span { font-size: 12px; color: var(--text-secondary); }
+        .cp-stat.solved { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
+        .cp-stat.muted b { color: var(--text-muted); font-weight: 500; }
+        .cp-notes { margin-top: 16px; padding-left: 20px; line-height: 1.6; font-size: 14px; }
+        .cp-notes li { margin-bottom: 6px; }
+        .cp-error { margin-top: 16px; font-size: 14px; color: #b42318; }
+        [data-theme="dark"] .cp-error { color: #ff8a80; }
+        .cp-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+        .cp-actions .gen-btn { flex: 1; min-width: 160px; }
+        .cp-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+        .cp-ghost:hover { border-color: var(--text); }
+        .cp-creators { display: grid; gap: 8px; }
+        .tool-form > * { min-width: 0; }
+        [role="tabpanel"][hidden] { display: none; }
+        .cp-crow { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 36px; gap: 8px; align-items: end; }
+        .cp-crow > div { min-width: 0; }
+        .cp-crow input { width: 100%; min-width: 0; padding: 10px 11px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 14px; }
+        .cp-crow input:focus { outline: none; border-color: var(--text); }
+        .cp-crow label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; }
+        .cp-crow .cp-x { height: 40px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--text-secondary); cursor: pointer; font-size: 18px; line-height: 1; }
+        .cp-crow .cp-x:hover { color: var(--text); border-color: var(--text); }
+        .cp-crow:not(:first-child) label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+        .cp-table-wrap { overflow-x: auto; margin-top: 4px; }
+        .cp-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 16px; }
+        .cp-table th, .cp-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; white-space: nowrap; }
+        .cp-table td.num, .cp-table th.num { text-align: right; }
+        .cp-guide th, .cp-guide td { white-space: normal; }
+        .cp-good { font-weight: 600; }
+        .field select { appearance: auto; }
+        @media (max-width: 600px) {
+            .cp-row3 { grid-template-columns: 1fr; }
+            .cp-crow { grid-template-columns: 1fr 1fr; border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+            .cp-crow .cp-name { grid-column: 1 / -1; }
+            .cp-crow:not(:first-child) label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+            .cp-crow .cp-x { grid-column: 2; }
+        }
+    </style>
+    <style>
+        .cp-plans { display: grid; gap: 8px; }
+        .cp-prow { display: grid; grid-template-columns: 1.3fr 1fr 1fr 0.9fr 0.8fr 36px; gap: 8px; align-items: end; }
+        .cp-prow > div { min-width: 0; }
+        .cp-prow input, .cp-prow select { width: 100%; min-width: 0; padding: 10px 11px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 14px; }
+        .cp-prow input:focus, .cp-prow select:focus { outline: none; border-color: var(--text); }
+        .cp-prow label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; }
+        .cp-prow .cp-x { height: 40px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--text-secondary); cursor: pointer; font-size: 18px; line-height: 1; }
+        .cp-prow .cp-x:hover { color: var(--text); border-color: var(--text); }
+        .cp-prow:not(:first-child) label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+        .cp-or { font-size: 13px; color: var(--text-secondary); margin: -4px 0; }
+        .cp-sub { font-size: 14px; font-weight: 700; margin-top: 4px; }
+        .cp-verdict { margin-top: 14px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; font-size: 14px; line-height: 1.6; }
+        @media (max-width: 600px) {
+            .cp-prow { grid-template-columns: 1fr 1fr; border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+            .cp-prow .cp-name { grid-column: 1 / -1; }
+            .cp-prow:not(:first-child) label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+            .cp-prow .cp-x { grid-column: 2; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="https://tools.gingiris.com" class="logo">
+                <img src="/assets/images/brand/gingiris-logo-color.svg" onerror="this.onerror=null;this.style.display='none'" alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg" alt="" aria-hidden="true" class="logo-img vis-logo-dark">
+                <span class="logo-divider"></span>
+                <span class="logo-sub">Growth Tools</span>
+            </a>
+            <nav class="breadcrumb">
+                <a href="https://tools.gingiris.com">Home</a>
+                <span>›</span>
+                <a href="https://tools.gingiris.com/tools">Tools</a>
+                <span>›</span>
+                SaaS Metrics Calculator
+            </nav>
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-badge">📈 SaaS Unit Economics</div>
+        <h1>SaaS Metrics Calculator</h1>
+        <p>Customer lifetime value, CAC, LTV:CAC and payback, churn rate and net revenue retention, MRR and ARR across monthly and annual plans, MRR growth, and how many customers you need to break even. Free, no signup, runs in your browser.</p>
+        <div class="hero-cta">
+            <a href="#tool" class="btn btn-primary">📈 Calculate LTV and CAC</a>
+            <a href="#how-to" class="btn btn-secondary">📘 SaaS Metric Formulas</a>
+        </div>
+    </section>
+
+    <section class="tool" id="tool">
+        <div class="tool-card">
+            <div class="cp-tabs" role="tablist" aria-label="Calculator mode">
+                <button class="cp-tab" role="tab" id="tab-ltv" aria-controls="panel-ltv" aria-selected="true">LTV, CAC and payback</button>
+                <button class="cp-tab" role="tab" id="tab-churn" aria-controls="panel-churn" aria-selected="false" tabindex="-1">Churn and NRR</button>
+                <button class="cp-tab" role="tab" id="tab-mrr" aria-controls="panel-mrr" aria-selected="false" tabindex="-1">MRR and ARR by plan</button>
+                <button class="cp-tab" role="tab" id="tab-growth" aria-controls="panel-growth" aria-selected="false" tabindex="-1">MRR growth</button>
+                <button class="cp-tab" role="tab" id="tab-be" aria-controls="panel-be" aria-selected="false" tabindex="-1">Break-even</button>
+            </div>
+            <div class="field" style="max-width:220px;margin-bottom:16px">
+                <label for="sCur">Currency</label>
+                <select id="sCur"><option value="$">USD ($)</option><option value="€">EUR (€)</option><option value="£">GBP (£)</option><option value="¥">CNY / JPY (¥)</option><option value="₹">INR (₹)</option></select>
+            </div>
+
+            <div class="tool-form" role="tabpanel" id="panel-ltv" aria-labelledby="tab-ltv">
+                <p class="tool-sub" style="margin-bottom:0">Customer lifetime value from monthly revenue, gross margin and churn, compared with what it costs to win a customer. You can type 2.5k or 1.5M.</p>
+                <div class="cp-row3">
+                    <div class="field"><label for="uArpa">ARPA (monthly revenue per account)</label><input id="uArpa" type="text" inputmode="decimal" value="100" autocomplete="off"><div class="field-hint">MRR ÷ paying customers.</div></div>
+                    <div class="field"><label for="uMargin">Gross margin %</label><input id="uMargin" type="text" inputmode="decimal" value="80" autocomplete="off"><div class="field-hint">Revenue minus hosting, support and payment fees.</div></div>
+                    <div class="field"><label for="uChurn">Monthly churn %</label><input id="uChurn" type="text" inputmode="decimal" value="2" autocomplete="off"><div class="field-hint">Share of customers lost per month.</div></div>
+                </div>
+                <div class="cp-row3">
+                    <div class="field"><label for="uCac">CAC (cost per new customer)</label><input id="uCac" type="text" inputmode="decimal" value="1,000" autocomplete="off"></div>
+                    <div class="field"><label for="uSpend">or sales and marketing spend</label><input id="uSpend" type="text" inputmode="decimal" placeholder="e.g. 50k" autocomplete="off"><div class="field-hint">Used when CAC is empty.</div></div>
+                    <div class="field"><label for="uNew">and new customers</label><input id="uNew" type="text" inputmode="decimal" placeholder="e.g. 50" autocomplete="off"><div class="field-hint">Same period as the spend.</div></div>
+                </div>
+                <div class="cp-actions"><button class="gen-btn" id="uBtn">📈 Calculate LTV</button></div>
+                <div id="uOut" class="output" aria-live="polite"></div>
+            </div>
+
+            <div class="tool-form" role="tabpanel" id="panel-churn" aria-labelledby="tab-churn" hidden>
+                <p class="tool-sub" style="margin-bottom:0">Customer churn for any period, converted to monthly and annual rates. Add MRR figures to get revenue churn, gross revenue retention (GRR) and net revenue retention (NRR).</p>
+                <div class="field-row">
+                    <div class="field"><label for="chPeriod">Period</label><select id="chPeriod"><option value="1">One month</option><option value="3">One quarter</option><option value="12">One year</option></select></div>
+                    <div class="field"><label for="chStart">Customers at start of period</label><input id="chStart" type="text" inputmode="decimal" value="1,000" autocomplete="off"></div>
+                </div>
+                <div class="cp-row3">
+                    <div class="field"><label for="chLost">Customers lost</label><input id="chLost" type="text" inputmode="decimal" value="30" autocomplete="off"></div>
+                    <div class="field"><label for="chEnd">or customers at end</label><input id="chEnd" type="text" inputmode="decimal" placeholder="e.g. 1,020" autocomplete="off"><div class="field-hint">Used when customers lost is empty.</div></div>
+                    <div class="field"><label for="chNew">and new customers</label><input id="chNew" type="text" inputmode="decimal" placeholder="e.g. 50" autocomplete="off"><div class="field-hint">Added during the period.</div></div>
+                </div>
+                <div class="cp-sub">Revenue churn (optional)</div>
+                <div class="field-row">
+                    <div class="field"><label for="chMrr">MRR at start of period</label><input id="chMrr" type="text" inputmode="decimal" value="100,000" autocomplete="off"></div>
+                    <div class="field"><label for="chChurned">Churned MRR</label><input id="chChurned" type="text" inputmode="decimal" value="3,000" autocomplete="off"><div class="field-hint">From customers who cancelled.</div></div>
+                </div>
+                <div class="field-row">
+                    <div class="field"><label for="chContr">Contraction MRR</label><input id="chContr" type="text" inputmode="decimal" value="1,000" autocomplete="off"><div class="field-hint">Downgrades from customers who stayed.</div></div>
+                    <div class="field"><label for="chExp">Expansion MRR</label><input id="chExp" type="text" inputmode="decimal" value="6,000" autocomplete="off"><div class="field-hint">Upgrades and add-ons from existing customers.</div></div>
+                </div>
+                <div class="cp-actions"><button class="gen-btn" id="chBtn">📉 Calculate churn</button></div>
+                <div id="chOut" class="output" aria-live="polite"></div>
+            </div>
+
+            <div class="tool-form" role="tabpanel" id="panel-mrr" aria-labelledby="tab-mrr" hidden>
+                <p class="tool-sub" style="margin-bottom:0">Add each plan with its list price and billing period. Annual and quarterly plans are spread evenly across their months. One-time and setup fees do not count as MRR.</p>
+                <div class="cp-plans" id="pRows"></div>
+                <div class="cp-actions">
+                    <button class="cp-ghost" id="pAdd" type="button">+ Add plan</button>
+                    <button class="gen-btn" id="pBtn">💵 Calculate MRR and ARR</button>
+                </div>
+                <div id="pOut" class="output" aria-live="polite"></div>
+            </div>
+
+            <div class="tool-form" role="tabpanel" id="panel-growth" aria-labelledby="tab-growth" hidden>
+                <p class="tool-sub" style="margin-bottom:0">Where this month's MRR change came from: new customers, upgrades, downgrades and cancellations.</p>
+                <div class="field-row">
+                    <div class="field"><label for="gStart">MRR at start of month</label><input id="gStart" type="text" inputmode="decimal" value="50,000" autocomplete="off"></div>
+                    <div class="field"><label for="gNew">New MRR</label><input id="gNew" type="text" inputmode="decimal" value="6,000" autocomplete="off"><div class="field-hint">From new customers.</div></div>
+                </div>
+                <div class="cp-row3">
+                    <div class="field"><label for="gExp">Expansion MRR</label><input id="gExp" type="text" inputmode="decimal" value="2,000" autocomplete="off"></div>
+                    <div class="field"><label for="gContr">Contraction MRR</label><input id="gContr" type="text" inputmode="decimal" value="500" autocomplete="off"></div>
+                    <div class="field"><label for="gChurn">Churned MRR</label><input id="gChurn" type="text" inputmode="decimal" value="1,500" autocomplete="off"></div>
+                </div>
+                <div class="cp-actions"><button class="gen-btn" id="gBtn">🚀 Calculate growth</button></div>
+                <div id="gOut" class="output" aria-live="polite"></div>
+            </div>
+
+            <div class="tool-form" role="tabpanel" id="panel-be" aria-labelledby="tab-be" hidden>
+                <p class="tool-sub" style="margin-bottom:0">How many paying customers cover your monthly costs, and when you get there at your current growth and churn.</p>
+                <div class="cp-row3">
+                    <div class="field"><label for="bFixed">Monthly fixed costs</label><input id="bFixed" type="text" inputmode="decimal" value="40,000" autocomplete="off"><div class="field-hint">Salaries, rent, tools. Leave out acquisition spend.</div></div>
+                    <div class="field"><label for="bArpa">ARPA (monthly)</label><input id="bArpa" type="text" inputmode="decimal" value="100" autocomplete="off"></div>
+                    <div class="field"><label for="bMargin">Gross margin %</label><input id="bMargin" type="text" inputmode="decimal" value="80" autocomplete="off"></div>
+                </div>
+                <div class="field-row">
+                    <div class="field"><label for="bCust">Paying customers today</label><input id="bCust" type="text" inputmode="decimal" value="200" autocomplete="off"></div>
+                    <div class="field"><label for="bNew">New customers per month</label><input id="bNew" type="text" inputmode="decimal" value="40" autocomplete="off"></div>
+                </div>
+                <div class="field-row">
+                    <div class="field"><label for="bChurn">Monthly churn %</label><input id="bChurn" type="text" inputmode="decimal" value="3" autocomplete="off"></div>
+                    <div class="field"><label for="bCac">CAC (optional)</label><input id="bCac" type="text" inputmode="decimal" value="500" autocomplete="off"><div class="field-hint">New customers × CAC is added to monthly costs.</div></div>
+                </div>
+                <div class="cp-actions"><button class="gen-btn" id="bBtn">⚖️ Find break-even</button></div>
+                <div id="bOut" class="output" aria-live="polite"></div>
+            </div>
+        </div>
+    </section>
+
+    <section data-gg-cta data-tool="saas_metrics_calculator" data-product="zaarq" data-zh="SaaS 定价、获客、留存和商业化的完整打法"></section>
+
+    <section class="sections" id="how-to">
+        <div class="section-label">Guide</div>
+        <h2 class="section-title">SaaS Metric Formulas: LTV, CAC, Churn, MRR and Break-Even</h2>
+        <p class="guide-answer"><strong>Customer lifetime value (LTV) = ARPA × gross margin ÷ monthly churn.</strong> $100 a month at an 80% margin and 2% monthly churn is worth $4,000 in gross profit. Compare it with CAC: a common rule of thumb is LTV at least 3× CAC, with CAC paid back within 12 months.</p>
+        <div class="cp-table-wrap"><table class="cp-table cp-guide">
+            <thead><tr><th>Metric</th><th>Formula</th><th>Example</th></tr></thead>
+            <tbody>
+                <tr><td>LTV (gross profit)</td><td>ARPA × gross margin ÷ monthly churn</td><td>$100 × 80% ÷ 2% = $4,000</td></tr>
+                <tr><td>Customer lifetime</td><td>1 ÷ monthly churn</td><td>1 ÷ 2% = 50 months</td></tr>
+                <tr><td>CAC</td><td>Sales and marketing spend ÷ new customers</td><td>$50,000 ÷ 50 = $1,000</td></tr>
+                <tr><td>LTV:CAC</td><td>LTV ÷ CAC</td><td>$4,000 ÷ $1,000 = 4:1</td></tr>
+                <tr><td>CAC payback</td><td>CAC ÷ (ARPA × gross margin)</td><td>$1,000 ÷ $80 = 12.5 months</td></tr>
+                <tr><td>Churn rate</td><td>Customers lost ÷ customers at start</td><td>30 ÷ 1,000 = 3%</td></tr>
+                <tr><td>Annual churn</td><td>1 − (1 − monthly churn)<sup>12</sup></td><td>1 − 0.98<sup>12</sup> = 21.5%</td></tr>
+                <tr><td>NRR</td><td>(Start MRR − churned − contraction + expansion) ÷ start MRR</td><td>($100k − $3k − $1k + $6k) ÷ $100k = 102%</td></tr>
+                <tr><td>MRR</td><td>Sum of plan price ÷ months billed × customers</td><td>$1,200 a year ÷ 12 × 50 = $5,000</td></tr>
+                <tr><td>ARR</td><td>MRR × 12</td><td>$50,000 × 12 = $600,000</td></tr>
+                <tr><td>Quick ratio</td><td>(New + expansion MRR) ÷ (contraction + churned MRR)</td><td>$8,000 ÷ $2,000 = 4</td></tr>
+                <tr><td>Break-even customers</td><td>(Fixed costs + acquisition spend) ÷ (ARPA × gross margin)</td><td>$40,000 ÷ $80 = 500</td></tr>
+            </tbody>
+        </table></div>
+        <h3 class="guide-sub">How to calculate customer lifetime value, step by step</h3>
+        <ol class="guide-steps">
+            <li><strong>Work out ARPA:</strong> MRR divided by paying customers. Spread annual plans over 12 months; the MRR tab does this for you.</li>
+            <li><strong>Apply gross margin.</strong> Take off hosting, third-party API and model costs, payment fees and support. AI products often have much lower margins than classic SaaS, which cuts LTV.</li>
+            <li><strong>Divide by monthly churn.</strong> Use customer churn from a recent, stable period. If you only know annual churn, convert it in the churn tab instead of dividing by 12.</li>
+            <li><strong>Compare with CAC and payback.</strong> LTV tells you what a customer is worth; payback tells you how long your cash is tied up before you get it back.</li>
+        </ol>
+        <h3 class="guide-sub">Why the simple LTV formula can mislead</h3>
+        <p>The formula assumes churn stays constant for the life of a customer. In practice churn is highest in the first months and falls for customers who stay, and expansion revenue can grow ARPA over time. Treat the result as an estimate, cap it at three to five years when you plan spend, and recalculate it when churn or pricing changes. With very low churn, for example 0.5% a month, the formula gives a 200-month lifetime, which few businesses can rely on.</p>
+        <h3 class="guide-sub">Churn, NRR and growth</h3>
+        <p>Customer churn and revenue churn answer different questions. You can lose 3% of customers in a month and still keep more than 100% of revenue if the customers who stay upgrade. That is net revenue retention above 100%. Gross revenue retention, which ignores upgrades, shows how much of your base you keep. In the growth tab, a quick ratio above 4 means you add four times as much MRR as you lose, a common benchmark for efficient SaaS growth.</p>
+        <p>For how pricing, channels and retention fit together in a B2B product, see the <a href="/skills/b2b-saas-growth/">B2B SaaS growth playbook</a> and the <a href="/blog/2026/04/11/b2b-saas-growth-strategy-plg-vs-slg-2026/">PLG vs SLG guide</a>.</p>
+        <h3 class="guide-sub">FAQ</h3>
+        <div class="faq-list">
+            <details class="faq-item"><summary>How do you calculate customer lifetime value (LTV) for a SaaS business?</summary><p>LTV = ARPA × gross margin ÷ monthly churn rate. ARPA is the average monthly revenue per account. For example, $100 ARPA at an 80% gross margin and 2% monthly churn gives $100 × 0.8 ÷ 0.02 = $4,000. Leaving out gross margin gives revenue LTV ($5,000 here), which overstates what a customer is worth.</p></details>
+            <details class="faq-item"><summary>What is a good LTV to CAC ratio?</summary><p>A common rule of thumb for SaaS is an LTV:CAC ratio of at least 3:1, so each customer returns three times what it cost to acquire. Below 1:1 you lose money on every customer. A very high ratio, such as 8:1, can mean you are underinvesting in growth. Check CAC payback as well: many SaaS companies aim to recover CAC within 12 months.</p></details>
+            <details class="faq-item"><summary>How do you calculate CAC?</summary><p>Customer acquisition cost (CAC) = total sales and marketing spend in a period ÷ new customers acquired in that period. Include ad spend, salaries, tools and agency fees. $50,000 of spend that brings 50 new customers is a $1,000 CAC. CAC payback in months = CAC ÷ (ARPA × gross margin).</p></details>
+            <details class="faq-item"><summary>How do you calculate churn rate?</summary><p>Customer churn rate = customers lost during the period ÷ customers at the start of the period. If you start the month with 1,000 customers and lose 30, churn is 3%. Do not count customers who joined during the period in the denominator. To compare periods, convert with compounding: annual churn = 1 − (1 − monthly churn)^12, so 2% monthly churn is about 21.5% a year, not 24%.</p></details>
+            <details class="faq-item"><summary>What is the difference between MRR and ARR?</summary><p>MRR (monthly recurring revenue) is the recurring subscription revenue you earn each month. ARR (annual recurring revenue) is MRR × 12. Annual plans count as one twelfth of the annual price in MRR, so a $1,200-a-year plan adds $100 MRR. One-time fees, setup fees and usage overages are usually left out of both.</p></details>
+            <details class="faq-item"><summary>What is net revenue retention (NRR)?</summary><p>NRR = (starting MRR − churned MRR − contraction MRR + expansion MRR) ÷ starting MRR, measured over the same group of customers. Above 100% means upgrades from existing customers more than make up for the revenue you lose, so you grow even with no new customers. Gross revenue retention (GRR) uses the same formula without expansion, so it can never be above 100%.</p></details>
+            <details class="faq-item"><summary>How many customers do I need to break even?</summary><p>Break-even customers = (monthly fixed costs + monthly acquisition spend) ÷ (ARPA × gross margin). With $40,000 of fixed costs, no acquisition spend, $100 ARPA and 80% gross margin, you need $40,000 ÷ $80 = 500 customers. Churn decides how long that takes: with a constant churn rate, your customer count levels off at new customers per month ÷ monthly churn, so if that number is below break-even you never get there.</p></details>
+        </div>
+    </section>
+
+    <section class="related">
+        <div class="section-label">Next Step</div>
+        <h2 class="section-title">From Unit Economics to a Growth Plan</h2>
+        <div class="related-grid">
+            <a href="/tools/tam-sam-som-calculator/" class="related-card">
+                <h4>📊 TAM SAM SOM Calculator</h4>
+                <p>Size your market from the same ARPA you use for LTV.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="/tools/cpm-calculator/" class="related-card">
+                <h4>📣 CPM Calculator</h4>
+                <p>Turn your target CAC into the highest ad or influencer CPM you can afford.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="https://gingiris.gumroad.com/l/zaarq" class="related-card" target="_blank" rel="noopener" data-seo-cta="gumroad" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'gumroad',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">
+                <h4>🌏 AI B2B Full-Lifecycle Growth Guide</h4>
+                <p>Going global with an AI B2B product: positioning, channels, sales and retention.</p>
+                <span class="related-link">Get it on Gumroad →</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 <a href="https://gingiris.com">Gingiris</a> · Built by <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="https://github.com/Gingiris-1031/growth-tools">GitHub</a></p>
+    </footer>
+    <script src="/tools/saas-metrics-calculator/calc.js"></script>
+    <script>
+        var toggle = document.getElementById('themeToggle');
+        var root = document.documentElement;
+        function setTheme(t) {
+            root.setAttribute('data-theme', t);
+            try { localStorage.setItem('theme', t); } catch (_) { /* Theme still works without storage. */ }
+            toggle.textContent = t === 'dark' ? '☀️' : '🌙';
+        }
+        var saved = null;
+        try { saved = localStorage.getItem('theme'); } catch (_) { /* Use system preference. */ }
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setTheme(saved || (prefersDark ? 'dark' : 'light'));
+        toggle.addEventListener('click', function() { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
+
+        var C = window.SaasCalc, $ = function(id) { return document.getElementById(id); };
+        function raw(id) { return $(id).value.trim(); }
+        function v(id) { return C.parseNum(raw(id)); }
+        function pv(id) { var n = v(id); return isNaN(n) ? NaN : n / 100; }
+        function cur() { return $('sCur').value; }
+        function esc(s) { return String(s).replace(/[&<>"']/g, function(ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
+        function money(n) {
+            if (n === Infinity) return 'No limit';
+            if (!isFinite(n)) return '–';
+            var a = Math.abs(n), s;
+            if (a === 0) s = '0';
+            else if (a < 1) s = a.toFixed(2);
+            else s = a.toLocaleString('en-US', { minimumFractionDigits: a >= 1e5 ? 0 : 2, maximumFractionDigits: a >= 1e5 ? 0 : 2 }).replace(/\.00$/, '');
+            return (n < 0 ? '-' : '') + cur() + s;
+        }
+        function count(n) { return n === Infinity ? 'No limit' : isFinite(n) ? Math.round(n).toLocaleString('en-US') : '–'; }
+        function num1(n) { return isFinite(n) ? (Math.abs(n) >= 100 ? Math.round(n).toLocaleString('en-US') : n.toFixed(1).replace(/\.0$/, '')) : '–'; }
+        function pct(n) {
+            if (!isFinite(n)) return '–';
+            var p = n * 100, a = Math.abs(p), s = a >= 10 ? p.toFixed(1) : a >= 0.1 || a === 0 ? p.toFixed(2) : p.toPrecision(2);
+            return (s.indexOf('e') < 0 && s.indexOf('.') >= 0 ? s.replace(/\.?0+$/, '') : s) + '%';
+        }
+        function months(n) { return n === Infinity ? 'No limit' : isFinite(n) ? num1(n) + ' month' + (num1(n) === '1' ? '' : 's') : '–'; }
+        function stat(val, label, cls) { return '<div class="cp-stat' + (cls ? ' ' + cls : '') + '"><b>' + val + '</b><span>' + label + '</span></div>'; }
+        function notesHtml(notes) { return notes.length ? '<ul class="cp-notes">' + notes.map(function(n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' : ''; }
+        function err(out, msg) { out.innerHTML = '<p class="cp-error">' + msg + '</p>'; }
+        function badFields(ids, names) { return names.filter(function(_, i) { return raw(ids[i]) !== '' && isNaN(v(ids[i])); }); }
+        function copyBlock(id, label, text) {
+            return '<div class="output-bar" style="margin-top:18px"><span class="o-label">' + label + '</span><div class="output-actions"><button class="copy-btn" id="' + id + '" type="button">Copy</button></div></div><pre id="' + id + 'Pre">' + esc(text) + '</pre>';
+        }
+        function wireCopy(id, text) {
+            $(id).onclick = function() {
+                var b = this;
+                navigator.clipboard.writeText(text).then(function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy'; }, 1400); }, function() { b.textContent = 'Select and copy'; });
+            };
+        }
+        var tracked = {};
+        function track(mode, user) {
+            if (!user || typeof gtag !== 'function' || tracked[mode]) return;
+            tracked[mode] = true;
+            gtag('event', 'tool_run', { tool_name: 'saas_metrics_calculator', mode: mode });
+        }
+
+        function calcLtv(user) {
+            var out = $('uOut'), ids = ['uArpa', 'uMargin', 'uChurn', 'uCac', 'uSpend', 'uNew'];
+            var bad = badFields(ids, ['ARPA', 'Gross margin', 'Monthly churn', 'CAC', 'Sales and marketing spend', 'New customers']);
+            if (bad.length) return err(out, bad.join(', ') + ': enter a number, for example 2500, 2.5k or 1.5M.');
+            var r = C.unitEconomics({ arpa: v('uArpa'), margin: pv('uMargin'), churn: pv('uChurn'), cac: v('uCac'), spend: v('uSpend'), newCustomers: v('uNew') });
+            if (r.error) return err(out, r.error);
+            var hasCac = isFinite(r.cac);
+            var html = '<div class="cp-stats">' + stat(money(r.ltv), 'LTV · gross profit per customer', 'solved') + stat(money(r.ltvRevenue), 'Revenue LTV (before margin)') + stat(months(r.lifetimeMonths), 'Average customer lifetime') + stat(pct(r.annualChurn), 'Annual churn (compounded)');
+            if (hasCac) html += stat(money(r.cac), r.cacFrom === 'spend' ? 'CAC · spend ÷ new customers' : 'CAC') + stat(isFinite(r.ltvCac) ? num1(r.ltvCac) + ' : 1' : '–', 'LTV : CAC', isFinite(r.ltvCac) ? '' : 'muted') + stat(months(r.paybackMonths), 'CAC payback');
+            html += stat(money(r.maxCac), 'Highest CAC for a 3:1 ratio') + '</div>';
+            var notes = [], verdict = '';
+            if (hasCac && isFinite(r.ltvCac)) {
+                if (r.ltvCac < 1) verdict = 'Each customer returns less gross profit (' + money(r.ltv) + ') than it costs to acquire (' + money(r.cac) + '). Growth loses money until CAC falls below ' + money(r.ltv) + ' or churn drops.';
+                else if (r.ltvCac < 3) verdict = 'An LTV:CAC of ' + num1(r.ltvCac) + ':1 is below the common 3:1 benchmark. To reach 3:1, cut CAC to ' + money(r.maxCac) + ' or lower monthly churn to ' + pct(r.monthlyGrossProfit / (3 * r.cac)) + '.';
+                else if (r.ltvCac <= 5) verdict = 'An LTV:CAC of ' + num1(r.ltvCac) + ':1 meets the common 3:1 benchmark. You could spend up to ' + money(r.maxCac) + ' per customer and stay at 3:1.';
+                else verdict = 'An LTV:CAC of ' + num1(r.ltvCac) + ':1 is well above 3:1. That is healthy, but it can also mean you are underinvesting: you could spend up to ' + money(r.maxCac) + ' per customer and stay at 3:1.';
+            } else if (hasCac && r.cac === 0) notes.push('CAC is 0, so LTV:CAC has no limit. Add sales and marketing costs, including salaries, for a realistic CAC.');
+            else notes.push('Add CAC, or sales and marketing spend and new customers, to see LTV:CAC and payback.');
+            if (hasCac && r.cac > 0) {
+                if (r.paybackMonths > r.lifetimeMonths) notes.push('Payback takes ' + months(r.paybackMonths) + ', longer than the average customer stays (' + months(r.lifetimeMonths) + '). Most customers leave before they repay what they cost.');
+                else if (r.paybackMonths > 12) notes.push('Payback takes ' + months(r.paybackMonths) + '. Many SaaS teams aim for 12 months or less, so cash is not tied up for long.');
+                else notes.push('Payback takes ' + months(r.paybackMonths) + ', within the 12 months many SaaS teams aim for.');
+            }
+            if (r.lifetimeMonths > 60) notes.push('A ' + months(r.lifetimeMonths) + ' lifetime assumes churn stays this low for over five years. For budgeting, also check LTV capped at 36 months: ' + money(r.monthlyGrossProfit * (1 - Math.pow(1 - pv('uChurn'), 36)) / pv('uChurn')) + '.');
+            notes.push('Monthly churn of ' + pct(pv('uChurn')) + ' compounds to ' + pct(r.annualChurn) + ' a year, not ' + pct(pv('uChurn') * 12) + '.');
+            var summary = ['LTV ' + money(r.ltv), 'Revenue LTV ' + money(r.ltvRevenue), 'Lifetime ' + months(r.lifetimeMonths)].concat(hasCac ? ['CAC ' + money(r.cac), 'LTV:CAC ' + (isFinite(r.ltvCac) ? num1(r.ltvCac) + ':1' : '–'), 'Payback ' + months(r.paybackMonths)] : []).join(' · ');
+            out.innerHTML = html + (verdict ? '<div class="cp-verdict">' + verdict + '</div>' : '') + notesHtml(notes) + copyBlock('uCopy', 'Summary', summary);
+            wireCopy('uCopy', summary);
+            track('ltv', user);
+        }
+
+        var lastMonthlyChurn = NaN;
+        function calcChurn(user) {
+            var out = $('chOut'), ids = ['chStart', 'chLost', 'chEnd', 'chNew', 'chMrr', 'chChurned', 'chContr', 'chExp'];
+            var bad = badFields(ids, ['Customers at start', 'Customers lost', 'Customers at end', 'New customers', 'Starting MRR', 'Churned MRR', 'Contraction MRR', 'Expansion MRR']);
+            if (bad.length) return err(out, bad.join(', ') + ': enter a number.');
+            var period = +$('chPeriod').value, pname = { 1: 'month', 3: 'quarter', 12: 'year' }[period];
+            var r = C.churn({ startCustomers: v('chStart'), lostCustomers: v('chLost'), endCustomers: v('chEnd'), newCustomers: v('chNew'), periodMonths: period, startMrr: v('chMrr'), churnedMrr: v('chChurned'), contractionMrr: v('chContr'), expansionMrr: v('chExp') });
+            if (r.error) return err(out, r.error);
+            var html = '<div class="cp-stats">' + stat(pct(r.rate), 'Customer churn per ' + pname, 'solved') + stat(pct(r.retention), 'Customer retention per ' + pname, isFinite(r.retention) ? '' : 'muted');
+            if (period !== 1) html += stat(pct(r.monthly), 'Equivalent monthly churn');
+            if (period !== 12) html += stat(pct(r.annual), 'Equivalent annual churn');
+            html += stat(months(r.lifetimeMonths), 'Average customer lifetime');
+            if (r.nrr !== undefined) html += stat(pct(r.nrr), 'NRR · net revenue retention', 'solved') + stat(pct(r.grr), 'GRR · gross revenue retention') + stat(pct(r.grossMrrChurn), 'Gross MRR churn');
+            html += '</div>';
+            var notes = [];
+            if (r.rate > 1) notes.push('You lost more customers than you started with, which means some customers who joined during the ' + pname + ' also left. Churn above 100% cannot be converted to a monthly rate.');
+            if (!isFinite(v('chLost'))) notes.push(count(r.lost) + ' customers lost = start + new − end.');
+            if (period === 1 && r.rate <= 1) notes.push(pct(r.rate) + ' monthly churn compounds to ' + pct(r.annual) + ' a year.');
+            if (r.nrr !== undefined) {
+                if (r.nrr >= 1) notes.push('NRR is above 100%: upgrades from existing customers more than cover cancellations and downgrades, so revenue from this group grows with no new customers.');
+                else notes.push('NRR is below 100%: revenue from this group shrinks by ' + pct(r.netMrrChurn) + ' per ' + pname + ' before new customers. Expansion would need to grow by ' + money(v('chMrr') * r.netMrrChurn) + ' to break even.');
+                if (r.grossMrrChurn < r.rate) notes.push('Revenue churn (' + pct(r.grossMrrChurn) + ') is lower than customer churn (' + pct(r.rate) + '), so the customers leaving are mostly smaller accounts.');
+                else if (r.grossMrrChurn > r.rate) notes.push('Revenue churn (' + pct(r.grossMrrChurn) + ') is higher than customer churn (' + pct(r.rate) + '), so larger accounts are leaving or downgrading.');
+            }
+            lastMonthlyChurn = r.monthly;
+            var canUse = isFinite(r.monthly) && r.monthly > 0 && r.monthly < 1;
+            var summary = ['Churn ' + pct(r.rate) + ' per ' + pname, 'Retention ' + pct(r.retention)].concat(isFinite(r.monthly) && period !== 1 ? ['Monthly ' + pct(r.monthly)] : []).concat(isFinite(r.annual) && period !== 12 ? ['Annual ' + pct(r.annual)] : []).concat(r.nrr !== undefined ? ['NRR ' + pct(r.nrr), 'GRR ' + pct(r.grr)] : []).join(' · ');
+            out.innerHTML = html + notesHtml(notes) + (canUse ? '<div class="cp-actions" style="margin-top:14px"><button class="cp-ghost" id="chUse" type="button">Use ' + pct(r.monthly) + ' monthly churn in LTV and break-even</button></div>' : '') + copyBlock('chCopy', 'Summary', summary);
+            wireCopy('chCopy', summary);
+            if (canUse) $('chUse').onclick = function() { var p = String(parseFloat((lastMonthlyChurn * 100).toPrecision(6))); $('uChurn').value = p; $('bChurn').value = p; calcLtv(false); calcBe(false); selectTab($('tab-ltv')); $('tab-ltv').focus(); };
+            track('churn', user);
+        }
+
+        var rowSeq = 0;
+        var INTERVAL_LABEL = { month: 'Monthly', quarter: 'Quarterly', half: 'Every 6 months', year: 'Annual', two_years: 'Every 2 years' };
+        function addPlan(name, price, interval, customers, discount) {
+            if ($('pRows').children.length >= 20) return;
+            var i = ++rowSeq, d = document.createElement('div');
+            d.className = 'cp-prow';
+            var opts = Object.keys(INTERVAL_LABEL).map(function(k) { return '<option value="' + k + '"' + (k === (interval || 'month') ? ' selected' : '') + '>' + INTERVAL_LABEL[k] + '</option>'; }).join('');
+            d.innerHTML = '<div class="cp-name"><label for="pn' + i + '">Plan</label><input id="pn' + i + '" data-k="name" type="text" maxlength="40" placeholder="Pro" autocomplete="off"></div>' +
+                '<div><label for="pp' + i + '">List price</label><input id="pp' + i + '" data-k="price" type="text" inputmode="decimal" placeholder="49" autocomplete="off"></div>' +
+                '<div><label for="pi' + i + '">Billed</label><select id="pi' + i + '" data-k="interval">' + opts + '</select></div>' +
+                '<div><label for="pc' + i + '">Customers</label><input id="pc' + i + '" data-k="customers" type="text" inputmode="decimal" placeholder="100" autocomplete="off"></div>' +
+                '<div><label for="pd' + i + '">Discount %</label><input id="pd' + i + '" data-k="discount" type="text" inputmode="decimal" placeholder="0" autocomplete="off"></div>' +
+                '<button class="cp-x" type="button" aria-label="Remove plan" title="Remove">×</button>';
+            var vals = { name: name, price: price, customers: customers, discount: discount };
+            d.querySelectorAll('input').forEach(function(inp) { if (vals[inp.dataset.k] !== undefined) inp.value = vals[inp.dataset.k]; inp.addEventListener('keydown', function(e) { if (e.key === 'Enter') calcMrr(true); }); });
+            d.querySelector('.cp-x').onclick = function() { d.remove(); if (!$('pRows').children.length) addPlan(); $('pAdd').disabled = $('pRows').children.length >= 20; if ($('pOut').innerHTML) calcMrr(false); };
+            $('pRows').appendChild(d);
+            $('pAdd').disabled = $('pRows').children.length >= 20;
+        }
+        var lastArpa = NaN;
+        function calcMrr(user) {
+            var out = $('pOut'), badCells = [];
+            var plans = Array.prototype.map.call($('pRows').children, function(d, idx) {
+                var g = function(k) { return d.querySelector('[data-k="' + k + '"]').value.trim(); };
+                var label = g('name') || 'Plan ' + (idx + 1);
+                [['price', 'price'], ['customers', 'customers'], ['discount', 'discount']].forEach(function(k) { if (g(k[0]) !== '' && isNaN(C.parseNum(g(k[0])))) badCells.push(label + ' (' + k[1] + ')'); });
+                var disc = C.parseNum(g('discount'));
+                return { name: g('name'), price: C.parseNum(g('price')), interval: g('interval'), customers: C.parseNum(g('customers')), discount: isNaN(disc) ? NaN : disc / 100 };
+            });
+            if (badCells.length) return err(out, 'Enter numbers for: ' + esc(badCells.join(', ')) + '.');
+            var res = C.mrr(plans);
+            if (!res.rows.length) return err(out, 'Add at least one plan with a price and number of customers.' + (res.skipped.length ? ' Check ' + esc(res.skipped.join(', ')) + ': prices and customers must be zero or more, and discounts between 0% and 100%.' : ''));
+            var th = '<tr><th>Plan</th><th>Billed</th><th class="num">Customers</th><th class="num">MRR per account</th><th class="num">MRR</th><th class="num">Share</th></tr>';
+            var tb = res.rows.map(function(r) { return '<tr><td>' + esc(r.name) + '</td><td>' + INTERVAL_LABEL[r.interval] + (r.discount ? ' (−' + pct(r.discount) + ')' : '') + '</td><td class="num">' + count(r.customers) + '</td><td class="num">' + money(r.mrrPerAccount) + '</td><td class="num"><b>' + money(r.mrr) + '</b></td><td class="num">' + pct(r.share) + '</td></tr>'; }).join('');
+            var html = '<div class="cp-stats">' + stat(money(res.mrr), 'MRR', 'solved') + stat(money(res.arr), 'ARR · MRR × 12', 'solved') + stat(count(res.customers), 'Paying customers') + stat(money(res.arpa), 'ARPA · MRR per customer', isFinite(res.arpa) ? '' : 'muted') + '</div>';
+            var notes = [];
+            var annual = res.rows.filter(function(r) { return INTERVAL[r.interval] > 1; });
+            if (annual.length) notes.push('Prepaid plans (' + annual.map(function(r) { return esc(r.name); }).join(', ') + ') are divided by the months they cover. A ' + money(annual[0].price) + ' ' + INTERVAL_LABEL[annual[0].interval].toLowerCase() + ' plan adds ' + money(annual[0].price * (1 - annual[0].discount) / INTERVAL[annual[0].interval]) + ' MRR per customer, not the full payment.');
+            if (res.skipped.length) notes.push('Skipped ' + esc(res.skipped.join(', ')) + ': prices and customers must be zero or more, and discounts between 0% and 100%.');
+            notes.push('Leave out one-time setup fees, services and usage overages, which are not recurring revenue.');
+            lastArpa = res.arpa;
+            var tsv = ['Plan\tBilled\tCustomers\tMRR per account\tMRR\tShare'].concat(res.rows.map(function(r) { return [r.name, INTERVAL_LABEL[r.interval], r.customers, r.mrrPerAccount.toFixed(2), r.mrr.toFixed(2), pct(r.share)].join('\t'); })).concat(['Total\t\t' + res.customers + '\t' + (isFinite(res.arpa) ? res.arpa.toFixed(2) : '') + '\t' + res.mrr.toFixed(2) + '\t', 'ARR\t\t\t\t' + res.arr.toFixed(2) + '\t']).join('\n');
+            var canUse = isFinite(res.arpa) && res.arpa > 0;
+            out.innerHTML = html + '<div class="cp-table-wrap"><table class="cp-table"><thead>' + th + '</thead><tbody>' + tb + '</tbody></table></div>' + notesHtml(notes) +
+                '<div class="cp-actions" style="margin-top:14px"><button class="cp-ghost" id="pCopy" type="button">Copy table</button><button class="cp-ghost" id="pCsv" type="button">Download CSV</button>' + (canUse ? '<button class="cp-ghost" id="pUse" type="button">Use ' + money(res.arpa) + ' ARPA in LTV and break-even</button>' : '') + '</div>';
+            $('pCopy').onclick = function() { var b = this; navigator.clipboard.writeText(tsv).then(function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy table'; }, 1400); }, function() { b.textContent = 'Copy failed'; }); };
+            $('pCsv').onclick = function() {
+                var blob = new Blob(['\ufeff' + C.toCsv(res, $('sCur').selectedOptions[0].text.replace(/\s*\(.*\)$/, ''))], { type: 'text/csv;charset=utf-8' });
+                var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'mrr-arr-by-plan.csv';
+                document.body.appendChild(a); a.click(); setTimeout(function() { URL.revokeObjectURL(a.href); a.remove(); }, 0);
+                if (typeof gtag === 'function') gtag('event', 'tool_export', { tool_name: 'saas_metrics_calculator', format: 'csv' });
+            };
+            if (canUse) $('pUse').onclick = function() { var a = String(parseFloat(lastArpa.toFixed(2))); $('uArpa').value = a; $('bArpa').value = a; calcLtv(false); calcBe(false); selectTab($('tab-ltv')); $('tab-ltv').focus(); };
+            track('mrr', user);
+        }
+        var INTERVAL = C.INTERVAL;
+
+        function calcGrowth(user) {
+            var out = $('gOut'), ids = ['gStart', 'gNew', 'gExp', 'gContr', 'gChurn'];
+            var bad = badFields(ids, ['Starting MRR', 'New MRR', 'Expansion MRR', 'Contraction MRR', 'Churned MRR']);
+            if (bad.length) return err(out, bad.join(', ') + ': enter a number.');
+            var r = C.movement({ startMrr: v('gStart'), newMrr: v('gNew'), expansionMrr: v('gExp'), contractionMrr: v('gContr'), churnedMrr: v('gChurn') });
+            if (r.error) return err(out, r.error);
+            var qr = r.quickRatio === Infinity ? 'No losses' : isFinite(r.quickRatio) ? num1(r.quickRatio) : '–';
+            var html = '<div class="cp-stats">' + stat(money(r.endMrr), 'MRR at end of month', 'solved') + stat((r.netNewMrr >= 0 ? '+' : '') + money(r.netNewMrr), 'Net new MRR') + stat(pct(r.growth), 'Month-over-month growth', isFinite(r.growth) ? '' : 'muted') + stat(money(r.endArr), 'ARR run rate') + stat(qr, 'Quick ratio · gains ÷ losses', isFinite(r.quickRatio) || r.quickRatio === Infinity ? '' : 'muted') + '</div>';
+            var notes = [];
+            if (isFinite(r.quickRatio)) {
+                if (r.quickRatio >= 4) notes.push('A quick ratio of ' + qr + ' means you add ' + qr + '× as much MRR as you lose, ' + (r.quickRatio > 4 ? 'above' : 'right at') + ' the benchmark of 4 often used for efficient SaaS growth.');
+                else if (r.quickRatio === 1) notes.push('A quick ratio of 1 means you add exactly as much MRR as you lose, so MRR is flat.');
+                else if (r.quickRatio > 1) notes.push('A quick ratio of ' + qr + ' means you grow, but losses eat ' + pct(1 / r.quickRatio) + ' of what you add. 4 or higher is a common benchmark.');
+                else notes.push('A quick ratio below 1 means you lose more MRR than you add, so MRR is shrinking.');
+            }
+            if (isFinite(r.growth) && r.growth > 0) notes.push('At ' + pct(r.growth) + ' a month, MRR would grow ' + num1(Math.pow(1 + r.growth, 12)) + '× in a year if the rate held.');
+            var summary = ['End MRR ' + money(r.endMrr), 'Net new ' + money(r.netNewMrr), 'Growth ' + pct(r.growth), 'ARR ' + money(r.endArr), 'Quick ratio ' + qr].join(' · ');
+            out.innerHTML = html + notesHtml(notes) + copyBlock('gCopy', 'Summary', summary);
+            wireCopy('gCopy', summary);
+            track('growth', user);
+        }
+
+        function calcBe(user) {
+            var out = $('bOut'), ids = ['bFixed', 'bArpa', 'bMargin', 'bCust', 'bNew', 'bChurn', 'bCac'];
+            var bad = badFields(ids, ['Fixed costs', 'ARPA', 'Gross margin', 'Customers today', 'New customers per month', 'Monthly churn', 'CAC']);
+            if (bad.length) return err(out, bad.join(', ') + ': enter a number.');
+            var r = C.breakEven({ fixedCosts: v('bFixed'), arpa: v('bArpa'), margin: pv('bMargin'), customers: v('bCust'), newPerMonth: v('bNew'), churn: pv('bChurn'), cac: v('bCac') });
+            if (r.error) return err(out, r.error);
+            var when = r.month === 0 ? 'Now' : r.month ? 'Month ' + r.month : 'Not within 10 years';
+            var html = '<div class="cp-stats">' + stat(count(r.customersNeeded), 'Customers needed to break even', 'solved') + stat(money(r.mrrNeeded), 'MRR at break-even') + stat(when, 'When you get there', r.month === null ? 'muted' : 'solved') + stat(money(r.profitNow), 'Monthly profit today') + stat(money(r.contribution), 'Gross profit per customer per month') + stat(count(r.steadyState), 'Customers where growth levels off') + '</div>';
+            var notes = [];
+            if (r.acquisitionSpend > 0) notes.push('Monthly costs include ' + money(r.acquisitionSpend) + ' of acquisition spend (' + count(v('bNew')) + ' new customers × ' + money(v('bCac')) + ' CAC).');
+            if (r.month === null) {
+                if (isFinite(r.steadyState) && r.steadyState > r.customersNeeded) notes.push('Your customer base keeps growing toward about ' + count(r.steadyState) + ' (new per month ÷ churn), above the ' + count(r.customersNeeded) + ' you need, but churn slows growth so much that it takes more than 10 years to get there. More new customers per month, lower churn or a higher price would get you there sooner.');
+                else if (isFinite(r.steadyState)) notes.push('With ' + pct(pv('bChurn')) + ' monthly churn, your customer base levels off at about ' + count(r.steadyState) + ' (new per month ÷ churn), below the ' + count(r.customersNeeded) + ' you need. ' + (isFinite(r.newNeeded) ? 'You would need about ' + count(r.newNeeded) + ' new customers a month' + (r.acquisitionSpend > 0 ? ' (before the extra acquisition spend that adds)' : '') + ', lower churn, or a higher price.' : ''));
+                else notes.push('At this pace you do not reach break-even within 10 years. Add more new customers per month or raise the price.');
+            } else if (r.month > 0) notes.push('At ' + count(v('bNew')) + ' new customers a month and ' + pct(pv('bChurn') || 0) + ' monthly churn, you pass ' + count(r.customersNeeded) + ' customers in month ' + r.month + '.');
+            else notes.push('Your ' + count(v('bCust') || 0) + ' customers already cover monthly costs.');
+            notes.push('Break-even revenue is ' + money(r.breakEvenRevenue) + ' a month: costs ÷ gross margin.');
+            var table = '';
+            if (r.path.length > 1) {
+                var p = r.path, step = Math.max(1, Math.ceil((p.length - 1) / 12)), rows = [];
+                for (var i = 0; i < p.length; i += step) rows.push(p[i]);
+                if (rows[rows.length - 1] !== p[p.length - 1]) rows.push(p[p.length - 1]);
+                table = '<div class="cp-table-wrap"><table class="cp-table"><thead><tr><th>Month</th><th class="num">Customers</th><th class="num">MRR</th><th class="num">Monthly profit</th></tr></thead><tbody>' +
+                    rows.map(function(x) { return '<tr><td>' + x.month + '</td><td class="num">' + count(x.customers) + '</td><td class="num">' + money(x.customers * v('bArpa')) + '</td><td class="num"' + (x.profit >= 0 ? ' class="cp-good"' : '') + '>' + money(x.profit) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+            }
+            var summary = ['Break-even ' + count(r.customersNeeded) + ' customers', 'MRR ' + money(r.mrrNeeded), 'When: ' + when, 'Profit today ' + money(r.profitNow)].join(' · ');
+            out.innerHTML = html + notesHtml(notes) + table + copyBlock('bCopy', 'Summary', summary);
+            wireCopy('bCopy', summary);
+            track('break_even', user);
+        }
+
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.cp-tab'));
+        function selectTab(t) {
+            tabs.forEach(function(x) {
+                var on = x === t;
+                x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+                $(x.getAttribute('aria-controls')).hidden = !on;
+            });
+        }
+        tabs.forEach(function(t, i) {
+            t.addEventListener('click', function() { selectTab(t); });
+            t.addEventListener('keydown', function(e) {
+                var j = e.key === 'ArrowRight' ? (i + 1) % tabs.length : e.key === 'ArrowLeft' ? (i + tabs.length - 1) % tabs.length : -1;
+                if (j >= 0) { e.preventDefault(); selectTab(tabs[j]); tabs[j].focus(); }
+            });
+        });
+
+        function wire(btn, ids, fn) {
+            $(btn).addEventListener('click', function() { fn(true); });
+            ids.forEach(function(id) {
+                $(id).addEventListener('input', function() { fn(true); });
+                if ($(id).tagName === 'SELECT') $(id).addEventListener('change', function() { fn(true); });
+                $(id).addEventListener('keydown', function(e) { if (e.key === 'Enter') fn(true); });
+            });
+        }
+        wire('uBtn', ['uArpa', 'uMargin', 'uChurn', 'uCac', 'uSpend', 'uNew'], calcLtv);
+        wire('chBtn', ['chPeriod', 'chStart', 'chLost', 'chEnd', 'chNew', 'chMrr', 'chChurned', 'chContr', 'chExp'], calcChurn);
+        wire('gBtn', ['gStart', 'gNew', 'gExp', 'gContr', 'gChurn'], calcGrowth);
+        wire('bBtn', ['bFixed', 'bArpa', 'bMargin', 'bCust', 'bNew', 'bChurn', 'bCac'], calcBe);
+        $('pBtn').addEventListener('click', function() { calcMrr(true); });
+        $('pAdd').addEventListener('click', function() { addPlan(); var r = $('pRows').lastElementChild; if (r) r.querySelector('input').focus(); });
+        $('pRows').addEventListener('change', function(e) { if (e.target.tagName === 'SELECT') calcMrr(true); });
+        $('pRows').addEventListener('input', function(e) { if (e.target.tagName === 'INPUT') calcMrr(true); });
+        $('sCur').addEventListener('change', function() { calcLtv(false); calcChurn(false); calcMrr(false); calcGrowth(false); calcBe(false); });
+        addPlan('Starter', '29', 'month', '300', '');
+        addPlan('Pro', '99', 'month', '120', '');
+        addPlan('Pro annual', '990', 'year', '80', '');
+        calcLtv(false); calcChurn(false); calcMrr(false); calcGrowth(false); calcBe(false);
+    </script>
+<script src="/assets/js/tool-cta.js" defer></script>
+</body>
+</html>

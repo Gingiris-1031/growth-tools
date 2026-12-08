@@ -39,11 +39,11 @@ Already know the structure you need? Create a first draft with the [GitHub READM
 
 Your README is your project's landing page. It's often the difference between someone starring your repo or bouncing in 3 seconds.
 
-I'm Iris, former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) (60k+ GitHub stars). After helping grow multiple open source projects, I've learned that **README quality directly correlates with star growth**.
+I'm Iris, former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) (33K GitHub stars). After helping grow multiple open source projects, I've learned that **README quality directly correlates with star growth**.
 
 | Project | Stars | README Quality |
 |---------|-------|----------------|
-| AFFiNE | 60k+ | Optimized |
+| AFFiNE | 33K | Optimized |
 | Average OSS | <100 | Minimal |
 
 ---
@@ -61,7 +61,7 @@ The first 2 lines should answer: **What is this? Why should I care?**
 ```
 
 ❌ Bad: "A tool for developers"
-✅ Good: "Open-source Notion alternative with real-time collaboration — 60k+ stars"
+✅ Good: "Open-source Notion alternative with real-time collaboration — 33K stars"
 
 ### 2. Add Visual Proof Immediately
 
@@ -264,7 +264,7 @@ Projects with excellent READMEs:
 
 | Project | Stars | Why It Works |
 |:--------|:------|:-------------|
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | 60k+ | Clear value prop, visual demo, feature table |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | 33K | Clear value prop, visual demo, feature table |
 | [Supabase](https://github.com/supabase/supabase) | 70k+ | Instant demo, comparison table |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | 80k+ | Interactive demo link, minimal text |
 
@@ -294,7 +294,7 @@ A great README doesn't just document — it sells.
 
 **Questions?** Drop a comment or reach out on [Twitter @WeiYipei](https://x.com/WeiYipei).
 
-*This guide is part of the [GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/) — battle-tested strategies from 60k+ GitHub stars.*
+*This guide is part of the [GitHub stars growth playbook](https://tools.gingiris.com/skills/github-star-growth/) — battle-tested strategies from 33K GitHub stars.*
 
 ---
 

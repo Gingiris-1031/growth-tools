@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "GitHub Starsの増やし方：AFFiNEが0から60,000スターを獲得した実践ガイド"
+title: "GitHub Starsの増やし方：AFFiNEが0から33,000スターを獲得した実践ガイド"
 date: 2026-04-07
 lang: ja
 canonical_url: https://tools.gingiris.com/blog/2026/04/07/github-stars-increase-guide-ja/
-description: "AFFiNEのCOOがGitHub Stars 60,000件達成の実体験を公開。Trending 28回、実証済みの増やし方を日本語で解説。開発者必読。"
+description: "AFFiNEのCOOがGitHub Stars 33,000件達成の実体験を公開。Trending 28回、実証済みの増やし方を日本語で解説。開発者必読。"
 categories: [github, opensource, japanese]
 tags: [GitHub, スター, オープンソース, AFFiNE]
 hreflang_en: https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/
@@ -22,7 +22,7 @@ faq:
 
 AFFiNEのスター数は当時、約2,000件。「このまま埋もれていくのか」と本気で思っていた。（正直に言えば、あの頃は何をすれば良いか全く分かっていなかった。ただリロードしていた。）
 
-それから3年半。AFFiNEは現在、**60,000スター以上**を持つオープンソースプロジェクトになった。GitHub Trendingに**28回**登場し、Product Huntで**30回以上**の#1を獲得した。
+それから3年半。AFFiNEは現在、**33,000スター以上**を持つオープンソースプロジェクトになった。GitHub Trendingに**28回**登場し、Product Huntで**30回以上**の#1を獲得した。
 
 この記事では、私が実際に試し、効果があったGitHub Stars増やし方を全部話す。
 
@@ -32,11 +32,11 @@ AFFiNEのスター数は当時、約2,000件。「このまま埋もれていく
 
 | 指標 | 数値 |
 |------|------|
-| GitHub Stars（現在） | 60,000+ |
+| GitHub Stars（現在） | 33,000 |
 | GitHub Trending登場回数 | 28回 |
 | Product Hunt #1獲得回数 | 30回以上 |
 | 最速スター獲得（1日） | 2,500+ |
-| 主要マイルストーン | 1K → 5K → 33K → 60K |
+| 主要マイルストーン | 1K → 5K → 33K（2024年4月の退任時） |
 
 ---
 
@@ -139,7 +139,7 @@ Discord、Twitter/X、Reddit（r/programming、r/opensourceなど）に「明日
 
 ---
 
-*Iris（生姜）は、AFFiNE（GitHubスター60,000+）の元COO。現在はGingirisで開源出海コンサルタントとして活動。*
+*Iris（生姜）は、AFFiNE（GitHubスター33,000）の元COO。現在はGingirisで開源出海コンサルタントとして活動。*
 
 ---
 

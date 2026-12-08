@@ -98,7 +98,7 @@ Some products are hard to explain in a 60-character PH tagline. A generalist hun
 
 ### Case 3: You're the credible voice for the product
 
-If you have substantial reputation in your category (e.g., I'm "ex-AFFiNE COO, 60K stars, 30x PH #1" — that signals legitimacy on its own), the hunter doesn't add credibility. The hunter just adds slight reach.
+If you have substantial reputation in your category (e.g., I'm "ex-AFFiNE COO, 33K stars, 30x PH #1" — that signals legitimacy on its own), the hunter doesn't add credibility. The hunter just adds slight reach.
 
 ## The Outreach Template
 
@@ -174,7 +174,7 @@ I've seen great launches both ways — with a hunter and without. The mistake is
 
 If you're researching competitors before your launch (to position your tagline against alternatives), [Analook](https://www.analook.com/) gives a 60-second teardown of any URL — Wayback Machine history + traffic + social. Free for 3 reports/month.
 
-*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (60,000+ GitHub stars), helped 30+ products win Product Hunt #1, currently bootstrapping [Analook](https://www.analook.com/). April 2026.*
+*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (33,000 GitHub stars), helped 30+ products win Product Hunt #1, currently bootstrapping [Analook](https://www.analook.com/). April 2026.*
 
 ---
 
@@ -213,5 +213,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

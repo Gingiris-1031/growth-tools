@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Build in Public in 2026: The Playbook That Took AFFiNE to 60K Stars"
-description: "Build in public isn't oversharing — it's a distribution engine. Here's what to share, where, and how often, from growing AFFiNE 0→60K GitHub stars in the open."
+title: "Build in Public in 2026: The Playbook That Took AFFiNE to 33K Stars"
+description: "Build in public isn't oversharing — it's a distribution engine. Here's what to share, where, and how often, from growing AFFiNE 0→33K GitHub stars in the open."
 date: 2026-06-24
 tags: [build-in-public, open-source, startup, marketing, developer-marketing]
 canonical_url: https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/
@@ -9,7 +9,7 @@ image: "https://tools.gingiris.com/assets/images/blog-startup-launch.jpg"
 last_modified_at: 2026-06-24
 faq:
   - q: "What does 'build in public' mean?"
-    a: "Building in public means sharing the real, ongoing process of building your product — metrics, decisions, failures, and milestones — openly on platforms like X/Twitter, GitHub, Reddit, and your blog, while you're building it (not after). The goal isn't vanity; it's distribution and trust. By narrating the journey, you turn strangers into an audience that roots for you, gives feedback, and becomes your first users and advocates. AFFiNE grew 0→60K GitHub stars largely by building in the open."
+    a: "Building in public means sharing the real, ongoing process of building your product — metrics, decisions, failures, and milestones — openly on platforms like X/Twitter, GitHub, Reddit, and your blog, while you're building it (not after). The goal isn't vanity; it's distribution and trust. By narrating the journey, you turn strangers into an audience that roots for you, gives feedback, and becomes your first users and advocates. AFFiNE grew 0→33K GitHub stars largely by building in the open."
   - q: "What should I share when building in public?"
     a: "Share five things: (1) Metrics — MRR, signups, stars, even when small; concrete numbers earn trust. (2) Decisions — why you chose X over Y; people learn from your reasoning. (3) Failures — a launch that flopped or a feature nobody used; vulnerability builds credibility faster than wins. (4) Milestones — first paying customer, 100 stars, a redesign. (5) Behind-the-scenes — work-in-progress demos and screenshots. Don't share: anything that compromises users, unannounced security issues, or co-founder conflicts."
   - q: "Where should I build in public?"
@@ -22,7 +22,7 @@ faq:
 
 In February 2023, on AFFiNE's launch day, we did something that felt slightly terrifying at the time: we shared everything — the star count climbing in real time, the bugs we were scrambling to fix, the Hacker News thread going sideways. (My co-founders thought I was crazy to post the messy parts.)
 
-Two years later, AFFiNE had **60,000+ GitHub stars** — and a huge share of that growth traced back to one habit: **building in public**. Not the polished, after-the-fact case-study version. The live, in-the-open version.
+Eighteen months later, AFFiNE had **33,000 GitHub stars** — and a huge share of that growth traced back to one habit: **building in public**. Not the polished, after-the-fact case-study version. The live, in-the-open version.
 
 This is the playbook — what to share, where, how often, and the mistakes that make it backfire.
 
@@ -105,7 +105,7 @@ The flywheel dies when you go quiet. A sustainable rhythm beats a heroic week:
 - [Reddit Marketing Without Getting Banned](/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/)
 - [Go-to-Market Strategy 2026](/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/)
 
-*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (60,000+ GitHub stars), 30x Product Hunt #1 winner, currently bootstrapping [Analook](https://www.analook.com). June 2026.*
+*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (33,000 GitHub stars), 30x Product Hunt #1 winner, currently bootstrapping [Analook](https://www.analook.com). June 2026.*
 
 ---
 
@@ -117,4 +117,4 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.

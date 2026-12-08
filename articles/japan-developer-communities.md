@@ -145,7 +145,7 @@ Zennに記事を投稿して初めて「日本の開発者と繋がれた」と�
 ## 関連記事
 
 - [Product Hunt攻略法：#1を30回達成した戦略](https://zenn.dev/gingiris/articles/product-hunt-strategy-2026)
-- [GitHubスターを増やす方法：AFFiNEが6万スター達成](https://zenn.dev/gingiris/articles/github-stars-increase-guide)
+- [GitHubスターを増やす方法：AFFiNEが3.3 万スター達成](https://zenn.dev/gingiris/articles/github-stars-increase-guide)
 - [GitHub Trendingに載る方法：5ヶ月で28回登場](https://zenn.dev/gingiris/articles/github-trending-guide)
 - [Hacker News「Show HN」完全ガイド](https://zenn.dev/gingiris/articles/hacker-news-show-hn-guide)
 - 海外グロースの全プレイブック → [gingiris.tools](https://tools.gingiris.com)

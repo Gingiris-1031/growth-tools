@@ -30,7 +30,7 @@ faq:
 
 | 지표 | 수치 |
 |------|------|
-| 총 GitHub 스타 | 60,000+ |
+| 총 GitHub 스타 | 33,000 |
 | Product Hunt #1 달성 | 30회 |
 | GitHub Trending 등장 | 28회 (5개월) |
 | 한국어 README 추가 후 KR 트래픽 증가 | 400% (3주) |

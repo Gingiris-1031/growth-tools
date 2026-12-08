@@ -187,6 +187,6 @@ ASO app store optimization works best when store discovery, listing conversion, 
 
 ### 📖 Read the full series at [gingiris.tools](https://tools.gingiris.com)
 
-This article is part of [Gingiris Growth Tools](https://tools.gingiris.com) — Iris's collection of 90+ practical playbooks for SaaS marketing, open-source growth, Product Hunt launches, and AI agent workflows. Written from 4 years co-founding [AFFiNE](https://github.com/toeverything/AFFiNE) (60K+ GitHub stars), 30x Product Hunt #1 launches, and currently bootstrapping [Analook](https://www.analook.com) — a free AI competitor analysis tool.
+This article is part of [Gingiris Growth Tools](https://tools.gingiris.com) — Iris's collection of 90+ practical playbooks for SaaS marketing, open-source growth, Product Hunt launches, and AI agent workflows. Written from 4 years co-founding [AFFiNE](https://github.com/toeverything/AFFiNE) (33K GitHub stars), 30x Product Hunt #1 launches, and currently bootstrapping [Analook](https://www.analook.com) — a free AI competitor analysis tool.
 
 **Connect**: [gingiris.com](https://gingiris.com) · [Growth Skills](https://tools.gingiris.com/skills/) · [Try Analook free](https://www.analook.com)

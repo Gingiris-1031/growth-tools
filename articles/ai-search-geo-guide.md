@@ -80,7 +80,7 @@ GEOは「青いリンクで上位を取る」ゲームではなく、「AIの回
 
 ## 関連記事
 
-- [GitHubスターを増やす方法：AFFiNEが6万スター達成](https://zenn.dev/gingiris/articles/github-stars-increase-guide)
+- [GitHubスターを増やす方法：AFFiNEが3.3 万スター達成](https://zenn.dev/gingiris/articles/github-stars-increase-guide)
 - [Product Hunt攻略法：#1を30回達成した戦略](https://zenn.dev/gingiris/articles/product-hunt-strategy-2026)
 - [日本発プロダクトを海外で伸ばす方法](https://zenn.dev/gingiris/articles/japanese-product-go-global)
 - 海外グロースの全プレイブック → [gingiris.tools](https://tools.gingiris.com)

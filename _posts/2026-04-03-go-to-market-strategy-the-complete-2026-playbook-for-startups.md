@@ -21,7 +21,7 @@ gumroad_desc: "Every Gingiris launch playbook in one bundle: the Product Hunt, o
 - A go-to-market (GTM) strategy aligns your product, positioning, and channels to reach your first customers fast
 - The 4 core pillars: Target Market, Value Proposition, Pricing & Revenue, Distribution Channels
 - Most startups fail at GTM not because of bad products but bad positioning
-- Real case studies: AFFiNE (60k GitHub stars), Manus, and Devin — how they executed GTM from day zero
+- Real case studies: AFFiNE (33K GitHub stars), Manus, and Devin — how they executed GTM from day zero
 - A free GTM template and growth tools are linked at the end
 
 ---
@@ -63,6 +63,8 @@ Don't try to serve everyone. Pick one beachhead market and own it.
 - Large enough to generate meaningful revenue
 - Accessible through channels you already know
 - Your product solves a **pain point**, not a nice-to-have
+
+To check that the beachhead is large enough, size it with the free [TAM SAM SOM calculator](/tools/tam-sam-som-calculator/): your SAM is the beachhead, and your SOM is what your team can realistically win from it in 3 years.
 
 For example, AFFiNE started by targeting developers and knowledge workers who were frustrated with the separation between docs and wikis. This narrow focus let them concentrate community energy in one place.
 
@@ -107,9 +109,9 @@ Pricing frameworks:
 
 ## Real Case Studies: How Top Products Executed GTM
 
-### AFFiNE: Open Source GTM — 60k Stars in 18 Months
+### AFFiNE: Open Source GTM — 33K Stars in 18 Months
 
-AFFiNE (affine.pro) is an open-source Notion/Miro alternative with over 60,000 GitHub stars. Their GTM strategy:
+AFFiNE (affine.pro) is an open-source Notion/Miro alternative with over 33,000 GitHub stars. Their GTM strategy:
 
 1. **Open source as marketing**: Every commit, every release, every documentation update was public — and it compounded
 2. **GitHub Trending**: Targeted the GitHub trending page in the first week by building in public

@@ -251,13 +251,13 @@ Three shifts worth noting since the April refresh — based on follow-ups with t
 
 **Bottom line, May 2026**: stay on Brand24 Individual ($79/mo) if you're already there. If starting fresh, test Mention ($39/mo) and Awario ($39/mo) first — the savings compound over your first 12 months. And add Reddit keyword listening to whatever stack you pick.
 
-*Last updated: 2026-05-11 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*Last updated: 2026-05-11 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 
 ---
 
 ## 🌱 Want help monitoring competitor + customer signals?
 
-I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 60k+ GitHub stars), 30x Product Hunt #1 winner, now consulting AI startups on open-source growth and global launch.
+I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 33K GitHub stars), 30x Product Hunt #1 winner, now consulting AI startups on open-source growth and global launch.
 
 **Three ways to go deeper:**
 

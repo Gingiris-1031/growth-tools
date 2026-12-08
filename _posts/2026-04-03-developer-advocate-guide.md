@@ -29,7 +29,7 @@ This guide covers what developer advocacy actually is, how to build a DevRel pro
 - **The best DevRel programs are product-led**, not marketing-led: DAs surface real developer pain, influence the roadmap, and build tools that developers actually use
 - **DevRel ROI is real but slow**: expect 6-12 months before you see clear attribution to signups and retention
 - **The most effective DA skill**: the ability to build something real and explain it clearly — technical credibility + communication
-- **AFFiNE scaled to 60k GitHub stars with 2 people doing DevRel** — the leverage comes from creating content and communities that work without you
+- **AFFiNE scaled to 33K GitHub stars with 2 people doing DevRel** — the leverage comes from creating content and communities that work without you
 
 ---
 
@@ -231,13 +231,13 @@ DevRel is frequently questioned by finance teams because attribution is genuinel
 
 ---
 
-## Case Study: DevRel at AFFiNE (0 to 60k GitHub Stars)
+## Case Study: DevRel at AFFiNE (0 to 33K GitHub Stars)
 
 AFFiNE is an open-source knowledge management tool. With a small team, they built one of the fastest-growing GitHub repositories in the productivity tools category.
 
 **DevRel structure**: 2 people (the COO doing community and content, 1 developer doing technical tutorials). No dedicated DA title — DevRel was part of everyone's job.
 
-**What drove the 60k stars**:
+**What drove the 33K stars**:
 
 1. **GitHub README as the product page**: The README was written like a developer advocate wrote it — clear problem statement, compelling screenshots, instant setup instructions. First impressions in the developer community happen at the README level.
 
@@ -355,5 +355,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

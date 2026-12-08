@@ -280,6 +280,7 @@ The best KOL partnerships feel like collaborations between friends, not transact
 - Best KOL channels for dev tools: YouTube tutorials, developer newsletters, GitHub README mentions, podcast appearances
 - Start with **micro-KOLs** (1K-10K followers) — higher engagement, lower cost, easier to approach
 - Track ROI per KOL: GitHub stars, signup attribution, Discord joins — not just impressions
+- Compare quotes by effective CPM (price ÷ expected views × 1,000) against your paid-ads CPM with the free [CPM calculator](/tools/cpm-calculator/)
 
 ---
 
@@ -341,5 +342,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

@@ -16,7 +16,7 @@ faq:
   - q: "Does Product Hunt launch day traffic convert to users?"
     a: "Traffic drops 80–90% within 72 hours. The conversion that matters isn't day-of — it's the badge. Embed '#1 on Product Hunt' on your landing page, README, and email signature, and it continues converting for months. Developer tools convert at 5–10% on launch day; consumer apps closer to 2–5%."
   - q: "Can you launch on Product Hunt multiple times?"
-    a: "Yes — and you should. Each major feature release, version update, or product angle is a legitimate launch. We launched AFFiNE 30+ times over 18 months. Each launch reaches PH's daily audience, most of whom haven't seen you before. Multi-launch is a campaign strategy, not a loophole."
+    a: "Yes — and you should. Each major feature release, version update, or product angle is a legitimate launch. Over 18 months, AFFiNE shipped many releases and launched new ones on Product Hunt. Each launch reaches PH's daily audience, most of whom haven't seen you before. Multi-launch is a campaign strategy, not a loophole."
   - q: "What is the Product Hunt badge worth?"
     a: "The badge is the primary asset. It provides: (1) Social proof on your landing page that converts cold visitors. (2) A high-DA backlink from producthunt.com that helps SEO. (3) Ongoing exposure — PH's homepage shows yesterday's winners, last week's weekly winners, last month's monthly winners. Weekly badge exposure = 7× daily; monthly = 30×."
 hreflang_ja: https://tools.gingiris.com/blog/2026/04/07/product-hunt-strategy-2026-ja/
@@ -197,7 +197,7 @@ Every significant product update is a legitimate PH launch:
 - V2 or brand refresh
 - Different product angle or use case
 
-We launched AFFiNE 30+ times over 18 months. Each launch had a different angle: the initial open source release, the browser extension, the mobile app, the AI features, the collaboration layer. Each reached PH's daily audience — most of whom had never seen the previous launches.
+Over 18 months, AFFiNE shipped many releases and launched new ones on Product Hunt. Each launch had a different angle: the initial open source release, the browser extension, the mobile app, the AI features, the collaboration layer. Each reached PH's daily audience — most of whom had never seen the previous launches.
 
 **The compounding effect:** Each badge accumulates on your PH profile page. By launch 10, your PH profile shows 10 badges, which makes the listing itself more credible and attracts more organic PH traffic before you even start pushing.
 
@@ -237,7 +237,7 @@ The weekly and monthly badge multipliers (7× and 30× more exposure respectivel
 | 📖 | [After Product Hunt: 7 Ways to Keep Momentum](https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/) |
 | 📖 | [Product Hunt Alternatives: 10 Launch Platforms Compared](https://tools.gingiris.com/blog/2026/12/07/product-hunt-alternatives/) |
 | 📖 | [Reddit Marketing Without Getting Banned](https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/) |
-| 📖 | [AFFiNE GitHub Stars: 0 to 60K](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
+| 📖 | [AFFiNE GitHub Stars: 0 to 33K](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
 
 *More tools → [Growth Tools Directory](https://tools.gingiris.com/)*
 
@@ -248,7 +248,7 @@ The weekly and monthly badge multipliers (7× and 30× more exposure respectivel
 - A hunter with **5,000+ followers** can double your initial reach
 - **Responding to every comment** within 30 minutes is as important as the upvote count
 - Post-launch follow-up (Dev.to article, Twitter recap, media outreach) generates ~40% of total traffic
-- AFFiNE's 30x #1 record was built on repeatable process, not luck
+- Iris's 30+ #1 launches across multiple products were built on a repeatable process, not luck
 
 ---
 
@@ -318,5 +318,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

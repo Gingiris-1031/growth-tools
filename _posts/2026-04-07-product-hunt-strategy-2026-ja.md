@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Product Hunt攻略2026：30回1位を取ったCOOが教える完全ガイド"
+title: "Product Hunt攻略2026：通算30回以上1位を取ったCOOが教える完全ガイド"
 date: 2026-04-07
 lang: ja
 canonical_url: https://tools.gingiris.com/blog/2026/04/07/product-hunt-strategy-2026-ja/
-description: "AFFiNEでProduct Hunt #1を30回以上獲得した元COOによるPH攻略完全ガイド2026年版。日本人ファウンダー向け実践マニュアル。"
+description: "複数のプロダクトで通算30回以上Product Hunt #1を獲得した元AFFiNE COOによるPH攻略完全ガイド2026年版。日本人ファウンダー向け実践マニュアル。"
 categories: [producthunt, launch, japanese]
 tags: [ProductHunt, ローンチ, スタートアップ, マーケティング]
 hreflang_en: https://tools.gingiris.com/blog/2026/03/18/product-hunt-launch-the-2026-playbook-for-winning-1/
@@ -24,15 +24,15 @@ AFFiNEのProduct Hunt発売日だった。（バレンタインデーを選ん�
 
 その日、私たちは**Product Hunt 1位**を獲得した。
 
-それから2年以上、AFFiNEはProduct Huntで**30回以上の#1**を取り続けた。毎回、違うことを学んだ。この記事に書くのは、その全てだ。
+それから2年以上、AFFiNEを含む複数のプロダクトで、通算**30回以上の#1**を取ってきた。毎回、違うことを学んだ。この記事に書くのは、その全てだ。
 
 ---
 
-## Key Stats：AFFiNEのProduct Hunt実績
+## Key Stats：IrisのProduct Hunt実績
 
 | 指標 | 数値 |
 |------|------|
-| Product Hunt #1獲得回数 | 30回以上 |
+| Product Hunt #1獲得回数（複数プロダクト通算） | 30回以上 |
 | 最初の1位達成日 | 2023年2月14日 |
 | PHからの流入（1発売当日） | 5,000〜8,000 UU |
 | GitHub Stars連動増加 | 発売日+1,500〜2,500 |
@@ -129,7 +129,7 @@ Product Huntの1位は、スタートではなくリレーのバトンだ。
 
 ---
 
-*Iris（生姜）は、AFFiNEの元COO。Product Hunt 30回以上の#1獲得経験を持つ。現在はGingirisで開源出海コンサルタントとして活動。*
+*Iris（生姜）は、AFFiNEの元COO。複数のプロダクトで通算30回以上のProduct Hunt #1を獲得。現在はGingirisで開源出海コンサルタントとして活動。*
 
 ---
 
@@ -137,7 +137,7 @@ Product Huntの1位は、スタートではなくリレーのバトンだ。
 
 **2026年4月更新**: LinkedIn DMアウトリーチが最大の launch-day ドライバー（オープン率 ~60%、返信率 ~25%）。
 
-*最終更新: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*最終更新: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 
 ---
 

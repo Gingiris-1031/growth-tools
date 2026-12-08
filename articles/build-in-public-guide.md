@@ -1,5 +1,5 @@
 ---
-title: "Build in Public 実践ガイド2026：AFFiNEを6万スターに導いた「公開しながら作る」技術"
+title: "Build in Public 実践ガイド2026：AFFiNEを3.3 万スターに導いた「公開しながら作る」技術"
 emoji: "🛠️"
 type: "idea"
 topics: ["個人開発", "マーケティング", "スタートアップ", "oss", "github"]
@@ -8,7 +8,7 @@ published: true
 
 2023年2月、AFFiNEのローンチ当日。私たちは少し怖いことをした——スター数がリアルタイムで増えていく様子も、必死で直していたバグも、荒れ始めたHacker Newsのスレッドも、ぜんぶ公開した。（共同創業者には「正気か」と言われた。）
 
-2年後、AFFiNEのGitHubスターは**6万以上**に。その成長の大きな部分は、ひとつの習慣に遡る——**Build in Public(公開しながら作る)**だ。後から書く綺麗なケーススタディではなく、リアルタイムで、オープンに、だ。
+2年後、AFFiNEのGitHubスターは**3.3 万以上**に。その成長の大きな部分は、ひとつの習慣に遡る——**Build in Public(公開しながら作る)**だ。後から書く綺麗なケーススタディではなく、リアルタイムで、オープンに、だ。
 
 この記事は、その実践ガイド。**何を・どこで・どのくらいの頻度で**共有するか、そして逆効果になる失敗まで。
 
@@ -66,6 +66,6 @@ Build in Public は、ローンチの一発勝負ではなく、数ヶ月かけ�
 
 ---
 
-*筆者:Iris Wei — [AFFiNE](https://github.com/toeverything/AFFiNE)(GitHubスター6万+)共同創業者、Product Hunt 1位を30回以上獲得、現在は [Analook](https://www.analook.com) を開発中。英語版の全ガイドは [gingiris.tools](https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/) に。*
+*筆者:Iris Wei — [AFFiNE](https://github.com/toeverything/AFFiNE)(GitHubスター3.3 万)共同創業者、Product Hunt 1位を30回以上獲得、現在は [Analook](https://www.analook.com) を開発中。英語版の全ガイドは [gingiris.tools](https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/) に。*
 
 成長・SEO・オープンソースの実践スキル(45+、MIT、無料)は **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** から。

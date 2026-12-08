@@ -347,13 +347,13 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
 
 **Discord vs Telegram benchmark refresh**: Discord now leads B2B SaaS with ~3x faster signup-to-active conversion (n=20 startups, Q1 2026 data).
 
-*Last updated: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*Last updated: 2026-04-26 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 
 ---
 
 ## 🌱 Want help finding your first 1,000 users?
 
-I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 60k+ GitHub stars), 30x Product Hunt #1 winner, now consulting AI startups on open-source growth and global launch.
+I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 33K GitHub stars), 30x Product Hunt #1 winner, now consulting AI startups on open-source growth and global launch.
 
 **Three ways to go deeper:**
 

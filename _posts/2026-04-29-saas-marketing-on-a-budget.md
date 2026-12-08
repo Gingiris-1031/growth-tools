@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, Analook, and 30+ Launches"
-description: "I've built two SaaS products with $0 ad spend — one to 60K GitHub stars, one to 39 users in 4 weeks. Here are the 7 marketing tactics that actually moved the needle, with the real numbers behind each."
+description: "I've built two SaaS products with almost no paid marketing — one to 33K GitHub stars on about $30K of creator and Product Hunt spend, one to 39 users in 4 weeks with $0. Here are the 7 marketing tactics that actually moved the needle, with the real numbers behind each."
 date: 2026-04-29
 tags: [saas-marketing, bootstrap, indiehackers, growth, startup-marketing]
 canonical_url: https://tools.gingiris.com/blog/2026/04/29/saas-marketing-on-a-budget/
@@ -20,7 +20,7 @@ It's a Sunday noon in Helsinki — I'm in a café off Aleksanterinkatu, second e
 
 The honest answer made him uncomfortable: **for the first 90 days, you don't have a marketing budget problem — you have a distribution-instinct problem.** Spending $5K before you know which channel is your channel is the easiest way to convert "saved runway" into "rounded numbers in your bank account that bought nothing learnable."
 
-I've built two SaaS products with effectively $0 ad spend. AFFiNE, the open-source Notion alternative I co-founded, hit 60,000+ GitHub stars in 18 months. [Analook](https://www.analook.com/), the competitor-analysis tool I'm bootstrapping right now, has 39 registered users 4 weeks after launch — 0 paid acquisition, 0 ads, 0 dollars spent on growth.
+I've built two SaaS products with almost no paid marketing. AFFiNE, the open-source Notion alternative I co-founded, hit 33,000 GitHub stars in 18 months on about $30K in total for creators and Product Hunt, with no ads. [Analook](https://www.analook.com/), the competitor-analysis tool I'm bootstrapping right now, has 39 registered users 4 weeks after launch — 0 paid acquisition, 0 ads, 0 dollars spent on growth.
 
 Here's exactly what worked. (And what didn't — I'll save you 6 months by telling you what to skip.)
 
@@ -33,10 +33,10 @@ Here's exactly what worked. (And what didn't — I'll save you 6 months by telli
 | SEO content (long-form, founder-written) | 2-4 hr/post | gingiris.tools: **155 monthly visits** after 90 days of writing |
 | Product Hunt launch | 4-6 weeks pre-launch prep | 30x #1 across products I've helped — but only with the pre-launch work |
 | Cold outreach (1:1, deeply personalized) | 30 mins/message | ~25% reply rate for senior B2B prospects |
-| Open source as marketing | code itself | AFFiNE: 60K stars, 28x GitHub Trending appearances |
+| Open source as marketing | code itself | AFFiNE: 33K stars, 28x GitHub Trending appearances |
 | Public failure storytelling | nothing | This very blog post, written tonight after a 3-week silent bug |
 
-**Total marketing budget across two SaaS launches: ~$60** (domain + hosting for the first year, before any user revenue).
+**Analook's total marketing budget: ~$60** (domain + hosting for the first year, before any user revenue). AFFiNE spent about $30K in total on creators and Product Hunt, and nothing on ads.
 
 ---
 
@@ -119,7 +119,7 @@ Here's exactly what worked. (And what didn't — I'll save you 6 months by telli
 
 **What it is:** Open-sourcing components of your product (or your entire product, depending on your business model) and treating the GitHub repo as a marketing surface.
 
-**Real number:** AFFiNE went from 0 → 60,000 GitHub stars in 18 months. Costs: 0 ad dollars. The GitHub repo *was* the marketing — every issue, every PR, every README update was a touchpoint with potential users.
+**Real number:** AFFiNE went from 0 → 33,000 GitHub stars in 18 months. Costs: 0 ad dollars. The GitHub repo *was* the marketing — every issue, every PR, every README update was a touchpoint with potential users.
 
 **The mechanics:**
 - README as landing page (5-second hook, screenshot, install command above the fold)
@@ -199,7 +199,7 @@ Bookmark that. Re-read it when you feel the temptation to run Google Ads on a pr
 
 If you're building a SaaS right now and want a competitor teardown to inform your positioning, [Analook](https://www.analook.com/) does that in 60 seconds — Wayback Machine history, traffic estimates, social footprint, pricing pages. Free for the first 3 reports. Built (transparently) by me to scratch the exact itch this post addresses: how to do high-leverage marketing research without paying $200/month for SimilarWeb.
 
-*Written by [Iris Wei](https://gingiris.com) — ex-AFFiNE COO (60K GitHub stars), 30x Product Hunt #1, currently bootstrapping [Analook](https://www.analook.com/). Written from a Helsinki café, April 2026.*
+*Written by [Iris Wei](https://gingiris.com) — ex-AFFiNE COO (33K GitHub stars), 30x Product Hunt #1, currently bootstrapping [Analook](https://www.analook.com/). Written from a Helsinki café, April 2026.*
 
 ---
 
@@ -223,7 +223,7 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, Analook, and 30+ Launches",
-  "description": "I've built two SaaS products with $0 ad spend — one to 60K GitHub stars, one to 39 users in 4 weeks. Here are the 7 marketing tactics that actually moved the needle.",
+  "description": "I've built two SaaS products with almost no paid marketing — one to 33K GitHub stars on about $30K of creator and Product Hunt spend, one to 39 users in 4 weeks with $0. Here are the 7 marketing tactics that actually moved the needle.",
   "image": "https://tools.gingiris.com/assets/images/blog-startup-launch.jpg",
   "datePublished": "2026-04-29",
   "dateModified": "2026-04-29",
@@ -231,7 +231,7 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
     "@type": "Person",
     "name": "Iris Wei",
     "url": "https://gingiris.com",
-    "description": "Ex-AFFiNE COO (60,000+ GitHub stars), 30x Product Hunt #1 winner, building Analook"
+    "description": "Ex-AFFiNE COO (33,000 GitHub stars), 30x Product Hunt #1 winner, building Analook"
   },
   "publisher": {
     "@type": "Organization",
@@ -255,7 +255,7 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
       "name": "Can you really do SaaS marketing on a $0 budget?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — for at least the first 100 paying customers. AFFiNE reached 60,000 GitHub stars and Analook reached 39 users in 4 weeks, both with effectively $0 ad spend. The 7 tactics that work at $0 are: founder-led content, community presence, founder-written SEO content, Product Hunt launches, surgical cold outreach, open source as marketing, and public failure storytelling. The constraint forces you to learn what actually moves the needle — which is information you'll need when you eventually have a marketing budget anyway."
+        "text": "Yes — for at least the first 100 paying customers. AFFiNE reached 33,000 GitHub stars and Analook reached 39 users in 4 weeks, with almost no paid marketing (about $30K on creators and Product Hunt for AFFiNE, $0 for Analook). The 7 tactics that work at $0 are: founder-led content, community presence, founder-written SEO content, Product Hunt launches, surgical cold outreach, open source as marketing, and public failure storytelling. The constraint forces you to learn what actually moves the needle — which is information you'll need when you eventually have a marketing budget anyway."
       }
     },
     {
@@ -287,7 +287,7 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
       "name": "Should I open-source my SaaS as a marketing tactic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if your buyers are developers, ML researchers, or other founders. Open source as marketing works because the GitHub repo itself becomes a marketing surface — every issue, every release, every README is a touchpoint. AFFiNE went 0 → 60,000 stars in 18 months with this model. But for a workflow automation tool for non-technical buyers, open source provides no marketing leverage."
+        "text": "Only if your buyers are developers, ML researchers, or other founders. Open source as marketing works because the GitHub repo itself becomes a marketing surface — every issue, every release, every README is a touchpoint. AFFiNE went 0 → 33,000 stars in 18 months with this model. But for a workflow automation tool for non-technical buyers, open source provides no marketing leverage."
       }
     }
   ]
@@ -304,5 +304,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

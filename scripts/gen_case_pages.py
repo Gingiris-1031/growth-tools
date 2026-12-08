@@ -170,7 +170,7 @@ FOOTER = """  <footer class="site-footer">
 ANON_NOTE = ("依保密约定，本案例客户名已匿名处理；所有数据均来自真实项目复盘，"
              "口径与数字未做修饰，可在咨询访谈中核证。")
 
-CREDENTIALS = ('By <strong>Iris Wei (生姜)</strong> · ex-COO of AFFiNE (60K+ GitHub stars)'
+CREDENTIALS = ('By <strong>Iris Wei (生姜)</strong> · ex-COO of AFFiNE (33K GitHub stars)'
                ' · 30× Product Hunt #1 · 105+ 项目实战')
 
 
@@ -395,7 +395,7 @@ def render_index(cases):
       <div class="hero-stats">
         <div class="hs"><b>105+</b><span>服务过的项目（2024–2026）</span></div>
         <div class="hs"><b>30×</b><span>Product Hunt 日榜第一</span></div>
-        <div class="hs"><b>60,000+</b><span>AFFiNE 开源 star（24 个月）</span></div>
+        <div class="hs"><b>33,000</b><span>AFFiNE 开源 star（18 个月）</span></div>
         <div class="hs"><b>400+</b><span>深聊过的 AI 创业团队</span></div>
       </div>
       <p class="credentials">{CREDENTIALS}</p>

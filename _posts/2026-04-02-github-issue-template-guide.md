@@ -177,7 +177,7 @@ Before opening an issue:
 - **Labels**: Make them actionable
 - **Speed**: Respond within 48 hours
 
-For more open source growth strategies, see [Open source growth playbook](https://tools.gingiris.com/skills/) — the complete playbook from 0 to 60k stars.
+For more open source growth strategies, see [Open source growth playbook](https://tools.gingiris.com/skills/) — the complete playbook from 0 to 33K stars.
 
 *Part of the [Gingiris Open Source Growth Playbook](https://tools.gingiris.com/skills/) — helping developers build open source communities.*
 

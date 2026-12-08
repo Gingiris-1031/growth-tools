@@ -285,7 +285,7 @@ npx skills add Gingiris-1031/gingiris-skills
 
 ## About the Author
 
-I'm **Iris**, former cofounder & COO of AFFiNE (60K+ GitHub stars). Now helping founders validate products faster through user research.
+I'm **Iris**, former cofounder & COO of AFFiNE (33K GitHub stars). Now helping founders validate products faster through user research.
 
 - Playbooks: [gingiris.tools/skills/](https://tools.gingiris.com/skills/)
 - Consulting: [@WeiYipei on Telegram](https://t.me/Iris_carrot)

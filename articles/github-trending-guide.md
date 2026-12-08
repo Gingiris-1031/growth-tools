@@ -26,7 +26,7 @@ GitHub Trendingは、過去24時間・1週間・1ヶ月の間に最もスター�
 
 | 指標 | 数値 |
 |------|------|
-| GitHubスター総数 | **60,000+** |
+| GitHubスター総数 | **33,000** |
 | GitHub Trending登場回数 | **28回**（最初の5ヶ月で） |
 | Product Hunt #1獲得 | **30回** |
 | 最大単日スター増加 | **3,200+** |
@@ -161,6 +161,6 @@ Daily Trendingは通常1〜7日、Weekly Trendingは1〜4週間です。滞在�
 ## 関連記事
 
 - [Product Hunt攻略法：#1を30回達成した戦略](https://zenn.dev/gingiris/articles/product-hunt-strategy-2026)
-- [GitHubスターを増やす方法：AFFiNEが6万スター達成](https://zenn.dev/gingiris/articles/github-stars-increase-guide)
+- [GitHubスターを増やす方法：AFFiNEが3.3 万スター達成](https://zenn.dev/gingiris/articles/github-stars-increase-guide)
 - [Hacker News「Show HN」完全ガイド](https://zenn.dev/gingiris/articles/hacker-news-show-hn-guide)
 - 海外グロースの全プレイブック → [gingiris.tools](https://tools.gingiris.com)

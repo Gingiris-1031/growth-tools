@@ -214,7 +214,7 @@ The compound effect: well-maintained repos attract contributors, and contributor
 
 ## Related Resources
 
-- [AFFiNE GitHub Stars: The Full 0-to-60K Story](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
+- [AFFiNE GitHub Stars: The Full 0-to-33K Story](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [GitHub Stars Growth Playbook: 300+ Stars a Month](https://tools.gingiris.com/skills/github-star-growth/)
 - [Open Source Launch Marketing Playbook](https://tools.gingiris.com/skills/open-source-marketing/)
 
@@ -227,7 +227,7 @@ The compound effect: well-maintained repos attract contributors, and contributor
 | 📖 | [How to Get More GitHub Stars](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
 | 📖 | [Developer Marketing 101](https://tools.gingiris.com/blog/2026/03/25/developer-marketing-101-how-to-grow-your-open-source-project/) |
 | 📖 | [GitHub Stars History](https://tools.gingiris.com/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/) |
-| 📖 | [I Led AFFiNE from 0 to 60K Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
+| 📖 | [I Led AFFiNE from 0 to 33K Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
 
 *More tools → [Growth Tools Directory](https://tools.gingiris.com/)*
 

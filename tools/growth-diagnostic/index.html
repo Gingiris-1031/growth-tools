@@ -35,7 +35,6 @@
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Any",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "42" },
         "author": { "@type": "Organization", "name": "Gingiris", "url": "https://tools.gingiris.com/" }
     }
     </script>
@@ -48,7 +47,7 @@
             {"@type": "Question", "name": "How does the growth diagnostic work?", "acceptedAnswer": {"@type": "Answer", "text": "Answer 6 questions about your product (type, stage, key metric, funnel bottleneck, channels tried, budget). The diagnostic engine scores your growth readiness, identifies your primary bottleneck, and recommends specific Gingiris AI playbooks you can install into Claude Code or Cursor for step-by-step execution."}},
             {"@type": "Question", "name": "Is the growth diagnostic free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, 100% free. No signup, no email required. Get your full growth diagnosis and playbook recommendations instantly."}},
             {"@type": "Question", "name": "What growth strategies does it recommend?", "acceptedAnswer": {"@type": "Answer", "text": "Based on your answers, it recommends from 40+ battle-tested playbooks covering Product Hunt launches, open source marketing, B2B SaaS growth, ASO, KOL outreach, SEO/GEO, community building, and more. Each playbook is installable as an AI agent skill."}},
-            {"@type": "Question", "name": "Who created this growth diagnostic?", "acceptedAnswer": {"@type": "Answer", "text": "Built by Iris Wei (生姜iris), former COO of AFFiNE (60K+ GitHub stars) and Forbes Asia 30 Under 30. The diagnostic logic is based on her Growth Finder framework and repeated launch and growth work with startup teams."}}
+            {"@type": "Question", "name": "Who created this growth diagnostic?", "acceptedAnswer": {"@type": "Answer", "text": "Built by Iris Wei (生姜iris), former COO of AFFiNE (33K GitHub stars) and Forbes Asia 30 Under 30. The diagnostic logic is based on her Growth Finder framework and repeated launch and growth work with startup teams."}}
         ]
     }
     </script>
@@ -209,6 +208,13 @@
 </style>
 <link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
 <link rel="stylesheet" href="/assets/css/brand-vis.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QKPQFJD1FH');
+    </script>
 </head>
 <body>
 
@@ -239,7 +245,7 @@
 
   <div class="stats-row">
     <div class="stat-card"><div class="stat-num">30x</div><div class="stat-label">PH #1 Wins</div></div>
-    <div class="stat-card"><div class="stat-num">60K+</div><div class="stat-label">GitHub Stars</div></div>
+    <div class="stat-card"><div class="stat-num">33K</div><div class="stat-label">GitHub Stars</div></div>
     <div class="stat-card"><div class="stat-num">40+</div><div class="stat-label">AI Playbooks</div></div>
   </div>
 
@@ -336,6 +342,7 @@ function showResults(){
   document.getElementById('diagnostic').classList.add('hidden');
   const r=document.getElementById('results');r.classList.remove('hidden');
   const d=diagnose(answers);
+  if(typeof gtag==='function')gtag('event','tool_run',{tool_name:'growth_diagnostic',bottleneck:d.bottleneck,stage:d.stage});
   const dashOff=283-(283*d.overallScore/100);
   const col=d.overallScore>=65?'#22c55e':d.overallScore>=45?'#eab308':'#ef4444';
   const sevClass=d.overallScore>=65?'severity-healthy':d.overallScore>=45?'severity-risk':'severity-critical';
@@ -351,15 +358,17 @@ function showResults(){
     <div class="diagnosis-box"><h3>Diagnosis</h3><p>${d.diagnosis}</p><div class="channel-rec">Recommended focus: <span>${d.primaryChannel}</span></div></div>
     <div class="action-section"><h2>🎯 Your Action Plan</h2>${d.actions.map((a,i)=>`<div class="action-card"><span class="action-num">${i+1}</span><span class="action-title">${a.title}</span><p class="action-desc">${a.desc}</p><div class="action-remedy">💡 <strong>How:</strong> ${a.remedy}</div></div>`).join('')}</div>
     <div class="skills-section"><h2>🤖 Recommended AI Playbooks</h2><p class="desc">Install into Claude Code, Cursor, or any AI agent:</p><div class="code-block"><pre>${installs}</pre></div><p class="code-note">MIT-0 licensed · Free · No signup · <a href="https://tools.gingiris.com/skills/">Browse all 40+ skills →</a></p></div>
-    <div class="cta-grid"><div class="cta-card cta-primary"><div style="font-size:32px">🫚</div><h3>Want Expert Help?</h3><p>1:1 growth strategy with Iris — former AFFiNE COO, 30x PH #1, Forbes 30U30.</p><a href="https://gingiris.com" target="_blank" class="cta-btn cta-btn-primary">Book Advisory →</a></div><div class="cta-card cta-secondary"><div style="font-size:32px">🔧</div><h3>Browse Growth Tools</h3><p>100+ curated tools for social listening, KOL, Reddit, SEO & more.</p><a href="https://tools.gingiris.com" target="_blank" class="cta-btn cta-btn-secondary">Explore Tools →</a></div></div>
+    <div data-gg-cta data-tool="growth_diagnostic" data-product="zaarq" data-zh="从定位、渠道到发布和增长的完整方法" style="padding:0;margin:32px 0"></div>
     <div class="restart-link"><button onclick="restart()">↻ Retake with different answers</button></div>
     <div class="footer">Built by <a href="https://gingiris.com">Iris (生姜iris)</a> · <a href="https://tools.gingiris.com">gingiris.tools</a> · <a href="https://tools.gingiris.com/skills/">Skills</a></div>
   </div>`;
+  if(window.GGToolCta)GGToolCta.render(r);
 }
 
 function restart(){step=0;answers={};multi={};document.getElementById('results').classList.add('hidden');document.getElementById('results').innerHTML='';document.getElementById('landing').classList.remove('hidden');}
 function toggleTheme(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;document.querySelector('.theme-toggle').textContent=t==='dark'?'☀️':'🌙';localStorage.setItem('theme',t);}
 (function(){const t=localStorage.getItem('theme')||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;document.querySelector('.theme-toggle').textContent=t==='dark'?'☀️':'🌙';})();
 </script>
+<script src="/assets/js/tool-cta.js" defer></script>
 </body>
 </html>

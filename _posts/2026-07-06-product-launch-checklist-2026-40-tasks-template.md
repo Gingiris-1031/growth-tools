@@ -149,7 +149,7 @@ If you'd rather have this executed than remembered, the full T-14 → T+7 sequen
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Get the **[Product Hunt Launch Playbook](/skills/product-hunt-launch/)** specifically on [ClawHub](https://clawhub.ai/gingiris-1031/skills/product-hunt-playbook) or [Hugging Face](https://huggingface.co/Gingiris/datasets), or browse all 45+ growth, launch, and SEO/GEO skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Get the **[Product Hunt Launch Playbook](/skills/product-hunt-launch/)** specifically on [ClawHub](https://clawhub.ai/gingiris-1031/skills/product-hunt-playbook) or [Hugging Face](https://huggingface.co/Gingiris/datasets), or browse all 45+ growth, launch, and SEO/GEO skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 
 ---
 

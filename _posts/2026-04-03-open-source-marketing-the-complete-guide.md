@@ -1,6 +1,6 @@
 ---
 title: "Open Source Marketing: The Complete 2026 Guide"
-description: "How to market open source projects successfully. Complete SOP from 0 to 60k GitHub stars based on real AFFiNE experience. GitHub growth, KOL strategy, community building."
+description: "How to market open source projects successfully. Complete SOP from 0 to 33K GitHub stars based on real AFFiNE experience. GitHub growth, KOL strategy, community building."
 date: 2026-04-03
 tags: [open-source-marketing, github-growth, community-building, growth-tools]
 canonical_url: https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/
@@ -13,7 +13,7 @@ faq:
   - q: "How do open source companies make money?"
     a: "Open source monetization models: (1) Open Core — core product is free and open source, advanced features (SSO, audit logs, enterprise controls) are paid. Examples: GitLab, Metabase. (2) Managed service / SaaS — open source software, but pay for hosted version. Examples: MongoDB Atlas, Elastic Cloud. (3) Support and services — enterprise support contracts, training, professional services. Examples: Red Hat, Canonical. (4) Dual licensing — open source for non-commercial use, commercial license for businesses. Examples: Qt, MariaDB. Most successful OSS companies combine open core with managed SaaS."
   - q: "How long does open source marketing take to work?"
-    a: "Open source marketing compounds over 12-30 months, not weeks. AFFiNE reached 1,000 GitHub stars in 72 hours with a coordinated launch, but the path from 10,000 to 60,000 stars took roughly two and a half years of consistent launches and weekly content. Treat the first launch as a spike and the following two years as the compounding — projects that go quiet after month three stall."
+    a: "Open source marketing compounds over 12-30 months, not weeks. AFFiNE reached 1,000 GitHub stars in 72 hours with a coordinated launch, but the path from 10,000 to 33,000 stars took roughly 18 months of consistent launches and weekly content. Treat the first launch as a spike and the following two years as the compounding — projects that go quiet after month three stall."
   - q: "What is the biggest open source marketing mistake?"
     a: "Going quiet after the launch spike. A single Hacker News or Product Hunt hit produces a burst of stars that decays within days if nothing follows. The projects that compound keep a weekly content and release cadence that raises the baseline between spikes; the ones that plateau treated launch as a finish line instead of a starting line."
   - q: "Do you need a budget for open source marketing?"
@@ -337,9 +337,9 @@ Open source projects die when maintainers burn out. Sustainability requires:
 
 ---
 
-## Case Study: AFFiNE (60k+ GitHub Stars)
+## Case Study: AFFiNE (33K GitHub Stars)
 
-AFFiNE is an open-source Notion/Miro alternative that grew from 0 to 60,000+ GitHub stars in 18 months using the strategies in this guide.
+AFFiNE is an open-source Notion/Miro alternative that grew from 0 to 33,000 GitHub stars in 18 months using the strategies in this guide.
 
 **What worked:**
 1. Built a genuinely differentiated product (bi-directional linking + Kanban)
@@ -350,7 +350,7 @@ AFFiNE is an open-source Notion/Miro alternative that grew from 0 to 60,000+ Git
 6. Community grew organically — contributors added features
 7. Cross-platform availability (web, desktop, mobile) lowered friction
 
-**Key takeaway:** No paid marketing. Pure community and developer trust.
+**Key takeaway:** Almost no paid marketing (about $30K in total on creators and Product Hunt). Growth came from community and developer trust.
 
 ---
 
@@ -374,8 +374,8 @@ Start today: optimize your README, engage in one community genuinely, and focus 
 
 | Category | Article |
 |----------|---------|
-| ⭐ | [AFFiNE 60K GitHub Stars: The Exact Playbook (by COO)](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
-| 📖 | [Build in Public: The Playbook That Took AFFiNE to 60K Stars](https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/) |
+| ⭐ | [AFFiNE 33K GitHub Stars: The Exact Playbook (by COO)](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
+| 📖 | [Build in Public: The Playbook That Took AFFiNE to 33K Stars](https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/) |
 | 🚀 | [Product Hunt Launch Playbook: 30x #1 Winner's Complete Guide](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) |
 | 👂 | [Best Social Media Listening Tools for Startups 2026](https://tools.gingiris.com/blog/2026/04/02/best-social-media-listening-tools-startups-2026/) |
 | 📖 | [Developer Marketing Guide](https://tools.gingiris.com/blog/2026/03/24/developer-marketing-playbook-how-to-reach-technical-audiences-in-2026/) |
@@ -418,5 +418,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

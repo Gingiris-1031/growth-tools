@@ -17,7 +17,7 @@ faq:
     a: "At pre-revenue: 3-5 tools maximum (analytics, email, CRM). At $1k-$10k MRR: 5-8 tools (add SEO, social scheduling, product analytics). At $10k-$100k MRR: 8-15 tools (add paid ads, enrichment, automation). Tool sprawl is a real risk — only add a new tool when you have a clear use case and someone responsible for acting on its data."
 ---
 
-Building a startup and trying to expand globally? After launching 30+ products on Product Hunt (30 daily #1 wins) and growing AFFiNE to 60k+ GitHub stars, I've compiled the toolkit we actually use for global startup growth.
+Building a startup and trying to expand globally? After launching 30+ products on Product Hunt (30 daily #1 wins) and growing AFFiNE to 33K GitHub stars, I've compiled the toolkit we actually use for global startup growth.
 
 **⚠️ Tool update (Apr 2026):** xAutoDM has suspended new registrations (service suspended). See the X DM section below for current alternatives.
 

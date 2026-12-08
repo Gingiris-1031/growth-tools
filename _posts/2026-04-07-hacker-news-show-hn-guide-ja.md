@@ -151,7 +151,7 @@ Hacker Newsは「攻略」するものではない——**正直に、技術者�
 
 ---
 
-*Iris（生姜）は、AFFiNE（GitHub 60,000スター）の元COO。現在はGingirisで開源出海コンサルタントとして活動中。*
+*Iris（生姜）は、AFFiNE（GitHub 33,000スター）の元COO。現在はGingirisで開源出海コンサルタントとして活動中。*
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Growth Hacking for Startups: 20 Proven Tactics (2026 Edition)"
-description: "The definitive growth hacking guide for startups in 2026. 20 real tactics covering product-led growth, community, content, and distribution — with examples from AFFiNE's 0 to 60k GitHub stars journey."
+description: "The definitive growth hacking guide for startups in 2026. 20 real tactics covering product-led growth, community, content, and distribution — with examples from AFFiNE's 0 to 33K GitHub stars journey."
 date: 2026-04-03
 tags: [growth-hacking, startup-growth, saas-growth, growth-tools, user-acquisition, content-marketing, kol-marketing, social-listening]
 canonical_url: https://tools.gingiris.com/blog/2026/04/03/growth-hacking-for-startups/
@@ -27,7 +27,7 @@ This guide cuts through the noise and gives you 20 tactics that work — with re
 - **The best channel depends on your product** — developer tools grow on GitHub; consumer tools grow on TikTok; B2B tools grow on LinkedIn and communities
 - **The 80/20 of growth**: product-led growth loops + two external channels (usually content + community) drive most of the growth for early-stage startups
 - **Speed of experimentation beats quality of experiments** — 10 structured tests per month > 1 polished campaign per quarter
-- **AFFiNE's 60k GitHub stars came from 5 repeatable growth loops**, not 60k different tactics
+- **AFFiNE's 33K GitHub stars came from 5 repeatable growth loops**, not 33K different tactics
 
 ---
 
@@ -401,5 +401,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

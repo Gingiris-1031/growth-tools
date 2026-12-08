@@ -67,7 +67,7 @@ This is that map. If you want a condensed version of the launch-day tasks, see o
 This playbook is built on **our own dataset of 30 Product Hunt launches** that hit #1 between 2020 and 2026. Every tactic below is derived from observed outcomes — not theory, not vendor pitch decks.
 
 **Case studies we tracked in this dataset**:
-- AFFiNE (60K+ GitHub stars; daily #1 in 2023)
+- AFFiNE (33K GitHub stars; daily #1 in 2023)
 - Iris's consulting client launches (8 documented #1 wins, 2024-2026)
 - Public PH leaderboards we reverse-engineered for cohort comparison
 - Founder interviews with 12 other 30x #1 hunters who shared their data with us
@@ -334,7 +334,7 @@ PH is worth fighting for because of the badge and the downstream conversion. But
 | 🇯🇵 | [Product Hunt 攻略ガイド（日本語版）](https://tools.gingiris.com/blog/2026/04/07/product-hunt-strategy-2026-ja/) |
 | 🇰🇷 | [프로덕트헌트 가이드（한국어판）](https://tools.gingiris.com/blog/2026/04/07/product-hunt-guide-ko/) |
 | 📖 | [Reddit Marketing Without Getting Banned](https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/) |
-| 📖 | [AFFiNE GitHub Stars: 0 to 60K Playbook](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
+| 📖 | [AFFiNE GitHub Stars: 0 to 33K Playbook](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
 | 📖 | [Generative Engine Optimization (GEO): Get Cited by ChatGPT & Perplexity](https://tools.gingiris.com/blog/2026/04/17/generative-engine-optimization-complete-guide/) |
 
 *More tools → [Growth Tools Directory](https://tools.gingiris.com/)*
@@ -478,13 +478,13 @@ The 6-week pre-launch sequence (community → assets → hunter → soft launch 
 
 If you read this playbook for the first time in 2024 and the strategy worked for you — it still does. The mechanics in this update are *additive optimization*, not fundamental shifts.
 
-*Last updated: 2026-05-06 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*Last updated: 2026-05-06 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 
 ---
 
 ## 🌱 Want help with your Product Hunt launch?
 
-I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 60k+ GitHub stars), 30x Product Hunt #1 winner, now consulting AI startups on open-source growth and global launch.
+I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 33K GitHub stars), 30x Product Hunt #1 winner, now consulting AI startups on open-source growth and global launch.
 
 **Four ways to go deeper:**
 

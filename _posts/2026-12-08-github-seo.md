@@ -2,7 +2,7 @@
 layout: post
 title: "GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search"
 seo_title: "GitHub SEO: Rank Your Repo in Google and GitHub Search (2026)"
-seo_description: "GitHub SEO checklist for open-source maintainers: repo name, About description, topics, README structure and social preview, based on GitHub's docs and the AFFiNE 0 to 60K stars playbook."
+seo_description: "GitHub SEO checklist for open-source maintainers: repo name, About description, topics, README structure and social preview, based on GitHub's docs and the AFFiNE 0 to 33K stars playbook."
 description: "A practical GitHub SEO checklist: what Google shows for a repository, which fields GitHub search reads, and the README and topic changes that get a repo found."
 date: 2026-12-08
 tags: [github, open-source-marketing, seo, github-stars, readme]
@@ -26,7 +26,7 @@ faq:
 
 **Short answer:** GitHub SEO is about two search engines. **Google** shows your repository as `owner/repo: About description`, so the repo name and the first words of the About line decide whether you rank and get clicked. **GitHub search** matches the name, description and topics by default, and the README only with `in:readme`. Get those four fields right first; then make the README answer the searcher's question in the first screen.
 
-This checklist comes from GitHub's official documentation and from growing [AFFiNE from 0 to 60,000+ GitHub stars](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) during my time as COO.
+This checklist comes from GitHub's official documentation and from growing [AFFiNE from 0 to 33,000 GitHub stars](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) during my time as COO.
 
 ---
 
@@ -96,6 +96,15 @@ Google ranks a repository page like any other page, so links and mentions matter
 
 Never buy stars or links. GitHub's Acceptable Use Policies prohibit inauthentic activity such as fake accounts and bought stars, and Google's spam policies cover link schemes.
 
+## What this looked like in real launches
+
+Two open-source launches I advised show the same pattern in their live READMEs:
+
+- **[InsForge](https://github.com/InsForge/InsForge)** (13.4K stars on Dec 8, 2026): the first line under the logo names the category and outcome, "The all-in-one, open-source backend platform for agentic coding". A demo video sits right under the first heading, and one line asks visitors to star the repo. At launch it reached GitHub Trending and #1 Product of the Day on Product Hunt.
+- **[Hypit](https://github.com/hypit-ai/hypit)** (32.8K stars on Dec 8, 2026): the README opens with "Clone any viral video with AI agents", followed by Demo and Quickstart links in the first screen. It had 5,181 stars one day after its Sep 15, 2026 launch and 19,901 by day 22, according to archived GitHub pages.
+
+In both cases the README did the job of a landing page: a visitor from Google or GitHub search could tell what the project does and try it without scrolling.
+
 ## Common mistakes
 
 - An About line that is only a slogan ("Build the future") with no category word.
@@ -118,7 +127,7 @@ Never buy stars or links. GitHub's Acceptable Use Policies prohibit inauthentic 
 
 ## Related reading
 
-- [How to Get GitHub Stars: AFFiNE 0→60K Playbook](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
+- [How to Get GitHub Stars: AFFiNE 0→33K Playbook](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [GitHub README Best Practices: 8-Point Checklist](https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/)
 - [Open Source Marketing: The Complete 2026 Guide](https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/)
 - [GitHub Star Growth skill](https://tools.gingiris.com/skills/github-star-growth/)

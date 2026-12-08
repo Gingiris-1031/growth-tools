@@ -13,7 +13,7 @@ faq:
   - q: "How do PR templates improve code review?"
     a: "PR templates improve code review by: reducing back-and-forth (reviewers have context upfront), catching common omissions (missing tests, missing documentation), standardizing how changes are described across the codebase, making it easier for new contributors to understand what's expected, and creating a searchable history of why changes were made. Teams with good PR templates report 30-50% faster review cycles because reviewers spend less time asking clarifying questions."
 ---
-**What is a GitHub PR template?** A GitHub PR template (pull request template) is a markdown file stored at `.github/pull_request_template.md` that automatically pre-fills a description form every time a developer opens a pull request. PR templates improve code review quality, reduce back-and-forth, and help teams ship faster. AFFiNE's PR template contributed to a 300+ contributor open source project maintaining consistent review standards across 60,000+ GitHub stars.
+**What is a GitHub PR template?** A GitHub PR template (pull request template) is a markdown file stored at `.github/pull_request_template.md` that automatically pre-fills a description form every time a developer opens a pull request. PR templates improve code review quality, reduce back-and-forth, and help teams ship faster. AFFiNE's PR template contributed to a 300+ contributor open source project maintaining consistent review standards across 33,000 GitHub stars.
 
 ## TL;DR
 
@@ -260,7 +260,7 @@ Read the CONTRIBUTING.md before submitting. Follow their conventions.
 - **Breaking changes**: Flag clearly
 - **Small PRs**: 100 lines > 1000 lines
 
-For more open source growth strategies, see [Open source growth playbook](https://tools.gingiris.com/skills/) — the complete playbook from 0 to 60k stars.
+For more open source growth strategies, see [Open source growth playbook](https://tools.gingiris.com/skills/) — the complete playbook from 0 to 33K stars.
 
 *Part of the [Gingiris Open Source Growth Playbook](https://tools.gingiris.com/skills/) — helping developers contribute to open source with confidence.*
 
@@ -275,7 +275,7 @@ For more open source growth strategies, see [Open source growth playbook](https:
 - Include: **What changed**, **Why**, **How to test**, **Screenshots** (for UI changes), and **Checklist**
 - Keep it under 20 lines — longer templates get ignored by contributors
 - Multiple templates (bug fix vs. feature vs. hotfix) can be stored in `.github/PULL_REQUEST_TEMPLATE/`
-- AFFiNE's PR template helped 300+ contributors maintain consistent review quality at 60,000+ stars
+- AFFiNE's PR template helped 300+ contributors maintain consistent review quality at 33,000 stars
 
 ---
 

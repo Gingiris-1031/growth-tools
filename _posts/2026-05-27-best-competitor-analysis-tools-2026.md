@@ -97,7 +97,7 @@ Before naming specific tools, understand the categories. You can mix-and-match a
 **Price**: 30 free credits at sign-up; Pro $29/month for 350 credits, Team $99/month for 1,200 credits; top-up packs from $10 for 100 credits (checked December 2026)
 **Best for**: Founders, growth teams, and consultants doing weekly competitor research without an enterprise budget
 
-I'm biased here — I built [Analook](https://www.analook.com). It's the tool I wished existed when I was running competitor research for AFFiNE (60K GitHub stars), so I shipped it in April 2026. Honest accounting of what it does and doesn't do:
+I'm biased here — I built [Analook](https://www.analook.com). It's the tool I wished existed when I was running competitor research for AFFiNE (33K GitHub stars), so I shipped it in April 2026. Honest accounting of what it does and doesn't do:
 
 **Strengths**:
 - 60-second teardown covering 15+ data sources (Wayback, SEO via DataForSEO, social, Product Hunt, GitHub, AI verdict)
@@ -251,7 +251,7 @@ If you want that conversation, I do consulting for AI/SaaS founders at [gingiris
 - [Multi-Competitor Comparison (Analook product)](https://www.analook.com/comparison.html) — stack 2-4 competitors side-by-side, free
 - [Analook MCP for AI Agents](https://www.analook.com/docs/mcp.html) — run competitor analysis from inside Claude Desktop or Cursor
 
-*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (60,000+ GitHub stars), 30x Product Hunt #1 winner, currently bootstrapping [Analook](https://www.analook.com). May 2026.*
+*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (33,000 GitHub stars), 30x Product Hunt #1 winner, currently bootstrapping [Analook](https://www.analook.com). May 2026.*
 
 ---
 
@@ -263,5 +263,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

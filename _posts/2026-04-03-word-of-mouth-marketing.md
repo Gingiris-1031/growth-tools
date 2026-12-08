@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Word of Mouth Marketing: The Complete Guide for SaaS Startups in 2026"
-description: "How to engineer word of mouth marketing for SaaS. Real tactics for referral loops, viral coefficients, and building products people can't stop talking about — with examples from 0 to 60k GitHub stars."
+description: "How to engineer word of mouth marketing for SaaS. Real tactics for referral loops, viral coefficients, and building products people can't stop talking about — with examples from 0 to 33K GitHub stars."
 date: 2026-04-03
 tags: [word-of-mouth-marketing, growth, saas-growth, referral-marketing, viral-marketing]
 canonical_url: https://tools.gingiris.com/blog/2026/04/03/word-of-mouth-marketing/
@@ -16,7 +16,7 @@ faq:
   - q: "What is the viral coefficient?"
     a: "The viral coefficient (K-factor) measures how many new users each existing user generates. K = (invites sent per user) × (conversion rate). K > 1 = exponential growth. K = 0.5 means each user brings half a user, still reducing CAC by ~33%."
   - q: "What are the best examples of word of mouth marketing in SaaS?"
-    a: "Five SaaS companies that grew primarily through word of mouth: (1) Notion — shareable workspaces meant every published page recruited new users; pre-paid-marketing ARR crossed $1M largely through Twitter and product reviews. (2) Figma — collaborative design forced users to invite teammates to view files. (3) Slack — team workflows assumed multi-user adoption from day one. (4) Linear — quiet velocity through targeted founder-to-founder recommendations. (5) AFFiNE (open source, my own case) — 0 to 60k GitHub stars almost entirely through developer-to-developer sharing in communities and Hacker News."
+    a: "Five SaaS companies that grew primarily through word of mouth: (1) Notion — shareable workspaces meant every published page recruited new users; pre-paid-marketing ARR crossed $1M largely through Twitter and product reviews. (2) Figma — collaborative design forced users to invite teammates to view files. (3) Slack — team workflows assumed multi-user adoption from day one. (4) Linear — quiet velocity through targeted founder-to-founder recommendations. (5) AFFiNE (open source, my own case) — 0 to 33K GitHub stars almost entirely through developer-to-developer sharing in communities and Hacker News."
   - q: "How is word of mouth marketing different from influencer marketing?"
     a: "Word of mouth marketing is unpaid advocacy from real users; influencer marketing is paid (or sponsored) advocacy from creators with audiences. The trust dynamics are inverted — peer recommendations convert at 3-5x the rate of influencer recommendations because audiences know peers have nothing to gain. Influencer marketing is best for awareness at the top of the funnel; word of mouth is best for activation and retention. Most successful SaaS companies use both — influencer marketing to seed awareness, then engineer word of mouth to compound it."
   - q: "How long does word of mouth marketing take to work?"
@@ -54,7 +54,7 @@ This guide shows you how.
 - **K-factor is your north star metric** — even K = 0.3 changes your unit economics dramatically
 - **WOMM happens in three places**: product experience, online communities, and direct referrals — you need all three
 - **The fastest WOM trigger**: users who found something valuable they can share with a colleague
-- **AFFiNE went from 0 to 60k GitHub stars primarily through WOM** — developers sharing the repo in communities
+- **AFFiNE went from 0 to 33K GitHub stars primarily through WOM** — developers sharing the repo in communities
 
 ---
 
@@ -278,9 +278,9 @@ The audience for this content is not your end users — it's other founders who 
 
 ---
 
-## The AFFiNE Word of Mouth Case Study: 0 to 60k GitHub Stars
+## The AFFiNE Word of Mouth Case Study: 0 to 33K GitHub Stars
 
-AFFiNE is an open source knowledge management tool (note-taking, whiteboard, databases). It reached 60,000+ GitHub stars and 4M+ npm downloads primarily through word of mouth. Here's the breakdown.
+AFFiNE is an open source knowledge management tool (note-taking, whiteboard, databases). It reached 33,000 GitHub stars and 4M+ npm downloads primarily through word of mouth. Here's the breakdown.
 
 ### Phase 1 (0-1k stars): Founder networks + direct community
 The first 1,000 stars came from the founding team's personal networks and two targeted community posts (one on Hacker News, one in a productivity Discord). No paid promotion.
@@ -434,5 +434,5 @@ These strategies are packaged as installable AI agent skills — ready to run in
 npx skills add Gingiris-1031/gingiris-skills
 ```
 
-Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→60K GitHub star journey.
+Browse all 45+ growth, SEO/GEO, and open-source skills at **[gingiris.tools/skills/](https://tools.gingiris.com/skills/)** — free, MIT-licensed, built from AFFiNE's 0→33K GitHub star journey.
 ```

@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Developer Marketing for OSS: 7 Channels Behind 60k+ Stars (2026)"
+title: "Developer Marketing for OSS: 7 Channels Behind 33K Stars (2026)"
 date: 2026-03-25
 canonical_url: https://tools.gingiris.com/blog/2026/03/25/developer-marketing-101-how-to-grow-your-open-source-project/
 image: "https://tools.gingiris.com/assets/images/blog-developer-marketing.jpg"
-description: "The 7 developer-marketing channels we used at AFFiNE (0 → 60k+ GitHub stars). Real signal-vs-noise data on dev.to, Reddit, HN, Discord, X — and which to skip."
+description: "The 7 developer-marketing channels we used at AFFiNE (0 → 33K GitHub stars). Real signal-vs-noise data on dev.to, Reddit, HN, Discord, X — and which to skip."
 faq:
   - q: "What is developer marketing?"
     a: "Developer marketing is the practice of reaching, engaging, and building trust with software developers as your target audience. It differs from traditional B2B marketing because developers are skeptical of promotional content, prefer technical depth over buzzwords, and make adoption decisions based on hands-on evaluation rather than sales pitches. Effective developer marketing prioritizes education, authenticity, and community participation."
@@ -315,13 +315,13 @@ More playbooks at [gingiris.tools/skills/](https://tools.gingiris.com/skills/)
 |----------|---------|
 | 📖 | [Developer Marketing Playbook](https://tools.gingiris.com/blog/2026/03/24/developer-marketing-playbook-how-to-reach-technical-audiences-in-2026/) |
 | 📖 | [GitHub README Best Practices](https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/) |
-| 📖 | [I Led AFFiNE from 0 to 60k GitHub Stars — Open Source Growth Playbooks](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
+| 📖 | [I Led AFFiNE from 0 to 33K GitHub Stars — Open Source Growth Playbooks](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
 
 *More tools → [Growth Tools Directory](https://tools.gingiris.com/)*
 
 ---
 
-> 💡 **Related:** The case study these tactics came from — [How I Led AFFiNE from 0 to 60k GitHub Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) walks through the full open-source growth playbook end to end.
+> 💡 **Related:** The case study these tactics came from — [How I Led AFFiNE from 0 to 33K GitHub Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) walks through the full open-source growth playbook end to end.
 
 ---
 
@@ -331,7 +331,7 @@ More playbooks at [gingiris.tools/skills/](https://tools.gingiris.com/skills/)
 
 ## 🌱 Want help with your developer marketing strategy?
 
-I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 60k+ GitHub stars), 30x Product Hunt #1 winner, now consulting AI startups on open-source growth and global launch.
+I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 33K GitHub stars), 30x Product Hunt #1 winner, now consulting AI startups on open-source growth and global launch.
 
 **Three ways to go deeper:**
 

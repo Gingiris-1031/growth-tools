@@ -202,7 +202,7 @@ Need deeper playbooks? Check out these battle-tested guides:
 
 **What's your launch checklist missing?** Drop a comment below 👇
 
-*I've helped launch products that reached 60K+ GitHub stars and millions of users. Happy to answer questions!*
+*I've helped launch products that reached 33K GitHub stars and millions of users. Happy to answer questions!*
 
 ---
 

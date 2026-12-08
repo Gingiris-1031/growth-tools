@@ -238,6 +238,13 @@
     </style>
 <link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
 <link rel="stylesheet" href="/assets/css/brand-vis.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QKPQFJD1FH');
+    </script>
 </head>
 <body>
     <header class="header">
@@ -344,6 +351,8 @@
             <div class="output" id="rOutput"></div>
         </div>
     </section>
+
+    <section data-gg-cta data-tool="github_readme_generator" data-product="vhmkew" data-zh="README、GitHub SEO 和开源发布的完整方法"></section>
     
     <section class="stats">
         <div class="stats-grid">
@@ -457,11 +466,10 @@
             </a>
             <a href="https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle" class="related-card" target="_blank" rel="noopener" data-seo-cta="gumroad" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'gumroad',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">
                 <h4>📚 Gingiris Launch Playbooks</h4>
-                <p>The Product Hunt, open-source marketing and AI B2B go-global manuals behind 30 Product Hunt #1 launches and AFFiNE's 0→60K stars. Consultation is not included.</p>
+                <p>The Product Hunt, open-source marketing and AI B2B go-global manuals behind 30 Product Hunt #1 launches and AFFiNE's 0→33K stars. Consultation is not included.</p>
                 <span class="related-link">Get the playbooks on Gumroad →</span>
             </a>
         </div>
-        <p>Need separate consultation? <a href="https://gingiris.com/en/services">View consultation scope and booking details</a>. Iris WeChat: 15290810236. Consultation is purchased separately from the guide bundle.</p>
     </section>
     
     <footer class="footer">
@@ -504,6 +512,7 @@
             return '- **' + f + '**';
         }
         function rmGenerate(){
+            if (typeof gtag === 'function') gtag('event', 'tool_run', { tool_name: 'github_readme_generator' });
             var repo = (document.getElementById('rRepo').value || '').trim().replace(/^https?:\/\/github\.com\//,'').replace(/\.git$/,'').replace(/\/$/,'');
             var title = (document.getElementById('rTitle').value || (repo.split('/')[1] || 'My Project')).trim();
             var repoPath = /^[A-Za-z0-9-]+\/[A-Za-z0-9_.-]+$/.test(repo) && !/\/(?:\.|\.\.)$/.test(repo) ? repo : '';
@@ -657,5 +666,6 @@
         }
         document.getElementById('rGenBtn').addEventListener('click', rmGenerate);
     </script>
+<script src="/assets/js/tool-cta.js" defer></script>
 </body>
 </html>

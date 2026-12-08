@@ -139,7 +139,7 @@ Hacker Newsは「攻略」するものではない——**正直に、技術者�
 
 ---
 
-*Iris（生姜）は、AFFiNE（GitHub 60,000スター）の元COO。現在はGingirisで開源出海コンサルタントとして活動中。*
+*Iris（生姜）は、AFFiNE（GitHub 33,000スター）の元COO。現在はGingirisで開源出海コンサルタントとして活動中。*
 
 ---
 
@@ -165,6 +165,6 @@ Show HNは「自分が作ったものを見てくれ」というHN専用フォ�
 ## 関連記事
 
 - [Product Hunt攻略法：#1を30回達成した戦略](https://zenn.dev/gingiris/articles/product-hunt-strategy-2026)
-- [GitHubスターを増やす方法：AFFiNEが6万スター達成](https://zenn.dev/gingiris/articles/github-stars-increase-guide)
+- [GitHubスターを増やす方法：AFFiNEが3.3 万スター達成](https://zenn.dev/gingiris/articles/github-stars-increase-guide)
 - [GitHub Trendingに載る方法：5ヶ月で28回登場](https://zenn.dev/gingiris/articles/github-trending-guide)
 - 海外グロースの全プレイブック → [gingiris.tools](https://tools.gingiris.com)

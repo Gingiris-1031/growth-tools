@@ -390,6 +390,8 @@
             <p class="tool-privacy">🔒 Your project name, contact, and repository stay in this browser. Analytics records button events, not field values.</p>
         </div>
     </section>
+
+    <section data-gg-cta data-tool="github_issue_generator" data-product="vhmkew" data-zh="开源社区运营和 GitHub 增长的完整方法"></section>
     
     <!-- Stats -->
     <section class="stats">
@@ -609,7 +611,9 @@
         }
         document.querySelectorAll('[data-cta]').forEach(function(link) {
             link.addEventListener('click', function() {
-                trackToolEvent('seo_cta_click', { cta_type: link.getAttribute('data-cta') });
+                var t = link.getAttribute('data-cta');
+                if (t === 'open_source_launch_guide') trackToolEvent('seo_cta_click', { cta_type: 'gumroad', cta_location: 'tool_result', page_path: location.pathname, destination: link.href });
+                else trackToolEvent('tool_nav_click', { target: t });
             });
         });
 
@@ -754,6 +758,7 @@
             out._yaml = res.yaml; out._file = res.file;
             document.getElementById('iLaunchGuide').hidden = res.privateReport;
             trackToolEvent('github_issue_generate', { template_type: type, has_repository: !!repository });
+            trackToolEvent('tool_run', { template_type: type });
             out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
             document.getElementById('iCopy').onclick = function(){
                 var b=this;
@@ -832,5 +837,6 @@
             });
         });
     </script>
+<script src="/assets/js/tool-cta.js" defer></script>
 </body>
 </html>

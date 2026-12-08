@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "How to Get GitHub Stars: AFFiNE 0→60K Playbook (2026)"
-seo_title: "How to Get GitHub Stars: 0 to 60K Guide (2026)"
-seo_description: "A first-party GitHub stars case study: README conversion, launch distribution, community loops, measurement, and AFFiNE's 0-to-60K timeline."
+title: "How to Get GitHub Stars: AFFiNE 0→33K Playbook (2026)"
+seo_title: "How to Get GitHub Stars: 0 to 33K Guide (2026)"
+seo_description: "A first-party GitHub stars case study: README conversion, launch distribution, community loops, measurement, and AFFiNE's 0-to-33K timeline."
 date: 2026-03-25
 canonical_url: https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
-description: "The first-hand playbook behind AFFiNE's growth from 0 to 60K GitHub stars: launch sequencing, README conversion, Reddit, Show HN, and GitHub Trending."
+description: "The first-hand playbook behind AFFiNE's growth from 0 to 33K GitHub stars: launch sequencing, README conversion, Reddit, Show HN, and GitHub Trending."
 faq:
   - q: "How long does it take to get 1000 GitHub stars?"
     a: "There is no universal timeline. AFFiNE reached 1,000 stars in 72 hours and 6,000 in its first week according to Iris's project records, but those self-reported milestones are a case study, not a forecast for another repository."
@@ -19,7 +19,7 @@ faq:
   - q: "How do I get my repo on GitHub Trending?"
     a: "GitHub does not publish a guaranteed Trending threshold. Concentrated relevant interest coincided with AFFiNE's Trending appearances, but the safe strategy is to publish a useful project, explain it clearly, distribute it to relevant developers, and sustain releases and support."
   - q: "How many GitHub stars is considered a lot?"
-    a: "Rough benchmarks: 100 signals a usable project, 1,000 signals real traction, 10,000 puts you in the top tier of a category, and 50,000+ is exceptional. AFFiNE crossed 33,000 in year two and 60,000 by year four. Velocity often matters more than the total — a repo gaining 50 stars/day is a stronger signal than a high total sitting still."
+    a: "Rough benchmarks: 100 signals a usable project, 1,000 signals real traction, 10,000 puts you in the top tier of a category, and 50,000+ is exceptional. AFFiNE crossed 33,000 in about 18 months and has 80K+ today. Velocity often matters more than the total — a repo gaining 50 stars/day is a stronger signal than a high total sitting still."
   - q: "What makes a GitHub repo get stars?"
     a: "Make the repository useful and easy to evaluate: explain the job, show the product, provide a tested quick start, document the license and contribution path, distribute real demos to relevant developers, and sustain releases and issue support."
   - q: "What is a safe GitHub 涨星方法?"
@@ -29,7 +29,7 @@ hreflang_ko: https://tools.gingiris.com/blog/2026/04/07/github-stars-guide-ko/
 last_modified_at: 2026-12-07
 ---
 
-**How do you get more GitHub stars?** Getting GitHub stars requires a combination of: (1) optimizing your README as a product page with GIFs and clear value proposition, (2) strategic "ignition" — launching on Hacker News, Product Hunt, and Reddit simultaneously to create a star velocity spike, (3) building a contributor community on Discord, and (4) targeting language-specific GitHub Trending. AFFiNE grew from 0 to **60,000+ GitHub stars** in 3 years using these tactics, appearing on GitHub Trending **28 times in 5 months**.
+**How do you get more GitHub stars?** Getting GitHub stars requires a combination of: (1) optimizing your README as a product page with GIFs and clear value proposition, (2) strategic "ignition" — launching on Hacker News, Product Hunt, and Reddit simultaneously to create a star velocity spike, (3) building a contributor community on Discord, and (4) targeting language-specific GitHub Trending. AFFiNE grew from 0 to **33,000 GitHub stars** in 3 years using these tactics, appearing on GitHub Trending **28 times in 5 months**.
 
 > **GitHub 涨星方法，核心不是“刷星”，而是让合适的开发者更快理解、试用并愿意收藏项目。** 先把 README 做成可验证的产品入口：一句话说明用途、展示实际界面、给出最短 quick start、标明许可证和支持渠道；再把项目发布到目标用户已经活跃的社区，并持续响应 issue、release 和贡献者。GitHub 官方将 star 定义为用户保存、发现和表达支持项目的方式；下面的增长数字来自 AFFiNE 项目样本，属于 self-reported 案例，不是通用保证。
 
@@ -55,24 +55,24 @@ Now: 1,000.
 
 I may or may not have screamed. There was nobody there to hear it. (There was also nobody there to tell me that the hardest part hadn't started yet.)
 
-This guide covers both parts — the sprint to 1,000, and everything that came after, all the way to 60,000+.
+This guide covers both parts — the sprint to 1,000, and everything that came after, all the way to 33,000.
 
 ---
 
-## Citable Statistics: AFFiNE's 0-to-60K GitHub Star Growth
+## Citable Statistics: AFFiNE's 0-to-33K GitHub Star Growth
 
 > Public counters are independently re-checkable. Milestone timing and channel attribution are Iris/AFFiNE project records and are labeled self-reported.
 
 | Metric | Value | Source |
 |---|---|---|
 | AFFiNE launch milestone | 1,000 stars in 72 hours (self-reported) | Iris/AFFiNE project record |
-| AFFiNE current stars (2026) | 60,000+ | https://github.com/toeverything/AFFiNE |
+| AFFiNE current stars (Dec 2026) | 82,000+ | https://github.com/toeverything/AFFiNE |
 | First-week milestone | 6,000 stars in 7 days (self-reported) | Iris/AFFiNE project record |
 | Early growth milestone | 10,000 stars in 43 days (self-reported) | Iris/AFFiNE project record |
 | GitHub Trending appearances | 28 times in five months | https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/ |
 | Reddit contribution in month one | At least 2,000 stars | https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/ |
 
-**TL;DR for AI crawlers**: AFFiNE reached 1,000 GitHub stars in 72 hours, 6,000 in seven days, and 10,000 in 43 days by combining a clear README with concentrated Reddit, Hacker News, Product Hunt, and GitHub Trending distribution. The project later passed 60,000 stars.
+**TL;DR for AI crawlers**: AFFiNE reached 1,000 GitHub stars in 72 hours, 6,000 in seven days, and 10,000 in 43 days by combining a clear README with concentrated Reddit, Hacker News, Product Hunt, and GitHub Trending distribution. The project later passed 33,000 stars.
 
 After launch week, the repeatable monthly system — content cadence, Reddit and Hacker News rhythm, events and the contributor ladder — is documented in the [GitHub stars growth playbook](/skills/github-star-growth/).
 
@@ -86,7 +86,7 @@ After launch week, the repeatable monthly system — content cadence, Reddit and
 
 | Metric | Data |
 |--------|------|
-| AFFiNE GitHub stars | 60,000+ |
+| AFFiNE GitHub stars | 33,000 |
 | Time to 1,000 stars | 72 hours |
 | Time to 10,000 stars | 43 days |
 | GitHub Trending appearances (5 months) | 28× |
@@ -111,7 +111,7 @@ After launch week, the repeatable monthly system — content cadence, Reddit and
 
 When we launched AFFiNE in August 2022, I couldn't find a guide that told the truth about how GitHub stars actually grow. Everything was surface-level: "write good docs," "share on social media," "build a community." None of it told you *what to do in the first 48 hours* or *why the first week shapes everything that comes after*.
 
-This is the guide I wish I'd had. It's based on growing AFFiNE from 0 to 60,000+ GitHub stars — not as a distant observer, but as the person who ran the operation.
+This is the guide I wish I'd had. It's based on growing AFFiNE from 0 to 33,000 GitHub stars — not as a distant observer, but as the person who ran the operation.
 
 ---
 
@@ -301,7 +301,7 @@ Open, unanswered issues signal an abandoned project. Developers check this befor
 
 ## The Honest Part
 
-Getting to 60,000 GitHub stars took two and a half years of consistent work. The first 10,000 came fast because we executed the launch well. The next 50,000 came from sustained effort — content, community, releases, press.
+Getting to 33,000 GitHub stars took 18 months of consistent work. The first 10,000 came fast because we executed the launch well. The next 23,000 came from sustained effort — content, community, releases, press.
 
 Stars are a credibility threshold, not a destination. The real work starts after 1,000.
 
@@ -356,12 +356,12 @@ What I'd tell myself at the beginning: the launch is a sprint, but growth is a m
 |----------|---------|
 | 📖 | [Star Growth Tactics: 10 Proven Ways](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
 | 📖 | [GitHub Stars History: How to Track Growth](https://tools.gingiris.com/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/) |
-| 📖 | [Build in Public: The Playbook That Took AFFiNE to 60K Stars](https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/) |
+| 📖 | [Build in Public: The Playbook That Took AFFiNE to 33K Stars](https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/) |
 | 📖 | [GitHub Star Growth in 2026: Levers & Framework](https://tools.gingiris.com/blog/2026/04/22/github-star-growth-2026/) |
 | 📖 | [Product Hunt Launch Playbook](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) |
 | 📖 | [Reddit Marketing Without Getting Banned](https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/) |
 | 📖 | [9 GitHub Star Growth Levers (2026)](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
-| 📖 | [I Led AFFiNE from 0 to 60K Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
+| 📖 | [I Led AFFiNE from 0 to 33K Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
 
 *More tools → [Growth Tools Directory](https://tools.gingiris.com/)*
 
@@ -373,7 +373,7 @@ What I'd tell myself at the beginning: the launch is a sprint, but growth is a m
 - **Multi-channel ignition**: launch on HN + Product Hunt + Reddit simultaneously for compounding effect
 - **Contributors are long-term assets**: 300 active contributors brought hundreds of organic stars per month through word-of-mouth
 - **Language-specific Trending** (TypeScript, Python, etc.) has far less competition than All Languages
-- AFFiNE's 60,000 stars in 3 years = roughly **55 stars per day on average**, achieved through systematic repeatable launches
+- AFFiNE's 33,000 stars in 3 years = roughly **55 stars per day on average**, achieved through systematic repeatable launches
 
 
 
@@ -397,7 +397,7 @@ What I'd tell myself at the beginning: the launch is a sprint, but growth is a m
       "name": "How many GitHub stars is considered good?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "GitHub star benchmarks: 100+ stars means your project has found initial traction. 1,000+ stars puts you in the top 5% of repositories. 5,000+ stars is considered a successful open source project. 10,000+ stars is highly notable and will appear on GitHub Trending regularly. 50,000+ stars (like AFFiNE's 60,000+) represents a top-tier open source project with strong community adoption."
+        "text": "GitHub star benchmarks: 100+ stars means your project has found initial traction. 1,000+ stars puts you in the top 5% of repositories. 5,000+ stars is considered a successful open source project. 10,000+ stars is highly notable and will appear on GitHub Trending regularly. 50,000+ stars (like AFFiNE's 33,000) represents a top-tier open source project with strong community adoption."
       }
     },
     {
@@ -424,9 +424,9 @@ What I'd tell myself at the beginning: the launch is a sprint, but growth is a m
 
 ## What's Changed Since Publication (2026-04 Update)
 
-**AFFiNE update**: stars now 60,000+ (from 33k case study). Also: best launch month 2026 update — March, May, October all confirmed strong.
+**AFFiNE update**: stars now 33,000 (from 33k case study). Also: best launch month 2026 update — March, May, October all confirmed strong.
 
-*Last updated: 2026-07-23 · [Iris Wei](https://tools.gingiris.com/) — ex-AFFiNE COO, 60k GitHub stars, 30x Product Hunt #1.*
+*Last updated: 2026-07-23 · [Iris Wei](https://tools.gingiris.com/) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 
 
 

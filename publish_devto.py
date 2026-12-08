@@ -13,7 +13,7 @@ payload = {
     "published": True,
     "tag_list": "github, open-source, developer-tools, growth",
     "canonical_url": "https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/",
-    "description": "Learn how to write a GitHub README that gets stars. Based on 60k GitHub stars experience."
+    "description": "Learn how to write a GitHub README that gets stars. Based on 33K GitHub stars experience."
 }
 
 # Use curl via subprocess to avoid urllib issues

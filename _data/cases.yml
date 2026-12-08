@@ -8,13 +8,13 @@
   name: "AFFiNE"
   category: "开源增长"
   year: "2022–2024"
-  h1: "AFFiNE：一切方法论的原点 — 24 个月 0 到 60K star"
-  title: "AFFiNE 开源增长复盘：24 个月 0 到 60K GitHub star 实战案例 | Gingiris"
-  meta_description: "AFFiNE 开源增长完整复盘：一周 6000 star、一个月破 10K、24 个月 60K+，用户覆盖 280+ 国家。差异化定位、README 引流闭环、近百场用户访谈与 Product Hunt 战役的原点案例。"
+  h1: "AFFiNE：一切方法论的原点 — 18 个月 0 到 33K star"
+  title: "AFFiNE 开源增长复盘：18 个月 0 到 33K GitHub star 实战案例 | Gingiris"
+  meta_description: "AFFiNE 开源增长完整复盘：一周 6000 star、一个月破 10K、18 个月 33K，用户覆盖 280+ 国家。差异化定位、README 引流闭环、近百场用户访谈与 Product Hunt 战役的原点案例。"
   keywords: "AFFiNE, 开源增长, GitHub star, open source growth, Product Hunt, 用户访谈, README 优化, 出海增长案例"
-  tagline: "一周 6000 star、24 个月 60K+、280+ 国家用户——作为联合创始人 & COO 从 0 做起的全部海外增长。"
+  tagline: "一周 6000 star、18 个月 33K、280+ 国家用户——作为联合创始人 & COO 从 0 做起的全部海外增长。"
   card_summary: "差异化定位 + README 引流闭环 + 近百场用户访谈 + 顶级 Hunter 合作的原点战役。"
-  card_stat: "24 个月 60K+ star"
+  card_stat: "18 个月 33K star"
   takeaways:
     - "<strong>定位先于一切</strong>：市面上第一个「文档 + 白板」结合的工具——一句话讲得清，才传播得动。"
     - "<strong>README 与官网互为引流闭环</strong>，GitHub 本身就是最大的流量入口之一。"
@@ -34,16 +34,16 @@
     - name: "Product Hunt 战役"
       text: "与顶级 Hunter Chris Messina 合作，把 PH 发布当成一场有预热、有节奏、有承接的战役来打。"
   result: >-
-    一周 6000 star，一个月破 10K，24 个月做到 6 万+ star，用户覆盖 280 多个国家和地区、
+    一周 6000 star，一个月破 10K，18 个月做到 3.3 万 star，用户覆盖 280 多个国家和地区、
     总量超百万，融资 $10M。这一役沉淀下来的定位、README、访谈与发布方法论，
-    成为后来 105+ 项目咨询的原点。
+    成为后来 80+ 项目咨询的原点。
   stats:
     - ["发布第 1 周 star 数", "6,000"]
-    - ["24 个月累计 star", "60,000+"]
+    - ["18 个月累计 star", "33,000"]
     - ["用户覆盖国家和地区", "280+"]
     - ["融资金额", "$10M"]
   related:
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["GitHub Star Growth Playbook", "/skills/github-star-growth/"]
     - ["User Interview Playbook", "/skills/user-interview/"]
 
@@ -126,7 +126,7 @@
     - ["宣发方式", "多项目联动矩阵"]
     - ["势能承接", "开源→商业化二级跳板"]
   related:
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["Competitor Research Playbook", "/skills/competitor-research/"]
     - ["GitHub Star Growth Playbook", "/skills/github-star-growth/"]
 
@@ -166,7 +166,7 @@
     - ["黑客松参赛人数（5 天）", "0→2,000"]
     - ["末场直播观看", "47,000"]
   related:
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["KOL Outreach & Influencer Marketing Playbook", "/skills/kol-outreach/"]
     - ["Community & Ambassador Playbook", "/skills/community-ambassador/"]
 
@@ -247,7 +247,7 @@
     - ["单役新增 star", "+500"]
     - ["star 转化渠道排序", "YouTube > Twitter > 开发者社区"]
   related:
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["Twitter Agent Ops Playbook", "/skills/twitter-agent-ops/"]
     - ["KOL Outreach & Influencer Marketing Playbook", "/skills/kol-outreach/"]
 
@@ -290,7 +290,7 @@
     - ["沉淀资产", "全套 2B 交付 SOP"]
   related:
     - ["B2B SaaS Growth — PLG vs SLG Playbook", "/skills/b2b-saas-growth/"]
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["Growth Finder Playbook", "/skills/growth-finder/"]
 
 - slug: launch-cac-6-dollars
@@ -411,7 +411,7 @@
     - ["README 定位", "站内搜索着陆页"]
     - ["外链打法", "sponsor 上游项目换 README 反链"]
   related:
-    - ["Open-Source Marketing — 0 to 60K GitHub Stars", "/skills/open-source-marketing/"]
+    - ["Open-Source Marketing — 0 to 33K GitHub Stars", "/skills/open-source-marketing/"]
     - ["SEO & GEO Dual-Engine Playbook", "/skills/seo-geo/"]
     - ["Competitor Research Playbook", "/skills/competitor-research/"]
 

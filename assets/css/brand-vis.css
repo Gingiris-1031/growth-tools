@@ -59,3 +59,4 @@ html body .category-item.active .category-count{color:inherit!important;backgrou
 html body button:not([class]){background:var(--surface);color:var(--text);border:1px solid var(--vis-card-border);border-radius:999px}
 html[data-theme="dark"] body :is(.price-tag,.clawhub-cta,.ext-badge,.featured-badge){color:#fff!important}
 html[data-theme="dark"] body .header-links .submit-btn{color:#000!important}
+@media (max-width:600px){html body .header-inner>.breadcrumb{display:none}html body .header-inner>.theme-toggle{margin-left:auto}}

@@ -10,7 +10,7 @@ published: true
 
 その瞬間、私はAFFiNE時代に何度も見た景色を思い出した——**良い製品を持つ会社は多い。良いグロースを持つ会社は少ない。**（そして、その差は運ではない。設計だ。）
 
-AFFiNEをCOOとして0から60,000スター・Product Hunt #1を30回まで導き、その後150社以上のAIスタートアップを支援してきた。本記事では、多くのB2B SaaSが$1M ARRで失速する理由と、PLG/SLGの選び方、$10M ARRへ伸ばすための指標と複利チャネルを、日本のファウンダー向けに書く。
+AFFiNEをCOOとして0から33,000スター・Product Hunt #1を30回まで導き、その後150社以上のAIスタートアップを支援してきた。本記事では、多くのB2B SaaSが$1M ARRで失速する理由と、PLG/SLGの選び方、$10M ARRへ伸ばすための指標と複利チャネルを、日本のファウンダー向けに書く。
 
 ---
 
@@ -22,7 +22,7 @@ AFFiNEをCOOとして0から60,000スター・Product Hunt #1を30回まで導�
 | Time to Value（PLG） | < 5分が世界水準 |
 | Net Revenue Retention（NRR） | > 120%が world-class |
 | 多くのSaaSが失速するライン | $1M ARR前後 |
-| AFFiNE GitHubスター（0→） | 60,000+ |
+| AFFiNE GitHubスター（0→） | 33,000 |
 
 ---
 
