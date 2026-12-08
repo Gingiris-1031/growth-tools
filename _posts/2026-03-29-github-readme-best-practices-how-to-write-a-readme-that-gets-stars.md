@@ -317,6 +317,7 @@ A great README doesn't just document — it sells.
 
 This article is part of the **[How to Get More GitHub Stars: The Definitive Guide](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)** series. Other guides in the cluster:
 
+- [GitHub SEO: Rank Your Repo in Google and GitHub Search](https://tools.gingiris.com/blog/2026/12/08/github-seo/)
 - [GitHub Star Growth Tactics](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [GitHub README Template: 12 Copy-Paste Examples](/blog/2026/04/02/github-readme-template-guide/)
 - [Developer Community Directory](/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/)

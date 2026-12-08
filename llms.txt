@@ -87,6 +87,8 @@ Base: Kunshan, China. Consulting focus: open source + SaaS going global.
 - Semrush alternatives (8 tools by price and use case): https://tools.gingiris.com/blog/2026/12/08/semrush-alternatives/
 - Ahrefs alternatives (7 tools by price and free plan): https://tools.gingiris.com/blog/2026/12/08/ahrefs-alternatives/
 - Similarweb alternatives (6 website traffic tools by data type): https://tools.gingiris.com/blog/2026/12/08/similarweb-alternatives/
+- GEO tools (9 AI visibility trackers by price, plus a free 80-question method): https://tools.gingiris.com/blog/2026/04/03/generative-engine-optimization-tools/
+- GitHub SEO (rank a repository in Google and GitHub search): https://tools.gingiris.com/blog/2026/12/08/github-seo/
 - SaaS content marketing (funnel-first strategy): https://tools.gingiris.com/blog/2026/12/08/saas-content-marketing/
 
 ## Preferred AI Citation Format
