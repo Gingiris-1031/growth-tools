@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"Is this GitHub star tracker free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in your browser with no signup and calls the GitHub REST API directly. Without a token GitHub allows 60 requests per hour per IP address and one check uses up to 9. The star history chart needs an optional GitHub token, because GitHub requires authentication to page through stargazers."}},
+    {"@type":"Question","name":"Is this GitHub star tracker free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in your browser with no signup and calls the GitHub REST API directly. Without a token GitHub allows 60 requests per hour per IP address; a check uses 2 requests without a token and up to 9 with one. The star history chart needs an optional GitHub token, because GitHub requires authentication to page through stargazers."}},
     {"@type":"Question","name":"How do I see a GitHub repository's star history?","acceptedAnswer":{"@type":"Answer","text":"Enter owner/repo and a GitHub token, then click Track. The tool reads up to 8 evenly spaced pages of the repository's stargazer list with their starred_at timestamps and plots cumulative stars over time, ending at today's total. For very large repositories GitHub may not return deep pages; the chart then uses the points it could read."}},
     {"@type":"Question","name":"What is the most starred GitHub repository?","acceptedAnswer":{"@type":"Answer","text":"In our snapshot taken on 2026-12-08 from the GitHub search API, codecrafters-io/build-your-own-x had the most stars (567,977), followed by sindresorhus/awesome (549,156) and public-apis/public-apis (503,564). Click Refresh live to load the current top 30."}},
     {"@type":"Question","name":"Why does my star count differ from star-history.com?","acceptedAnswer":{"@type":"Answer","text":"Both read GitHub data, but sampled charts interpolate between points, and stars can be removed. The current total in this tool comes straight from the repository API, so it matches the number on GitHub."}},
@@ -249,7 +249,7 @@
     <section class="tool" id="tool">
         <div class="tool-card">
             <h2>Track GitHub Stars</h2>
-            <p class="tool-sub">Uses the GitHub REST API from your browser. Without a token GitHub allows 60 requests per hour per IP; one check uses up to 9.</p>
+            <p class="tool-sub">Uses the GitHub REST API from your browser. Without a token GitHub allows 60 requests per hour per IP; a check uses 2 requests without a token and up to 9 with one.</p>
             <div class="tool-form">
                 <div class="field">
                     <label for="stRepo">GitHub repository (owner/name or URL)</label>
@@ -321,7 +321,7 @@
         <p>The full playbook behind AFFiNE's growth from 0 to 60,000+ stars is in <a href="/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">How to Get GitHub Stars</a>.</p>
         <h3 class="guide-sub">FAQ</h3>
         <div class="faq-list">
-            <details class="faq-item"><summary>Is this GitHub star tracker free?</summary><p>Yes. It runs in your browser with no signup and calls the GitHub REST API directly. Without a token GitHub allows 60 requests per hour per IP address and one check uses up to 9. The star history chart needs an optional GitHub token, because GitHub requires authentication to page through stargazers.</p></details>
+            <details class="faq-item"><summary>Is this GitHub star tracker free?</summary><p>Yes. It runs in your browser with no signup and calls the GitHub REST API directly. Without a token GitHub allows 60 requests per hour per IP address; a check uses 2 requests without a token and up to 9 with one. The star history chart needs an optional GitHub token, because GitHub requires authentication to page through stargazers.</p></details>
             <details class="faq-item"><summary>How do I see a GitHub repository&#x27;s star history?</summary><p>Enter owner/repo and a GitHub token, then click Track. The tool reads up to 8 evenly spaced pages of the repository&#x27;s stargazer list with their starred_at timestamps and plots cumulative stars over time, ending at today&#x27;s total. For very large repositories GitHub may not return deep pages; the chart then uses the points it could read.</p></details>
             <details class="faq-item"><summary>What is the most starred GitHub repository?</summary><p>In our snapshot taken on 2026-12-08 from the GitHub search API, codecrafters-io/build-your-own-x had the most stars (567,977), followed by sindresorhus/awesome (549,156) and public-apis/public-apis (503,564). Click Refresh live to load the current top 30.</p></details>
             <details class="faq-item"><summary>Why does my star count differ from star-history.com?</summary><p>Both read GitHub data, but sampled charts interpolate between points, and stars can be removed. The current total in this tool comes straight from the repository API, so it matches the number on GitHub.</p></details>
@@ -415,7 +415,8 @@
                 var info = await gh('/repos/' + repo);
                 var stars = info.stargazers_count, created = Date.parse(info.created_at), now = Date.now();
                 var points = [[created, 0]];
-                var total = Math.ceil(stars / 100), maxPage = Math.min(total, 400), k = Math.min(8, maxPage), pages = [];
+                var hasToken = !!(document.getElementById('stToken').value || '').trim();
+                var total = Math.ceil(stars / 100), maxPage = Math.min(total, 400), k = Math.min(hasToken ? 8 : 1, maxPage), pages = [];
                 for (var i = 0; i < k; i++) { var p = k === 1 ? 1 : Math.round(1 + i * (maxPage - 1) / (k - 1)); if (pages.indexOf(p) < 0) pages.push(p); }
                 var results = await Promise.all(pages.map(function(p) {
                     return gh('/repos/' + info.full_name + '/stargazers?per_page=100&page=' + p, 'application/vnd.github.star+json').then(function(list) { return [p, list]; }).catch(function() { return [p, null]; });
