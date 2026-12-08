@@ -447,8 +447,8 @@
                     '<div class="st-stats"><div class="st-stat"><b>' + fmt(stars) + '</b><span>Stars</span></div>' +
                     '<div class="st-stat"><b>' + fmt(info.forks_count) + '</b><span>Forks</span></div>' +
                     '<div class="st-stat"><b>' + (stars / ageDays).toFixed(1) + '</b><span>Stars/day (lifetime)</span></div>' +
-                    '<div class="st-stat"><b>' + (sampled ? recent.toFixed(1) : '—') + '</b><span>Stars/day (recent)</span></div></div>' +
-                    (sampled ? '<div class="st-chart">' + chart(points) + '</div>' : '<div class="st-error">Star history needs a GitHub token: GitHub did not return stargazer pages without authentication. Add a token above and track again.</div>') +
+                    '<div class="st-stat"><b>' + (sampled || !stars ? recent.toFixed(1) : '—') + '</b><span>Stars/day (recent)</span></div></div>' +
+                    (sampled || !stars ? '<div class="st-chart">' + chart(points) + '</div>' : '<div class="st-error">Star history needs a GitHub token: GitHub did not return stargazer pages without authentication. Add a token above and track again.</div>') +
                     '<p class="st-note">Created ' + esc(info.created_at.slice(0, 10)) + '.' + (sampled ? ' Chart uses ' + sampled + ' sampled stargazer page' + (sampled === 1 ? '' : 's') + ' plus today\'s total; lines between points are interpolated.' + (sampled < pages.length ? ' GitHub did not return ' + (pages.length - sampled) + ' of the requested pages; very large repositories often cannot be read deep into the list.' : '') : '') + '</p>' +
                     '<div class="tips"><div class="tips-box"><h4>Repo SEO checklist</h4><ul>' + checks.map(function(c) { return '<li><span class="ic">' + (c[0] ? '✅' : '⚠️') + '</span><span>' + esc(c[1]) + '</span></li>'; }).join('') + '</ul></div></div>' +
                     '<div class="output-bar" style="margin-top:18px"><span class="o-label">Stars badge for your README</span><div class="output-actions"><button class="copy-btn" id="stCopy">Copy</button></div></div><pre id="stBadge"></pre>';
