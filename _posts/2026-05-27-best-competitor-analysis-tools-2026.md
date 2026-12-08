@@ -11,9 +11,9 @@ faq:
   - q: "What is the best competitor analysis tool for startups?"
     a: "For startups with under $1K/mo marketing budget, Analook is the best free competitor analysis tool — it generates a 60-second teardown covering SEO, traffic, social, Product Hunt, GitHub stars, and AI-generated growth insights from any URL. For enterprise sales teams needing battlecards and CRM integration, Crayon or Klue ($1K-$2K/month) are stronger. For pure SEO competitor analysis, Ahrefs ($129/month) has the deepest backlink data."
   - q: "Are there free competitor analysis tools that actually work?"
-    a: "Yes. Three free competitor analysis tools provide real value in 2026: (1) Analook — free for 3 reports/month, covers 15+ data sources in one report. (2) SimilarWeb free tier — basic traffic estimates with monthly limits. (3) Google Trends + Wayback Machine combo — manual but free, good for trend analysis and competitor website evolution. Paid tools become worthwhile when your competitive research becomes a recurring weekly workflow."
+    a: "Yes. Three free competitor analysis tools provide real value in 2026: (1) Analook — 30 free credits at sign-up (then $29/mo Pro or $10 credit packs), covers 15+ data sources in one report. (2) SimilarWeb free tier — basic traffic estimates with monthly limits. (3) Google Trends + Wayback Machine combo — manual but free, good for trend analysis and competitor website evolution. Paid tools become worthwhile when your competitive research becomes a recurring weekly workflow."
   - q: "How is Analook different from SimilarWeb?"
-    a: "SimilarWeb ($125+/month) focuses on traffic estimates for established websites. Analook (free for 3 reports/month) combines Wayback Machine history, SEO/traffic estimates from DataForSEO, social media presence detection, Product Hunt launch history, GitHub activity, pricing pages, and AI-generated growth playbooks — all in a single 60-second report. SimilarWeb is better for traffic-only research on large competitors; Analook is better for full-context competitive teardowns on early-stage SaaS."
+    a: "SimilarWeb ($125+/month) focuses on traffic estimates for established websites. Analook (30 free credits at sign-up) combines Wayback Machine history, SEO/traffic estimates from DataForSEO, social media presence detection, Product Hunt launch history, GitHub activity, pricing pages, and AI-generated growth playbooks — all in a single 60-second report. SimilarWeb is better for traffic-only research on large competitors; Analook is better for full-context competitive teardowns on early-stage SaaS."
   - q: "Do I need a competitor analysis tool if I have Ahrefs?"
     a: "Ahrefs covers SEO competitor analysis deeply — backlinks, keywords, content gaps. It does not cover Product Hunt launches, GitHub developer signals, AI-generated strategic verdicts, or Wayback Machine website evolution. For a full picture of how a competitor is growing (not just their SEO surface), you need to combine Ahrefs with a tool like Analook or do the manual work yourself."
   - q: "What signals should a competitor analysis cover?"
@@ -48,7 +48,7 @@ Before naming specific tools, understand the categories. You can mix-and-match a
 
 ### Category 1: AI-powered competitor teardown (the "60-second report" category)
 **Best for**: ad-hoc deep dives, weekly competitor checks, board meeting prep
-**Examples**: Analook (free 3 reports/month), Visualping AI (paid)
+**Examples**: Analook (30 free credits at sign-up), Visualping AI (paid)
 **Strengths**: complete picture in one report — SEO + social + history + AI verdict
 **Weaknesses**: snapshot, not continuous monitoring
 
@@ -94,7 +94,7 @@ Before naming specific tools, understand the categories. You can mix-and-match a
 
 ### #1 Best free competitor analysis tool: **Analook**
 
-**Price**: Free for 3 reports/month, $29/month for 30 reports, $5 per one-off report
+**Price**: 30 free credits at sign-up; Pro $29/month for 350 credits, Team $99/month for 1,200 credits; top-up packs from $10 for 100 credits (checked December 2026)
 **Best for**: Founders, growth teams, and consultants doing weekly competitor research without an enterprise budget
 
 I'm biased here — I built [Analook](https://www.analook.com). It's the tool I wished existed when I was running competitor research for AFFiNE (60K GitHub stars), so I shipped it in April 2026. Honest accounting of what it does and doesn't do:
@@ -194,8 +194,8 @@ Answer these three questions in order:
 
 **Question 1: What's your monthly competitive-research budget?**
 
-- $0: Use the manual stack — [Analook](https://www.analook.com) free tier (3 reports/month) + Google Trends + Wayback Machine + Toolify Social Listening
-- $30-100/month: [Analook Pro ($29/month, 30 reports)](https://www.analook.com/pricing.html) + Visualping ($16/month)
+- $0: Use the manual stack — [Analook](https://www.analook.com) free credits (30 at sign-up) + Google Trends + Wayback Machine + Toolify Social Listening
+- $30-100/month: [Analook Pro ($29/month, 350 credits)](https://www.analook.com/pricing.html) + Visualping ($16/month)
 - $200-500/month: Add Ahrefs Lite ($129/month) on top
 - $1K+/month: Consider Crayon or Klue *if* you have a sales team to use them
 
@@ -244,6 +244,8 @@ If you want that conversation, I do consulting for AI/SaaS founders at [gingiris
 ## Related Reading
 
 - [Semrush Alternatives (2026): 8 Cheaper SEO Tools Compared](https://tools.gingiris.com/blog/2026/12/08/semrush-alternatives/) — price-checked options if Semrush is too expensive
+- [Ahrefs Alternatives (2026): 7 SEO Tools Compared](https://tools.gingiris.com/blog/2026/12/08/ahrefs-alternatives/) — cheaper keyword and rank-tracking options
+- [Similarweb Alternatives (2026): 6 Website Traffic Tools Compared](https://tools.gingiris.com/blog/2026/12/08/similarweb-alternatives/) — traffic estimates by data type and price
 - [How to Do Competitive Analysis in 2026 (Analook blog)](https://www.analook.com/blog/competitive-analysis-guide-2026.html) — the 5-step framework before you pick a tool
 - [Best Competitive Intelligence Tools 2026 (Analook blog)](https://www.analook.com/blog/best-competitive-intelligence-tools-2026.html) — enterprise CI deep dive
 - [Multi-Competitor Comparison (Analook product)](https://www.analook.com/comparison.html) — stack 2-4 competitors side-by-side, free
