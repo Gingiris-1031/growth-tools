@@ -243,6 +243,7 @@ If you want that conversation, I do consulting for AI/SaaS founders at [gingiris
 
 ## Related Reading
 
+- [Semrush Alternatives (2026): 8 Cheaper SEO Tools Compared](https://tools.gingiris.com/blog/2026/12/08/semrush-alternatives/) — price-checked options if Semrush is too expensive
 - [How to Do Competitive Analysis in 2026 (Analook blog)](https://www.analook.com/blog/competitive-analysis-guide-2026.html) — the 5-step framework before you pick a tool
 - [Best Competitive Intelligence Tools 2026 (Analook blog)](https://www.analook.com/blog/best-competitive-intelligence-tools-2026.html) — enterprise CI deep dive
 - [Multi-Competitor Comparison (Analook product)](https://www.analook.com/comparison.html) — stack 2-4 competitors side-by-side, free
