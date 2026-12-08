@@ -12,6 +12,8 @@ faq:
     a: "A SaaS marketing strategy is the plan for how a subscription software company acquires, activates, retains and expands customers. It names the ideal customer, the one or two acquisition channels that fit the current stage, the activation moment, and the metrics (CAC, payback period, net revenue retention) used to decide when to add channels."
   - q: "What is the best way to market a SaaS product?"
     a: "Match the channel to the stage. Before product-market fit, talk to users directly and onboard them by hand. After activation is repeatable, add founder content, SEO and a launch such as Product Hunt. Scale paid acquisition only when retention and lifetime value can pay for it."
+  - q: "What should a SaaS marketing plan include?"
+    a: "A SaaS marketing plan should include the ideal customer profile, positioning against the main alternative, one or two primary channels for the current stage, a 90-day content and launch calendar, the activation moment that defines a qualified sign-up, and target numbers for CAC, trial-to-paid conversion and payback period."
   - q: "What is the Rule of 40 in SaaS?"
     a: "The Rule of 40 says a healthy SaaS company's revenue growth rate plus its profit margin should be at least 40%. A company growing 30% a year with a 10% margin passes; one growing 50% while losing 20% does not. It is mainly used for companies past early stage."
   - q: "What is SaaS marketing?"
@@ -219,6 +221,24 @@ The signal for when to add sales: when you see companies using the product organ
 
 ---
 
+## SaaS Marketing Plan Template (One Page)
+
+**Answer:** a SaaS marketing plan turns the strategy above into a 90-day, one-page document: who you sell to, what you say, which one or two channels you run, and the numbers that decide whether to keep going.
+
+| Section | What to write | Example (early-stage B2B SaaS) |
+|---|---|---|
+| Ideal customer | Role, company size, trigger event | Heads of growth at 10–50 person SaaS teams after a funding round |
+| Positioning | The alternative you replace and why you win | "Competitor research in 10 minutes instead of a week of spreadsheets" |
+| Primary channels (max 2) | Chosen for your stage | SEO decision pages + founder posts on LinkedIn |
+| 90-day calendar | Launches, content, outreach by week | Weeks 1–4: 3 alternatives pages; week 6: Product Hunt launch |
+| Activation moment | The action that marks a qualified sign-up | First report generated within 24 hours |
+| Targets | CAC, trial-to-paid, payback period | Trial-to-paid above 10%; payback under 12 months |
+| Review cadence | When you cut or double down | Every 2 weeks; drop a channel after 2 flat reviews |
+
+For the content column of this plan, see [SaaS Content Marketing: A Funnel-First Strategy](https://tools.gingiris.com/blog/2026/12/08/saas-content-marketing/).
+
+---
+
 ## The 5 SaaS Marketing Metrics That Matter
 
 **1. CAC (Customer Acquisition Cost)**
@@ -402,6 +422,7 @@ The four metrics that matter: (1) **CAC** (Customer Acquisition Cost) by channel
 
 - [Go-to-Market Strategy: The Complete 2026 Playbook](https://tools.gingiris.com/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/)
 - [Content Marketing for Startups: From 0 to 10k Monthly Visitors](https://tools.gingiris.com/blog/2026/04/03/content-marketing-for-startups/)
+- [SaaS Content Marketing: A Funnel-First Strategy](https://tools.gingiris.com/blog/2026/12/08/saas-content-marketing/)
 - [Growth Hacking for Startups: 20 Proven Tactics](https://tools.gingiris.com/blog/2026/04/03/growth-hacking-for-startups/)
 - [Startup Marketing Strategy: Zero to 1,000 Users](https://tools.gingiris.com/blog/2026/04/01/startup-marketing-strategy-from-zero-to-first-1000-users/)
 - [Best Growth Tools for SaaS Startups](https://tools.gingiris.com/blog/2026/04/02/best-growth-tools-for-saas-2026/)
