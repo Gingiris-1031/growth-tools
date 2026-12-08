@@ -378,10 +378,10 @@
             var m = v.match(/^([A-Za-z0-9-]+)\/([A-Za-z0-9_.-]+)/);
             return m ? m[1] + '/' + m[2] : '';
         }
-        async function gh(path, accept) {
+        async function gh(path, accept, noAuth) {
             var headers = { 'Accept': accept || 'application/vnd.github+json' };
             var token = (document.getElementById('stToken').value || '').trim();
-            if (token) headers['Authorization'] = 'Bearer ' + token;
+            if (token && !noAuth) headers['Authorization'] = 'Bearer ' + token;
             var r = await fetch(API + path, { headers: headers });
             if (r.status === 401) throw new Error(token ? 'GitHub rejected the token. Check that it is valid and not expired.' : 'GitHub requires a token for this request.');
             if (r.status === 404) throw new Error('Repository not found. Check the owner/name.');
@@ -463,7 +463,7 @@
         document.getElementById('rankRefresh').addEventListener('click', async function() {
             var b = this; b.textContent = 'Loading…';
             try {
-                var data = await gh('/search/repositories?q=stars:%3E1&sort=stars&order=desc&per_page=30');
+                var data = await gh('/search/repositories?q=stars:%3E1&sort=stars&order=desc&per_page=30', null, true);
                 document.getElementById('rankBody').innerHTML = data.items.map(function(r, i) {
                     return '<tr><td>' + (i + 1) + '</td><td><a href="' + esc(r.html_url) + '" rel="noopener" target="_blank">' + esc(r.full_name) + '</a></td><td>' + fmt(r.stargazers_count) + '</td><td>' + esc(r.language || '-') + '</td></tr>';
                 }).join('');
