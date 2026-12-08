@@ -431,6 +431,7 @@
                 var ageDays = Math.max(1, (now - created) / 864e5);
                 var last = points.length > 2 ? points[points.length - 2] : points[0];
                 var recent = (stars - last[1]) / Math.max(1, (now - last[0]) / 864e5);
+                if (total === 1 && sampled) recent = results[0][1].filter(function(s) { return now - Date.parse(s.starred_at) <= 30 * 864e5; }).length / 30;
                 var checks = [];
                 var desc = info.description || '';
                 checks.push([desc.length >= 30, desc ? 'About description: ' + desc.length + ' characters. Start it with the category and outcome; Google uses it in the result title.' : 'No About description. Add one sentence with the category keyword.']);
