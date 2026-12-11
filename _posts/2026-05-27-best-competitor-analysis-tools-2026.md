@@ -11,9 +11,9 @@ faq:
   - q: "What is the best competitor analysis tool for startups?"
     a: "For startups with under $1K/mo marketing budget, Analook is the best free competitor analysis tool — it generates a 60-second teardown covering SEO, traffic, social, Product Hunt, GitHub stars, and AI-generated growth insights from any URL. For enterprise sales teams needing battlecards and CRM integration, Crayon or Klue ($1K-$2K/month) are stronger. For pure SEO competitor analysis, Ahrefs ($129/month) has the deepest backlink data."
   - q: "Are there free competitor analysis tools that actually work?"
-    a: "Yes. Three free competitor analysis tools provide real value in 2026: (1) Analook — 30 free credits at sign-up (then $29/mo Pro or $10 credit packs), covers 15+ data sources in one report. (2) SimilarWeb free tier — basic traffic estimates with monthly limits. (3) Google Trends + Wayback Machine combo — manual but free, good for trend analysis and competitor website evolution. Paid tools become worthwhile when your competitive research becomes a recurring weekly workflow."
+    a: "Yes. Three free competitor analysis tools provide real value in 2026: (1) Analook — 30 free credits at sign-up (then $29/mo Pro or credit packs from $15), covers 15+ data sources in one report. (2) SimilarWeb free tier — basic traffic estimates with monthly limits. (3) Google Trends + Wayback Machine combo — manual but free, good for trend analysis and competitor website evolution. Paid tools become worthwhile when your competitive research becomes a recurring weekly workflow."
   - q: "How is Analook different from SimilarWeb?"
-    a: "SimilarWeb ($125+/month) focuses on traffic estimates for established websites. Analook (30 free credits at sign-up) combines Wayback Machine history, SEO/traffic estimates from DataForSEO, social media presence detection, Product Hunt launch history, GitHub activity, pricing pages, and AI-generated growth playbooks — all in a single 60-second report. SimilarWeb is better for traffic-only research on large competitors; Analook is better for full-context competitive teardowns on early-stage SaaS."
+    a: "SimilarWeb ($125+/month) focuses on traffic estimates for established websites. Analook (30 free credits at sign-up) combines Wayback Machine history, Semrush search data, Similarweb traffic estimates, social media presence detection, Product Hunt launch history, GitHub activity, pricing pages, and AI-generated growth playbooks — all in a single 60-second report. SimilarWeb is better for traffic-only research on large competitors; Analook is better for full-context competitive teardowns on early-stage SaaS."
   - q: "Do I need a competitor analysis tool if I have Ahrefs?"
     a: "Ahrefs covers SEO competitor analysis deeply — backlinks, keywords, content gaps. It does not cover Product Hunt launches, GitHub developer signals, AI-generated strategic verdicts, or Wayback Machine website evolution. For a full picture of how a competitor is growing (not just their SEO surface), you need to combine Ahrefs with a tool like Analook or do the manual work yourself."
   - q: "What signals should a competitor analysis cover?"
@@ -243,9 +243,9 @@ If you want that conversation, I do consulting for AI/SaaS founders at [gingiris
 
 ## Related Reading
 
-- [Semrush Alternatives (2026): 8 Cheaper SEO Tools Compared](https://tools.gingiris.com/blog/2026/12/08/semrush-alternatives/) — price-checked options if Semrush is too expensive
-- [Ahrefs Alternatives (2026): 7 SEO Tools Compared](https://tools.gingiris.com/blog/2026/12/08/ahrefs-alternatives/) — cheaper keyword and rank-tracking options
-- [Similarweb Alternatives (2026): 6 Website Traffic Tools Compared](https://tools.gingiris.com/blog/2026/12/08/similarweb-alternatives/) — traffic estimates by data type and price
+- [Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared](https://tools.gingiris.com/blog/2026/12/08/semrush-alternatives/) — price-checked options if Semrush is too expensive
+- [Ahrefs Alternatives (2026): 10 SEO Tools Compared](https://tools.gingiris.com/blog/2026/12/08/ahrefs-alternatives/) — cheaper keyword and rank-tracking options
+- [Similarweb Alternatives (2026): 9 Website Traffic Tools Compared](https://tools.gingiris.com/blog/2026/12/08/similarweb-alternatives/) — traffic estimates by data type and price
 - [How to Do Competitive Analysis in 2026 (Analook blog)](https://www.analook.com/blog/competitive-analysis-guide-2026.html) — the 5-step framework before you pick a tool
 - [Best Competitive Intelligence Tools 2026 (Analook blog)](https://www.analook.com/blog/best-competitive-intelligence-tools-2026.html) — enterprise CI deep dive
 - [Multi-Competitor Comparison (Analook product)](https://www.analook.com/comparison.html) — stack 2-4 competitors side-by-side, free
