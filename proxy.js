@@ -36,10 +36,13 @@ export function classify(ua) {
   return null;
 }
 
+// Same as next() from @vercel/functions: tells Vercel to continue to the static page.
+const next = () => new Response(null, { headers: { "x-middleware-next": "1" } });
+
 export default function proxy(request, context) {
-  if (request.method !== "GET" && request.method !== "HEAD") return;
+  if (request.method !== "GET" && request.method !== "HEAD") return next();
   const hit = classify(request.headers.get("user-agent"));
-  if (!hit) return;
+  if (!hit) return next();
   const path = new URL(request.url).pathname.slice(0, 300);
   const send = fetch("https://us.i.posthog.com/i/v0/e/", {
     method: "POST",
@@ -52,4 +55,5 @@ export default function proxy(request, context) {
     }),
   }).catch(() => {});
   if (context && context.waitUntil) context.waitUntil(send);
+  return next();
 }
