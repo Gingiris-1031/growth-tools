@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, Analook, and 30+ Launches"
+title: "SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, AnyRival, and 30+ Launches"
 description: "I've built two SaaS products with almost no paid marketing — one to 33K GitHub stars on about $30K of creator and Product Hunt spend, one to 39 users in 4 weeks with $0. Here are the 7 marketing tactics that actually moved the needle, with the real numbers behind each."
 date: 2026-04-29
 tags: [saas-marketing, bootstrap, indiehackers, growth, startup-marketing]
@@ -20,7 +20,7 @@ It's a Sunday noon in Helsinki — I'm in a café off Aleksanterinkatu, second e
 
 The honest answer made him uncomfortable: **for the first 90 days, you don't have a marketing budget problem — you have a distribution-instinct problem.** Spending $5K before you know which channel is your channel is the easiest way to convert "saved runway" into "rounded numbers in your bank account that bought nothing learnable."
 
-I've built two SaaS products with almost no paid marketing. AFFiNE, the open-source Notion alternative I co-founded, hit 33,000 GitHub stars in 18 months on about $30K in total for creators and Product Hunt, with no ads. [Analook](https://www.analook.com/), the competitor-analysis tool I'm bootstrapping right now, has 39 registered users 4 weeks after launch — 0 paid acquisition, 0 ads, 0 dollars spent on growth.
+I've built two SaaS products with almost no paid marketing. AFFiNE, the open-source Notion alternative I co-founded, hit 33,000 GitHub stars in 18 months on about $30K in total for creators and Product Hunt, with no ads. [AnyRival](https://www.anyrival.com/), the competitor-analysis tool I'm bootstrapping right now, has 39 registered users 4 weeks after launch — 0 paid acquisition, 0 ads, 0 dollars spent on growth.
 
 Here's exactly what worked. (And what didn't — I'll save you 6 months by telling you what to skip.)
 
@@ -29,14 +29,14 @@ Here's exactly what worked. (And what didn't — I'll save you 6 months by telli
 | Tactic | What I spent | What I got |
 |--------|--------------|------------|
 | Founder-led content (Twitter, LinkedIn, blog) | 8 hr/week | ~70% of all qualified inbound, both projects |
-| Community presence (Slack, Discord, subreddits) | 2 hr/week | 14 of Analook's first 39 users from **1 retweet** |
+| Community presence (Slack, Discord, subreddits) | 2 hr/week | 14 of AnyRival's first 39 users from **1 retweet** |
 | SEO content (long-form, founder-written) | 2-4 hr/post | gingiris.tools: **155 monthly visits** after 90 days of writing |
 | Product Hunt launch | 4-6 weeks pre-launch prep | 30x #1 across products I've helped — but only with the pre-launch work |
 | Cold outreach (1:1, deeply personalized) | 30 mins/message | ~25% reply rate for senior B2B prospects |
 | Open source as marketing | code itself | AFFiNE: 33K stars, 28x GitHub Trending appearances |
 | Public failure storytelling | nothing | This very blog post, written tonight after a 3-week silent bug |
 
-**Analook's total marketing budget: ~$60** (domain + hosting for the first year, before any user revenue). AFFiNE spent about $30K in total on creators and Product Hunt, and nothing on ads.
+**AnyRival's total marketing budget: ~$60** (domain + hosting for the first year, before any user revenue). AFFiNE spent about $30K in total on creators and Product Hunt, and nothing on ads.
 
 ---
 
@@ -51,7 +51,7 @@ Here's exactly what worked. (And what didn't — I'll save you 6 months by telli
 - 3 short "build-in-public" updates per week (specific numbers, specific problems)
 - Reply to ~20 conversations per week in your niche (this is where most founders skip — and where most distribution actually happens)
 
-**Real number:** Of Analook's first 39 users, **27 came from people who follow my X account because of content I wrote between January and March 2026** — months before the product existed. The product launch wasn't a marketing event; it was a "cash in the distribution credit you've been building" event.
+**Real number:** Of AnyRival's first 39 users, **27 came from people who follow my X account because of content I wrote between January and March 2026** — months before the product existed. The product launch wasn't a marketing event; it was a "cash in the distribution credit you've been building" event.
 
 **Where founders mess this up:** Trying to "go viral" instead of being consistently useful. The compounding only kicks in around week 12. Most quit at week 6.
 
@@ -59,7 +59,7 @@ Here's exactly what worked. (And what didn't — I'll save you 6 months by telli
 
 **What it is:** Being a real, contributing member of 3-5 communities where your target customers spend time — **for at least 6 months before you have anything to sell them**.
 
-**Real number:** 14 of Analook's first 39 users came from **a single retweet on April 9, 2026** by someone who follows me on X. I'd been replying to her tweets and engaging with her work for 8 months before that retweet existed. The retweet wasn't asked for. It happened because I'd built up enough relational credit that helping me was natural.
+**Real number:** 14 of AnyRival's first 39 users came from **a single retweet on April 9, 2026** by someone who follows me on X. I'd been replying to her tweets and engaging with her work for 8 months before that retweet existed. The retweet wasn't asked for. It happened because I'd built up enough relational credit that helping me was natural.
 
 **Communities that have actually moved the needle for me:**
 - Indie Hackers (for early SaaS validation)
@@ -81,7 +81,7 @@ Here's exactly what worked. (And what didn't — I'll save you 6 months by telli
 3. Build 4-5 spoke posts per pillar — 800-1500 words each, internally linked to the pillar
 4. Refresh quarterly with new data and "April 2026 Update" sections
 
-**Where founders mess this up:** Writing 50 generic 600-word posts targeting high-competition keywords. You can't outrank HubSpot. You *can* outrank HubSpot on `saas marketing on a budget` because Iris-the-founder-of-Analook has lived experience HubSpot's content team doesn't.
+**Where founders mess this up:** Writing 50 generic 600-word posts targeting high-competition keywords. You can't outrank HubSpot. You *can* outrank HubSpot on `saas marketing on a budget` because Iris-the-founder-of-AnyRival has lived experience HubSpot's content team doesn't.
 
 ## 4. Product Hunt (The Pre-Launch Network Effect Hack)
 
@@ -179,7 +179,7 @@ The honest list:
 - **Twitter / X** (still the highest-leverage social channel for SaaS in 2026)
 - **Cal.com or Calendly free tier** (booking customer calls)
 - **Loops free tier or Resend** (transactional emails up to 1k contacts)
-- **[Analook](https://www.analook.com/)** (competitor research — full disclosure, I built this; free tier gives 3 reports/month)
+- **[AnyRival](https://www.anyrival.com/)** (competitor research — full disclosure, I built this; free tier gives 3 reports/month)
 - **Brave Search + ChatGPT free** (SEO research without paying for Ahrefs/SEMrush yet)
 
 ---
@@ -197,9 +197,9 @@ Bookmark that. Re-read it when you feel the temptation to run Google Ads on a pr
 - [Product Hunt launch playbook (30x #1 winner)](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) — pre-launch sequencing in detail
 - [Best growth tools for SaaS 2026](https://tools.gingiris.com/blog/2026/04/02/best-growth-tools-for-saas-2026/) — the full free + paid stack
 
-If you're building a SaaS right now and want a competitor teardown to inform your positioning, [Analook](https://www.analook.com/) does that in 60 seconds — Wayback Machine history, traffic estimates, social footprint, pricing pages. Free for the first 3 reports. Built (transparently) by me to scratch the exact itch this post addresses: how to do high-leverage marketing research without paying $200/month for SimilarWeb.
+If you're building a SaaS right now and want a competitor teardown to inform your positioning, [AnyRival](https://www.anyrival.com/) does that in 60 seconds — Wayback Machine history, traffic estimates, social footprint, pricing pages. Free for the first 3 reports. Built (transparently) by me to scratch the exact itch this post addresses: how to do high-leverage marketing research without paying $200/month for SimilarWeb.
 
-*Written by [Iris Wei](https://gingiris.com) — ex-AFFiNE COO (33K GitHub stars), 30x Product Hunt #1, currently bootstrapping [Analook](https://www.analook.com/). Written from a Helsinki café, April 2026.*
+*Written by [Iris Wei](https://gingiris.com) — ex-AFFiNE COO (33K GitHub stars), 30x Product Hunt #1, currently bootstrapping [AnyRival](https://www.anyrival.com/). Written from a Helsinki café, April 2026.*
 
 ---
 
@@ -222,7 +222,7 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, Analook, and 30+ Launches",
+  "headline": "SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, AnyRival, and 30+ Launches",
   "description": "I've built two SaaS products with almost no paid marketing — one to 33K GitHub stars on about $30K of creator and Product Hunt spend, one to 39 users in 4 weeks with $0. Here are the 7 marketing tactics that actually moved the needle.",
   "image": "https://tools.gingiris.com/assets/images/blog-startup-launch.jpg",
   "datePublished": "2026-04-29",
@@ -231,7 +231,7 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
     "@type": "Person",
     "name": "Iris Wei",
     "url": "https://gingiris.com",
-    "description": "Ex-AFFiNE COO (33,000 GitHub stars), 30x Product Hunt #1 winner, building Analook"
+    "description": "Ex-AFFiNE COO (33,000 GitHub stars), 30x Product Hunt #1 winner, building AnyRival"
   },
   "publisher": {
     "@type": "Organization",
@@ -255,7 +255,7 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
       "name": "Can you really do SaaS marketing on a $0 budget?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — for at least the first 100 paying customers. AFFiNE reached 33,000 GitHub stars and Analook reached 39 users in 4 weeks, with almost no paid marketing (about $30K on creators and Product Hunt for AFFiNE, $0 for Analook). The 7 tactics that work at $0 are: founder-led content, community presence, founder-written SEO content, Product Hunt launches, surgical cold outreach, open source as marketing, and public failure storytelling. The constraint forces you to learn what actually moves the needle — which is information you'll need when you eventually have a marketing budget anyway."
+        "text": "Yes — for at least the first 100 paying customers. AFFiNE reached 33,000 GitHub stars and AnyRival reached 39 users in 4 weeks, with almost no paid marketing (about $30K on creators and Product Hunt for AFFiNE, $0 for AnyRival). The 7 tactics that work at $0 are: founder-led content, community presence, founder-written SEO content, Product Hunt launches, surgical cold outreach, open source as marketing, and public failure storytelling. The constraint forces you to learn what actually moves the needle — which is information you'll need when you eventually have a marketing budget anyway."
       }
     },
     {
@@ -263,7 +263,7 @@ This article is part of the **[Product Hunt Launch Playbook: 30x #1 Winner's Com
       "name": "What is the highest-ROI SaaS marketing tactic for a bootstrapper?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Founder-led content on the platform where your customers spend time — Twitter/X for indie SaaS, LinkedIn for B2B enterprise, dev.to for developer tools. The minimum effective dose is 1 long-form post per week plus 3 build-in-public updates and ~20 community replies. In our case (Analook), 27 of the first 39 users came from Twitter content written months before the product launched."
+        "text": "Founder-led content on the platform where your customers spend time — Twitter/X for indie SaaS, LinkedIn for B2B enterprise, dev.to for developer tools. The minimum effective dose is 1 long-form post per week plus 3 build-in-public updates and ~20 community replies. In our case (AnyRival), 27 of the first 39 users came from Twitter content written months before the product launched."
       }
     },
     {

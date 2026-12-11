@@ -105,8 +105,8 @@ The industry standard for comprehensive SEO analysis.
 
 ## Category 5: Competitor Intelligence
 
-**[Analook](https://www.analook.com/)** — *Free*
-One-click competitor teardown: Wayback history, traffic estimate, keyword overlap, pricing snapshot, AI-generated growth playbook. Lighter than Crayon/Klue for early-stage startups — 60s analysis, no signup. Also exposes a [remote MCP server](https://www.analook.com/docs/mcp.html) so you can run competitor analysis from inside Claude Desktop or Cursor.
+**[AnyRival](https://www.anyrival.com/)** — *Free*
+One-click competitor teardown: Wayback history, traffic estimate, keyword overlap, pricing snapshot, AI-generated growth playbook. Lighter than Crayon/Klue for early-stage startups — 60s analysis, no signup. Also exposes a [remote MCP server](https://www.anyrival.com/docs/mcp.html) so you can run competitor analysis from inside Claude Desktop or Cursor.
 
 ---
 
@@ -168,7 +168,7 @@ Only after you have a validated channel. Pay for tools that automate what's alre
     {
       "@type": "Question",
       "name": "What are the best free growth tools for SaaS in 2026?",
-      "acceptedAnswer": {"@type": "Answer", "text": "The highest-ROI free SaaS growth tools in 2026: (1) Toolify Social Listening for cross-platform brand monitoring, (2) Google Search Console for SEO insights, (3) Plausible or Umami for privacy-friendly analytics, (4) Resend free tier for transactional email, (5) Analook for competitor analysis (free 3 reports/month), (6) Cal.com for booking, (7) Loops for marketing automation. Pick at most 2-3 to start — tool diversity beyond that is procrastination, not productivity."}
+      "acceptedAnswer": {"@type": "Answer", "text": "The highest-ROI free SaaS growth tools in 2026: (1) Toolify Social Listening for cross-platform brand monitoring, (2) Google Search Console for SEO insights, (3) Plausible or Umami for privacy-friendly analytics, (4) Resend free tier for transactional email, (5) AnyRival for competitor analysis (free 3 reports/month), (6) Cal.com for booking, (7) Loops for marketing automation. Pick at most 2-3 to start — tool diversity beyond that is procrastination, not productivity."}
     },
     {
       "@type": "Question",
@@ -178,12 +178,12 @@ Only after you have a validated channel. Pay for tools that automate what's alre
     {
       "@type": "Question",
       "name": "What is competitive intelligence software for SaaS?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Competitive intelligence (CI) software helps SaaS teams systematically monitor competitor pricing, positioning, traffic, social presence, and product changes. The category splits into enterprise tools (Crayon, Klue — $500-2000/mo, full sales-enablement workflows) and self-serve tools (Analook, Visualping — $0-29/mo, focused on automated teardowns). Early-stage SaaS founders typically need the self-serve tier for the first 18 months."}
+      "acceptedAnswer": {"@type": "Answer", "text": "Competitive intelligence (CI) software helps SaaS teams systematically monitor competitor pricing, positioning, traffic, social presence, and product changes. The category splits into enterprise tools (Crayon, Klue — $500-2000/mo, full sales-enablement workflows) and self-serve tools (AnyRival, Visualping — $0-29/mo, focused on automated teardowns). Early-stage SaaS founders typically need the self-serve tier for the first 18 months."}
     },
     {
       "@type": "Question",
-      "name": "What's the difference between Analook and SimilarWeb?",
-      "acceptedAnswer": {"@type": "Answer", "text": "SimilarWeb costs $125+/month and focuses on traffic estimates for established sites. Analook is free for 3 reports/month and combines Wayback Machine history, SEO/traffic estimates (via DataForSEO), social presence, Product Hunt launches, GitHub stars, and AI-generated growth playbooks — designed for SaaS founders doing weekly competitor research without an enterprise budget. Analook also exposes its tools via Model Context Protocol so they run inside Claude Desktop or Cursor."}
+      "name": "What's the difference between AnyRival and SimilarWeb?",
+      "acceptedAnswer": {"@type": "Answer", "text": "SimilarWeb costs $125+/month and focuses on traffic estimates for established sites. AnyRival is free for 3 reports/month and combines Wayback Machine history, SEO/traffic estimates (via DataForSEO), social presence, Product Hunt launches, GitHub stars, and AI-generated growth playbooks — designed for SaaS founders doing weekly competitor research without an enterprise budget. AnyRival also exposes its tools via Model Context Protocol so they run inside Claude Desktop or Cursor."}
     },
     {
       "@type": "Question",

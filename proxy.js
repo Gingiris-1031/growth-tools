@@ -26,7 +26,7 @@ const BOTS = [
   ["YouBot", "You.com", "search", /YouBot/i],
   ["DuckAssistBot", "DuckDuckGo", "user", /DuckAssistBot/i],
 ];
-// PostHog project key: public, send-only (same key as analook.com's client snippet).
+// PostHog project key: public, send-only (same key as anyrival.com's client snippet).
 const POSTHOG_KEY = "phc_o4tUJk8DoHpe8ztms2S6WcKwNkBsJtHmfzCWnb4VE6Zg";
 const SITE = "tools";
 

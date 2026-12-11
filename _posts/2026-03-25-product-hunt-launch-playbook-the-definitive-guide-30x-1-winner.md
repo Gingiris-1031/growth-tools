@@ -85,7 +85,7 @@ Product Hunt does not publish its ranking formula. Tactics below are project obs
 
 > **Related reading:** [Best social listening tools for startups](https://tools.gingiris.com/blog/2026/04/02/best-social-media-listening-tools-startups-2026/) — how to monitor brand mentions & competitor buzz across Reddit, Twitter, Hacker News without a $500/mo tool.
 
-> **Related tool:** [Analook](https://www.analook.com/?utm_source=cross&utm_medium=organic&utm_campaign=ecosystem) — pull a 60-second teardown of the 3-5 closest competitors *before* you finalize your PH tagline, so your positioning lands in the gap they missed.
+> **Related tool:** [AnyRival](https://www.anyrival.com/?utm_source=cross&utm_medium=organic&utm_campaign=ecosystem) — pull a 60-second teardown of the 3-5 closest competitors *before* you finalize your PH tagline, so your positioning lands in the gap they missed.
 
 ## My Track Record
 
