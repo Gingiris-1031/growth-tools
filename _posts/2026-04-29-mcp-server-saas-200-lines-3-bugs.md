@@ -174,7 +174,7 @@ That's still small. But it's not the "5-line hello world" the demos suggest.
 
 ---
 
-If you're building an MCP server for your own SaaS, [I'm happy to chat](https://gingiris.com/en) — I do open-source growth consulting and this is the kind of thing I think about full-time. The AnyRival MCP itself is on the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=analook) under `io.github.Gingiris/analook`.
+If you're building an MCP server for your own SaaS, [I'm happy to chat](https://gingiris.com/en) — I do open-source growth consulting and this is the kind of thing I think about full-time. The AnyRival MCP itself is on the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=analook) under `io.github.Gingiris-1031/analook`.
 
 *Written by [Iris](https://gingiris.com/en) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 *Last updated: April 2026*
