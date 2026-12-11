@@ -27,6 +27,7 @@
         window.dataLayer = window.dataLayer || [];
         function gtag(){ dataLayer.push(arguments); }
         gtag('js', new Date());
+        if (!/(^|\.)gingiris\.com$/.test(location.hostname)) window['ga-disable-G-QKPQFJD1FH'] = true;
         gtag('config', 'G-QKPQFJD1FH');
     </script>
     <script type="application/ld+json">
@@ -266,7 +267,7 @@
         </div>
     </section>
 
-    <section data-gg-cta data-tool="github_star_tracker" data-product="vhmkew" data-zh="开源项目从冷启动到 GitHub Trending 的完整打法"></section>
+    <section data-gg-cta data-tool="github_star_tracker" data-skill="github-star-growth" data-docs="《开源项目发布整合营销行动手册》《开源产品竞品分析框架指南》《开源产品商业化指南》" data-product="vhmkew" data-zh="开源项目从冷启动到 GitHub Trending 的完整打法"></section>
 
     <section class="sections" id="most-starred">
         <div class="section-label">Ranking</div>
@@ -489,6 +490,8 @@
         }
         document.getElementById('stBtn').addEventListener('click', track);
         document.getElementById('stRepo').addEventListener('keydown', function(e) { if (e.key === 'Enter') track(); });
+        var qRepo = parseRepo(new URLSearchParams(location.search).get('repo'));
+        if (qRepo) { document.getElementById('stRepo').value = qRepo; track(); }
         document.getElementById('rankRefresh').addEventListener('click', async function() {
             var b = this; b.textContent = 'Loading…';
             try {

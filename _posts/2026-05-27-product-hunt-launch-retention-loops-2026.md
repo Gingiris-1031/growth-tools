@@ -180,9 +180,9 @@ A Product Hunt launch becomes durable when it creates loops, not just noise. Act
 
 ## Related Reading
 
-- [Product Hunt Launch: 7 Funnel Fixes for 2026](https://tools.gingiris.com/blog/2026/05/23/product-hunt-launch-funnel-fixes-2026/)
-- [Product Hunt Launch: 7 Positioning Checks for 2026](https://tools.gingiris.com/blog/2026/05/22/product-hunt-launch-positioning-checks-2026/)
-- [GitHub Star Growth: 7 Distribution Loops That Compound in 2026](https://tools.gingiris.com/blog/2026/05/24/github-star-growth-distribution-loops-2026/)
+- [Product Hunt Launch: 7 Funnel Fixes for 2026](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/)
+- [Product Hunt Launch: 7 Positioning Checks for 2026](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/)
+- [GitHub Star Growth: 7 Distribution Loops That Compound in 2026](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [Growth Tools Home](https://tools.gingiris.com/)
 
 ---

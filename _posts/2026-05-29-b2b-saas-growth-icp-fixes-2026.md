@@ -192,7 +192,7 @@ B2B SaaS growth gets healthier when the team is brave enough to become more spec
 
 ## Related Reading
 
-- [B2B SaaS Growth: 7 Expansion Loops for 2026](https://tools.gingiris.com/blog/2026/05/25/b2b-saas-growth-expansion-loops-2026/)
-- [B2B SaaS Growth: 7 Retention and Expansion Loops for 2026](https://tools.gingiris.com/blog/2026/05/20/b2b-saas-growth-retention-expansion-loops-2026/)
+- [B2B SaaS Growth: 7 Expansion Loops for 2026](https://tools.gingiris.com/blog/2026/04/05/b2b-saas-growth-playbook-proven-strategies-2026/)
+- [B2B SaaS Growth: 7 Retention and Expansion Loops for 2026](https://tools.gingiris.com/blog/2026/04/05/b2b-saas-growth-playbook-proven-strategies-2026/)
 - [GitHub Star Growth: 7 README Fixes for 2026](https://tools.gingiris.com/blog/2026/05/28/github-star-growth-readme-fixes-2026/)
 - [Growth Tools Home](https://tools.gingiris.com/)

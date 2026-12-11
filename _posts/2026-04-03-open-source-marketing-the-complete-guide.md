@@ -1,5 +1,6 @@
 ---
 title: "Open Source Marketing: The Complete 2026 Guide"
+seo_title: "Open Source Marketing in 2026: Growth Strategy from 0 to 33K GitHub Stars"
 description: "How to market open source projects successfully. Complete SOP from 0 to 33K GitHub stars based on real AFFiNE experience. GitHub growth, KOL strategy, community building."
 date: 2026-04-03
 tags: [open-source-marketing, github-growth, community-building, growth-tools]

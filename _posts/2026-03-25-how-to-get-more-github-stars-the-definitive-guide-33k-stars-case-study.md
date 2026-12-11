@@ -174,10 +174,10 @@ One thing worth knowing: Reddit gives your posts significantly more reach if you
 
 ### Hacker News: high ceiling, low control
 
-HN is unpredictable. A front-page Show HN can drive 500–2,000 stars in 24 hours. But you can't engineer it — you can only position well and get lucky with timing.
+HN is unpredictable. A front-page Show HN can bring a burst of stars, but you can't engineer it, and HN forbids asking anyone to upvote or comment. You can only make the project easy to try and explain it well.
 
 What you can control:
-- Write a technical, honest headline. "Show HN: AFFiNE — An open-source Notion alternative with local-first storage" outperforms "Show HN: We built the best productivity app" every time
+- Write a technical, honest headline. "Show HN: An open-source Notion alternative with local-first storage" tells readers what they can try; "Show HN: We built the best productivity app" tells them nothing
 - Be in the comments from the first minute. HN rewards engagement
 - Don't launch on a Monday or Friday. Tuesday–Thursday gets the highest eyeballs
 
@@ -389,7 +389,7 @@ What I'd tell myself at the beginning: the launch is a sprint, but growth is a m
       "name": "How do you get more GitHub stars fast?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "To get GitHub stars quickly: (1) Post a Show HN on Hacker News — a front page placement can add 500-2,000 stars in 24 hours, (2) Submit to Product Hunt, (3) Post to relevant subreddits like r/programming and r/selfhosted, (4) Get featured on a popular 'Awesome' list, (5) Reach out to developers with large Twitter followings. AFFiNE gained 5,000 stars in a single week through coordinated multi-channel launches."
+        "text": "To get GitHub stars quickly: (1) Post a Show HN on Hacker News if people can try the project without signing up (never ask anyone to upvote), (2) Submit to Product Hunt, (3) Post to relevant subreddits like r/programming and r/selfhosted, (4) Get featured on a popular 'Awesome' list, (5) Reach out to developers with large Twitter followings. AFFiNE gained 5,000 stars in a single week through coordinated multi-channel launches."
       }
     },
     {

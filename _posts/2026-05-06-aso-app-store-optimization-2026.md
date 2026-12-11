@@ -229,8 +229,8 @@ ASO app store optimization still wins when it makes the right user feel, fast, t
 ## Related Reading
 
 - [App Store Optimization Guide](/blog/2026/04/12/app-store-optimization-guide/)
-- [ASO App Store Optimization: 9 Fixes for More Organic Installs](/blog/2026/04/23/aso-app-store-optimization-fixes/)
-- [B2B SaaS Growth: 8 Loops That Compound in 2026](/blog/2026/04/30/b2b-saas-growth-loops-2026/)
+- [ASO App Store Optimization: 9 Fixes for More Organic Installs](/blog/2026/04/12/app-store-optimization-guide/)
+- [B2B SaaS Growth: 8 Loops That Compound in 2026](/blog/2026/04/05/b2b-saas-growth-playbook-proven-strategies-2026/)
 - [Growth Tools Home](/)
 
 ---

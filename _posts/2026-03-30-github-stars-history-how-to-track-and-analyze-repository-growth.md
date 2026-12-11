@@ -13,7 +13,7 @@ faq:
   - q: "What is a good GitHub star growth rate?"
     a: "Benchmarks: Newly launched (week 1) — 100+ stars is a successful launch, 500+ is exceptional. Growing project (months 1-6) — 500-1,000 stars/month is strong. Viral moment (HN front page) — 1,000-5,000 stars in 24-48 hours. AFFiNE hit 1,000 stars in 72 hours and 6,000 in 7 days, which represents an unusually fast cold start. Consistent monthly growth matters more than absolute numbers."
   - q: "What causes sudden spikes in GitHub stars?"
-    a: "Common causes of star spikes: Hacker News front page (Show HN) — 500-3,000 stars in 24 hours. Reddit viral post in a large dev subreddit — 200-1,000 stars. Product Hunt top 5 finish — 200-600 stars. GitHub Trending placement — 100-300 stars/day for 3-7 days. Influential newsletter or tweet — 100-500 stars. Understanding which event caused each spike lets you engineer future ones deliberately."
+    a: "Common causes of star spikes: a Hacker News front-page post, a popular Reddit thread, a Product Hunt launch, a GitHub Trending placement, or a mention in a newsletter or by an influential developer. The size varies too much to give a reliable range: in our analysis of 46,284 Show HN posts from 2026, only 1.6% reached 100 points. Match each spike to its referrer in GitHub Insights → Traffic (kept for 14 days) to see which events actually worked for your project."
   - q: "Why do GitHub repos lose stars?"
     a: "Repos rarely actually lose stars (unstarring is uncommon). Apparent stagnation happens when: star velocity slows as launch momentum fades, the project appears abandoned (no recent commits), a competitor launches with better positioning, or the tech becomes deprecated. Best defense: consistent commits, regular releases, and periodic relaunch moments that re-activate distribution."
 ---
@@ -33,9 +33,9 @@ Here's how to read your own star history — and what to do with it.
 | Metric | Value | Source |
 |---|---|---|
 | GitHub star history tools tested (2026) | 5 free + 4 paid | This post |
-| AFFiNE star count milestone (2024) | 33,000+ | This post |
-| AFFiNE star count milestone (2026) | 33,000 | gingiris.tools |
-| AFFiNE Day 5 on GitHub Trending: stars gained | 1,100+ in 24h | Real launch data |
+| AFFiNE stars when Iris left (Apr 2024) | about 33,000 | Iris Wei |
+| AFFiNE stars today (9 Dec 2026) | 82,651 | GitHub API |
+| AFFiNE GitHub Trending appearances in 2022 | 28 | AFFiNE press release, Oct 2023 |
 | Median time-to-first-100-stars (active OSS) | 5 days | n=20 sample |
 | Median time-to-first-1000-stars (active OSS) | 31 days | n=20 sample |
 | GitHub Trending duration (typical) | 24-72 hours per appearance | This post |
@@ -118,19 +118,21 @@ The new baseline is what matters most. A spike that doesn't raise the baseline m
 
 ## AFFiNE Star History: The Real Data
 
-Here's what our star history actually looked like:
+These are the milestones we can source. We don't publish a per-day curve or a per-channel split because we don't have reliable data for them.
 
-| Period | Stars | What Drove It |
-|--------|-------|--------------|
-| Day 1–3 (Aug 2022) | 0 → 1,000 | Reddit (r/selfhosted, r/opensource) + HN |
-| Day 5 | ~4,000 | GitHub Trending #1 All Languages |
-| Week 1 | 6,000 | Trending compounding + Product Hunt |
-| Week 2–4 | ~100/day baseline | Community engagement, follow-up content |
-| Month 2–6 | Steady 50–150/day | SEO content, awesome-list additions, PH relaunches |
-| Month 12 | 25,000 | Multiple HN posts, 28 Trending appearances |
-| Apr 2024 (when I left) | 33,000 | Sustained organic + content flywheel |
+| Period | Stars | Source |
+|--------|-------|--------|
+| 72 hours after the open-source launch (Aug 2022) | 1,000 | Iris Wei |
+| 7 days | 6,000 | Iris Wei |
+| 43 days | 10,000 | Iris Wei; AFFiNE press release, Oct 2023 |
+| 2022 | 28 GitHub Trending appearances | AFFiNE press release, Oct 2023 |
+| Oct 2023 | 20,000+ | AFFiNE press release, Oct 2023 |
+| Late 2023 | about 30,000 (close to 1M downloads) | Iris Wei |
+| Apr 2024 (when I left) | about 33,000 | Iris Wei |
 
-**The key pattern:** Each Trending appearance raised our baseline by 10–20 stars/day. After 28 appearances over 5 months, our baseline was nearly self-sustaining.
+Reddit was the one channel we tracked closely: at least 2,000 stars cumulative, mostly from r/selfhosted and r/PKM.
+
+**The lesson:** keep your own weekly export of star counts and GitHub traffic referrers. GitHub only keeps 14 days of referrer data, and once it's gone you can't rebuild a per-channel history.
 
 ---
 
@@ -194,7 +196,7 @@ Before adopting an open source project:
 | 📖 | [10 Proven Star Growth Tactics](https://tools.gingiris.com/blog/2026/03/27/github-star-growth-10-proven-tactics-that-got-us-33k-stars/) |
 | 📖 | [GitHub README Best Practices](https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/) |
 | 📖 | [I Led AFFiNE from 0 to 33K Stars](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
-| 📖 | [AFFiNE GitHub Stars: Day-by-Day Timeline](https://tools.gingiris.com/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) |
+| 📖 | [AFFiNE GitHub Stars: Verified Timeline](https://tools.gingiris.com/blog/2026/04/29/affine-github-stars-timeline-day-by-day/) |
 | 📖 | [9 GitHub Star Growth Levers (2026)](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/) |
 
 *More tools → [Growth Tools Directory](https://tools.gingiris.com/)*

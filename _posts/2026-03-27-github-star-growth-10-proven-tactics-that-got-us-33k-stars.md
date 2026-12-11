@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "AFFiNE GitHub Stars: How We Grew to 33,000+ (10 Tactics with Real Data, 2026)"
+title: "How to Get More GitHub Stars: 10 Tactics That Took AFFiNE to 33K (2026)"
 date: 2026-03-27
 canonical_url: https://tools.gingiris.com/blog/2026/03/27/github-star-growth-10-proven-tactics-that-got-us-33k-stars/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
-description: "AFFiNE went from 0 to 33,000+ GitHub stars in under 2 years. Here are the 10 tactics that worked, with real day-by-day numbers from 2024-2026."
+description: "AFFiNE went from 0 to about 33,000 GitHub stars during my 18 months there. The 10 tactics that worked, sourced milestones, and a straight answer on Reddit vs Hacker News."
+last_modified_at: 2026-12-11
 faq:
+  - q: "Reddit or Hacker News: which brings more GitHub stars?"
+    a: "For AFFiNE, Reddit is the channel we can measure: at least 2,000 GitHub stars cumulative, mostly from r/selfhosted and r/PKM. We have no reliable star count for Hacker News, so we do not claim either one wins in general. Show HN gives one short, intense spike if the post reaches the front page; Reddit gives repeated exposure in niche subreddits where you are already an active member. Post both inside the same 48-hour launch window."
   - q: "How do you get GitHub stars fast?"
     a: "The fastest legitimate path: concentrate all your distribution channels — Reddit, Hacker News, Product Hunt, Twitter — into a 48-hour window. The velocity spike is what triggers GitHub Trending, and Trending compounds everything. AFFiNE hit 6,000 stars in week one by concentrating all channels simultaneously. Without that concentration, the same posts would have driven a fraction of the results."
   - q: "Do GitHub stars affect search ranking?"
@@ -28,17 +31,36 @@ Here are the 10 tactics, in the order we figured them out.
 |--------|------|
 | Stars in week 1 | 6,000 |
 | Stars in 43 days | 10,000 |
-| GitHub Trending appearances | 28× in 5 months |
-| Reddit impressions (open source launch) | 80–100K |
-| Reddit star conversion rate | 5–8% |
+| GitHub Trending appearances | 28× in 2022 |
 | Stars from Reddit (cumulative) | 2,000+ |
+| Stars when I left (Apr 2024) | about 33,000 |
 
 ---
 
 
 > 📌 **AFFiNE deep dives**:
 > - [AFFiNE GitHub Stars Timeline: Day-by-Day](https://tools.gingiris.com/blog/2026/04/29/affine-github-stars-timeline-day-by-day/)
-> - [How AFFiNE Hit GitHub Trending 28 Times](https://tools.gingiris.com/blog/2026/05/01/affine-github-trending-playbook/)
+> - [How AFFiNE Hit GitHub Trending 28 Times](https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/)
+
+## Reddit or Hacker News: Which Brings More GitHub Stars?
+
+> **Direct answer:** For AFFiNE, Reddit is the channel we can actually measure: **at least 2,000 GitHub stars cumulative**, mostly from r/selfhosted and r/PKM. We never tracked a reliable star count for Hacker News, so we won't claim HN beat Reddit or the other way round. Use both, inside the same 48-hour window, because the combined spike is what gets a repo onto GitHub Trending.
+
+| | Reddit | Hacker News (Show HN) |
+|---|---|---|
+| What AFFiNE can source | 2,000+ stars cumulative | No reliable star count |
+| Shape of the traffic | Repeated, smaller waves across niche subreddits | One short spike if the post reaches the front page |
+| What gets you removed | Posting as a stranger with a product link | A sign-up wall or a landing page with nothing to try ([Show HN rules](https://news.ycombinator.com/showhn.html)) |
+| What earns stars | Being an active member first; writing like a peer, not a vendor | A working product, technical depth, and answering every comment yourself |
+| Best fit | Self-hosted, productivity and niche-community tools | Developer tools people can run in minutes |
+
+How to decide for your own launch:
+
+- **Pick the subreddits where your users already hang out**, and earn karma there weeks before launch. A generic r/programming post rarely works.
+- **Post Show HN only when someone can try the product in two minutes.** HN readers judge the repo and the README, not the pitch.
+- **Measure it yourself.** Add a `?ref=reddit` / `?ref=hn` parameter to the links you post and compare star-history jumps against post times, using the free [GitHub Star Tracker](https://tools.gingiris.com/tools/github-star-tracker/).
+
+---
 
 ## The Real Story: 6,000 Stars in 7 Days
 
@@ -54,7 +76,7 @@ This is the single highest-leverage tactic. Not Reddit. Not HN. Not Product Hunt
 
 Here's why it matters: GitHub's Trending algorithm responds to velocity. A coordinated multi-channel push that drives 200+ stars in 24 hours will trigger Trending in your language category. Once you're on Trending, organic discovery does your marketing for you — thousands of developers browse Trending daily.
 
-**What we did:** Day 1 was Reddit + Hacker News. Day 2 was Product Hunt + Twitter. By day five, we were #1 on GitHub Trending All Languages. We appeared on Trending 28 times between August and December 2022.
+**What we did:** Day 1 was Reddit + Hacker News. Day 2 was Product Hunt + Twitter. The combined spike got us onto GitHub Trending, and AFFiNE appeared on Trending 28 times in 2022.
 
 The counterfactual: if we'd spread those same posts across two weeks, we'd have driven maybe 20% of the stars with no Trending appearances.
 
@@ -70,13 +92,13 @@ We were fundraising. Investors run scripts on GitHub data — they check velocit
 
 We needed the data to be clean.
 
-**Result:** First-week star geography was ~19% China, ~20% US, 10–15% Europe. A genuine global spread that held up in diligence. When we finally let the team post in Chinese on day eight, it layered on top of an already credible baseline.
+**Result:** First-week stars came from many countries rather than one, which held up in diligence. When we finally let the team post in Chinese on day eight, it layered on top of an already credible baseline.
 
 ---
 
 ## 3. Reddit: 2,000+ Stars, But Only With Community Credibility
 
-Reddit was our biggest single distribution channel — at least 2,000 stars cumulative in the first month, from subreddits including r/selfhosted, r/opensource, r/programming, and r/PKMS.
+Reddit was our biggest single distribution channel — at least 2,000 stars cumulative, mostly from r/selfhosted and r/PKM.
 
 But Reddit doesn't work if you show up as a stranger with a product link. You get downvoted or banned.
 
@@ -86,7 +108,7 @@ But Reddit doesn't work if you show up as a stranger with a product link. You ge
 - When you post, write like you're explaining something to a colleague, not pitching to a customer
 - Search the subreddit first — if you can find similar posts that weren't removed, you've found a format that works
 
-One thing I track: during the open source launch, Reddit gave us 80–100K impressions with 5–8% star conversion. During a Product Hunt launch of the same product, Reddit gave 30–40K impressions with ~1% upvote conversion. The open source audience is significantly warmer to genuine developer tools.
+The open source audience on Reddit is much warmer to a genuine developer tool than to a product launch post.
 
 ---
 
@@ -110,7 +132,7 @@ The star CTA sounds small. It's not. Developers who are already interested often
 
 GitHub Trending is a multiplier, not a growth channel you can target directly. You can't just decide to be on Trending — you have to earn the velocity that triggers it.
 
-Once you're there, the compounding is significant. Each Trending appearance gives you a slightly higher baseline of daily stars, from which the next spike can push you back onto Trending. This is how we appeared 28 times in five months.
+Once you're there, the compounding is significant. Each Trending appearance gives you a slightly higher baseline of daily stars, from which the next spike can push you back onto Trending. This is how we appeared 28 times in 2022.
 
 **Practical targets by category:**
 - All Languages Trending: requires ~100+ stars/day sustained
@@ -143,15 +165,15 @@ Awesome-* repositories are curated GitHub lists (awesome-python, awesome-react, 
 - Opened an issue before submitting a PR — signals respect for maintainers
 - Started with smaller, niche lists before targeting high-traffic ones
 
-One pattern we noticed: Chinese awesome-lists had a significantly higher acceptance rate (~75%) compared to English-language lists. Start there to build your track record before targeting the large, competitive lists.
+Smaller, niche lists are easier to get into. Start there to build your track record before targeting the large, competitive lists.
 
 ---
 
-## 8. Product Hunt for OSS: 200–600 Stars per Launch
+## 8. Product Hunt for OSS: Modest but Repeatable
 
-A strong Product Hunt launch drives 200–600 GitHub stars. That's modest — but repeatable.
+A Product Hunt launch brings fewer stars than Reddit or Trending, but you can repeat it.
 
-We launched on PH 30+ times over 18 months. The compounding effect: each launch reaches a new audience that hasn't seen us before, and each badge ("Product of the Day") on our README increases conversion from cold visitors.
+AFFiNE shipped many releases over 18 months, and the major ones became their own Product Hunt launches. The compounding effect: each launch reaches a new audience that hasn't seen us before, and each badge ("Product of the Day") on our README increases conversion from cold visitors.
 
 PH stars are also high-quality stars — they come from developers and early adopters who are actively looking for tools. The follow-rate and engagement from PH stars is higher than average.
 
@@ -190,15 +212,16 @@ The compound effect: well-maintained repos attract contributors, and contributor
 
 ## The Full Timeline
 
-| Time | Stars | What Drove It |
-|------|-------|---------------|
-| Day 1 | 0 → 1,000 | Reddit + HN coordinated launch |
-| Day 5 | ~4,000 | GitHub Trending #1 All Languages |
-| Week 1 | 6,000 | Trending compounding + Product Hunt |
-| Week 2–4 | Settling to ~100/day baseline | Community engagement, follow-up content |
-| Month 2–6 | Steady growth | SEO content, awesome lists, PH relaunches |
-| Month 12 | 25,000 | HN front page, multiple Trending appearances |
-| Month 18 | 33,000 | Sustained organic + content compounding |
+| Time | Stars |
+|------|-------|
+| 72 hours | 1,000 |
+| 7 days | 6,000 |
+| 43 days | 10,000 |
+| Oct 2023 | 20,000+ |
+| Late 2023 | about 30,000 |
+| Month 18 (Apr 2024, when I left) | about 33,000 |
+
+These are the milestones we can source. We don't have a reliable per-channel split for each period, so we don't show one. Full sources: [AFFiNE GitHub stars timeline]({{ "/blog/2026/04/29/affine-github-stars-timeline-day-by-day/" | relative_url }}).
 
 ---
 
@@ -239,7 +262,7 @@ The compound effect: well-maintained repos attract contributors, and contributor
 
 This article is part of the **[How to Get More GitHub Stars: The Definitive Guide](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)** series. Other guides in the cluster:
 
-- [GitHub Star Growth Tactics](/blog/2026/04/14/github-stars-growth-guide/)
+- [GitHub Star Growth Tactics](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [GitHub README Best Practices](/blog/2026/04/02/github-readme-template-guide/)
 - [Developer Community Directory](/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/)
 

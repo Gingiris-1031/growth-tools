@@ -450,8 +450,10 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      if (!/(^|\.)gingiris\.com$/.test(location.hostname)) window['ga-disable-G-QKPQFJD1FH'] = true;
       gtag('config', 'G-QKPQFJD1FH');
     </script>
+    <script src="{{ site.baseurl }}/assets/js/gg-src.js" defer></script>
 <link rel="stylesheet" href="/assets/css/brand-vis.css">
 </head>
 <body>

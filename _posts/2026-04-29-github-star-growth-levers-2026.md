@@ -223,8 +223,8 @@ GitHub star growth is usually a systems problem. Clear positioning, wave-based l
 ## Related Reading
 
 - [How I Led AFFiNE from 0 to 33K GitHub Stars — Open Source Growth Playbooks](/blog/2026/03/07/i-led-affine-from-0-to-60k-github-stars-here-are-my-open-source-growth-playbooks/) — the master case study these levers came from
-- [How to Track GitHub Stars History and Analyze Growth](/blog/2026/04/14/github-stars-growth-guide/)
-- [Product Hunt Launch: 10 Moves That Still Win in 2026](/blog/2026/04/24/product-hunt-launch-2026/)
+- [How to Track GitHub Stars History and Analyze Growth](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
+- [Product Hunt Launch: 10 Moves That Still Win in 2026](/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/)
 - [B2B SaaS Growth Strategy: PLG vs SLG in 2026](/blog/2026/04/11/b2b-saas-growth-strategy-plg-vs-slg-2026/)
 - [Best Social Media Listening Tools for Startups (2026)](/blog/2026/04/02/best-social-media-listening-tools-startups-2026/) — catch repo mentions in real time so you can reply to early adopters
 - [AFFiNE GitHub Stars: Day-by-Day Timeline](/blog/2026/04/29/affine-github-stars-timeline-day-by-day/) — see how these levers played out week by week
@@ -257,7 +257,7 @@ I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 33K GitHub
 
 This article is part of the **[How to Get More GitHub Stars: The Definitive Guide](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)** series. Other guides in the cluster:
 
-- [GitHub Star Growth Tactics](/blog/2026/04/14/github-stars-growth-guide/)
+- [GitHub Star Growth Tactics](/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [GitHub README Best Practices](/blog/2026/04/02/github-readme-template-guide/)
 - [Developer Community Directory](/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/)
 

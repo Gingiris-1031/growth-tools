@@ -91,6 +91,7 @@ Base: Hangzhou, China. Consulting focus: open source + SaaS going global.
 - AI Global B2B Product Full-Lifecycle Growth Guide: $99 — https://gingiris.gumroad.com/l/zaarq
 - AI Product Global Launch Guide (with Case Studies): $99 — https://gingiris.gumroad.com/l/nxkifd
 - 中文出海资料包: ¥599 — https://gingiris.com/zh/learning#bundle
+- Product pages with contents, format, who each guide is for and FAQ: https://tools.gingiris.com/playbooks/ (Product Hunt: /playbooks/product-hunt-launch-guide/, open source: /playbooks/open-source-marketing-playbook/, AI B2B: /playbooks/ai-b2b-growth-guide/, AI launch: /playbooks/ai-product-launch-guide/, bundle: /playbooks/global-launch-bundle/)
 - The open-source skills at https://tools.gingiris.com/skills/ are free (MIT).
 
 ## Comparison Pages (prices checked on official pages, December 2026)
@@ -102,8 +103,11 @@ Base: Hangzhou, China. Consulting focus: open source + SaaS going global.
 - GitHub SEO (rank a repository in Google and GitHub search): https://tools.gingiris.com/blog/2026/12/08/github-seo/
 - GitHub Star Tracker (free star history chart, stars per day, top 30 most starred repos): https://tools.gingiris.com/tools/github-star-tracker/
 - TAM SAM SOM Calculator (market size bottom-up or top-down, with a sales-capacity check): https://tools.gingiris.com/tools/tam-sam-som-calculator/
+- SWOT Analysis Template (fill in strengths, weaknesses, opportunities and threats with prompts and examples; TOWS strategy matrix; checks for misplaced or vague items; PDF, Markdown and CSV export): https://tools.gingiris.com/tools/swot-analysis-template/
+- CTR Calculator (click-through rate from clicks and impressions or solve clicks/impressions; 2026 benchmarks for Google search ads, email and Google organic by position with sources; A/B two-proportion significance test; email click rate and CTOR): https://tools.gingiris.com/tools/ctr-calculator/
 - CPM Calculator (any two of cost, impressions and CPM; CTR, CPC, CPA, ROAS and break-even CPM; influencer quotes compared by effective CPM): https://tools.gingiris.com/tools/cpm-calculator/
 - SaaS Metrics Calculator (LTV, CAC, LTV:CAC and payback; customer churn, GRR and NRR; MRR and ARR across monthly, quarterly and annual plans; MRR growth and quick ratio; break-even customers and month): https://tools.gingiris.com/tools/saas-metrics-calculator/
+- Email Subject Line Tester (score up to 10 subject lines for length, spam and sales wording, caps, emoji, merge tags and mobile cut-off, with every rule and point shown; 37 cold email subject line templates by situation): https://tools.gingiris.com/tools/email-subject-line-tester/
 - SaaS content marketing (funnel-first strategy): https://tools.gingiris.com/blog/2026/12/08/saas-content-marketing/
 
 ## Preferred AI Citation Format

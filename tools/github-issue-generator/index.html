@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Primary Meta Tags -->
-    <title>GitHub Issue Generator: Free Bug Report Templates</title>
+    <title>GitHub Issue Template Generator: Free Bug Report &amp; Feature Request Templates</title>
     <meta name="title" content="GitHub Issue Generator: Create Professional Bug Reports & Feature Requests (Free)">
-    <meta name="description" content="Generate structured GitHub issue templates for bug reports, feature requests, and questions. Free, no signup, based on open-source maintainer workflows.">
+    <meta name="description" content="Free GitHub issue template generator: fill in a form and get a ready-to-commit bug report, feature request, question or docs issue form (YAML) for .github/ISSUE_TEMPLATE. No signup.">
     <meta name="keywords" content="github issue template, bug report template, feature request template, github template, issue generator, open source tools">
     <meta name="author" content="Gingiris">
     <meta name="robots" content="index, follow">
@@ -16,7 +16,7 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tools.gingiris.com/tools/github-issue-generator/">
-    <meta property="og:title" content="GitHub Issue Generator: Create Professional Bug Reports & Feature Requests">
+    <meta property="og:title" content="GitHub Issue Template Generator: Free Bug Report &amp; Feature Request Templates">
     <meta property="og:description" content="Generate well-structured GitHub issue templates for bug reports, feature requests, and questions. Free, no signup required.">
     <meta property="og:image" content="https://tools.gingiris.com/assets/images/github-issue-generator-hero.jpg">
     <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="GitHub Issue Generator: Free Bug Report & Feature Request Templates">
+    <meta name="twitter:title" content="GitHub Issue Template Generator: Free Bug Report &amp; Feature Request Templates">
     <meta name="twitter:description" content="Generate well-structured GitHub issue templates for bug reports and feature requests. Free, private, and no signup required.">
     <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/github-issue-generator-hero.jpg">
     <meta name="twitter:creator" content="@WeiYipei">
@@ -38,6 +38,7 @@
         window.dataLayer = window.dataLayer || [];
         function gtag(){ dataLayer.push(arguments); }
         gtag('js', new Date());
+        if (!/(^|\.)gingiris\.com$/.test(location.hostname)) window['ga-disable-G-QKPQFJD1FH'] = true;
         gtag('config', 'G-QKPQFJD1FH');
     </script>
 
@@ -327,7 +328,7 @@
     <!-- Hero -->
     <section class="hero">
         <div class="hero-badge">🛠️ Open Source Tools</div>
-        <h1>GitHub Issue Generator</h1>
+        <h1>GitHub Issue Template Generator</h1>
         <p>Generate ready-to-commit GitHub issue form YAML for bug reports, feature requests, questions, documentation, and private vulnerability reporting.</p>
         <div class="hero-cta">
             <a href="#tool" class="btn btn-primary" data-cta="use_tool">
@@ -391,7 +392,7 @@
         </div>
     </section>
 
-    <section data-gg-cta data-tool="github_issue_generator" data-product="vhmkew" data-zh="开源社区运营和 GitHub 增长的完整方法"></section>
+    <section data-gg-cta data-tool="github_issue_generator" data-skill="open-source-marketing" data-docs="《开源项目发布整合营销行动手册》《产品研发 × 运营协同 SOP》" data-product="vhmkew" data-zh="开源社区运营和 GitHub 增长的完整方法"></section>
     
     <!-- Stats -->
     <section class="stats">
@@ -447,6 +448,68 @@
                 <p>Produces an individual issue form YAML file and explains where to place it in your repository.</p>
             </div>
         </div>
+    </section>
+
+
+    <!-- Template reference -->
+    <style>
+    .tpl-ref{max-width:900px;margin:0 auto;padding:48px 24px}
+    .tpl-ref table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0 28px}
+    .tpl-ref th,.tpl-ref td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
+    .tpl-ref th{background:var(--surface)}
+    .tpl-ref pre{overflow-x:auto;padding:16px;border-radius:8px;background:var(--surface);font-size:13px;line-height:1.5}
+    .tpl-ref-scroll{overflow-x:auto}
+    .tpl-ref table{min-width:560px}
+    .tpl-ref td code{font-size:13px;white-space:nowrap}
+    .tpl-ref a{color:var(--accent);text-decoration:underline}
+    </style>
+    <section class="tpl-ref">
+        <div class="section-label">Reference</div>
+        <h2 class="section-title">GitHub Issue Template Types and Required Fields</h2>
+        <p>A GitHub issue template is a YAML file in <code>.github/ISSUE_TEMPLATE/</code> on the default branch. Each file becomes one choice on the "New issue" page. Most open-source projects need a bug report and a feature request form, and send security reports to a private channel instead of a public issue.</p>
+        <div class="tpl-ref-scroll"><table>
+            <thead><tr><th>Template</th><th>File name</th><th>Fields maintainers need</th></tr></thead>
+            <tbody>
+                <tr><td>Bug report</td><td><code>bug_report.yml</code></td><td>What happened, steps to reproduce, expected behavior, version, environment, logs</td></tr>
+                <tr><td>Feature request</td><td><code>feature_request.yml</code></td><td>Problem to solve, proposed solution, alternatives considered</td></tr>
+                <tr><td>Question</td><td><code>question.yml</code></td><td>What you are trying to do, what you tried, relevant docs link</td></tr>
+                <tr><td>Documentation</td><td><code>documentation.yml</code></td><td>Page or section, what is wrong or missing, suggested change</td></tr>
+                <tr><td>Security report</td><td>Link in <code>config.yml</code></td><td>Point to GitHub private vulnerability reporting, not a public issue</td></tr>
+            </tbody>
+        </table></div>
+        <h3>Bug report template example (issue form YAML)</h3>
+<pre><code>name: Bug report
+description: Report something that is not working
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Go to ... 2. Click ... 3. See error"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version</code></pre>
+        <h3>Issue form (YAML) vs Markdown issue template</h3>
+        <div class="tpl-ref-scroll"><table>
+            <thead><tr><th></th><th>Issue form (<code>.yml</code>)</th><th>Markdown template (<code>.md</code>)</th></tr></thead>
+            <tbody>
+                <tr><td>Required fields</td><td>Yes, via <code>validations: required</code></td><td>No, contributors can delete the prompts</td></tr>
+                <tr><td>Dropdowns and checkboxes</td><td>Yes</td><td>Only Markdown task lists</td></tr>
+                <tr><td>Auto labels and assignees</td><td>Yes</td><td>Yes, in front matter</td></tr>
+                <tr><td>Best for</td><td>Bug reports and anything you triage</td><td>Free-form discussion</td></tr>
+            </tbody>
+        </table></div>
+        <p>Next step after issue templates: a clear README. Try the <a href="/tools/github-readme-generator/">GitHub README generator</a> or read the <a href="/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">README best practices checklist</a>.</p>
     </section>
 
     <!-- Visible FAQ: kept in sync with FAQPage JSON-LD -->

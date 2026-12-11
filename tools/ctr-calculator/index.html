@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTR Calculator: Click-Through Rate Formula + 2026 Benchmarks</title>
+    <meta name="title" content="CTR Calculator: Click-Through Rate Formula + 2026 Benchmarks">
+    <meta name="description" content="Free CTR calculator: get click-through rate from clicks and impressions, or solve clicks and impressions from a target CTR. Compare with 2026 search ad, email and organic benchmarks, A/B test significance and email CTOR.">
+    <meta name="author" content="Gingiris">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tools.gingiris.com/tools/ctr-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tools.gingiris.com/tools/ctr-calculator/">
+    <meta property="og:title" content="CTR Calculator: Click-Through Rate Formula + 2026 Benchmarks">
+    <meta property="og:description" content="Calculate click-through rate, solve clicks or impressions, compare with 2026 benchmarks, test A/B significance and email CTOR. Free, no signup.">
+    <meta property="og:image" content="https://tools.gingiris.com/assets/images/blog-kol-marketing.jpg">
+    <meta property="og:site_name" content="Gingiris Growth Tools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CTR Calculator: Click-Through Rate Formula + 2026 Benchmarks">
+    <meta name="twitter:description" content="Calculate click-through rate, solve clicks or impressions, compare with 2026 benchmarks, test A/B significance and email CTOR. Free, no signup.">
+    <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/blog-kol-marketing.jpg">
+    <meta name="twitter:creator" content="@WeiYipei">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        if (!/(^|\.)gingiris\.com$/.test(location.hostname)) window['ga-disable-G-QKPQFJD1FH'] = true;
+        gtag('config', 'G-QKPQFJD1FH');
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CTR Calculator",
+  "description": "Calculate click-through rate, solve clicks or impressions from a target CTR, compare with 2026 benchmarks, test A/B significance and calculate email click rate and CTOR.",
+  "url": "https://tools.gingiris.com/tools/ctr-calculator/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Gingiris",
+    "url": "https://tools.gingiris.com/"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate CTR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide clicks by impressions and multiply by 100. 50 clicks from 2,000 impressions is 50 ÷ 2,000 × 100 = 2.5%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good click-through rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the channel. Google search ads averaged 6.64% across industries in LocaliQ's 2026 benchmarks, Mailchimp reports a 2.62% average email click rate, and a blended Google organic #1 result gets about 7.1% according to First Page Sage (September 2026). Compare with the same channel and with your own history."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does CTR mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CTR stands for click-through rate: the share of people who saw something (an ad, a search result, an email link, a video thumbnail) and clicked it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my CTR low in Google Search Console?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually because the page ranks below the top 3, the title does not match the query, or an AI answer and ads push the result down. Pages averaging position 10–20 often stay under 1%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many clicks do I need before trusting an A/B CTR test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no fixed number, but this calculator flags results with fewer than 20 total clicks or fewer than 5 clicks in a version as too small. Treat p < 0.05 as significant only after the test has run for full weeks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is email click rate the same as CTR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email click rate is unique clicks divided by delivered emails, which is the email version of CTR. Click-to-open rate (CTOR) divides clicks by opens instead, so it measures the content for people who opened."
+      }
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://tools.gingiris.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tools",
+      "item": "https://tools.gingiris.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "CTR Calculator",
+      "item": "https://tools.gingiris.com/tools/ctr-calculator/"
+    }
+  ]
+}
+    </script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #fff; --surface: #ffffff; --surface-hover: #fff;
+            --border: rgba(0,0,0,.16); --border-hover: rgba(0,0,0,.2);
+            --text: #000; --text-secondary: rgba(0,0,0,.66); --text-muted: rgba(0,0,0,.66);
+            --accent: #000; --accent-hover: #000;
+            --green-light: rgba(192,214,150,.32); --green-mid: #000;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06); --shadow-md: 0 4px 12px rgba(0,0,0,0.07);
+        }
+        [data-theme="dark"] {
+            --bg: #000; --surface: #000; --surface-hover: #000;
+            --border: rgba(255,255,255,.18); --border-hover: rgba(255,255,255,.18);
+            --text: #fff; --text-secondary: rgba(255,255,255,.62); --text-muted: rgba(255,255,255,.62);
+            --green-light: rgba(192,214,150,0.12);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --shadow-md: 0 4px 12px rgba(0,0,0,0.35);
+        }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; transition: background 0.2s, color 0.2s; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { color: var(--accent-hover); }
+
+        /* Header */
+        .header { background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 24px; height: 56px; position: sticky; top: 0; z-index: 100; transition: background 0.2s; }
+        [data-theme="dark"] .header { background: rgba(0,0,0,0.92); }
+        .header-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 100%; }
+        .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; flex-shrink: 0; }
+        .logo-img { height: 24px; width: auto; }
+        .logo-divider { width: 1px; height: 14px; background: var(--border-hover); }
+        .logo-sub { font-size: 13px; font-weight: 600; color: var(--text-secondary); }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); flex: 1; }
+        .breadcrumb a { color: var(--text-secondary); }
+        .breadcrumb a:hover { color: var(--text); }
+        .breadcrumb span { margin: 0 5px; color: var(--text-muted); }
+        .theme-toggle { width: 32px; height: 32px; border-radius: 7px; border: 1px solid var(--border); background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 15px; transition: background 0.15s; flex-shrink: 0; font-family: inherit; }
+        .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+
+        /* Hero */
+        .hero { max-width: 900px; margin: 0 auto; padding: 56px 24px 48px; text-align: center; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 24px; }
+        .hero h1 { font-size: 40px; font-weight: 800; margin-bottom: 16px; color: var(--text); line-height: 1.2; letter-spacing: -0.5px; }
+        [data-theme="dark"] .hero h1 { background: linear-gradient(135deg, rgba(192,214,150,.16), rgba(255,255,255,.12)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 18px; color: var(--text-secondary); max-width: 600px; margin: 0 auto 32px; }
+        .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+        /* Buttons */
+        .btn { padding: 11px 26px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; transition: all 0.18s; border: none; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+        .btn-primary { background: var(--accent); color: #fff; }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); color: #fff; }
+        .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+        .btn-secondary:hover { border-color: var(--accent); color: var(--text); }
+
+        /* Tool Preview */
+        .tool-preview { max-width: 900px; margin: 0 auto; padding: 0 24px 48px; }
+        .preview-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-md); }
+        .preview-header { background: var(--surface-hover); border-bottom: 1px solid var(--border); padding: 12px 16px; display: flex; align-items: center; gap: 8px; }
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot.red { background: #ff5f56; } .dot.yellow { background: #c0d696; } .dot.green { background: #c0d696; }
+        .preview-body { padding: 20px; }
+        .preview-body img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+
+        /* Stats */
+        .stats { max-width: 900px; margin: 0 auto; padding: 24px 24px 48px; }
+        .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px; text-align: center; box-shadow: var(--shadow-sm); }
+        .stat-num { font-size: 34px; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+        .stat-label { color: var(--text-secondary); font-size: 14px; }
+
+        /* Sections */
+        .features, .sections, .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+        .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+        .guide-answer { font-size: 16px; line-height: 1.7; margin-bottom: 20px; }
+        .guide-steps { padding-left: 22px; line-height: 1.7; margin-bottom: 28px; }
+        .guide-steps li { margin-bottom: 8px; }
+        .guide-sub { font-size: 19px; font-weight: 700; margin: 28px 0 12px; }
+        .sections p { line-height: 1.7; }
+        .faq-item { border: 1px solid var(--border, rgba(0,0,0,.16)); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+        .faq-item summary { cursor: pointer; font-weight: 600; }
+        .faq-item p { margin-top: 8px; }
+        .section-title { font-size: 26px; font-weight: 700; margin-bottom: 28px; letter-spacing: -0.2px; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+        .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; transition: border-color 0.15s; }
+        .feature-card:hover { border-color: var(--accent); }
+        .feature-icon { font-size: 28px; margin-bottom: 12px; }
+        .feature-card h3 { font-size: 16px; font-weight: 650; margin-bottom: 8px; color: var(--text); }
+        .feature-card p { color: var(--text-secondary); font-size: 14px; }
+
+        /* Section list items */
+        .section-list { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+        .section-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; display: flex; align-items: center; gap: 16px; transition: border-color 0.15s; }
+        .section-item:hover { border-color: var(--accent); }
+        .section-icon { font-size: 22px; }
+        .section-name { font-weight: 600; font-size: 15px; color: var(--text); }
+        .section-desc { font-size: 13px; color: var(--text-secondary); }
+
+        /* Related */
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 20px; }
+        .related-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: border-color 0.15s, transform 0.15s; display: block; color: var(--text); text-decoration: none; }
+        .related-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+        .related-card h4 { font-size: 15px; font-weight: 650; margin-bottom: 6px; color: var(--text); }
+        .related-card p { font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
+        .related-link { font-size: 13px; color: var(--accent); font-weight: 500; }
+
+        /* Footer */
+        .footer { border-top: 1px solid var(--border); padding: 20px 24px; text-align: center; color: var(--text-muted); font-size: 13px; }
+        .footer a { color: var(--text-secondary); font-weight: 500; text-decoration: none; }
+        .footer a:hover { color: var(--accent); }
+
+        /* Interactive tool */
+        .tool { max-width: 900px; margin: 0 auto; padding: 0 24px 8px; scroll-margin-top: 70px; }
+        .tool-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-md); padding: 28px; }
+        .tool-card h2 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+        .tool-card .tool-sub { color: var(--text-secondary); font-size: 14px; margin-bottom: 22px; }
+        .tool-form { display: grid; gap: 16px; }
+        .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+        .field input, .field select, .field textarea { width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font-family: inherit; font-size: 14px; transition: border-color 0.15s; }
+        .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+        .field textarea { resize: vertical; min-height: 64px; }
+        .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+        .checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+        .checks label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 500; cursor: pointer; }
+        .checks input { width: auto; }
+        .gen-btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 13px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 0.15s; }
+        .gen-btn:hover { background: var(--accent-hover); }
+        .output { margin-top: 26px; }
+        .output:empty { display: none; }
+        .output-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .output-bar .o-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); }
+        .output-actions { display: flex; gap: 8px; }
+        .copy-btn { background: transparent; border: 1px solid var(--border); border-radius: 6px; padding: 5px 13px; font-size: 12px; cursor: pointer; color: var(--text-secondary); font-family: inherit; transition: all 0.15s; }
+        .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .output pre { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 18px; overflow-x: auto; font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.6; color: var(--text); white-space: pre-wrap; word-break: break-word; max-height: 520px; overflow-y: auto; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 5px; line-height: 1.5; }
+        .field-hint code { background: var(--surface-hover); padding: 1px 5px; border-radius: 4px; font-size: 11px; }
+        .field-hint em { font-style: normal; color: var(--text-secondary); font-weight: 600; }
+        .tips { margin-top: 22px; }
+        .tips:empty { display: none; }
+        .tips-box { background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); border-radius: 10px; padding: 16px 18px; }
+        .tips-box h4 { font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+        .tips-box ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+        .tips-box li { font-size: 13px; color: var(--text-secondary); display: flex; gap: 8px; align-items: flex-start; }
+        .tips-box li .ic { flex-shrink: 0; }
+        @media (max-width: 600px) { .hero h1 { font-size: 28px; } .stats-grid { grid-template-columns: 1fr; } .field-row { grid-template-columns: 1fr; } }
+    </style>
+<link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
+    <style>
+        .cp-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 20px; border-bottom: 1px solid var(--border); }
+        .cp-tab { background: transparent; border: none; border-bottom: 2px solid transparent; padding: 10px 14px; font: inherit; font-size: 14px; font-weight: 600; color: var(--text-secondary); cursor: pointer; margin-bottom: -1px; }
+        .cp-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--text); }
+        .cp-tab:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+        .cp-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+        .cp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+        .cp-stat { border: 1px solid var(--border); border-radius: 10px; padding: 14px; text-align: center; }
+        .cp-stat b { display: block; font-size: 22px; word-break: break-word; }
+        .cp-stat span { font-size: 12px; color: var(--text-secondary); }
+        .cp-stat.solved { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
+        .cp-stat.muted b { color: var(--text-muted); font-weight: 500; }
+        .cp-notes { margin-top: 16px; padding-left: 20px; line-height: 1.6; font-size: 14px; }
+        .cp-notes li { margin-bottom: 6px; }
+        .cp-error { margin-top: 16px; font-size: 14px; color: #b42318; }
+        [data-theme="dark"] .cp-error { color: #ff8a80; }
+        .cp-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+        .cp-actions .gen-btn { flex: 1; min-width: 160px; }
+        .cp-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+        .cp-ghost:hover { border-color: var(--text); }
+        .cp-creators { display: grid; gap: 8px; }
+        .tool-form > * { min-width: 0; }
+        [role="tabpanel"][hidden] { display: none; }
+        .cp-crow { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 36px; gap: 8px; align-items: end; }
+        .cp-crow > div { min-width: 0; }
+        .cp-crow input { width: 100%; min-width: 0; padding: 10px 11px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 14px; }
+        .cp-crow input:focus { outline: none; border-color: var(--text); }
+        .cp-crow label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; }
+        .cp-crow .cp-x { height: 40px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--text-secondary); cursor: pointer; font-size: 18px; line-height: 1; }
+        .cp-crow .cp-x:hover { color: var(--text); border-color: var(--text); }
+        .cp-crow:not(:first-child) label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+        .cp-table-wrap { overflow-x: auto; margin-top: 4px; }
+        .cp-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 16px; }
+        .cp-table th, .cp-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; white-space: nowrap; }
+        .cp-table td.num, .cp-table th.num { text-align: right; }
+        .cp-guide th, .cp-guide td { white-space: normal; }
+        .cp-good { font-weight: 600; }
+        .field select { appearance: auto; }
+        @media (max-width: 600px) {
+            .cp-row3 { grid-template-columns: 1fr; }
+            .cp-crow { grid-template-columns: 1fr 1fr; border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+            .cp-crow .cp-name { grid-column: 1 / -1; }
+            .cp-crow:not(:first-child) label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+            .cp-crow .cp-x { grid-column: 2; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="https://tools.gingiris.com" class="logo">
+                <img src="/assets/images/brand/gingiris-logo-color.svg" onerror="this.onerror=null;this.style.display='none'" alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg" alt="" aria-hidden="true" class="logo-img vis-logo-dark">
+                <span class="logo-divider"></span>
+                <span class="logo-sub">Growth Tools</span>
+            </a>
+            <nav class="breadcrumb">
+                <a href="https://tools.gingiris.com">Home</a>
+                <span>›</span>
+                <a href="https://tools.gingiris.com/tools">Tools</a>
+                <span>›</span>
+                CTR Calculator
+            </nav>
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-badge">🎯 Free Calculator</div>
+        <h1>CTR Calculator</h1>
+        <p>Calculate click-through rate from clicks and impressions, or solve for clicks or impressions from a target CTR. Compare against 2026 benchmarks for search ads, email and Google organic rankings, test whether a CTR change is significant, and get email click rate and CTOR.</p>
+        <div class="hero-cta">
+            <a href="#tool" class="btn btn-primary">🎯 Calculate CTR</a>
+            <a href="#how-to" class="btn btn-secondary">📘 CTR Formula and Benchmarks</a>
+        </div>
+    </section>
+
+    <section class="tool" id="tool">
+        <div class="tool-card">
+            <div class="cp-tabs" role="tablist" aria-label="Calculator mode">
+                <button class="cp-tab" role="tab" id="tab-ctr" aria-controls="panel-ctr" aria-selected="true">CTR, clicks or impressions</button>
+                <button class="cp-tab" role="tab" id="tab-ab" aria-controls="panel-ab" aria-selected="false" tabindex="-1">Compare two CTRs (A/B)</button>
+                <button class="cp-tab" role="tab" id="tab-email" aria-controls="panel-email" aria-selected="false" tabindex="-1">Email click rate and CTOR</button>
+            </div>
+
+            <div class="tool-form" role="tabpanel" id="panel-ctr" aria-labelledby="tab-ctr">
+                <p class="tool-sub">Enter any two values. Leave the one you want to calculate empty.</p>
+                <div class="cp-row3">
+                    <div class="field"><label for="ctClicks">Clicks</label><input id="ctClicks" type="text" inputmode="decimal" value="120" autocomplete="off"></div>
+                    <div class="field"><label for="ctImp">Impressions</label><input id="ctImp" type="text" inputmode="decimal" value="8,000" autocomplete="off"></div>
+                    <div class="field"><label for="ctCtr">CTR (%)</label><input id="ctCtr" type="text" inputmode="decimal" placeholder="Leave empty to calculate" autocomplete="off"></div>
+                </div>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="ctBench">Compare with a benchmark</label>
+                        <select id="ctBench">
+                            <option value="">No benchmark</option>
+                            <option value="6.64" data-src="Google search ads, average across industries (LocaliQ, 2026)">Google search ads, all industries: 6.64%</option>
+                            <option value="2.62" data-src="Email click rate, all Mailchimp users">Email click rate, all industries: 2.62%</option>
+                            <option value="7.1" data-src="Google organic position 1, blended (First Page Sage, Sept 2026)">Google organic #1: 7.1%</option>
+                            <option value="3.0" data-src="Google organic position 2, blended (First Page Sage, Sept 2026)">Google organic #2: 3.0%</option>
+                            <option value="1.7" data-src="Google organic position 3, blended (First Page Sage, Sept 2026)">Google organic #3: 1.7%</option>
+                            <option value="0.7" data-src="Google organic position 5, blended (First Page Sage, Sept 2026)">Google organic #5: 0.7%</option>
+                            <option value="0.2" data-src="Google organic position 10, blended (First Page Sage, Sept 2026)">Google organic #10: 0.2%</option>
+                            <option value="5.2" data-src="First cited source in a Google AI answer (First Page Sage, Sept 2026)">Google AI answer, first citation: 5.2%</option>
+                            <option value="4.77" data-src="Google impressions to clicks for a whole domain, brand searches included (knowledge-management tool, Gingiris dashboard handbook)">Whole domain, Google impression → click (Gingiris client data): 4.77%</option>
+                            <option value="12.77" data-src="Site visit to Get started click (knowledge-management tool, Gingiris dashboard handbook)">Site visit → "Get started" click (Gingiris client data): 12.77%</option>
+                            <option value="10" data-src="Landing page click to signup, Gingiris minimum bar (30–40% is good)">Landing page → signup, Gingiris minimum: 10%</option>
+                            <option value="custom">My own target…</option>
+                        </select>
+                    </div>
+                    <div class="field" id="ctCustomWrap" hidden><label for="ctCustom">Target CTR (%)</label><input id="ctCustom" type="text" inputmode="decimal" placeholder="e.g. 4" autocomplete="off"></div>
+                </div>
+                <div class="cp-actions">
+                    <button class="gen-btn" id="ctBtn">🎯 Calculate</button>
+                    <button class="cp-ghost" id="ctClear" type="button">Clear</button>
+                </div>
+                <div id="ctOut" class="output" aria-live="polite"></div>
+            </div>
+
+            <div class="tool-form" role="tabpanel" id="panel-ab" aria-labelledby="tab-ab" hidden>
+                <p class="tool-sub">Compare two ads, titles, thumbnails or subject lines. Uses a two-sided two-proportion z-test.</p>
+                <div class="field-row">
+                    <div class="field"><label for="abAC">A: clicks</label><input id="abAC" type="text" inputmode="decimal" value="180" autocomplete="off"></div>
+                    <div class="field"><label for="abAN">A: impressions</label><input id="abAN" type="text" inputmode="decimal" value="12,000" autocomplete="off"></div>
+                </div>
+                <div class="field-row">
+                    <div class="field"><label for="abBC">B: clicks</label><input id="abBC" type="text" inputmode="decimal" value="240" autocomplete="off"></div>
+                    <div class="field"><label for="abBN">B: impressions</label><input id="abBN" type="text" inputmode="decimal" value="12,400" autocomplete="off"></div>
+                </div>
+                <div class="cp-actions"><button class="gen-btn" id="abBtn">⚖️ Compare</button></div>
+                <div id="abOut" class="output" aria-live="polite"></div>
+            </div>
+
+            <div class="tool-form" role="tabpanel" id="panel-email" aria-labelledby="tab-email" hidden>
+                <p class="tool-sub">Use unique counts from your email tool. Opens are optional.</p>
+                <div class="cp-row3">
+                    <div class="field"><label for="emDel">Delivered</label><input id="emDel" type="text" inputmode="decimal" value="5,000" autocomplete="off"></div>
+                    <div class="field"><label for="emOpen">Unique opens (optional)</label><input id="emOpen" type="text" inputmode="decimal" value="1,700" autocomplete="off"></div>
+                    <div class="field"><label for="emClick">Unique clicks</label><input id="emClick" type="text" inputmode="decimal" value="110" autocomplete="off"></div>
+                </div>
+                <div class="cp-actions"><button class="gen-btn" id="emBtn">✉️ Calculate</button></div>
+                <div id="emOut" class="output" aria-live="polite"></div>
+            </div>
+        </div>
+    </section>
+
+    <section data-gg-cta data-tool="ctr_calculator" data-skill="seo-geo" data-docs="《数据看板搭建手册》《KOL 运营指南 2026版》《AI 内容运营指南》" data-product="nxkifd" data-zh="投放、KOL 和发布页转化的完整打法"></section>
+
+    <section class="sections" id="how-to">
+        <div class="section-label">Guide</div>
+        <h2 class="section-title">CTR Formula and How to Calculate Click-Through Rate</h2>
+        <p class="guide-answer"><strong>CTR (click-through rate) = clicks ÷ impressions × 100. If an ad, search result or email link was shown 100 times and clicked 5 times, the CTR is 5%. The same formula rearranged gives clicks = impressions × CTR, and impressions needed = clicks ÷ CTR.</strong></p>
+        <div class="cp-table-wrap"><table class="cp-table cp-guide">
+            <thead><tr><th>You want</th><th>Formula</th><th>Example</th></tr></thead>
+            <tbody>
+                <tr><td>CTR</td><td>clicks ÷ impressions × 100</td><td>120 ÷ 8,000 × 100 = 1.5%</td></tr>
+                <tr><td>Clicks</td><td>impressions × CTR</td><td>200,000 × 1.5% = 3,000</td></tr>
+                <tr><td>Impressions needed</td><td>clicks ÷ CTR</td><td>1,000 ÷ 2% = 50,000</td></tr>
+                <tr><td>Email click rate</td><td>unique clicks ÷ delivered</td><td>110 ÷ 5,000 = 2.2%</td></tr>
+                <tr><td>Click-to-open rate (CTOR)</td><td>unique clicks ÷ unique opens</td><td>110 ÷ 1,700 = 6.5%</td></tr>
+            </tbody>
+        </table></div>
+
+        <h3 class="guide-sub">What is a good CTR? 2026 benchmarks</h3>
+        <p>A good CTR depends on where the click happens. Compare against the same channel and placement, then against your own last 4 weeks.</p>
+        <div class="cp-table-wrap"><table class="cp-table cp-guide">
+            <thead><tr><th>Channel</th><th>Benchmark</th><th>Source</th></tr></thead>
+            <tbody>
+                <tr><td>Google search ads, all industries</td><td>6.64% average; 5.56% (auto repair) to 12.75% (arts and entertainment)</td><td><a href="https://localiq.com/blog/search-advertising-benchmarks/" rel="nofollow noopener" target="_blank">LocaliQ search advertising benchmarks</a>, updated June 2026</td></tr>
+                <tr><td>Email click rate (clicks ÷ delivered)</td><td>2.62% across all users; 1.74% ecommerce; 3.27% non-profits</td><td><a href="https://mailchimp.com/resources/email-marketing-benchmarks/" rel="nofollow noopener" target="_blank">Mailchimp email marketing benchmarks</a></td></tr>
+                <tr><td>Google organic, position 1</td><td>7.1% blended; 22.6% when no AI answer shows; 3.6% under an AI answer</td><td><a href="https://firstpagesage.com/reports/google-click-through-rates-ctrs-by-ranking-position/" rel="nofollow noopener" target="_blank">First Page Sage CTR by position</a>, Sept 2026</td></tr>
+                <tr><td>Google AI answer, first cited source</td><td>5.2%</td><td>First Page Sage, Sept 2026</td></tr>
+            </tbody>
+        </table></div>
+
+        <h3 class="guide-sub">Google organic CTR by ranking position</h3>
+        <div class="cp-table-wrap"><table class="cp-table">
+            <thead><tr><th>Position</th><th class="num">With AI answer</th><th class="num">No AI answer</th><th class="num">Blended</th></tr></thead>
+            <tbody>
+                <tr><td>1</td><td class="num">3.6%</td><td class="num">22.6%</td><td class="num">7.1%</td></tr>
+                <tr><td>2</td><td class="num">1.4%</td><td class="num">10.2%</td><td class="num">3.0%</td></tr>
+                <tr><td>3</td><td class="num">0.8%</td><td class="num">5.8%</td><td class="num">1.7%</td></tr>
+                <tr><td>4</td><td class="num">0.5%</td><td class="num">3.7%</td><td class="num">1.1%</td></tr>
+                <tr><td>5</td><td class="num">0.3%</td><td class="num">2.5%</td><td class="num">0.7%</td></tr>
+                <tr><td>6</td><td class="num">0.3%</td><td class="num">1.8%</td><td class="num">0.6%</td></tr>
+                <tr><td>7</td><td class="num">0.2%</td><td class="num">1.3%</td><td class="num">0.4%</td></tr>
+                <tr><td>8</td><td class="num">0.2%</td><td class="num">0.9%</td><td class="num">0.3%</td></tr>
+                <tr><td>9</td><td class="num">0.1%</td><td class="num">0.7%</td><td class="num">0.2%</td></tr>
+                <tr><td>10</td><td class="num">0.1%</td><td class="num">0.5%</td><td class="num">0.2%</td></tr>
+            </tbody>
+        </table></div>
+        <p>Source: First Page Sage, September 2026. The gap between "with" and "no AI answer" is why the same ranking can lose most of its clicks when Google adds an AI answer to the query.</p>
+
+        <h3 class="guide-sub">What we see in practice</h3>
+        <ul class="guide-steps">
+            <li><strong>Pages ranked beyond page 1 get under 1%.</strong> Gingiris.com had 1,140 Google impressions and a 0.96% CTR at an average position of 17 in the week of Nov 30–Dec 6, 2026 (Google Search Console).</li>
+            <li><strong>A full funnel, measured.</strong> In a knowledge-management tool documented in the Gingiris dashboard handbook, the domain turned 4.77% of Google impressions into clicks (brand searches included), 12.77% of visitors clicked "Get started", and 36.28% of those finished signup. Benchmark each step separately: a low CTR and a weak landing page need different fixes.</li>
+            <li><strong>Fix the page before buying more clicks.</strong> Gingiris treats 10% landing-page-to-signup as the minimum and 30–40% as good. Below 10%, check sign-in options and signup steps first; more traffic will not fix it.</li>
+            <li><strong>Broad paid reach can be cheap and still not click.</strong> A paid campaign reviewed by Iris for a team she advised reached about 700,000 impressions at roughly 0.1% CTR. A creator post or a niche newsletter with fewer views often sends more clicks.</li>
+        </ul>
+
+        <h3 class="guide-sub">Track CTR by channel: UTMs, codes and short links</h3>
+        <p>CTR is only useful if you know which post or creator earned the click. This is how the Gingiris dashboard handbook tracks each channel:</p>
+        <div class="cp-table-wrap"><table class="cp-table cp-guide">
+            <thead><tr><th>Channel</th><th>How to track</th><th>Watch out for</th></tr></thead>
+            <tbody>
+                <tr><td>Website, email, LinkedIn</td><td>UTM on every link: utm_source, utm_medium, utm_campaign, plus utm_content for A/B versions</td><td>Use a different utm_source per creator or post, or the clicks blend together</td></tr>
+                <tr><td>X (Twitter)</td><td>Short link without UTM on the profile; UTMs only on links inside articles</td><td>Teams Iris works with saw lower reach when every post carried a UTM link</td></tr>
+                <tr><td>TikTok, Douyin, Xiaohongshu</td><td>A unique discount code per creator, with a usage cap</td><td>In-app browsers often drop UTMs, so those visits look organic</td></tr>
+                <tr><td>WeChat groups, private communities</td><td>A per-channel invite code plus a short link</td><td>Make the code easy to see; one AI tool's hidden invite code converted no one</td></tr>
+            </tbody>
+        </table></div>
+
+        <h3 class="guide-sub">How to improve CTR</h3>
+        <ol class="guide-steps">
+            <li><strong>Match the title to the query.</strong> In Search Console, find pages with many impressions and CTR under 1%, then rewrite the title with the exact words people search.</li>
+            <li><strong>Answer in the description.</strong> Put the answer or the number in the meta description or ad description, not a slogan.</li>
+            <li><strong>Test one change at a time.</strong> Use the A/B tab above and wait until each version has enough clicks to read the result.</li>
+            <li><strong>For email, send one main link.</strong> A single clear call to action makes clicks easier to measure. Test subject lines with the <a href="/tools/email-subject-line-tester/">email subject line tester</a>.</li>
+            <li><strong>Check what happens after the click.</strong> A high CTR with a low conversion rate means the promise and the landing page do not match. Use the full funnel tab in the <a href="/tools/cpm-calculator/">CPM calculator</a> for CPC, CPA and ROAS.</li>
+        </ol>
+
+        <h3 class="guide-sub">CTR vs conversion rate vs CTOR</h3>
+        <div class="cp-table-wrap"><table class="cp-table cp-guide">
+            <thead><tr><th>Metric</th><th>Formula</th><th>What it tells you</th></tr></thead>
+            <tbody>
+                <tr><td>CTR</td><td>clicks ÷ impressions</td><td>Whether the title, ad or thumbnail earns the click</td></tr>
+                <tr><td>Conversion rate</td><td>conversions ÷ clicks</td><td>Whether the landing page delivers what the click promised</td></tr>
+                <tr><td>Email click rate</td><td>unique clicks ÷ delivered</td><td>How the whole send performed</td></tr>
+                <tr><td>CTOR</td><td>unique clicks ÷ unique opens</td><td>How the email content performed for people who opened</td></tr>
+            </tbody>
+        </table></div>
+
+        <h3 class="guide-sub">FAQ</h3>
+        <div class="faq-list">
+            <details class="faq-item"><summary>How do you calculate CTR?</summary><p>Divide clicks by impressions and multiply by 100. 50 clicks from 2,000 impressions is 50 ÷ 2,000 × 100 = 2.5%.</p></details>
+            <details class="faq-item"><summary>What is a good click-through rate?</summary><p>It depends on the channel. Google search ads averaged 6.64% across industries in LocaliQ's 2026 benchmarks, Mailchimp reports a 2.62% average email click rate, and a blended Google organic #1 result gets about 7.1% according to First Page Sage (September 2026). Compare with the same channel and with your own history.</p></details>
+            <details class="faq-item"><summary>What does CTR mean?</summary><p>CTR stands for click-through rate: the share of people who saw something (an ad, a search result, an email link, a video thumbnail) and clicked it.</p></details>
+            <details class="faq-item"><summary>Why is my CTR low in Google Search Console?</summary><p>Usually because the page ranks below the top 3, the title does not match the query, or an AI answer and ads push the result down. Pages averaging position 10–20 often stay under 1%.</p></details>
+            <details class="faq-item"><summary>How many clicks do I need before trusting an A/B CTR test?</summary><p>There is no fixed number, but this calculator flags results with fewer than 20 total clicks or fewer than 5 clicks in a version as too small. Treat p &lt; 0.05 as significant only after the test has run for full weeks.</p></details>
+            <details class="faq-item"><summary>How do I measure CTR from TikTok or WeChat when UTMs get lost?</summary><p>In-app browsers often strip UTM parameters, so give each creator or group its own discount code or invite code and count redemptions or signups per code. Keep UTMs for web, email and LinkedIn links.</p></details>
+            <details class="faq-item"><summary>Is email click rate the same as CTR?</summary><p>Email click rate is unique clicks divided by delivered emails, which is the email version of CTR. Click-to-open rate (CTOR) divides clicks by opens instead, so it measures the content for people who opened.</p></details>
+        </div>
+    </section>
+
+    <section class="related">
+        <div class="section-label">Next Step</div>
+        <h2 class="section-title">From CTR to Revenue</h2>
+        <div class="related-grid">
+            <a href="/tools/cpm-calculator/" class="related-card">
+                <h4>📣 CPM Calculator</h4>
+                <p>CPM, CPC, CPA and ROAS for a full ad funnel, plus an influencer quote comparison.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="/tools/email-subject-line-tester/" class="related-card">
+                <h4>✉️ Email Subject Line Tester</h4>
+                <p>Score subject lines for length, spam words and clarity before you send.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="https://gingiris.gumroad.com/l/nxkifd" class="related-card" target="_blank" rel="noopener" data-seo-cta="gumroad" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'gumroad',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">
+                <h4>🚀 AI Product Global Launch Guide</h4>
+                <p>The launch playbook with case studies: positioning, creator and community channels, launch week and growth loops.</p>
+                <span class="related-link">Get it on Gumroad →</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 <a href="https://gingiris.com">Gingiris</a> · Built by <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="https://github.com/Gingiris-1031/growth-tools">GitHub</a></p>
+    </footer>
+    <script src="/tools/ctr-calculator/calc.js"></script>
+    <script>
+        var toggle = document.getElementById('themeToggle');
+        var root = document.documentElement;
+        function setTheme(t) {
+            root.setAttribute('data-theme', t);
+            try { localStorage.setItem('theme', t); } catch (_) { /* Theme still works without storage. */ }
+            toggle.textContent = t === 'dark' ? '☀️' : '🌙';
+        }
+        var saved = null;
+        try { saved = localStorage.getItem('theme'); } catch (_) { /* Use system preference. */ }
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setTheme(saved || (prefersDark ? 'dark' : 'light'));
+        toggle.addEventListener('click', function() { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
+
+        var C = window.CtrCalc, $ = function(id) { return document.getElementById(id); };
+        function v(id) { return C.parseNum($(id).value); }
+        function count(n) { return isFinite(n) ? (n < 10 && n % 1 ? n.toFixed(1) : Math.round(n).toLocaleString('en-US')) : '–'; }
+        function pct(n) { return isFinite(n) ? (n * 100 >= 10 ? (n * 100).toFixed(1) : n * 100 >= 0.1 ? (n * 100).toFixed(2) : (n * 100).toFixed(3)).replace(/\.?0+$/, '') + '%' : '–'; }
+        function stat(val, label, cls) { return '<div class="cp-stat' + (cls ? ' ' + cls : '') + '"><b>' + val + '</b><span>' + label + '</span></div>'; }
+        function err(m) { return '<p class="cp-error">' + m + '</p>'; }
+        function notes(list) { return list.length ? '<ul class="cp-notes">' + list.map(function(n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' : ''; }
+        function copyBar(id) { return '<div class="cp-actions" style="margin-top:14px"><button class="cp-ghost" id="' + id + '" type="button">Copy result</button></div>'; }
+        var ran = {};
+        function track(mode, user) {
+            if (!user || ran[mode] || typeof gtag !== 'function') return;
+            ran[mode] = true; gtag('event', 'tool_run', { tool_name: 'ctr_calculator', mode: mode });
+        }
+        function bindCopy(id, text, mode) {
+            $(id).addEventListener('click', function() {
+                var b = this;
+                navigator.clipboard.writeText(text()).then(function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy result'; }, 1400); }, function() { b.textContent = 'Copy failed'; });
+                if (typeof gtag === 'function') gtag('event', 'tool_export', { tool_name: 'ctr_calculator', mode: mode });
+            });
+        }
+        function bench() {
+            var s = $('ctBench'), o = s.options[s.selectedIndex];
+            if (!s.value) return null;
+            if (s.value === 'custom') { var c = v('ctCustom'); return isFinite(c) && c > 0 && c <= 100 ? { rate: c / 100, label: 'Your target' } : null; }
+            return { rate: parseFloat(s.value) / 100, label: o.getAttribute('data-src') };
+        }
+        function calcCtr(user) {
+            var r = C.solveCtr(v('ctClicks'), v('ctImp'), v('ctCtr')), out = $('ctOut');
+            if (r.error) { out.innerHTML = user ? err(r.error) : ''; return; }
+            var n = [], b = bench(), lines = ['CTR: ' + pct(r.ctr), 'Clicks: ' + count(r.clicks), 'Impressions: ' + count(r.impressions)];
+            if (r.mismatch) n.push('The CTR you entered (' + pct(r.mismatch.entered) + ') does not match clicks ÷ impressions (' + pct(r.mismatch.actual) + '). The result uses clicks and impressions.');
+            if (b) {
+                var ratio = r.ctr / b.rate, atBench = r.impressions * b.rate, diff = atBench - r.clicks;
+                var verdict = ratio >= 1.2 ? 'above' : ratio >= 0.8 ? 'close to' : 'below';
+                n.push('Benchmark: ' + b.label + ' = ' + pct(b.rate) + '. Your CTR is <strong>' + verdict + '</strong> it, at ' + ratio.toFixed(2) + '× the benchmark.');
+                if (diff > 0.5) n.push('At ' + pct(b.rate) + ' the same ' + count(r.impressions) + ' impressions would bring ' + count(atBench) + ' clicks, ' + count(diff) + ' more than now.');
+                lines.push('Benchmark: ' + b.label + ' = ' + pct(b.rate) + ', yours is ' + ratio.toFixed(2) + 'x');
+            }
+            if (r.solved === 'impressions') n.push('To get ' + count(r.clicks) + ' clicks at ' + pct(r.ctr) + ' CTR you need about ' + count(r.impressions) + ' impressions.');
+            if (r.solved === 'ctr' && r.impressions < 1000 && r.clicks < 30) n.push('With fewer than 1,000 impressions, one or two clicks move CTR a lot. Read it as a rough signal.');
+            out.innerHTML = '<div class="cp-stats">' + stat(pct(r.ctr), 'CTR', r.solved === 'ctr' ? 'solved' : '') + stat(count(r.clicks), 'Clicks', r.solved === 'clicks' ? 'solved' : '') + stat(count(r.impressions), 'Impressions', r.solved === 'impressions' ? 'solved' : '') + '</div>' + notes(n) + copyBar('ctCopy');
+            bindCopy('ctCopy', function() { return lines.join('\n'); }, 'ctr');
+            track('ctr', user);
+        }
+        function calcAb(user) {
+            var r = C.compare(v('abAC'), v('abAN'), v('abBC'), v('abBN')), out = $('abOut');
+            if (r.error) { out.innerHTML = err(r.error); return; }
+            var liftTxt = isFinite(r.lift) ? (r.lift >= 0 ? '+' : '') + (r.lift * 100).toFixed(1) + '%' : 'n/a';
+            var p = r.pValue < 0.001 ? '< 0.001' : r.pValue.toFixed(3), n = [];
+            if (r.small) n.push('Too few clicks to judge. Keep the test running until each version has at least 5 clicks and the total is 20 or more.');
+            else if (r.significant) n.push('<strong>Significant at 95%.</strong> ' + (r.ctrB > r.ctrA ? 'B' : 'A') + ' has the higher CTR, and a gap this size would rarely happen by chance (p = ' + p + ').');
+            else n.push('<strong>Not significant yet</strong> (p = ' + p + '). The gap could be chance. Keep both running, or test a bigger change.');
+            n.push('Check that both versions ran over the same dates, audience and placement. A test that ran Monday vs Saturday is not a fair comparison.');
+            out.innerHTML = '<div class="cp-stats">' + stat(pct(r.ctrA), 'CTR A') + stat(pct(r.ctrB), 'CTR B') + stat(liftTxt, 'B vs A (relative)') + stat(p, 'p-value', r.significant ? 'solved' : 'muted') + '</div>' + notes(n) + copyBar('abCopy');
+            bindCopy('abCopy', function() { return ['CTR A: ' + pct(r.ctrA), 'CTR B: ' + pct(r.ctrB), 'Lift: ' + liftTxt, 'p-value: ' + p, r.small ? 'Too few clicks' : r.significant ? 'Significant at 95%' : 'Not significant'].join('\n'); }, 'ab');
+            track('ab', user);
+        }
+        function calcEmail(user) {
+            var r = C.emailRates(v('emDel'), v('emOpen'), v('emClick')), out = $('emOut');
+            if (r.error) { out.innerHTML = err(r.error); return; }
+            var n = [], ratio = r.clickRate / 0.0262;
+            n.push('Mailchimp reports a 2.62% average click rate across all users. Yours is ' + ratio.toFixed(2) + '× that.');
+            if (isFinite(r.openRate)) n.push('Open rates are inflated by Apple Mail Privacy Protection, so judge emails on click rate first.');
+            out.innerHTML = '<div class="cp-stats">' + stat(pct(r.clickRate), 'Click rate', 'solved') + stat(pct(r.openRate), 'Open rate', isFinite(r.openRate) ? '' : 'muted') + stat(pct(r.ctor), 'Click-to-open (CTOR)', isFinite(r.ctor) ? '' : 'muted') + '</div>' + notes(n) + copyBar('emCopy');
+            bindCopy('emCopy', function() { return ['Click rate: ' + pct(r.clickRate), 'Open rate: ' + pct(r.openRate), 'CTOR: ' + pct(r.ctor)].join('\n'); }, 'email');
+            track('email', user);
+        }
+
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.cp-tab'));
+        function selectTab(t) {
+            tabs.forEach(function(x) {
+                var on = x === t;
+                x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+                $(x.getAttribute('aria-controls')).hidden = !on;
+            });
+        }
+        tabs.forEach(function(t, i) {
+            t.addEventListener('click', function() { selectTab(t); });
+            t.addEventListener('keydown', function(e) {
+                var j = e.key === 'ArrowRight' ? (i + 1) % tabs.length : e.key === 'ArrowLeft' ? (i + tabs.length - 1) % tabs.length : -1;
+                if (j >= 0) { e.preventDefault(); selectTab(tabs[j]); tabs[j].focus(); }
+            });
+        });
+        $('ctBtn').addEventListener('click', function() { calcCtr(true); });
+        $('ctClear').addEventListener('click', function() { ['ctClicks', 'ctImp', 'ctCtr'].forEach(function(id) { $(id).value = ''; }); $('ctOut').innerHTML = ''; $('ctClicks').focus(); });
+        ['ctClicks', 'ctImp', 'ctCtr', 'ctCustom'].forEach(function(id) { $(id).addEventListener('input', function() { calcCtr(false); }); $(id).addEventListener('keydown', function(e) { if (e.key === 'Enter') calcCtr(true); }); });
+        $('ctBench').addEventListener('change', function() { $('ctCustomWrap').hidden = this.value !== 'custom'; calcCtr(false); });
+        $('abBtn').addEventListener('click', function() { calcAb(true); });
+        ['abAC', 'abAN', 'abBC', 'abBN'].forEach(function(id) { $(id).addEventListener('keydown', function(e) { if (e.key === 'Enter') calcAb(true); }); });
+        $('emBtn').addEventListener('click', function() { calcEmail(true); });
+        ['emDel', 'emOpen', 'emClick'].forEach(function(id) { $(id).addEventListener('keydown', function(e) { if (e.key === 'Enter') calcEmail(true); }); });
+        calcCtr(false);
+    </script>
+<script src="/assets/js/tool-cta.js" defer></script>
+</body>
+</html>

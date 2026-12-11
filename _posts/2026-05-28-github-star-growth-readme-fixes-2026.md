@@ -178,7 +178,7 @@ GitHub star growth gets easier when the README makes trust feel instant. Better 
 
 ## Related Reading
 
-- [GitHub Star Growth: 7 Distribution Loops for 2026](https://tools.gingiris.com/blog/2026/05/24/github-star-growth-distribution-loops-2026/)
-- [GitHub Star Growth: 7 Trust Loops That Compound in 2026](https://tools.gingiris.com/blog/2026/05/19/github-star-growth-trust-loops-2026/)
+- [GitHub Star Growth: 7 Distribution Loops for 2026](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
+- [GitHub Star Growth: 7 Trust Loops That Compound in 2026](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 - [Open Source Marketing: The Complete Guide](https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/)
 - [Growth Tools Home](https://tools.gingiris.com/)

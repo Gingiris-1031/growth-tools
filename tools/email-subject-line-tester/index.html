@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subject Line Tester: Free Email Subject Line Checker + Cold Email Subject Lines</title>
+    <meta name="title" content="Subject Line Tester: Free Email Subject Line Checker + Cold Email Subject Lines">
+    <meta name="description" content="Free email subject line tester: score up to 10 subject lines for length, spam words, caps, emoji, merge tags and mobile cut-off, with rules shown. Includes 37 cold email subject line templates. No signup.">
+    <meta name="author" content="Gingiris">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="canonical" href="https://tools.gingiris.com/tools/email-subject-line-tester/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tools.gingiris.com/tools/email-subject-line-tester/">
+    <meta property="og:title" content="Subject Line Tester: Free Email Subject Line Checker + Cold Email Subject Lines">
+    <meta property="og:description" content="Score email subject lines with every rule shown, preview them on a phone, and pick from 37 cold email subject line templates. Free, no signup.">
+    <meta property="og:image" content="https://tools.gingiris.com/assets/images/blog-saas-gtm.jpg">
+    <meta property="og:site_name" content="Gingiris Growth Tools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Subject Line Tester: Free Email Subject Line Checker + Cold Email Subject Lines">
+    <meta name="twitter:description" content="Score email subject lines with every rule shown, preview them on a phone, and pick from 37 cold email subject line templates. Free, no signup.">
+    <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/blog-saas-gtm.jpg">
+    <meta name="twitter:creator" content="@WeiYipei">
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Email Subject Line Tester",
+ "url": "https://tools.gingiris.com/tools/email-subject-line-tester/",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Web",
+ "description": "Free email subject line tester: score up to 10 subject lines for length, spam words, caps, emoji, merge tags and mobile cut-off, with rules shown. Includes 37 cold email subject line templates. No signup.",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Iris Wei",
+  "url": "https://gingiris.com/en"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Gingiris",
+  "url": "https://gingiris.com"
+ }
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://tools.gingiris.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Tools",
+   "item": "https://tools.gingiris.com/tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Email Subject Line Tester",
+   "item": "https://tools.gingiris.com/tools/email-subject-line-tester/"
+  }
+ ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a good email subject line length?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For cold emails, 15 to 45 characters (about 2 to 7 words) is the sweet spot, because most phones show only the first 30 to 40 characters. Newsletters and promotions have a little more room: 25 to 55 characters. Put the most important words first, since anything after the cut-off is hidden."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do spam words in a subject line send email to spam?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Rarely on their own. Gmail, Outlook and Yahoo mostly filter on sender reputation, authentication (SPF, DKIM and DMARC), complaint rates and engagement. Spammy wording such as \"FREE\", \"act now\" or \"guaranteed\" still hurts because people ignore or report it, and that lowers your reputation over time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What makes a good cold email subject line?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It looks like one person wrote it to another: short, sentence case, no emoji or exclamation marks, and specific to the recipient, such as their company, a post they wrote or a problem they have. A short question often works. Avoid faking \"Re:\" or \"Fwd:\" on a first email, which breaks trust and can violate CAN-SPAM."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I personalize email subject lines?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In cold email, yes, when it is real: a first name, company name or a specific detail usually beats a generic line. Always set a fallback value for merge tags such as {{first_name}} so contacts with empty fields do not see a broken subject. This tester replaces merge tags with sample values before measuring length."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does this subject line tester score subject lines?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Every line starts at 100. Points come off for length outside the range for your email type, spam and sales wording, ALL CAPS, exclamation marks, money signs in one-to-one emails, emoji in cold emails, fake Re:/Fwd:, broken merge tags, vague lines like \"Quick question\", Title Case and extra spaces. A few points are added for personalization and, in cold emails, a question. Each rule and its points are listed in the results and in the table on this page."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can a subject line tester predict my open rate?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No tool can predict open rates reliably from the subject line alone. Apple Mail Privacy Protection also inflates reported opens. Use this score to catch problems before you send, then A/B test your best two lines and judge them by replies or clicks rather than opens."
+   }
+  }
+ ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPQFJD1FH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        if (!/(^|\.)gingiris\.com$/.test(location.hostname)) window['ga-disable-G-QKPQFJD1FH'] = true;
+        gtag('config', 'G-QKPQFJD1FH');
+    </script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #fff; --surface: #ffffff; --surface-hover: #fff;
+            --border: rgba(0,0,0,.16); --border-hover: rgba(0,0,0,.2);
+            --text: #000; --text-secondary: rgba(0,0,0,.66); --text-muted: rgba(0,0,0,.66);
+            --accent: #000; --accent-hover: #000;
+            --green-light: rgba(192,214,150,.32); --green-mid: #000;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06); --shadow-md: 0 4px 12px rgba(0,0,0,0.07);
+        }
+        [data-theme="dark"] {
+            --bg: #000; --surface: #000; --surface-hover: #000;
+            --border: rgba(255,255,255,.18); --border-hover: rgba(255,255,255,.18);
+            --text: #fff; --text-secondary: rgba(255,255,255,.62); --text-muted: rgba(255,255,255,.62);
+            --green-light: rgba(192,214,150,0.12);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --shadow-md: 0 4px 12px rgba(0,0,0,0.35);
+        }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; transition: background 0.2s, color 0.2s; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { color: var(--accent-hover); }
+
+        /* Header */
+        .header { background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 24px; height: 56px; position: sticky; top: 0; z-index: 100; transition: background 0.2s; }
+        [data-theme="dark"] .header { background: rgba(0,0,0,0.92); }
+        .header-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 100%; }
+        .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; flex-shrink: 0; }
+        .logo-img { height: 24px; width: auto; }
+        .logo-divider { width: 1px; height: 14px; background: var(--border-hover); }
+        .logo-sub { font-size: 13px; font-weight: 600; color: var(--text-secondary); }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); flex: 1; }
+        .breadcrumb a { color: var(--text-secondary); }
+        .breadcrumb a:hover { color: var(--text); }
+        .breadcrumb span { margin: 0 5px; color: var(--text-muted); }
+        .theme-toggle { width: 32px; height: 32px; border-radius: 7px; border: 1px solid var(--border); background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 15px; transition: background 0.15s; flex-shrink: 0; font-family: inherit; }
+        .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+
+        /* Hero */
+        .hero { max-width: 900px; margin: 0 auto; padding: 56px 24px 48px; text-align: center; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 24px; }
+        .hero h1 { font-size: 40px; font-weight: 800; margin-bottom: 16px; color: var(--text); line-height: 1.2; letter-spacing: -0.5px; }
+        [data-theme="dark"] .hero h1 { background: linear-gradient(135deg, rgba(192,214,150,.16), rgba(255,255,255,.12)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 18px; color: var(--text-secondary); max-width: 600px; margin: 0 auto 32px; }
+        .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+        /* Buttons */
+        .btn { padding: 11px 26px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; transition: all 0.18s; border: none; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+        .btn-primary { background: var(--accent); color: #fff; }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); color: #fff; }
+        .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+        .btn-secondary:hover { border-color: var(--accent); color: var(--text); }
+
+        /* Tool Preview */
+        .tool-preview { max-width: 900px; margin: 0 auto; padding: 0 24px 48px; }
+        .preview-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-md); }
+        .preview-header { background: var(--surface-hover); border-bottom: 1px solid var(--border); padding: 12px 16px; display: flex; align-items: center; gap: 8px; }
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot.red { background: #ff5f56; } .dot.yellow { background: #c0d696; } .dot.green { background: #c0d696; }
+        .preview-body { padding: 20px; }
+        .preview-body img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+
+        /* Stats */
+        .stats { max-width: 900px; margin: 0 auto; padding: 24px 24px 48px; }
+        .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px; text-align: center; box-shadow: var(--shadow-sm); }
+        .stat-num { font-size: 34px; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+        .stat-label { color: var(--text-secondary); font-size: 14px; }
+
+        /* Sections */
+        .features, .sections, .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+        .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+        .guide-answer { font-size: 16px; line-height: 1.7; margin-bottom: 20px; }
+        .guide-steps { padding-left: 22px; line-height: 1.7; margin-bottom: 28px; }
+        .guide-steps li { margin-bottom: 8px; }
+        .guide-sub { font-size: 19px; font-weight: 700; margin: 28px 0 12px; }
+        .sections p { line-height: 1.7; }
+        .faq-item { border: 1px solid var(--border, rgba(0,0,0,.16)); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+        .faq-item summary { cursor: pointer; font-weight: 600; }
+        .faq-item p { margin-top: 8px; }
+        .section-title { font-size: 26px; font-weight: 700; margin-bottom: 28px; letter-spacing: -0.2px; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+        .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; transition: border-color 0.15s; }
+        .feature-card:hover { border-color: var(--accent); }
+        .feature-icon { font-size: 28px; margin-bottom: 12px; }
+        .feature-card h3 { font-size: 16px; font-weight: 650; margin-bottom: 8px; color: var(--text); }
+        .feature-card p { color: var(--text-secondary); font-size: 14px; }
+
+        /* Section list items */
+        .section-list { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+        .section-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; display: flex; align-items: center; gap: 16px; transition: border-color 0.15s; }
+        .section-item:hover { border-color: var(--accent); }
+        .section-icon { font-size: 22px; }
+        .section-name { font-weight: 600; font-size: 15px; color: var(--text); }
+        .section-desc { font-size: 13px; color: var(--text-secondary); }
+
+        /* Related */
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 20px; }
+        .related-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: border-color 0.15s, transform 0.15s; display: block; color: var(--text); text-decoration: none; }
+        .related-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+        .related-card h4 { font-size: 15px; font-weight: 650; margin-bottom: 6px; color: var(--text); }
+        .related-card p { font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
+        .related-link { font-size: 13px; color: var(--accent); font-weight: 500; }
+
+        /* Footer */
+        .footer { border-top: 1px solid var(--border); padding: 20px 24px; text-align: center; color: var(--text-muted); font-size: 13px; }
+        .footer a { color: var(--text-secondary); font-weight: 500; text-decoration: none; }
+        .footer a:hover { color: var(--accent); }
+
+        /* Interactive tool */
+        .tool { max-width: 900px; margin: 0 auto; padding: 0 24px 8px; scroll-margin-top: 70px; }
+        .tool-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-md); padding: 28px; }
+        .tool-card h2 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+        .tool-card .tool-sub { color: var(--text-secondary); font-size: 14px; margin-bottom: 22px; }
+        .tool-form { display: grid; gap: 16px; }
+        .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+        .field input, .field select, .field textarea { width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font-family: inherit; font-size: 14px; transition: border-color 0.15s; }
+        .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+        .field textarea { resize: vertical; min-height: 64px; }
+        .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+        .checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+        .checks label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 500; cursor: pointer; }
+        .checks input { width: auto; }
+        .gen-btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 13px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 0.15s; }
+        .gen-btn:hover { background: var(--accent-hover); }
+        .output { margin-top: 26px; }
+        .output:empty { display: none; }
+        .output-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .output-bar .o-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); }
+        .output-actions { display: flex; gap: 8px; }
+        .copy-btn { background: transparent; border: 1px solid var(--border); border-radius: 6px; padding: 5px 13px; font-size: 12px; cursor: pointer; color: var(--text-secondary); font-family: inherit; transition: all 0.15s; }
+        .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .output pre { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 18px; overflow-x: auto; font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.6; color: var(--text); white-space: pre-wrap; word-break: break-word; max-height: 520px; overflow-y: auto; }
+        .field-hint { font-size: 12px; color: var(--text-muted); margin-top: 5px; line-height: 1.5; }
+        .field-hint code { background: var(--surface-hover); padding: 1px 5px; border-radius: 4px; font-size: 11px; }
+        .field-hint em { font-style: normal; color: var(--text-secondary); font-weight: 600; }
+        .tips { margin-top: 22px; }
+        .tips:empty { display: none; }
+        .tips-box { background: var(--green-light); border: 1px solid rgba(192,214,150,0.25); border-radius: 10px; padding: 16px 18px; }
+        .tips-box h4 { font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+        .tips-box ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+        .tips-box li { font-size: 13px; color: var(--text-secondary); display: flex; gap: 8px; align-items: flex-start; }
+        .tips-box li .ic { flex-shrink: 0; }
+        @media (max-width: 600px) { .hero h1 { font-size: 28px; } .stats-grid { grid-template-columns: 1fr; } .field-row { grid-template-columns: 1fr; } }
+    </style>
+<link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
+<link rel="stylesheet" href="/assets/css/brand-vis.css">
+    <style>
+        .cp-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 20px; border-bottom: 1px solid var(--border); }
+        .cp-tab { background: transparent; border: none; border-bottom: 2px solid transparent; padding: 10px 14px; font: inherit; font-size: 14px; font-weight: 600; color: var(--text-secondary); cursor: pointer; margin-bottom: -1px; }
+        .cp-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--text); }
+        .cp-tab:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+        .cp-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+        .cp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+        .cp-stat { border: 1px solid var(--border); border-radius: 10px; padding: 14px; text-align: center; }
+        .cp-stat b { display: block; font-size: 22px; word-break: break-word; }
+        .cp-stat span { font-size: 12px; color: var(--text-secondary); }
+        .cp-stat.solved { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
+        .cp-stat.muted b { color: var(--text-muted); font-weight: 500; }
+        .cp-notes { margin-top: 16px; padding-left: 20px; line-height: 1.6; font-size: 14px; }
+        .cp-notes li { margin-bottom: 6px; }
+        .cp-error { margin-top: 16px; font-size: 14px; color: #b42318; }
+        [data-theme="dark"] .cp-error { color: #ff8a80; }
+        .cp-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+        .cp-actions .gen-btn { flex: 1; min-width: 160px; }
+        .cp-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+        .cp-ghost:hover { border-color: var(--text); }
+        .cp-creators { display: grid; gap: 8px; }
+        .tool-form > * { min-width: 0; }
+        [role="tabpanel"][hidden] { display: none; }
+        .cp-crow { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 36px; gap: 8px; align-items: end; }
+        .cp-crow > div { min-width: 0; }
+        .cp-crow input { width: 100%; min-width: 0; padding: 10px 11px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 14px; }
+        .cp-crow input:focus { outline: none; border-color: var(--text); }
+        .cp-crow label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; }
+        .cp-crow .cp-x { height: 40px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--text-secondary); cursor: pointer; font-size: 18px; line-height: 1; }
+        .cp-crow .cp-x:hover { color: var(--text); border-color: var(--text); }
+        .cp-crow:not(:first-child) label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+        .cp-table-wrap { overflow-x: auto; margin-top: 4px; }
+        .cp-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 16px; }
+        .cp-table th, .cp-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; white-space: nowrap; }
+        .cp-table td.num, .cp-table th.num { text-align: right; }
+        .cp-guide th, .cp-guide td { white-space: normal; }
+        .cp-good { font-weight: 600; }
+        .field select { appearance: auto; }
+        @media (max-width: 600px) {
+            .cp-row3 { grid-template-columns: 1fr; }
+            .cp-crow { grid-template-columns: 1fr 1fr; border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+            .cp-crow .cp-name { grid-column: 1 / -1; }
+            .cp-crow:not(:first-child) label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+            .cp-crow .cp-x { grid-column: 2; }
+        }
+    </style>
+
+    <style>
+        .es-types { display: flex; flex-wrap: wrap; gap: 8px; border: 0; padding: 0; margin: 0; }
+        .es-types legend { font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+        .es-types label { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 600; cursor: pointer; }
+        .es-types input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+        .es-types label:has(input:checked) { background: var(--text); color: var(--bg); border-color: var(--text); }
+        .es-types label:has(input:focus-visible) { outline: 2px solid var(--text); outline-offset: 2px; }
+        .es-count { font-size: 12px; color: var(--text-secondary); text-align: right; margin-top: 4px; }
+        .es-rank { width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 18px; }
+        .es-rank th, .es-rank td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); vertical-align: top; }
+        .es-rank td:first-child, .es-rank th:first-child { width: 56px; text-align: center; }
+        .es-rank td.es-line { word-break: break-word; }
+        .es-card { border: 1px solid var(--border); border-radius: 12px; padding: 18px; margin-bottom: 14px; min-width: 0; overflow-wrap: anywhere; }
+        .es-card.best { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
+        .es-top { display: flex; gap: 16px; align-items: center; margin-bottom: 14px; }
+        .es-score { flex-shrink: 0; width: 72px; height: 72px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 4px solid var(--es-c, var(--border)); }
+        .es-score b { font-size: 24px; line-height: 1; }
+        .es-score span { font-size: 10px; color: var(--text-secondary); margin-top: 2px; }
+        .es-head { min-width: 0; }
+        .es-head .es-subj { font-size: 16px; font-weight: 650; word-break: break-word; overflow-wrap: anywhere; min-width: 0; }
+        .es-head .es-meta { font-size: 13px; color: var(--text-secondary); margin-top: 3px; }
+        .es-g-excellent { --es-c: #1a7f37; } .es-g-good { --es-c: #4d7c0f; } .es-g-needs { --es-c: #b54708; } .es-g-poor { --es-c: #b42318; }
+        [data-theme="dark"] .es-g-excellent { --es-c: #4ade80; } [data-theme="dark"] .es-g-good { --es-c: #a3e635; } [data-theme="dark"] .es-g-needs { --es-c: #fbbf24; } [data-theme="dark"] .es-g-poor { --es-c: #ff8a80; }
+        .es-checks { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 8px; }
+        .es-checks li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; font-size: 14px; line-height: 1.5; }
+        .es-checks li > div, .es-checks li > span:not(.es-pts) { min-width: 0; overflow-wrap: anywhere; }
+        .es-checks .es-ic { font-weight: 700; text-align: center; }
+        .es-checks .es-d { color: var(--text-secondary); display: block; font-size: 13px; }
+        .es-checks .es-pts { font-size: 12px; color: var(--text-secondary); white-space: nowrap; font-variant-numeric: tabular-nums; }
+        .es-bad .es-ic { color: #b42318; } .es-warn .es-ic { color: #b54708; } .es-good .es-ic { color: #1a7f37; } .es-info .es-ic { color: var(--text-secondary); }
+        [data-theme="dark"] .es-bad .es-ic { color: #ff8a80; } [data-theme="dark"] .es-warn .es-ic { color: #fbbf24; } [data-theme="dark"] .es-good .es-ic { color: #4ade80; }
+        .es-prev { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 12px; }
+        .es-pv { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 13px; min-width: 0; }
+        .es-pv .es-pk { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--text-secondary); margin-bottom: 6px; }
+        .es-pv .es-from { font-weight: 700; }
+        .es-pv .es-line1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .es-pv .es-pre { color: var(--text-secondary); }
+        .es-lib { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+        .es-cat { border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+        .es-cat h3 { font-size: 15px; margin-bottom: 4px; }
+        .es-cat p { font-size: 13px; color: var(--text-secondary); margin-bottom: 10px; }
+        .es-cat ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+        .es-cat li { display: flex; justify-content: space-between; gap: 10px; align-items: center; font-size: 14px; }
+        .es-cat li span { min-width: 0; word-break: break-word; }
+        .es-cat button { flex-shrink: 0; background: transparent; border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font: inherit; font-size: 12px; font-weight: 600; color: var(--text); cursor: pointer; }
+        .es-cat button:hover { border-color: var(--text); }
+        .es-libbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+        .es-libbar input { padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 14px; min-width: 240px; flex: 1; max-width: 360px; }
+        .es-lib-wrap { max-width: 1100px; margin: 0 auto; padding: 40px 24px 8px; }
+        @media (max-width: 600px) { .es-prev { grid-template-columns: 1fr; } .es-top { gap: 12px; } .es-score { width: 60px; height: 60px; } .es-score b { font-size: 20px; } .es-libbar input { min-width: 0; max-width: none; } }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="https://tools.gingiris.com" class="logo">
+                <img src="/assets/images/brand/gingiris-logo-color.svg" onerror="this.onerror=null;this.style.display='none'" alt="Gingiris" class="logo-img"><img src="/assets/images/brand/gingiris-logo-mono-white.svg" alt="" aria-hidden="true" class="logo-img vis-logo-dark">
+                <span class="logo-divider"></span>
+                <span class="logo-sub">Growth Tools</span>
+            </a>
+            <nav class="breadcrumb">
+                <a href="https://tools.gingiris.com">Home</a>
+                <span>›</span>
+                <a href="https://tools.gingiris.com/tools">Tools</a>
+                <span>›</span>
+                Email Subject Line Tester
+            </nav>
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-badge">✉️ Email Subject Lines</div>
+        <h1>Email Subject Line Tester</h1>
+        <p>Score up to 10 subject lines at once for length, spam and sales wording, caps, emoji, merge tags and how much shows on a phone. Every rule and point is shown, so you know exactly what to fix. Plus 37 cold email subject line templates. Free, no signup, runs in your browser.</p>
+        <div class="hero-cta">
+            <a href="#tool" class="btn btn-primary">✉️ Test a subject line</a>
+            <a href="#library" class="btn btn-secondary">📚 Cold email subject lines</a>
+        </div>
+    </section>
+
+    <section class="tool" id="tool">
+        <div class="tool-card">
+            <div class="tool-form">
+                <fieldset class="es-types" id="esType">
+                    <legend>Email type</legend>
+                    <label><input type="radio" name="esType" value="cold" checked> Cold email</label>
+                    <label><input type="radio" name="esType" value="followup"> Follow-up</label>
+                    <label><input type="radio" name="esType" value="newsletter"> Newsletter</label>
+                    <label><input type="radio" name="esType" value="promo"> Promotional</label>
+                </fieldset>
+                <div class="field">
+                    <label for="esLines">Subject lines (one per line, up to 10)</label>
+                    <textarea id="esLines" rows="4" spellcheck="true" autocomplete="off">{{first_name}}, saw your Show HN post
+Quick question
+FREE!!! Limited time offer - ACT NOW 50% off</textarea>
+                    <div class="field-hint">Merge tags like <code>{{first_name}}</code>, <code>[Company]</code>, <code>*|FNAME|*</code> and <code>%FIRSTNAME%</code> are tested with sample values. Press Ctrl+Enter (⌘+Enter on Mac) to test.</div>
+                    <div class="es-count" id="esCount" aria-live="polite"></div>
+                </div>
+                <div class="field">
+                    <label for="esPre">Preview text (optional)</label>
+                    <input id="esPre" type="text" autocomplete="off" placeholder="The grey line shown after the subject in most inboxes">
+                </div>
+                <div class="cp-actions">
+                    <button class="gen-btn" id="esBtn" type="button">✉️ Test subject lines</button>
+                    <button class="cp-ghost" id="esCopy" type="button">Copy report</button>
+                    <button class="cp-ghost" id="esClear" type="button">Clear</button>
+                </div>
+                <p class="cp-error" id="esErr" role="alert" hidden></p>
+            </div>
+            <div id="esOut" class="output" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <section data-gg-cta data-tool="email_subject_line_tester" data-skill="user-interview" data-docs="《用户测试/冷启用户运营方法论》《用户访谈使用指南手册》《2B 打单与交付实战 SOP》" data-product="zaarq" data-zh="海外 B2B 冷启动、cold email 和销售跟进的完整打法"></section>
+
+    <section class="es-lib-wrap" id="library">
+        <div class="section-label">Library</div>
+        <h2 class="section-title">37 Cold Email Subject Lines by Situation</h2>
+        <p class="guide-answer">Templates we use as starting points for cold outreach to founders, creators, partners and press. Replace the brackets with something true and specific, then press <strong>Test</strong> to score it. These are patterns, not guaranteed winners: test your best two on your own list.</p>
+        <div class="es-libbar">
+            <input id="esFilter" type="search" placeholder="Filter, e.g. follow-up, launch, investor" aria-label="Filter subject lines">
+            <span class="field-hint" id="esFilterCount"></span>
+        </div>
+        <div class="es-lib" id="esLib">
+            <div class="es-cat">
+                <h3>Specific observation</h3>
+                <p>Shows you looked at their work. Works best when the detail is real and recent.</p>
+                <ul>
+                    <li><span>{{first_name}}, saw your Show HN post</span><button type="button" data-es-try="{{first_name}}, saw your Show HN post" aria-label="Test: {{first_name}}, saw your Show HN post">Test</button></li>
+                    <li><span>Question about {{company}}'s pricing page</span><button type="button" data-es-try="Question about {{company}}'s pricing page" aria-label="Test: Question about {{company}}'s pricing page">Test</button></li>
+                    <li><span>Your post on onboarding emails</span><button type="button" data-es-try="Your post on onboarding emails" aria-label="Test: Your post on onboarding emails">Test</button></li>
+                    <li><span>{{company}}'s docs search</span><button type="button" data-es-try="{{company}}'s docs search" aria-label="Test: {{company}}'s docs search">Test</button></li>
+                    <li><span>Idea for {{company}}'s signup flow</span><button type="button" data-es-try="Idea for {{company}}'s signup flow" aria-label="Test: Idea for {{company}}'s signup flow">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Question</h3>
+                <p>One short question that the recipient can answer from their phone.</p>
+                <ul>
+                    <li><span>Who owns SEO at {{company}}?</span><button type="button" data-es-try="Who owns SEO at {{company}}?" aria-label="Test: Who owns SEO at {{company}}?">Test</button></li>
+                    <li><span>Still hiring for growth, {{first_name}}?</span><button type="button" data-es-try="Still hiring for growth, {{first_name}}?" aria-label="Test: Still hiring for growth, {{first_name}}?">Test</button></li>
+                    <li><span>Open to a 2-line idea?</span><button type="button" data-es-try="Open to a 2-line idea?" aria-label="Test: Open to a 2-line idea?">Test</button></li>
+                    <li><span>Is [problem] on your roadmap this quarter?</span><button type="button" data-es-try="Is [problem] on your roadmap this quarter?" aria-label="Test: Is [problem] on your roadmap this quarter?">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Mutual connection</h3>
+                <p>Borrows trust. Only use a name the person will recognize, with permission.</p>
+                <ul>
+                    <li><span>{{mutual_name}} suggested I reach out</span><button type="button" data-es-try="{{mutual_name}} suggested I reach out" aria-label="Test: {{mutual_name}} suggested I reach out">Test</button></li>
+                    <li><span>Fellow [community] member</span><button type="button" data-es-try="Fellow [community] member" aria-label="Test: Fellow [community] member">Test</button></li>
+                    <li><span>Met at [event] — quick follow-up</span><button type="button" data-es-try="Met at [event] — quick follow-up" aria-label="Test: Met at [event] — quick follow-up">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Result or idea</h3>
+                <p>Leads with what they get. Keep the claim modest and specific.</p>
+                <ul>
+                    <li><span>An idea to get {{company}} more GitHub stars</span><button type="button" data-es-try="An idea to get {{company}} more GitHub stars" aria-label="Test: An idea to get {{company}} more GitHub stars">Test</button></li>
+                    <li><span>3 SEO quick wins for {{company}}</span><button type="button" data-es-try="3 SEO quick wins for {{company}}" aria-label="Test: 3 SEO quick wins for {{company}}">Test</button></li>
+                    <li><span>Cut onboarding drop-off at {{company}}?</span><button type="button" data-es-try="Cut onboarding drop-off at {{company}}?" aria-label="Test: Cut onboarding drop-off at {{company}}?">Test</button></li>
+                    <li><span>How [peer company] handled [problem]</span><button type="button" data-es-try="How [peer company] handled [problem]" aria-label="Test: How [peer company] handled [problem]">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Meeting ask</h3>
+                <p>Clear ask, small commitment. Name the topic so it is not a mystery call.</p>
+                <ul>
+                    <li><span>15 min next week about [topic]?</span><button type="button" data-es-try="15 min next week about [topic]?" aria-label="Test: 15 min next week about [topic]?">Test</button></li>
+                    <li><span>{{first_name}} &lt;&gt; Iris: launch plan</span><button type="button" data-es-try="{{first_name}} &lt;&gt; Iris: launch plan" aria-label="Test: {{first_name}} &lt;&gt; Iris: launch plan">Test</button></li>
+                    <li><span>Worth a call before your launch?</span><button type="button" data-es-try="Worth a call before your launch?" aria-label="Test: Worth a call before your launch?">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Follow-up</h3>
+                <p>Send in the same thread when you can. If you start a new thread, add a new reason to reply.</p>
+                <ul>
+                    <li><span>Re-sharing the onboarding idea</span><button type="button" data-es-try="Re-sharing the onboarding idea" aria-label="Test: Re-sharing the onboarding idea">Test</button></li>
+                    <li><span>One more idea for {{company}}</span><button type="button" data-es-try="One more idea for {{company}}" aria-label="Test: One more idea for {{company}}">Test</button></li>
+                    <li><span>Should I close the loop?</span><button type="button" data-es-try="Should I close the loop?" aria-label="Test: Should I close the loop?">Test</button></li>
+                    <li><span>Wrong person for this?</span><button type="button" data-es-try="Wrong person for this?" aria-label="Test: Wrong person for this?">Test</button></li>
+                    <li><span>Last note on [topic]</span><button type="button" data-es-try="Last note on [topic]" aria-label="Test: Last note on [topic]">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Partnership and backlinks</h3>
+                <p>Name the page or asset so it does not look like a link swap.</p>
+                <ul>
+                    <li><span>Adding {{company}} to our [topic] comparison</span><button type="button" data-es-try="Adding {{company}} to our [topic] comparison" aria-label="Test: Adding {{company}} to our [topic] comparison">Test</button></li>
+                    <li><span>Guest post idea for [blog name]</span><button type="button" data-es-try="Guest post idea for [blog name]" aria-label="Test: Guest post idea for [blog name]">Test</button></li>
+                    <li><span>Your tool in our 2027 guide</span><button type="button" data-es-try="Your tool in our 2027 guide" aria-label="Test: Your tool in our 2027 guide">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Creators and influencers</h3>
+                <p>Say whether it is paid. Creators skip vague collab requests.</p>
+                <ul>
+                    <li><span>Paid collab: [product] for your audience</span><button type="button" data-es-try="Paid collab: [product] for your audience" aria-label="Test: Paid collab: [product] for your audience">Test</button></li>
+                    <li><span>Early access for your next video</span><button type="button" data-es-try="Early access for your next video" aria-label="Test: Early access for your next video">Test</button></li>
+                    <li><span>Would [product] fit your [series name]?</span><button type="button" data-es-try="Would [product] fit your [series name]?" aria-label="Test: Would [product] fit your [series name]?">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Launch supporters</h3>
+                <p>For people who already know you. Give the date and one clear ask.</p>
+                <ul>
+                    <li><span>We launch on Product Hunt on [date]</span><button type="button" data-es-try="We launch on Product Hunt on [date]" aria-label="Test: We launch on Product Hunt on [date]">Test</button></li>
+                    <li><span>Your feedback before we launch?</span><button type="button" data-es-try="Your feedback before we launch?" aria-label="Test: Your feedback before we launch?">Test</button></li>
+                    <li><span>We're live: [product] in one line</span><button type="button" data-es-try="We're live: [product] in one line" aria-label="Test: We're live: [product] in one line">Test</button></li>
+                </ul>
+            </div>
+            <div class="es-cat">
+                <h3>Press and investors</h3>
+                <p>Lead with the story or metric. Journalists and investors scan subject lines fast.</p>
+                <ul>
+                    <li><span>Story idea: [trend] in [industry]</span><button type="button" data-es-try="Story idea: [trend] in [industry]" aria-label="Test: Story idea: [trend] in [industry]">Test</button></li>
+                    <li><span>Source for your [topic] piece</span><button type="button" data-es-try="Source for your [topic] piece" aria-label="Test: Source for your [topic] piece">Test</button></li>
+                    <li><span>{{company}}: [metric] in [time], raising [round]</span><button type="button" data-es-try="{{company}}: [metric] in [time], raising [round]" aria-label="Test: {{company}}: [metric] in [time], raising [round]">Test</button></li>
+                    <li><span>Data on [topic] for your next story</span><button type="button" data-es-try="Data on [topic] for your next story" aria-label="Test: Data on [topic] for your next story">Test</button></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="sections" id="how-to">
+        <div class="section-label">Guide</div>
+        <h2 class="section-title">How to Test an Email Subject Line</h2>
+        <p class="guide-answer"><strong>A good subject line is short enough to show in full on a phone, specific to the reader, and free of spam signals.</strong> For cold email that means 15–45 characters in sentence case, no emoji or exclamation marks, and a real detail about the recipient. Newsletters and promotions can run to about 55 characters and can use a number or one emoji.</p>
+        <h3 class="guide-sub">Length by email type</h3>
+        <div class="cp-table-wrap"><table class="cp-table cp-guide">
+            <thead><tr><th>Email type</th><th>Sweet spot</th><th>Still workable</th><th>Words</th></tr></thead>
+            <tbody>
+                <tr><td>Cold email</td><td>15–45 characters</td><td>8–60</td><td>2–7</td></tr>
+                <tr><td>Follow-up</td><td>10–45 characters</td><td>5–60</td><td>1–7</td></tr>
+                <tr><td>Newsletter</td><td>25–55 characters</td><td>12–70</td><td>3–10</td></tr>
+                <tr><td>Promotional</td><td>25–55 characters</td><td>12–70</td><td>3–10</td></tr>
+            </tbody>
+        </table></div>
+        <p>Phones show roughly the first 35 characters of a subject line and desktop inboxes about 60–70, depending on screen width and font. The preview in the results uses those two cut-offs as a guide.</p>
+        <h3 class="guide-sub">Every rule this tester uses</h3>
+        <div class="cp-table-wrap"><table class="cp-table cp-guide">
+            <thead><tr><th>Check</th><th>Points</th><th>Why it matters</th></tr></thead>
+            <tbody>
+                <tr><td>Length outside the sweet spot / outside workable range</td><td>−8 / −20</td><td>Long lines are cut off; very short ones say nothing.</td></tr>
+                <tr><td>Word count outside the range</td><td>−5</td><td>People scan the inbox in under a second.</td></tr>
+                <tr><td>Longer than a phone shows (cold and follow-up)</td><td>−5</td><td>The end of the line is hidden on mobile.</td></tr>
+                <tr><td>Spam or sales wording (each phrase)</td><td>−8, max −30 (−3 for normal promo words)</td><td>"Free", "act now", "guaranteed" read as a blast and lower replies.</td></tr>
+                <tr><td>ALL CAPS word (common acronyms like SEO, AI, B2B are fine)</td><td>−10 each, max −20</td><td>Reads as shouting; a classic spam signal.</td></tr>
+                <tr><td>"!!" / any "!" in cold email / several "!"</td><td>−15 / −10 / −8</td><td>People writing to one person rarely use them.</td></tr>
+                <tr><td>Price or % in cold email or follow-up</td><td>−8</td><td>Makes a one-to-one email look like a promotion.</td></tr>
+                <tr><td>Emoji in cold email / more than one emoji</td><td>−10 / −5</td><td>Looks automated; may render as boxes.</td></tr>
+                <tr><td>Fake "Re:" or "Fwd:" on a first email</td><td>−35</td><td>Deceptive, and can violate CAN-SPAM.</td></tr>
+                <tr><td>Broken merge tag</td><td>−30</td><td>Recipients may see raw code.</td></tr>
+                <tr><td>Too vague ("Hi", "Quick question", "Following up")</td><td>−30</td><td>Could be from anyone about anything.</td></tr>
+                <tr><td>Title Case in cold email, extra spaces</td><td>−5, −3</td><td>Looks like marketing or a template.</td></tr>
+                <tr><td>Personalization / question in cold email / number in newsletter</td><td>+5 (+2 newsletter) / +3 / +3</td><td>Specific, reply-friendly lines do better.</td></tr>
+            </tbody>
+        </table></div>
+        <p>Scores: 90–100 Excellent, 75–89 Good, 60–74 Needs work, below 60 Poor. The tester does not predict open rates: Apple Mail Privacy Protection inflates opens, and no subject line score can account for your list and sender reputation. Use it to catch mistakes, then A/B test.</p>
+        <h3 class="guide-sub">How to write a cold email subject line, step by step</h3>
+        <ol class="guide-steps">
+            <li><strong>Start from the reason you are writing to this person.</strong> A post they wrote, a page on their site, a mutual contact or a problem you can see. That detail is usually your subject line.</li>
+            <li><strong>Cut it to 2–7 words, sentence case.</strong> Write it the way you would message a colleague.</li>
+            <li><strong>Put the specific word first.</strong> Their name, company or topic should be inside the first 35 characters.</li>
+            <li><strong>Make sure the email delivers on it.</strong> A subject line that over-promises gets opens and no replies.</li>
+            <li><strong>Test two versions on real sends.</strong> Judge them by replies, not opens.</li>
+        </ol>
+        <p>Subject lines are one part of outbound. For channels, sequencing and turning replies into customers, see the <a href="/skills/b2b-saas-growth/">B2B SaaS growth playbook</a>. To check what a reply is worth, use the <a href="/tools/saas-metrics-calculator/">SaaS metrics calculator</a>.</p>
+        <h3 class="guide-sub">FAQ</h3>
+        <div class="faq-list">
+            <details class="faq-item"><summary>What is a good email subject line length?</summary><p>For cold emails, 15 to 45 characters (about 2 to 7 words) is the sweet spot, because most phones show only the first 30 to 40 characters. Newsletters and promotions have a little more room: 25 to 55 characters. Put the most important words first, since anything after the cut-off is hidden.</p></details>
+            <details class="faq-item"><summary>Do spam words in a subject line send email to spam?</summary><p>Rarely on their own. Gmail, Outlook and Yahoo mostly filter on sender reputation, authentication (SPF, DKIM and DMARC), complaint rates and engagement. Spammy wording such as &quot;FREE&quot;, &quot;act now&quot; or &quot;guaranteed&quot; still hurts because people ignore or report it, and that lowers your reputation over time.</p></details>
+            <details class="faq-item"><summary>What makes a good cold email subject line?</summary><p>It looks like one person wrote it to another: short, sentence case, no emoji or exclamation marks, and specific to the recipient, such as their company, a post they wrote or a problem they have. A short question often works. Avoid faking &quot;Re:&quot; or &quot;Fwd:&quot; on a first email, which breaks trust and can violate CAN-SPAM.</p></details>
+            <details class="faq-item"><summary>Should I personalize email subject lines?</summary><p>In cold email, yes, when it is real: a first name, company name or a specific detail usually beats a generic line. Always set a fallback value for merge tags such as {{first_name}} so contacts with empty fields do not see a broken subject. This tester replaces merge tags with sample values before measuring length.</p></details>
+            <details class="faq-item"><summary>How does this subject line tester score subject lines?</summary><p>Every line starts at 100. Points come off for length outside the range for your email type, spam and sales wording, ALL CAPS, exclamation marks, money signs in one-to-one emails, emoji in cold emails, fake Re:/Fwd:, broken merge tags, vague lines like &quot;Quick question&quot;, Title Case and extra spaces. A few points are added for personalization and, in cold emails, a question. Each rule and its points are listed in the results and in the table on this page.</p></details>
+            <details class="faq-item"><summary>Can a subject line tester predict my open rate?</summary><p>No tool can predict open rates reliably from the subject line alone. Apple Mail Privacy Protection also inflates reported opens. Use this score to catch problems before you send, then A/B test your best two lines and judge them by replies or clicks rather than opens.</p></details>
+        </div>
+    </section>
+
+    <section class="related">
+        <div class="section-label">Next Step</div>
+        <h2 class="section-title">From Subject Line to Pipeline</h2>
+        <div class="related-grid">
+            <a href="/tools/saas-metrics-calculator/" class="related-card">
+                <h4>📈 SaaS Metrics Calculator</h4>
+                <p>Work out what each new customer from outbound is worth: LTV, CAC and payback.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="/tools/cpm-calculator/" class="related-card">
+                <h4>📣 CPM Calculator</h4>
+                <p>Compare outbound with paid ads and influencer quotes by cost per click and customer.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="https://gingiris.gumroad.com/l/zaarq" class="related-card" target="_blank" rel="noopener" data-seo-cta="gumroad" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'gumroad',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">
+                <h4>🌏 AI B2B Full-Lifecycle Growth Guide</h4>
+                <p>Going global with an AI B2B product: positioning, channels, sales and retention.</p>
+                <span class="related-link">Get it on Gumroad →</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 <a href="https://gingiris.com">Gingiris</a> · Built by <a href="https://twitter.com/WeiYipei">@Iris</a> · <a href="https://github.com/Gingiris-1031/growth-tools">GitHub</a></p>
+    </footer>
+    <script src="/tools/email-subject-line-tester/subject.js"></script>
+    <script>
+        var toggle = document.getElementById('themeToggle');
+        var root = document.documentElement;
+        function setTheme(t) {
+            root.setAttribute('data-theme', t);
+            try { localStorage.setItem('theme', t); } catch (_) { /* Theme still works without storage. */ }
+            toggle.textContent = t === 'dark' ? '☀️' : '🌙';
+        }
+        var saved = null;
+        try { saved = localStorage.getItem('theme'); } catch (_) { /* Use system preference. */ }
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setTheme(saved || (prefersDark ? 'dark' : 'light'));
+        toggle.addEventListener('click', function() { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
+
+        var T = window.SubjectTester, $ = function(id) { return document.getElementById(id); };
+        var MAX = 10, ICON = { bad: '✕', warn: '!', info: 'i', good: '✓' }, last = null;
+        function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+        function getType() { var c = document.querySelector('input[name="esType"]:checked'); return c ? c.value : 'cold'; }
+        function setType(v) { var c = document.querySelector('input[name="esType"][value="' + v + '"]'); if (c) c.checked = true; }
+        function lines() { return $('esLines').value.split(/\r?\n/).map(function(l) { return l.trim(); }).filter(Boolean); }
+        function gradeCls(g) { return 'es-g-' + (g === 'Needs work' ? 'needs' : g.toLowerCase()); }
+        function pts(d) { return d > 0 ? '+' + d : d < 0 ? '−' + Math.abs(d) : ''; }
+        var tracked = {};
+        function track(type, n) {
+            if (typeof gtag !== 'function' || tracked[type]) return;
+            tracked[type] = true;
+            gtag('event', 'tool_run', { tool_name: 'email_subject_line_tester', mode: type, lines: n });
+        }
+        function updateCount() {
+            var n = lines().length;
+            $('esCount').textContent = n > MAX ? n + ' lines entered: only the first ' + MAX + ' are tested.' : n ? n + ' of ' + MAX + ' lines' : '';
+        }
+        function card(r, isBest, multi) {
+            var c = el('div', 'es-card ' + gradeCls(r.grade) + (isBest ? ' best' : ''));
+            var top = el('div', 'es-top'), sc = el('div', 'es-score');
+            sc.appendChild(el('b', null, String(r.score))); sc.appendChild(el('span', null, r.grade));
+            sc.setAttribute('aria-label', 'Score ' + r.score + ' out of 100, ' + r.grade);
+            var h = el('div', 'es-head');
+            h.appendChild(el('div', 'es-subj', r.text));
+            var meta = T.PROFILES[r.type].label + ' · ' + r.length + ' characters · ' + r.words + (r.words === 1 ? ' word' : ' words');
+            if (r.rendered !== r.text) meta += ' · tested as "' + r.rendered + '"';
+            if (isBest && multi) meta = 'Best of ' + multi + ' · ' + meta;
+            h.appendChild(el('div', 'es-meta', meta));
+            top.appendChild(sc); top.appendChild(h); c.appendChild(top);
+            var ul = el('ul', 'es-checks');
+            r.checks.forEach(function(k) {
+                var li = el('li', 'es-' + k.status);
+                var ic = el('span', 'es-ic', ICON[k.status]); ic.setAttribute('aria-hidden', 'true');
+                var body = el('span'); body.appendChild(el('strong', null, k.label)); body.appendChild(el('span', 'es-d', k.detail));
+                li.appendChild(ic); li.appendChild(body); li.appendChild(el('span', 'es-pts', pts(k.delta)));
+                ul.appendChild(li);
+            });
+            c.appendChild(ul);
+            var pv = el('div', 'es-prev');
+            var m = el('div', 'es-pv'); m.appendChild(el('div', 'es-pk', 'Phone (~' + T.MOBILE + ' characters)'));
+            m.appendChild(el('div', 'es-from', 'Your Name')); m.appendChild(el('div', 'es-line1', r.preview.mobile));
+            var d = el('div', 'es-pv'); d.appendChild(el('div', 'es-pk', 'Desktop inbox (subject ~' + T.DESKTOP + ' characters, then preview text)'));
+            var line = el('div', 'es-line1'); line.appendChild(el('strong', null, r.preview.desktopSubject));
+            if (r.preview.desktopPreheader) line.appendChild(el('span', 'es-pre', ' — ' + r.preview.desktopPreheader));
+            d.appendChild(line);
+            pv.appendChild(m); pv.appendChild(d); c.appendChild(pv);
+            return c;
+        }
+        function run(user) {
+            var ls = lines(), out = $('esOut'), err = $('esErr');
+            updateCount();
+            out.textContent = '';
+            if (!ls.length) {
+                last = null;
+                if (user) { err.textContent = 'Enter at least one subject line, one per line.'; err.hidden = false; }
+                return;
+            }
+            err.hidden = true;
+            var type = getType(), res = T.compare(ls, type, $('esPre').value);
+            last = { type: type, res: res };
+            var n = res.results.length;
+            if (user) track(type, n);
+            var bar = el('div', 'output-bar'); bar.appendChild(el('span', 'o-label', n > 1 ? 'Results · ranked' : 'Result'));
+            out.appendChild(bar);
+            if (n > 1) {
+                var tw = el('div', 'cp-table-wrap'), t = el('table', 'es-rank'), th = el('thead'), tr = el('tr');
+                ['Score', 'Subject line', 'Grade'].forEach(function(x) { tr.appendChild(el('th', null, x)); });
+                th.appendChild(tr); t.appendChild(th);
+                var tb = el('tbody');
+                res.results.map(function(r, i) { return { r: r, i: i }; }).sort(function(a, b) { return b.r.score - a.r.score || a.i - b.i; }).forEach(function(x) {
+                    var row = el('tr'); row.appendChild(el('td', null, String(x.r.score))); row.appendChild(el('td', 'es-line', x.r.text)); row.appendChild(el('td', null, x.r.grade));
+                    tb.appendChild(row);
+                });
+                t.appendChild(tb); tw.appendChild(t); out.appendChild(tw);
+            }
+            res.results.forEach(function(r, i) { out.appendChild(card(r, i === res.best && n > 1, n)); });
+        }
+        function report() {
+            if (!last) return '';
+            var s = ['Email subject line test (' + T.PROFILES[last.type].label + ') — tools.gingiris.com/tools/email-subject-line-tester/', ''];
+            last.res.results.forEach(function(r) {
+                s.push(r.score + '/100 ' + r.grade + ': ' + r.text);
+                r.checks.forEach(function(k) { if (k.status !== 'good') s.push('  ' + ICON[k.status] + ' ' + k.label + (k.delta ? ' (' + pts(k.delta) + ')' : '')); });
+                s.push('');
+            });
+            return s.join('\n');
+        }
+        var timer;
+        $('esLines').addEventListener('input', function() { clearTimeout(timer); timer = setTimeout(function() { run(false); }, 250); });
+        $('esPre').addEventListener('input', function() { clearTimeout(timer); timer = setTimeout(function() { run(false); }, 250); });
+        Array.prototype.forEach.call(document.querySelectorAll('input[name="esType"]'), function(r) { r.addEventListener('change', function() { run(true); }); });
+        $('esBtn').addEventListener('click', function() { run(true); });
+        [$('esLines'), $('esPre')].forEach(function(x) { x.addEventListener('keydown', function(e) { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey || x.id === 'esPre')) { e.preventDefault(); run(true); } }); });
+        $('esClear').addEventListener('click', function() { $('esLines').value = ''; $('esPre').value = ''; $('esErr').hidden = true; run(false); $('esLines').focus(); });
+        $('esCopy').addEventListener('click', function() {
+            if (timer) { clearTimeout(timer); timer = null; run(false); }
+            var b = this, text = report();
+            if (!text) { $('esErr').textContent = 'Test a subject line first, then copy the report.'; $('esErr').hidden = false; return; }
+            var ok = function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy report'; }, 1400); };
+            if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, function() { b.textContent = 'Copy failed'; });
+            else b.textContent = 'Copy failed';
+        });
+        $('esLib').addEventListener('click', function(e) {
+            var b = e.target.closest('[data-es-try]'); if (!b) return;
+            var cat = b.closest('.es-cat').querySelector('h3').textContent;
+            setType(cat === 'Follow-up' ? 'followup' : 'cold');
+            $('esLines').value = b.getAttribute('data-es-try');
+            run(true);
+            $('tool').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            $('esLines').focus({ preventScroll: true });
+        });
+        function filterLib() {
+            var q = $('esFilter').value.trim().toLowerCase(), shown = 0, total = 0;
+            Array.prototype.forEach.call(document.querySelectorAll('.es-cat'), function(c) {
+                var catText = c.querySelector('h3').textContent.toLowerCase() + ' ' + c.querySelector('p').textContent.toLowerCase(), any = 0;
+                Array.prototype.forEach.call(c.querySelectorAll('li'), function(li) {
+                    total++;
+                    var hit = !q || catText.indexOf(q) >= 0 || li.textContent.toLowerCase().indexOf(q) >= 0;
+                    li.hidden = !hit; if (hit) { any++; shown++; }
+                });
+                c.hidden = !any;
+            });
+            $('esFilterCount').textContent = q ? shown + ' of ' + total + ' subject lines' : total + ' subject lines';
+        }
+        $('esFilter').addEventListener('input', filterLib);
+        filterLib();
+        run(false);
+    </script>
+<script src="/assets/js/tool-cta.js" defer></script>
+</body>
+</html>

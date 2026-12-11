@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "GitHub README Best Practices: 8-Point Checklist (2026)"
-seo_title: "GitHub README Best Practices: 8-Point Checklist + Template"
+seo_title: "GitHub README Best Practices (2026): 8-Point Checklist + Free Template"
 seo_description: "Use this 8-point GitHub README checklist to clarify value, show a demo, shorten setup, document trust signals, and help developers evaluate your project."
 date: 2026-03-29
 canonical_url: https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/

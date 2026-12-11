@@ -103,7 +103,10 @@
             {"@type": "ListItem", "position": 8, "url": "https://tools.gingiris.com/tools/github-star-tracker/"},
             {"@type": "ListItem", "position": 9, "url": "https://tools.gingiris.com/tools/tam-sam-som-calculator/"},
             {"@type": "ListItem", "position": 10, "url": "https://tools.gingiris.com/tools/cpm-calculator/"},
-            {"@type": "ListItem", "position": 11, "url": "https://tools.gingiris.com/tools/saas-metrics-calculator/"}
+            {"@type": "ListItem", "position": 11, "url": "https://tools.gingiris.com/tools/saas-metrics-calculator/"},
+            {"@type": "ListItem", "position": 12, "url": "https://tools.gingiris.com/tools/email-subject-line-tester/"},
+            {"@type": "ListItem", "position": 13, "url": "https://tools.gingiris.com/tools/swot-analysis-template/"},
+            {"@type": "ListItem", "position": 14, "url": "https://tools.gingiris.com/tools/ctr-calculator/"}
         ]
     }
     </script>
@@ -1073,6 +1076,7 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      if (!/(^|\.)gingiris\.com$/.test(location.hostname)) window['ga-disable-G-QKPQFJD1FH'] = true;
       gtag('config', 'G-QKPQFJD1FH');
     </script>
     <link rel="stylesheet" href="/assets/css/tools-brand.css">
@@ -1240,8 +1244,11 @@
                 <li><a href="/tools/github-readme-generator/">GitHub README 生成器</a></li>
                 <li><a href="/tools/github-star-tracker/">GitHub Star 追踪器</a></li>
                 <li><a href="/tools/tam-sam-som-calculator/">TAM SAM SOM 市场规模计算器</a></li>
+                <li><a href="/tools/swot-analysis-template/">SWOT 分析模板（含 TOWS 策略矩阵）</a></li>
+                <li><a href="/tools/ctr-calculator/">CTR 点击率计算器（含 2026 基准）</a></li>
                 <li><a href="/tools/cpm-calculator/">CPM 计算器（含 KOL 报价对比）</a></li>
                 <li><a href="/tools/saas-metrics-calculator/">SaaS 指标计算器（LTV、CAC、流失率、MRR/ARR、盈亏平衡）</a></li>
+                <li><a href="/tools/email-subject-line-tester/">邮件标题评分器（含 37 个 cold email 标题模板）</a></li>
                 <li><a href="/tools/ph-comment-generator/">Product Hunt 评论生成器</a></li>
             </ul></section>
             <section><h2>使用场景</h2><ul>
@@ -1255,6 +1262,7 @@
                 <li><a href="/skills/seo-geo/">SEO/GEO 智能体技能</a></li>
                 <li><a href="/skills/competitor-research/">竞品研究技能</a></li>
                 <li><a href="/playbook/2b-deals/">B2B 成交手册</a></li>
+                <li><a href="/playbooks/">英文付费指南（Product Hunt、开源、AI B2B）</a></li>
             </ul></section>
             <section><h2>案例与服务</h2><ul>
                 <li><a href="/cases/">全部增长案例</a></li>
@@ -1417,8 +1425,11 @@
             { name: "GitHub README Generator", desc: "README 模板生成器", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/github-readme-generator/", icon: "📄" },
             { name: "GitHub Star Tracker", desc: "GitHub star 历史曲线与仓库 SEO 检查", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/github-star-tracker/", icon: "⭐" },
             { name: "TAM SAM SOM Calculator", desc: "TAM/SAM/SOM 市场规模计算，含销售产能校验", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/tam-sam-som-calculator/", icon: "📊" },
+            { name: "SWOT Analysis Template", desc: "SWOT 分析模板：在线填写、示例、TOWS 策略矩阵，导出 PDF/Markdown/CSV", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/swot-analysis-template/", icon: "🧭" },
+            { name: "CTR Calculator", desc: "点击率（CTR）计算，对比 2026 年广告、邮件和自然搜索基准，含 A/B 显著性和邮件 CTOR", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/ctr-calculator/", icon: "🎯" },
             { name: "CPM Calculator", desc: "CPM、CTR、CPC、ROAS 与盈亏平衡 CPM 计算，KOL 报价按有效 CPM 对比", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/cpm-calculator/", icon: "📣" },
             { name: "SaaS Metrics Calculator", desc: "LTV、CAC、LTV:CAC 与回本周期，客户流失率、NRR，按月付/年付计算 MRR 和 ARR，盈亏平衡月份", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/saas-metrics-calculator/", icon: "📈" },
+            { name: "Email Subject Line Tester", desc: "邮件标题评分：长度、垃圾词、大写、emoji、合并标签和手机截断，附 37 个 cold email 标题模板", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/email-subject-line-tester/", icon: "✉️" },
             { name: "Growth Strategy Diagnostic", desc: "2分钟产品增长策略诊断，获取个性化报告", category: "Gingiris", price: "free", url: "https://tools.gingiris.com/tools/growth-diagnostic/", icon: "🫚" },
 
             // ── Added 2026-07-28 batch-2: Apple Notes 剩余工具 ──

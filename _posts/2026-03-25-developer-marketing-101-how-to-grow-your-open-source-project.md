@@ -16,7 +16,7 @@ faq:
   - q: "How long does it take to grow a developer audience?"
     a: "Months of consistent presence, not a single viral post. A coordinated launch can spike attention in days, but a durable developer audience compounds over 12+ months of shipping, writing, and showing up in communities. AFFiNE's baseline star rate only became self-sustaining after 28 GitHub Trending appearances raised it appearance by appearance."
   - q: "Which developer marketing channels should you skip?"
-    a: "Skip the low-signal ones until data justifies them. For AFFiNE, r/programming was inconsistent (sometimes 200 stars, sometimes zero), paid Twitter ads returned about 0.4x, and generic 'awesome' lists produced roughly 10 stars over six months. Concentrate on GitHub, Hacker News, one niche subreddit, and Product Hunt before spreading wider."
+    a: "Skip the low-signal ones until data justifies them. Start with the channels where you can measure results. Concentrate on GitHub, Hacker News, one niche subreddit, and Product Hunt before spreading wider."
   - q: "Does developer marketing need a budget?"
     a: "No. The highest-return developer channels are free — README, GitHub Trending, Hacker News, niche subreddits, and your own technical blog. In AFFiNE's experience paid channels badly underperformed organic distribution, so effort and consistency beat ad spend for reaching developers."
 ---

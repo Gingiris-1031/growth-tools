@@ -41,7 +41,9 @@ layout: default
         <div class="post-eyebrow"><span class="post-eyebrow-dot"></span>{% if page.tags.size > 0 %}{{ page.tags[0] | replace: '-', ' ' | upcase }}{% else %}GROWTH TOOLS{% endif %}</div>
         <h1 class="post-title">{{ page.title }}</h1>
         <p class="post-meta">
+            {% unless page.privacy_strict %}<span class="post-byline">{% if article_language == 'zh-CN' or article_language == 'zh' %}作者 <a href="https://x.com/WeiYipei" rel="author noopener" target="_blank">Iris Wei</a>（AFFiNE 前 COO）{% else %}By <a href="https://x.com/WeiYipei" rel="author noopener" target="_blank">Iris Wei</a>, former AFFiNE COO{% endif %} ·</span>{% endunless %}
             <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+            {% if page.last_modified_at %}<span class="post-updated">· {% if article_language == 'zh-CN' or article_language == 'zh' %}更新于{% else %}Updated{% endif %} <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%Y-%m-%d" }}</time></span>{% endif %}
             <span class="reading-time">· {{ reading_time }} min read</span>
             {% if page.tags.size > 0 %}
             · {% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% unless forloop.last %} {% endunless %}{% endfor %}
@@ -242,6 +244,7 @@ layout: default
   background: #16a34a;
   box-shadow: 0 0 10px rgba(22,163,74,0.55);
 }
+.post-byline a { color: var(--text-primary, inherit); font-weight: 600; }
 .post-meta {
   color: var(--text-secondary);
   font-size: 14px;

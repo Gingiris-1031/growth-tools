@@ -76,7 +76,7 @@ Find 5-10 online communities where your users already spend time. Spend 4-6 week
 
 **Why it works**: Community WOM has 3-5x higher conversion than paid ads because the trust is built-in.
 
-**How AFFiNE did it**: Seeded r/selfhosted, Hacker News, and productivity Discord servers. One authentic HN Show HN post generated 2,000 GitHub stars in 48 hours.
+**How AFFiNE did it**: Community posts were part of a launch that concentrated every channel into the same few days. With all channels combined, AFFiNE's open-source launch reached 1K GitHub stars in 72 hours, 6K in 7 days and 10K in 43 days.
 
 **Effort**: High upfront, low ongoing. **ROI**: Very high for B2B tools.
 

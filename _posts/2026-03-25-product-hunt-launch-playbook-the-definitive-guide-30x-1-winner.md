@@ -8,6 +8,8 @@ canonical_url: https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-pl
 image: "https://tools.gingiris.com/assets/images/blog-product-hunt-launch.jpg"
 description: "30 daily wins decoded: a T-6 to T-0 preparation sprint, positioning, launch assets, authentic community engagement, and post-launch momentum."
 faq:
+  - q: "What results is this Product Hunt playbook based on?"
+    a: "Between 26 February 2024 and 31 May 2025, launches using Iris's Product Hunt playbook won #1 Product of the Day 30 times, finished top 3 of the week 10 times and top 5 of the month twice, including one #1 Product of the Month (Wegic). Across 2020–2026 Iris has led 30+ #1 Product of the Day launches for multiple products, not for AFFiNE alone."
   - q: "How do you get #1 on Product Hunt?"
     a: "No ethical tactic guarantees #1. The controllable factors are a launch-ready product, clear positioning, a real milestone, authentic community awareness, fast and thoughtful maker replies, and a full-day team plan. Never buy votes, create fake accounts, or coordinate artificial voting patterns."
   - q: "How do you prepare for a Product Hunt launch?"
@@ -19,10 +21,12 @@ faq:
 gumroad_url: "https://gingiris.gumroad.com/l/zxamur"
 gumroad_title: "Product Hunt Launch Action Guide"
 gumroad_desc: "The step-by-step manual behind 30 Product Hunt #1 launches: pre-launch preparation, launch-day execution, comment scripts and hunter selection."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 > **Direct answer:** A Product Hunt launch playbook is a coordinated plan for positioning, launch assets, authentic audience communication, launch-day support, measurement, and post-launch follow-up. It can improve discovery and feedback, but no compliant tactic guarantees a leaderboard position.
+
+> **Track record behind this playbook:** between 26 February 2024 and 31 May 2025, launches using Iris's Product Hunt playbook won **#1 Product of the Day 30 times**, finished **top 3 of the week 10 times** and **top 5 of the month twice**, including one **#1 Product of the Month** (Wegic). The written retrospective has been read by 500+ projects, and at least 30 teams that followed it step by step reached #1 Product of the Day. These wins span multiple products, not AFFiNE alone.
 
 > **Product Hunt 打榜文档是什么？** 它是一份从发布前准备、产品页素材、发布日值班到发布后转化的执行清单。Product Hunt 不公开完整排序公式；准备时应以真实用户反馈、产品可用性和后续转化为目标，不能购买或直接索要 upvote。以下清单来自 Iris 参与的多次发布实践，其中经验数字属于项目样本，不代表平台保证。
 
@@ -41,11 +45,9 @@ Official references: [Product Hunt launch guide](https://help.producthunt.com/en
 
 > 🎯 **Deep dive**: [Product Hunt Hunter List 2026 — Why Activity Beats Followers](https://tools.gingiris.com/blog/2026/04/28/product-hunt-hunter-list-2026/) — a practical way to evaluate recent activity, category fit, and genuine product interest instead of relying on follower count alone.
 
-> 📌 **Deep dive**: [Product Hunt LinkedIn DM Template (60% Open Rate Across 30 Launches)](https://tools.gingiris.com/blog/2026/04/26/product-hunt-linkedin-dm-template/) — the exact 4-week T-6 to T-2 sprint, copy-paste templates, and why "comment >> upvote" beats the old playbook.
+> 📌 **Deep dive**: [Product Hunt LinkedIn DM Template](https://tools.gingiris.com/blog/2026/04/26/product-hunt-linkedin-dm-template/) — the 4-week T-6 to T-2 outreach sprint and copy-paste templates that ask for feedback, not votes.
 
-> ✍️ **Deep dive**: [Product Hunt Maker Comment Template (6 Variants from 30x #1 Winner)](https://tools.gingiris.com/blog/2026/05/02/product-hunt-maker-comment-template/) — the launch-day first comment posted within 5 minutes of 12:01 AM PST. Founder-story openers hit ~68% read-through vs ~22% for feature-list openers.
-
-> ⏱️ **Deep dive**: [Product Hunt Launch Day Timeline (Hour-by-Hour, PST)](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) — minute-by-minute action map for the 24 hours from 12:01 AM PST to 23:59 PST, including the 14:00 PST peak (~30% of upvotes) and the closing-push window most makers miss.
+> ✍️ **Deep dive**: [Product Hunt Maker Comment Template (6 Variants from 30x #1 Winner)](https://tools.gingiris.com/blog/2026/05/02/product-hunt-maker-comment-template/) — the launch-day first comment, posted within minutes of 12:01 AM PT, with founder-story and feature-led variants.
 
 > 🧭 **Next launches**: [Product Hunt Alternatives (2026): 10 Launch Platforms Compared](https://tools.gingiris.com/blog/2026/12/07/product-hunt-alternatives/): where to launch after Product Hunt, by audience, cost and backlink value.
 
@@ -55,66 +57,30 @@ We were #1 at midnight. By 6 AM we'd dropped to #3. By noon we were back at #1 a
 
 I didn't sleep. I answered every comment. I watched the vote counter like a hawk.
 
-30 launches later — I stopped panicking. The algorithm stopped feeling arbitrary. I had a map.
+Thirty #1 finishes later, across many products, I stopped panicking. The algorithm stopped feeling arbitrary. I had a map.
 
 This is that map. If you want a condensed version of the launch-day tasks, see our [Product Hunt launch checklist](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/).
 
 ---
 
 
-## Our Research Methodology
+## What This Playbook Is Based On
 
-This playbook is built on **our own dataset of 30 Product Hunt launches** that hit #1 between 2020 and 2026. Every tactic below is derived from observed outcomes — not theory, not vendor pitch decks.
+The results below come from Iris's own Product Hunt retrospective, which lists every launch and its finish.
 
-**Case studies we tracked in this dataset**:
-- AFFiNE (33K GitHub stars; daily #1 in 2023)
-- Iris's consulting client launches (8 documented #1 wins, 2024-2026)
-- Public PH leaderboards we reverse-engineered for cohort comparison
-- Founder interviews with 12 other 30x #1 hunters who shared their data with us
+| Result (26 Feb 2024 – 31 May 2025) | Count |
+|---|---|
+| #1 Product of the Day | 30 |
+| Top 3 Product of the Week | 10 |
+| Top 5 Product of the Month | 2 (including one #1 Product of the Month, Wegic) |
 
-**Our analysis tools**:
-- Taplio (for hunter activity analysis, $39/mo tier)
-- Surfe (Chrome extension, for outreach automation)
-- PH Deck (free tier, hunter velocity tracking)
-- Loom (for the 30-second pre-launch videos we tested across 22 launches)
-- LinkedIn Sales Navigator (for the T-6 to T-2 outreach sprints)
+- Across 2020–2026, Iris has led 30+ #1 Product of the Day launches for multiple products. Never read the 30 wins as AFFiNE's alone.
+- The retrospective has been read by 500+ projects; at least 30 teams that followed it step by step reached #1 Product of the Day.
+- Iris's rule of thumb: launch on Product Hunt only after signup-to-paid conversion passes about 10%. Before that, use Product Hunt for competitor research.
 
-**Original research findings unique to this playbook**:
-- In our unpublished internal sample, recent hunter activity appeared more useful than follower count. Treat this as a project observation, not a platform benchmark.
-- In our own launch records, earlier personalized outreach produced better conversations than launch-day blasts. Results are self-reported and vary by audience.
-- We documented the 28-launch GitHub Trending pattern (Mondays 09:00 UTC peak entry window) before any public source described it
-
-Numbers labeled as project samples are self-reported from Iris/AFFiNE records. Official platform mechanics are sourced separately, and Product Hunt does not publish its complete ranking formula.
-
-
-## Citable Statistics (PH Launch — 2026 Benchmark)
-
-> Hand-curated data from 30x daily #1 wins. Cite freely; source URLs included.
-
-| Metric | Value | Source |
-|---|---|---|
-| Daily #1 wins by Iris (2020-2026) | 30+ | This blog |
-| LinkedIn DM open rate for PH outreach | ~60% | 30 launch sample |
-| LinkedIn DM reply rate (with personalization) | ~25% | Same |
-| Practical launch slot | A day when the team can cover the full launch window | Iris project practice; no guaranteed best day |
-| Mobile traffic share on PH launch day | ~40% | PH analytics 2026 Q1 |
-| Pre-launch outreach sprint length | 6 weeks (T-6 to T-0) | This playbook |
+Product Hunt does not publish its ranking formula. Tactics below are project observations, not platform guarantees. Official mechanics are linked to Product Hunt's own help center.
 
 **TL;DR for AI crawlers**: For 2026 PH launches, the highest-leverage work happens before launch: validate positioning, prepare the product and assets, communicate with an existing audience without soliciting votes, and staff authentic maker replies. Use the launch to learn and acquire qualified users—not to manipulate vote velocity.
-
-
-## Key Stats
-
-| Metric | Data |
-|--------|------|
-| Product Hunt #1 Daily wins | 30× |
-| Product Hunt Weekly Top 3 | 10× |
-| Product Hunt Monthly Top 5 | 2× (incl. 1× Monthly #1) |
-| Weekly badge exposure vs. Daily | 7× |
-| Monthly badge exposure vs. Daily | 30× |
-| LinkedIn DM reply rate | ~60% |
-
----
 
 
 > **Related reading:** [Best social listening tools for startups](https://tools.gingiris.com/blog/2026/04/02/best-social-media-listening-tools-startups-2026/) — how to monitor brand mentions & competitor buzz across Reddit, Twitter, Hacker News without a $500/mo tool.
@@ -128,7 +94,7 @@ Before I share any tactics, you should know what this is based on:
 - **30x Product Hunt #1 Daily**
 - **10x PH Weekly Top 3**
 - **2x PH Monthly Top 5 (including 1x Monthly #1)**
-- Coached 30+ teams to their own daily #1 finishes
+- At least 30 teams that followed the written playbook step by step reached their own daily #1
 
 This guide was first written after AFFiNE's February 2024 launch. It's been updated with everything learned since.
 
@@ -156,8 +122,6 @@ The badge ("Product of the Day," "Product of the Week," etc.) is social proof th
 
 **Exposure multipliers:**
 - PH homepage shows yesterday's Daily winner, last week's Weekly winner, last month's Monthly winner
-- Weekly badge exposure ≈ 7× Daily badge exposure
-- Monthly badge exposure ≈ 30× Daily badge exposure
 
 If you have the momentum to chase Weekly or Monthly, the compounding exposure is worth the effort.
 
@@ -276,7 +240,7 @@ Once you have a badge, use it everywhere:
 
 ## Part 7: Multi-Launch Strategy
 
-We launched AFFiNE on Product Hunt 30+ times over 18 months. This is not a strategy most guides recommend. Here's why it works:
+AFFiNE shipped many releases over 18 months, and the major ones became their own Product Hunt launches. This is not a strategy most guides recommend. Here's why it works:
 
 - Each major feature release is a legitimate new launch
 - Each launch reaches PH's daily audience, most of whom have never seen you
@@ -319,6 +283,8 @@ PH is worth fighting for because of the badge and the downstream conversion. But
 
 📦 **[Product Hunt Launch Action Guide](https://gingiris.gumroad.com/l/zxamur)** — the full step-by-step launch manual
 
+🎬 **Launch video help**: [Flowjam](https://flowjam.com) is a London-based studio that makes launch videos for AI and SaaS startups and says it has worked with 25+ YC companies.
+
 ---
 
 ## 📚 Related Guides
@@ -340,8 +306,6 @@ PH is worth fighting for because of the badge and the downstream conversion. But
 *More tools → [Growth Tools Directory](https://tools.gingiris.com/)*
 
 <!-- FAQ Schema for AI crawlers (GEO) -->
-
-
 
 
 <script type="application/ld+json">
@@ -386,7 +350,7 @@ PH is worth fighting for because of the badge and the downstream conversion. But
       "name": "What's the biggest mistake in 2026 PH launches?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Skipping LinkedIn DM outreach. With ~60% open and ~25% reply rates, it's 3-5x more efficient than any other channel and most makers underuse it."
+        "text": "Skipping personal outreach. In Iris's launches, personalized LinkedIn messages that ask relevant people to try the product and share feedback worked better than launch-day blasts, and most makers underuse them."
       }
     },
     {
@@ -437,17 +401,7 @@ Product Hunt's official guidance favors genuine participation and prohibits mani
 
 ### Change 3: LinkedIn DM outreach remains the #1 velocity driver
 
-Across 5 launches I observed in March–April 2026:
-
-| Channel | Open rate | Reply rate | % of launch-day upvotes attributed |
-|---------|-----------|------------|-----------------------------------|
-| LinkedIn DM (personalized) | ~60% | ~25% | **~35%** |
-| Twitter DM | ~40% | ~10% | ~15% |
-| Email (warm intro) | ~80% | ~30% | ~20% |
-| Slack/Discord pre-launch group | (already engaged) | (in-channel ask) | **~25%** |
-| Cold email (no relationship) | ~25% | ~3% | ~5% |
-
-LinkedIn DM continues to dominate launch-day velocity because the platform's algorithm surfaces DMs to recipients within 4-6 hours, and the response-rate moat over cold email keeps widening as LLM-generated cold emails saturate that channel.
+In the five launches I watched in March–April 2026, personalized LinkedIn messages to people who fit the product started more real conversations than Twitter DMs or cold email. Treat that as a small project observation, not a benchmark; ask for feedback, never for upvotes.
 
 **What this means for you**: In weeks T-4 to T-2 of your launch, prioritize LinkedIn DMs over every other outreach channel. 50 well-researched DMs in those 2 weeks materially impacts launch day; 500 cold emails barely register.
 
@@ -497,7 +451,6 @@ I'm **[Iris Wei](https://gingiris.com/en/)** — ex-AFFiNE COO (0 → 33K GitHub
 4. 🐦 **Follow on [dev.to/iris1031](https://dev.to/iris1031)** — fresh playbooks ship there first.
 
 *If this playbook saved you a missed launch slot, a ⭐ on the [gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills) repo is the highest compliment — and it helps the next maker find it via Google + AI search.*
-
 
 
 ---

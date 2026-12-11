@@ -16,7 +16,7 @@ faq:
   - q: "What is the viral coefficient?"
     a: "The viral coefficient (K-factor) measures how many new users each existing user generates. K = (invites sent per user) × (conversion rate). K > 1 = exponential growth. K = 0.5 means each user brings half a user, still reducing CAC by ~33%."
   - q: "What are the best examples of word of mouth marketing in SaaS?"
-    a: "Five SaaS companies that grew primarily through word of mouth: (1) Notion — shareable workspaces meant every published page recruited new users; pre-paid-marketing ARR crossed $1M largely through Twitter and product reviews. (2) Figma — collaborative design forced users to invite teammates to view files. (3) Slack — team workflows assumed multi-user adoption from day one. (4) Linear — quiet velocity through targeted founder-to-founder recommendations. (5) AFFiNE (open source, my own case) — 0 to 33K GitHub stars almost entirely through developer-to-developer sharing in communities and Hacker News."
+    a: "Five SaaS companies that grew primarily through word of mouth: (1) Notion — shareable workspaces meant every published page recruited new users; pre-paid-marketing ARR crossed $1M largely through Twitter and product reviews. (2) Figma — collaborative design forced users to invite teammates to view files. (3) Slack — team workflows assumed multi-user adoption from day one. (4) Linear — quiet velocity through targeted founder-to-founder recommendations. (5) AFFiNE (open source, my own case) — 0 to 33K GitHub stars in about 18 months, mostly through developer-to-developer sharing on Reddit, GitHub Trending and Product Hunt, with almost no paid marketing."
   - q: "How is word of mouth marketing different from influencer marketing?"
     a: "Word of mouth marketing is unpaid advocacy from real users; influencer marketing is paid (or sponsored) advocacy from creators with audiences. The trust dynamics are inverted — peer recommendations convert at 3-5x the rate of influencer recommendations because audiences know peers have nothing to gain. Influencer marketing is best for awareness at the top of the funnel; word of mouth is best for activation and retention. Most successful SaaS companies use both — influencer marketing to seed awareness, then engineer word of mouth to compound it."
   - q: "How long does word of mouth marketing take to work?"
@@ -224,7 +224,7 @@ Niche communities (Slack workspaces, subreddits, Discord servers, Hacker News) h
 3. When the timing is right (you've launched something new, hit a milestone, or can share a useful resource), post authentically
 4. The community members who know you amplify the post
 
-AFFiNE's community seeding happened primarily on Hacker News (Show HN posts), r/selfhosted, and Discord servers for productivity tools. The key: posts that offered genuine value (a working demo, a real insight) rather than promotional content.
+AFFiNE's community seeding focused on developer communities where people discuss self-hosted and open-source tools. The key: posts that offered genuine value (a working demo, a real insight) rather than promotional content.
 
 ### 4. The Comparison Trap Escape
 
@@ -256,14 +256,14 @@ One power user who blogs about your product or presents it at a conference can g
 For developer tools and productivity software, Product Hunt launches create concentrated WOM spikes.
 
 The mechanism:
-1. Product Hunt #1 → Featured in newsletters (Morning Brew, TLDR, etc.)
+1. Product Hunt #1 → newsletter and social coverage
 2. Newsletter → Social sharing by readers
 3. Social sharing → Community discussions
 4. Community discussions → More signups
 
 Each stage amplifies the previous one. The launch is not the end — it's the start of a WOM cycle.
 
-AFFiNE used this flywheel 30+ times, each launch building on the audience from the previous one. By launch 10, the WOM network was large enough that new launches reached 10x the audience of launch 1.
+AFFiNE launched on Product Hunt repeatedly, and each launch started from the audience the previous one had built, instead of from zero.
 
 ### 7. The Public Progress Share
 
@@ -280,22 +280,24 @@ The audience for this content is not your end users — it's other founders who 
 
 ## The AFFiNE Word of Mouth Case Study: 0 to 33K GitHub Stars
 
-AFFiNE is an open source knowledge management tool (note-taking, whiteboard, databases). It reached 33,000 GitHub stars and 4M+ npm downloads primarily through word of mouth. Here's the breakdown.
+AFFiNE is an open source knowledge management tool (note-taking, whiteboard, databases). It grew from 0 to 33K GitHub stars in about 18 months while Iris was COO, with almost no paid marketing (about $30K in total on creators and Product Hunt). Here's the breakdown, using only milestones we can source.
 
 ### Phase 1 (0-1k stars): Founder networks + direct community
-The first 1,000 stars came from the founding team's personal networks and two targeted community posts (one on Hacker News, one in a productivity Discord). No paid promotion.
+The first 1,000 stars came within 72 hours of the open-source launch, with almost no paid marketing.
 
 **WOM mechanism**: Developers shared the GitHub repo in "alternatives to Notion" threads. The repo link was the product — seeing the code, the README, and the demo was enough to convert.
 
 ### Phase 2 (1k-10k stars): GitHub Trending + community amplification
-AFFiNE appeared on GitHub Trending for 3 consecutive days. This created a self-reinforcing loop: trending → more views → more stars → stays trending.
+The launch reached 6K stars in 7 days and 10K in 43 days. In 2022 AFFiNE was featured on GitHub Trending 28 times, and each appearance fed a loop: trending → more views → more stars → back on Trending.
 
-**WOM mechanism**: Developers who discovered AFFiNE via Trending shared it in their team Slack channels. "Have you seen this?" messages in developer channels were the single highest-converting source.
+**WOM mechanism**: Reddit brought at least 2,000 stars cumulatively, mostly from r/selfhosted and r/PKM, where people were already asking for open-source Notion alternatives. A useful reply in an existing thread did more than any announcement post.
 
-### Phase 3 (10k-60k stars): Product Hunt launches + press
-Thirty Product Hunt #1 wins over 18 months. Each generated newsletter coverage, which drove community discussions, which drove GitHub stars.
+### Phase 3 (10k-33K stars): Product Hunt launches + press
+AFFiNE passed 20K stars by October 2023 and had about 30K stars and close to 1M downloads by late 2023. Repeated Product Hunt launches and press coverage kept bringing in new audiences, which drove community discussions, which drove GitHub stars.
 
-**WOM mechanism**: Product Hunt winners get covered in 50+ tech newsletters automatically. Each newsletter mention reached an audience that had opted into discovering new tools — perfect WOM amplification.
+**WOM mechanism**: each launch reached people who had opted in to discovering new tools, and the ones who liked it shared the repo with their teams.
+
+**The lesson we paid for**: word of mouth filled the top of the funnel, but payment and retention stayed low. Stars and downloads are attention, not revenue; plan the paid path before the WOM peak, not after.
 
 ### The repeatable formula
 

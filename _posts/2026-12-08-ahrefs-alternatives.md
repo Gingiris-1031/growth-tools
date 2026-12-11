@@ -114,7 +114,7 @@ Annual billing saves up to 17%. Extra users cost $40–$80/mo each depending on 
 | Competitors' paid search | SpyFu |
 | Backlink research every day | Stay on Ahrefs |
 
-For competitor research beyond SEO (pricing, positioning, launch history, social), see [The Best Competitor Analysis Tool in 2026](https://tools.gingiris.com/blog/2026/05/27/best-competitor-analysis-tools-2026/). Disclosure: that guide includes Analook, built by the author of this blog.
+For competitor research beyond SEO (pricing, positioning, launch history, social), see [The Best Competitor Analysis Tool in 2026](https://tools.gingiris.com/blog/2026/05/27/best-competitor-analysis-tools-2026/). For a one-off teardown of a single competitor, [Analook vs Ahrefs](https://www.analook.com/compare/ahrefs.html?utm_source=gingiris_tools&utm_medium=referral&utm_campaign=analook_funnel&utm_content=ahrefs-alternatives) shows which questions each tool answers. Disclosure: that guide and Analook are by the author of this blog.
 
 ## FAQ
 
