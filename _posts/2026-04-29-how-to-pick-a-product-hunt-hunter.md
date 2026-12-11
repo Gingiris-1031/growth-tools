@@ -172,9 +172,9 @@ I've seen great launches both ways — with a hunter and without. The mistake is
 - [Product Hunt Launch Checklist 2026](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) — what to do in the 14 days leading up to launch day
 - [After Product Hunt Launch — 7 Ways to Keep Momentum](https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/) — what to do in the 14 days after launch day
 
-If you're researching competitors before your launch (to position your tagline against alternatives), [Analook](https://www.analook.com/) gives a 60-second teardown of any URL — Wayback Machine history + traffic + social. Free for 3 reports/month.
+If you're researching competitors before your launch (to position your tagline against alternatives), [AnyRival](https://www.anyrival.com/) gives a 60-second teardown of any URL — Wayback Machine history + traffic + social. Free for 3 reports/month.
 
-*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (33,000 GitHub stars), helped 30+ products win Product Hunt #1, currently bootstrapping [Analook](https://www.analook.com/). April 2026.*
+*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (33,000 GitHub stars), helped 30+ products win Product Hunt #1, currently bootstrapping [AnyRival](https://www.anyrival.com/). April 2026.*
 
 ---
 

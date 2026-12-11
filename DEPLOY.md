@@ -57,4 +57,4 @@ If you prefer Vercel: same connect-repo flow, but Vercel requires manual Jekyll 
 
 - **dev.to articles still work** — independent of GitHub
 - **analook.com** — unaffected (deployed on Railway from a separate repo)
-- **MCP Registry listing** — uses `io.github.Gingiris/analook` name (will need update if we transfer the analook repo)
+- **MCP Registry listing** — uses `io.github.Gingiris-1031/analook` name (will need update if we transfer the analook repo)

@@ -3,7 +3,7 @@ layout: post
 title: "Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped"
 date: 2026-04-29 14:00:00 +0800
 categories: [saas, mcp, dev]
-description: "How we exposed Analook's competitor-analysis pipeline to Claude Desktop and Cursor as a Remote MCP server — including the 3 silent failures we caught only because we ran an independent code review on every change."
+description: "How we exposed AnyRival's competitor-analysis pipeline to Claude Desktop and Cursor as a Remote MCP server — including the 3 silent failures we caught only because we ran an independent code review on every change."
 canonical_url: https://tools.gingiris.com/blog/2026/04/29/mcp-server-saas-200-lines-3-bugs/
 last_modified_at: 2026-06-02
 faq:
@@ -15,9 +15,9 @@ faq:
     a: "No. An 8-character identifier has far too little entropy to be unguessable, making resources enumerable. Use full-length UUIDs (or equivalently strong random tokens) for anything that gates access, which is exactly why the 8-character UUID was one of the three bugs that had to be fixed."
 ---
 
-It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the laptop, watching a `curl` command return `HTTP 405 Method Not Allowed` from `https://www.analook.com/mcp` — the endpoint I'd just shipped 90 seconds ago.
+It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the laptop, watching a `curl` command return `HTTP 405 Method Not Allowed` from `https://www.anyrival.com/mcp` — the endpoint I'd just shipped 90 seconds ago.
 
-The MCP integration was supposed to be the thing that let our 39-user-deep SaaS punch above its weight. Adding `https://www.analook.com/mcp` to a Claude Desktop config and getting a structured competitor report inside the agent context — that's the kind of feature that gets you onto Smithery, into directories, and into the hands of the AI builders who don't want to context-switch out of their editor.
+The MCP integration was supposed to be the thing that let our 39-user-deep SaaS punch above its weight. Adding `https://www.anyrival.com/mcp` to a Claude Desktop config and getting a structured competitor report inside the agent context — that's the kind of feature that gets you onto Smithery, into directories, and into the hands of the AI builders who don't want to context-switch out of their editor.
 
 But the curl was 405-ing. And it 405-ed for the next 47 minutes.
 
@@ -33,11 +33,11 @@ This post is what I actually shipped — the architecture, the 3 silent failures
 | Critical bugs caught pre-deploy | 3 (review-found) |
 | Critical bugs caught post-deploy | 1 (Railway env var trailing space) |
 | Time from "done" to actually working | ~6 hours |
-| Listed on official MCP Registry | Yes — `io.github.Gingiris/analook` |
+| Listed on official MCP Registry | Yes — `io.github.Gingiris-1031/analook` |
 
 ## What We Were Trying to Do
 
-[Analook](https://www.analook.com/) is a competitor-analysis SaaS. You paste a URL, we pull data from 15+ sources (DataForSEO, TwitterAPI.io, Product Hunt, GitHub, Wayback Machine, etc.), and you get back a structured report with an AI verdict — *killer move*, *growth pattern*, *replicability*.
+[AnyRival](https://www.anyrival.com/) (formerly Analook) is a competitor-analysis SaaS. You paste a URL, we pull data from 15+ sources (DataForSEO, TwitterAPI.io, Product Hunt, GitHub, Wayback Machine, etc.), and you get back a structured report with an AI verdict — *killer move*, *growth pattern*, *replicability*.
 
 The problem: every time someone wanted to use it inside an agent loop, they had to call our REST API by hand. POST `/api/analyze`, poll `/api/v1/status/{id}`, fetch `/api/v1/report/{id}`. Three round-trips, manual JSON parsing, and the agent doesn't know what tools we have unless you spell it out.
 
@@ -136,15 +136,15 @@ Lesson: any time your code has an `if config_present: real_path else: dev_mode_f
 
 ## What's Live Now
 
-Five tools, behind one `https://www.analook.com/mcp` URL:
+Five tools, behind one `https://www.anyrival.com/mcp` URL:
 
 ```json
 {
   "mcpServers": {
-    "analook": {
-      "url": "https://www.analook.com/mcp",
+    "anyrival": {
+      "url": "https://www.anyrival.com/mcp",
       "headers": {
-        "Authorization": "Bearer <YOUR_ANALOOK_TOKEN>"
+        "Authorization": "Bearer <YOUR_ANYRIVAL_TOKEN>"
       }
     }
   }
@@ -153,11 +153,11 @@ Five tools, behind one `https://www.analook.com/mcp` URL:
 
 Drop that into `~/Library/Application Support/Claude/claude_desktop_config.json`, restart Claude, and ask:
 
-> "Use analook to analyze lovable.dev, then compare it side-by-side with linear.app and notion.so."
+> "Use anyrival to analyze lovable.dev, then compare it side-by-side with linear.app and notion.so."
 
 Claude will call `analyze_competitor` three times in parallel, poll `get_report_status` until done, fetch each report, and synthesize the comparison. Three minutes, 3 credits, one prompt.
 
-Full setup docs at [analook.com/docs/mcp](https://www.analook.com/docs/mcp.html). Source code at [www.analook.com](https://www.analook.com).
+Full setup docs at [anyrival.com/docs/mcp](https://www.anyrival.com/docs/mcp.html). Source code at [anyrival.com](https://www.anyrival.com).
 
 ## Three Things I'd Tell Past-Me
 
@@ -174,7 +174,7 @@ That's still small. But it's not the "5-line hello world" the demos suggest.
 
 ---
 
-If you're building an MCP server for your own SaaS, [I'm happy to chat](https://gingiris.com/en) — I do open-source growth consulting and this is the kind of thing I think about full-time. The Analook MCP itself is on the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=analook) under `io.github.Gingiris/analook`.
+If you're building an MCP server for your own SaaS, [I'm happy to chat](https://gingiris.com/en) — I do open-source growth consulting and this is the kind of thing I think about full-time. The AnyRival MCP itself is on the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=analook) under `io.github.Gingiris/analook`.
 
 *Written by [Iris](https://gingiris.com/en) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 *Last updated: April 2026*

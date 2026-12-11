@@ -89,7 +89,7 @@ Look for:
 - Genuine interest in your product category (they'll write a better intro comment)
 - Response rate: send a short, personable email, not a template
 
-> **Pro tip:** Before finalizing your tagline, run a [free competitor teardown with Analook](https://www.analook.com/?utm_source=cross&utm_medium=organic&utm_campaign=ecosystem) — 60 seconds to see how rivals position themselves, so your PH listing lands in the gap they missed.
+> **Pro tip:** Before finalizing your tagline, run a [free competitor teardown with AnyRival](https://www.anyrival.com/?utm_source=cross&utm_medium=organic&utm_campaign=ecosystem) — 60 seconds to see how rivals position themselves, so your PH listing lands in the gap they missed.
 
 ### Week 2: Asset Preparation
 

@@ -59,7 +59,7 @@ I've run this play before. Twice, at scale.
 | GitHub stars built from 0 in 18 months | **33,000** | AFFiNE (open source Notion alternative, co-founded) |
 | Product Hunt #1 launches | **30x** (across products I helped) | PH playbook clients |
 | SaaS users acquired with $0 ad spend | **155** active users / month | gingiris.tools (this site) |
-| Days from 0 indexed pages to first AI citation | **21** | analook.com |
+| Days from 0 indexed pages to first AI citation | **21** | anyrival.com |
 | % of MRR concentrated in one channel that works | **60-80%** | (everyone, until they scale past $100k MRR) |
 | Average organic CAC (good content + SEO) | **$2.30** | vs $14 paid |
 | Cheapest unit of compounding distribution | **1 long-form post written by the founder** | (this is what nobody wants to hear) |
@@ -154,7 +154,7 @@ These attract users actively evaluating solutions. Example: "best project manage
 **2. Target "[your tool] alternatives" and "[competitor] vs [your tool]"**
 Users searching "[Competitor] alternatives" are unhappy with the competitor and actively looking for a switch. These convert at 5-10x the rate of generic content.
 
-To build these comparison pages fast, pull a structured teardown of each competitor (pricing tiers, value props, SEO footprint) — see [Analook's competitor analysis tool](https://www.analook.com/) or its [SEMrush teardown example](https://www.analook.com/compare/semrush.html).
+To build these comparison pages fast, pull a structured teardown of each competitor (pricing tiers, value props, SEO footprint) — see [AnyRival's competitor analysis tool](https://www.anyrival.com/) or its [SEMrush teardown example](https://www.anyrival.com/compare/semrush.html).
 
 **3. Target "how to [do the thing your tool does]"**
 Capture users at the problem-awareness stage. The tutorial shows your tool as the solution naturally.
@@ -319,9 +319,9 @@ If you don't know which channel drives which customers, you can't make good budg
 
 ---
 
-## Case Study: Analook 0 → 39 Users in 4 Weeks (And the $0 Marketing Spend Behind It)
+## Case Study: AnyRival 0 → 39 Users in 4 Weeks (And the $0 Marketing Spend Behind It)
 
-In early April 2026, I shipped a SaaS called [Analook](https://www.analook.com/) — a competitor analysis tool that gives you a 60-second teardown of any product's SEO, traffic, social, and Product Hunt history. Solo built. Bootstrapped. No ads.
+In early April 2026, I shipped a SaaS called [AnyRival](https://www.anyrival.com/) (then named Analook) — a competitor analysis tool that gives you a 60-second teardown of any product's SEO, traffic, social, and Product Hunt history. Solo built. Bootstrapped. No ads.
 
 Here's exactly what happened in the first 4 weeks:
 
@@ -333,13 +333,13 @@ I built the MVP in a weekend (FastAPI + Supabase + Railway). I told **zero peopl
 
 I dropped the URL in **one** Slack community where I'd been a member for 18 months. Not a cold drop — I replied to someone asking "how do I research competitors fast?" with: "I just built this, free to try, would love your feedback."
 
-Two of them used it. One of them gave me the feedback that became Analook's Wayback Machine integration (the feature my paying users now love most).
+Two of them used it. One of them gave me the feedback that became AnyRival's Wayback Machine integration (the feature my paying users now love most).
 
 This is the playbook I use every time: **trade your time and pre-existing community equity, not your money, for distribution while you still can.**
 
 ### Week 3 — 14 new users (single-day spike on April 9)
 
-Something I didn't fully understand at the time happened on April 9: one person retweeted my pinned tweet about Analook to ~3K followers, and 14 people signed up that day. To this day I can't fully attribute *why* — but I know the conditions:
+Something I didn't fully understand at the time happened on April 9: one person retweeted my pinned tweet about AnyRival to ~3K followers, and 14 people signed up that day. To this day I can't fully attribute *why* — but I know the conditions:
 
 - The tweet was specific ("Built a Wayback Machine-powered competitor analysis tool")
 - The retweeter had relevant audience (indie SaaS founders)
@@ -359,14 +359,14 @@ The marketing lesson: when you ship a SaaS with $0 marketing budget, **every ext
 
 The marketing fix: I emailed every affected user a personalized note: "Your report from X date was lost due to a backend bug we've now fixed. Here are 10 credits to retry. Sorry — I'm Iris, and I built this." (We added an EDM tool. We instrumented daily SEO/SEO monitoring. We added 4 different ways to detect this failure mode in the future.)
 
-### What the Analook journey taught me about SaaS marketing in 2026
+### What the AnyRival journey taught me about SaaS marketing in 2026
 
 1. **Build in public, but selectively.** Not every tweet/post should be about your product. The 39 users came from ~12 posts, not 120.
 2. **The most efficient acquisition channel is being a real person who has been useful for years.** I cannot stress this enough. The "build a personal brand" advice gets dunked on, but the people doing the dunking aren't running a SaaS with 39 users at 4 weeks.
 3. **Your bugs are your retention strategy.** Find them. Email about them. Fix them publicly. Every silent failure is a customer you didn't realize you were losing.
 4. **Don't deploy without observability.** The 3-week silent-degrade bug happened because we had no daily user metrics report. Now we do (a GitHub Actions cron that emails me every Monday). This is marketing infrastructure — knowing what's broken is half the job of retention.
 
-If you want to see the actual product, [analook.com](https://www.analook.com/) is live. If you want to see the multi-competitor comparison feature in action, [analook.com/comparison](https://www.analook.com/comparison.html) lets you stack 4 competitors side-by-side. If you're an agent-tools person, we exposed it as a [Remote MCP server](https://www.analook.com/docs/mcp.html) — drop it into Claude Desktop and ask Claude to teardown competitors directly.
+If you want to see the actual product, [anyrival.com](https://www.anyrival.com/) is live. If you want to see the multi-competitor comparison feature in action, [anyrival.com/comparison](https://www.anyrival.com/comparison.html) lets you stack 4 competitors side-by-side. If you're an agent-tools person, we exposed it as a [Remote MCP server](https://www.anyrival.com/docs/mcp.html) — drop it into Claude Desktop and ask Claude to teardown competitors directly.
 
 ---
 
@@ -437,7 +437,7 @@ The four metrics that matter: (1) **CAC** (Customer Acquisition Cost) by channel
 
 **2026-05 FAQ expansion**: added long-tail FAQ coverage on timeline, B2B-vs-B2C, agency-vs-in-house, and ROI measurement (Google FAQPage schema enabled below).
 
-**2026-04-29 major update**: added the full **Analook 0→39 case study** (4 weeks of solo bootstrap, including the silent-degrade bug that ate 3 weeks of user reports). New time-anchored opening with Key Stats table (Iris's actual numbers: 33K GitHub stars, 30x PH #1, $2.30 CAC). New section on why product decisions ARE marketing decisions ("The Thing Nobody Tells You").
+**2026-04-29 major update**: added the full **AnyRival 0→39 case study** (4 weeks of solo bootstrap, including the silent-degrade bug that ate 3 weeks of user reports). New time-anchored opening with Key Stats table (Iris's actual numbers: 33K GitHub stars, 30x PH #1, $2.30 CAC). New section on why product decisions ARE marketing decisions ("The Thing Nobody Tells You").
 
 *Last updated: 2026-04-29 · [Iris Wei](https://gingiris.com) — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.*
 

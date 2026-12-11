@@ -242,7 +242,7 @@ Allow: /
 
 Need help implementing this? These free tools from Gingiris can help:
 
-- **[Analook Competitor Analysis](https://www.analook.com/?utm_source=cross&utm_medium=organic&utm_campaign=ecosystem)** → Free 60-second competitor teardown — see how rivals structure content for AI citation before you optimize yours
+- **[AnyRival Competitor Analysis](https://www.anyrival.com/?utm_source=cross&utm_medium=organic&utm_campaign=ecosystem)** → Free 60-second competitor teardown — see how rivals structure content for AI citation before you optimize yours
 
 - **[Perplexity SEO Guide](/)** → How to get cited by Perplexity specifically
 - **[ChatGPT SEO Guide](/)** → E-E-A-T optimization for ChatGPT Search  

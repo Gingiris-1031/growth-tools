@@ -2,7 +2,7 @@
 layout: post
 title: "Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case"
 seo_title: "Ahrefs Alternatives (2026): 10 Tools Compared by Price"
-seo_description: "Compare 10 Ahrefs alternatives by starting price, free plan and best use case: Semrush, SE Ranking, Mangools, Moz Pro, Ubersuggest, Serpstat, SpyFu, Similarweb, Analook and free Google tools. Prices checked December 2026."
+seo_description: "Compare 10 Ahrefs alternatives by starting price, free plan and best use case: Semrush, SE Ranking, Mangools, Moz Pro, Ubersuggest, Serpstat, SpyFu, Similarweb, AnyRival and free Google tools. Prices checked December 2026."
 description: "A price-checked comparison of Ahrefs alternatives for founders and small SEO teams: which tool replaces which part of Ahrefs, what it costs, and when to switch."
 date: 2026-12-08
 last_modified_at: 2026-12-14
@@ -36,7 +36,7 @@ faq:
 - **Best link metrics:** Moz Pro (Starter $49/mo, Standard $99/mo).
 - **Best for competitors' ads:** SpyFu.
 - **Best for total traffic and channel mix:** Similarweb (Web Intelligence from $125/mo).
-- **Best for a one-off competitor report:** Analook (30 free credits, then $29/mo). Disclosure: built by Iris, the author of this blog.
+- **Best for a one-off competitor report:** AnyRival (30 free credits, then $29/mo). Disclosure: built by Iris, the author of this blog.
 - **Free, own site only:** Google Search Console and GA4.
 - **Keep Ahrefs if:** backlink research is your core SEO work. Its backlink index is the main thing the alternatives do not match.
 
@@ -64,7 +64,7 @@ Annual billing saves up to 17%. Extra users cost $40–$80/mo each depending on 
 | Serpstat | Team $100/mo billed annually | Free trial | Batch keyword analysis, AI visibility checks |
 | SpyFu | Pro + AI $159/mo after a discounted first month | Limited free search | Competitors' Google Ads and organic keywords |
 | Similarweb | Web Intelligence from $125/mo | Free version with limited data | Total traffic, channel mix, market research |
-| Analook | Pro $29/mo; credit packs from $15 | 30 free credits | One-off competitor reports (traffic, pricing, launches) |
+| AnyRival | Pro $29/mo; credit packs from $15 | 30 free credits | One-off competitor reports (traffic, pricing, launches) |
 | Google Search Console + GA4 | Free | Yes (own site only) | Real clicks, queries and sessions for your site |
 
 ## The alternatives one by one
@@ -117,12 +117,12 @@ Annual billing saves up to 17%. Extra users cost $40–$80/mo each depending on 
 - **Choose it when:** you need a competitor's full traffic picture, not keywords or backlinks.
 - **Trade-off:** no backlink index or rank tracking. More: [Similarweb Alternatives (2026)](https://tools.gingiris.com/blog/2026/12/08/similarweb-alternatives/).
 
-### 9. Analook: one-off competitor report
+### 9. AnyRival: one-off competitor report
 
-**Answer:** if you open Ahrefs mainly to size up one competitor, [Analook](https://www.analook.com/compare/ahrefs.html?utm_source=gingiris_tools&utm_medium=referral&utm_campaign=analook_funnel&utm_content=ahrefs-alternatives) generates a report covering traffic and SEO estimates, pricing, Product Hunt launches and social footprint. New accounts get 30 free credits; credit packs start at $15 and Pro is $29/mo. It also runs as an MCP server for Claude Code and Cursor.
+**Answer:** if you open Ahrefs mainly to size up one competitor, [AnyRival](https://www.anyrival.com/compare/ahrefs.html?utm_source=gingiris_tools&utm_medium=referral&utm_campaign=analook_funnel&utm_content=ahrefs-alternatives) generates a report covering traffic and SEO estimates, pricing, Product Hunt launches and social footprint. New accounts get 30 free credits; credit packs start at $15 and Pro is $29/mo. It also runs as an MCP server for Claude Code and Cursor.
 
 - **Trade-off:** not a backlink index or daily rank tracker.
-- **Disclosure:** Analook is built by Iris, the author of this blog.
+- **Disclosure:** AnyRival is built by Iris, the author of this blog.
 
 ### 10. Google Search Console and GA4: free, exact, own site only
 
@@ -145,11 +145,11 @@ We compared estimates with real analytics for two small sites we run, for Septem
 | Link metrics (DA) | Moz Pro |
 | Competitors' paid search | SpyFu |
 | Competitors' total traffic and channels | Similarweb |
-| One competitor, one report | Analook |
+| One competitor, one report | AnyRival |
 | Your own site's queries and pages | Search Console + GA4 |
 | Backlink research every day | Stay on Ahrefs |
 
-For competitor research beyond SEO (pricing, positioning, launch history, social), see [The Best Competitor Analysis Tool in 2026](https://tools.gingiris.com/blog/2026/05/27/best-competitor-analysis-tools-2026/). For a one-off teardown of a single competitor, [Analook vs Ahrefs](https://www.analook.com/compare/ahrefs.html?utm_source=gingiris_tools&utm_medium=referral&utm_campaign=analook_funnel&utm_content=ahrefs-alternatives) shows which questions each tool answers. Disclosure: that guide and Analook are by the author of this blog.
+For competitor research beyond SEO (pricing, positioning, launch history, social), see [The Best Competitor Analysis Tool in 2026](https://tools.gingiris.com/blog/2026/05/27/best-competitor-analysis-tools-2026/). For a one-off teardown of a single competitor, [AnyRival vs Ahrefs](https://www.anyrival.com/compare/ahrefs.html?utm_source=gingiris_tools&utm_medium=referral&utm_campaign=analook_funnel&utm_content=ahrefs-alternatives) shows which questions each tool answers. Disclosure: that guide and AnyRival are by the author of this blog.
 
 ## FAQ
 

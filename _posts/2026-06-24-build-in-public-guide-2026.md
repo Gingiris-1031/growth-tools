@@ -105,7 +105,7 @@ The flywheel dies when you go quiet. A sustainable rhythm beats a heroic week:
 - [Reddit Marketing Without Getting Banned](/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/)
 - [Go-to-Market Strategy 2026](/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/)
 
-*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (33,000 GitHub stars), 30x Product Hunt #1 winner, currently bootstrapping [Analook](https://www.analook.com). June 2026.*
+*Written by [Iris Wei](https://gingiris.com) — co-founder of [AFFiNE](https://github.com/toeverything/AFFiNE) (33,000 GitHub stars), 30x Product Hunt #1 winner, currently bootstrapping [AnyRival](https://www.anyrival.com). June 2026.*
 
 ---
 

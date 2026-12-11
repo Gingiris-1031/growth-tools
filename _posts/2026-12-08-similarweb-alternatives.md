@@ -2,7 +2,7 @@
 layout: post
 title: "Similarweb Alternatives (2026): 9 Website Traffic Tools Compared by Price and Data Type"
 seo_title: "Similarweb Alternatives (2026): 9 Traffic Tools Compared"
-seo_description: "Compare 9 Similarweb alternatives by price and data type, plus our test of traffic estimates against real GA4 and Search Console data: Ahrefs, Semrush, SE Ranking, SpyFu, Ubersuggest, Serpstat, DataForSEO, Analook and free Google tools."
+seo_description: "Compare 9 Similarweb alternatives by price and data type, plus our test of traffic estimates against real GA4 and Search Console data: Ahrefs, Semrush, SE Ranking, SpyFu, Ubersuggest, Serpstat, DataForSEO, AnyRival and free Google tools."
 description: "Which Similarweb alternative fits your question: total traffic and channel mix, search traffic only, competitor ads, or a one-off competitor report. Prices checked on official pages in December 2026."
 date: 2026-12-08
 last_modified_at: 2026-12-14
@@ -14,7 +14,7 @@ gumroad_title: "AI Global B2B Product Full-Lifecycle Growth Guide"
 gumroad_desc: "The full-lifecycle growth manual for AI B2B products going global, covering positioning, channels, content and sales motion."
 faq:
   - q: "What is the best alternative to Similarweb?"
-    a: "For total traffic and channel mix, Ahrefs Traffic Explorer ($99 per month as a standalone tool) and Semrush are the closest alternatives. If you only need search traffic, SE Ranking or Ubersuggest are cheaper. For a one-off competitor report, Analook gives 30 free credits at sign-up, then Pro is $29 per month or credit packs from $15."
+    a: "For total traffic and channel mix, Ahrefs Traffic Explorer ($99 per month as a standalone tool) and Semrush are the closest alternatives. If you only need search traffic, SE Ranking or Ubersuggest are cheaper. For a one-off competitor report, AnyRival gives 30 free credits at sign-up, then Pro is $29 per month or credit packs from $15."
   - q: "Is there a free alternative to Similarweb?"
     a: "Similarweb itself has a free version with limited data. Ahrefs, Semrush and Ubersuggest offer free accounts or limited free searches. Google Search Console and Google Analytics are free but only show your own site."
   - q: "How much does Similarweb cost?"
@@ -25,7 +25,7 @@ faq:
     a: "Partly. Ahrefs Traffic Explorer ($99 per month) shows competitors' traffic sources, landing pages and countries, not only organic search. Ahrefs' core plans estimate search traffic only. Similarweb still has deeper app and market intelligence."
 ---
 
-**Short answer:** pick a Similarweb alternative by the question you need answered. For **total traffic and channel mix**, use **Ahrefs Traffic Explorer** ($99/mo standalone) or **Semrush**. For **search traffic only**, **SE Ranking** or **Ubersuggest** are cheaper. For **competitors' ads**, use **SpyFu**. For a **one-off competitor report**, **Analook** works on credits (30 free at sign-up). Prices were checked on official pricing pages in December 2026. We also compared the estimates with real GA4 and Search Console data from two of our own sites (results below).
+**Short answer:** pick a Similarweb alternative by the question you need answered. For **total traffic and channel mix**, use **Ahrefs Traffic Explorer** ($99/mo standalone) or **Semrush**. For **search traffic only**, **SE Ranking** or **Ubersuggest** are cheaper. For **competitors' ads**, use **SpyFu**. For a **one-off competitor report**, **AnyRival** works on credits (30 free at sign-up). Prices were checked on official pricing pages in December 2026. We also compared the estimates with real GA4 and Search Console data from two of our own sites (results below).
 
 ## TL;DR
 
@@ -36,7 +36,7 @@ faq:
 | Which pages and keywords bring a competitor search traffic? | SE Ranking | Core $129/mo ($103.20 annual) |
 | What does a competitor spend on Google Ads? | SpyFu | Pro + AI $159/mo after a discounted first month |
 | Cheapest search-traffic estimates for one site | Ubersuggest | Lifetime Individual $290 |
-| One competitor, one report, no subscription | Analook | 30 free credits, then $15 credit packs or Pro $29/mo |
+| One competitor, one report, no subscription | AnyRival | 30 free credits, then $15 credit packs or Pro $29/mo |
 | Bulk keyword checks with AI visibility reports | Serpstat | Team $100/mo billed annually |
 | Raw traffic and SERP data through an API | DataForSEO | Pay as you go, $50 minimum top-up |
 | Exact numbers for your own site | Google Search Console + GA4 | Free |
@@ -59,16 +59,16 @@ All of these are modeled estimates. Use them for relative comparison and trends,
 
 ## We tested: estimates vs real GA4 and Search Console data
 
-We checked two small sites we run, [tools.gingiris.com](https://tools.gingiris.com/) and [analook.com](https://www.analook.com/), against their own analytics for September to November 2026. Estimates were pulled on 2026-12-11.
+We checked two small sites we run, [tools.gingiris.com](https://tools.gingiris.com/) and [anyrival.com](https://www.anyrival.com/) (formerly analook.com), against their own analytics for September to November 2026. Estimates were pulled on 2026-12-11.
 
 | Site | Month | GA4 organic search sessions | Google clicks (Search Console, all countries) | Semrush US organic traffic | DataForSEO US estimate |
 |---|---|---|---|---|---|
 | tools.gingiris.com | Sep 2026 | 114 | 3 | 0 (reported under gingiris.com) | 0 |
 | tools.gingiris.com | Oct 2026 | 128 | 12 | 0 | 0 |
 | tools.gingiris.com | Nov 2026 | 104 | 10 | 0 | 0 |
-| analook.com | Sep 2026 | 114 | 34 | 0 | under 1 |
-| analook.com | Oct 2026 | 47 | 9 | 0 | under 1 |
-| analook.com | Nov 2026 | 81 | 24 | 0 | under 1 |
+| anyrival.com | Sep 2026 | 114 | 34 | 0 | under 1 |
+| anyrival.com | Oct 2026 | 47 | 9 | 0 | under 1 |
+| anyrival.com | Nov 2026 | 81 | 24 | 0 | under 1 |
 
 What we learned:
 
@@ -111,9 +111,9 @@ Limits: two sites, three months, one estimate snapshot. Both sites are ours, so 
 
 **Answer:** Ubersuggest shows estimated organic traffic, top pages and keywords for any domain. It sells lifetime plans: **Individual $290** (one website), Business $490 and Enterprise $990, with monthly and yearly billing also offered.
 
-### 6. Analook: one-off competitor report
+### 6. AnyRival: one-off competitor report
 
-**Answer:** Analook generates a competitor research report from a product URL: positioning, pricing, launch history, channels and social signals. New accounts get 30 free credits; after that, credit packs start at $15 (150 credits) or Pro is $29/mo for 350 credits. Disclosure: Analook is built by the author of this blog.
+**Answer:** AnyRival generates a competitor research report from a product URL: positioning, pricing, launch history, channels and social signals. New accounts get 30 free credits; after that, credit packs start at $15 (150 credits) or Pro is $29/mo for 350 credits. Disclosure: AnyRival is built by the author of this blog.
 
 - **Choose it when:** you are validating an idea or preparing a launch and need one structured competitor brief, not ongoing traffic monitoring.
 - More: [The Best Competitor Analysis Tool in 2026](https://tools.gingiris.com/blog/2026/05/27/best-competitor-analysis-tools-2026/).
@@ -148,7 +148,7 @@ Limits: two sites, three months, one estimate snapshot. Both sites are ours, so 
 
 ## FAQ
 
-**What is the best alternative to Similarweb?** Ahrefs Traffic Explorer ($99/mo) or Semrush for total traffic; SE Ranking or Ubersuggest for search traffic only; Analook for a one-off report (30 free credits).
+**What is the best alternative to Similarweb?** Ahrefs Traffic Explorer ($99/mo) or Semrush for total traffic; SE Ranking or Ubersuggest for search traffic only; AnyRival for a one-off report (30 free credits).
 
 **Is there a free alternative to Similarweb?** Similarweb has a free version; Ahrefs, Semrush and Ubersuggest have free accounts or limited free searches. Search Console and GA4 are free but only cover your own site.
 
