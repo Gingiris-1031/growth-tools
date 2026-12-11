@@ -46,6 +46,7 @@ defaults:
 # Exclude
 exclude:
   - README.md
+  - proxy.js
   - LICENSE
   - Gemfile
   - Gemfile.lock
