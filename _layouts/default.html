@@ -604,13 +604,23 @@
     [30, 60, 120, 300].forEach(function(t) {
       if (seconds === t) {
         gtag('event', 'read_time', {seconds: t});
+        lastActive = Date.now();
       }
     });
   }
   
-  window.addEventListener('scroll', trackScroll, {passive: true});
+  // GA4 ends a session after 30 idle minutes; an event sent after that starts a
+  // session without a page_view, which GA4 reports as landing page "(not set)".
+  var lastActive = Date.now(), IDLE = 29 * 60 * 1000;
+  function touch() {
+    if (Date.now() - lastActive > IDLE) gtag('event', 'page_view');
+    lastActive = Date.now();
+  }
+  window.addEventListener('scroll', function() { touch(); trackScroll(); }, {passive: true});
+  document.addEventListener('visibilitychange', function() { if (!document.hidden) touch(); });
   setInterval(trackReadTime, 1000);
   window.addEventListener('beforeunload', function() {
+    if (Date.now() - lastActive > IDLE) return;
     gtag('event', 'session_summary', {max_scroll: maxScroll, total_seconds: Math.round((Date.now() - startTime) / 1000)});
   });
 })();

@@ -1,4 +1,12 @@
 {
+  "framework": null,
+  "installCommand": "dnf install -y ruby3.2 ruby3.2-devel gcc gcc-c++ make redhat-rpm-config >/dev/null && gem install bundler --no-document && bundle install",
+  "buildCommand": "bundle exec jekyll build",
+  "outputDirectory": "_site",
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": "/((?!.*\\.(?:png|jpe?g|gif|svg|webp|avif|ico|css|js|mjs|map|woff2?|ttf|mp4|pdf)$).*)"
+  },
   "trailingSlash": true,
   "redirects": [
     {
