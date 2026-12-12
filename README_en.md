@@ -141,6 +141,7 @@
 | **Capcut** | Video editing | Free | [capcut.com](https://www.capcut.com/) |
 | **Canva** | Design for non-designers | Freemium | [canva.com](https://www.canva.com/) |
 | **VEED** | Online video editor | Freemium | [veed.io](https://www.veed.io/) |
+| **Record to Notes** | Free browser-based audio & video transcription without uploading | Freemium | [recordtonotes.com](https://recordtonotes.com/) |
 
 ---
 
