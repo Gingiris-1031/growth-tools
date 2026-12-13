@@ -360,6 +360,7 @@
                     <button type="button" class="link-btn" id="exampleBtn">Load an example</button>
                     <button type="button" class="link-btn" id="addSecBtn">+ Add section</button>
                 </div>
+                <div id="importNotice" class="tool-sub" role="status" hidden></div>
                 <p class="tool-sub" style="margin:0">Section links: one per line as <code>Title | URL | note</code>. A bare URL also works; the title is taken from the address.</p>
                 <div class="qa-list" id="secList"></div>
             </div>
@@ -540,6 +541,26 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
             urls.sitemapIndex = sitemapIndex;
             return urls;
         }
+        function showSitemapIndexNotice(urls) {
+            var notice = document.getElementById('importNotice');
+            notice.replaceChildren();
+            var message = document.createElement('p');
+            var isZh = /^zh(?:-|$)/i.test(document.documentElement.lang) || /(?:^|\/)zh(?:\/|$)/i.test(location.pathname);
+            message.textContent = isZh
+                ? '这是站点地图索引。请粘贴其中一个子站点地图：'
+                : 'This is a sitemap index. Paste one of its child sitemaps:';
+            notice.appendChild(message);
+            if (urls.length) {
+                var list = document.createElement('ul');
+                urls.forEach(function (url) {
+                    var item = document.createElement('li');
+                    item.textContent = url;
+                    list.appendChild(item);
+                });
+                notice.appendChild(list);
+            }
+            notice.hidden = false;
+        }
         function groupUrls(urls) {
             var groups = {}, order = [];
             urls.forEach(function (u) {
@@ -604,6 +625,10 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
         document.getElementById('addSecBtn').addEventListener('click', function () { addSec(); build(); });
         document.getElementById('importBtn').addEventListener('click', function () {
             var urls = extractUrls(document.getElementById('lImport').value);
+            var notice = document.getElementById('importNotice');
+            notice.hidden = true;
+            notice.replaceChildren();
+            if (urls.sitemapIndex) { showSitemapIndexNotice(urls); return; }
             if (!urls.length) { window.alert('No URLs found. Paste sitemap.xml contents or one URL per line.'); return; }
             if (urls.length > 300) { window.alert('Imported the first 300 of ' + urls.length + ' URLs. Keep the pages agents need and delete the rest.'); urls = urls.slice(0, 300); }
             var empty = Array.prototype.every.call(secList.children, function (r) { return !r.querySelector('textarea').value.trim(); });
