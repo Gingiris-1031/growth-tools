@@ -484,7 +484,17 @@
             list.appendChild(row);
         }
         function renumber() { Array.prototype.forEach.call(list.children, function (r, i) { r.querySelector('.qa-row-top span').textContent = 'Question ' + (i + 1); }); }
-        function stripHtml(s) { var d = document.createElement('div'); d.innerHTML = s.replace(/<(script|style)\b[\s\S]*?<\/\1\s*>/gi, ''); return (d.textContent || '').replace(/\s+\n/g, '\n').trim(); }
+        function stripHtml(s) {
+            var html = String(s)
+                .replace(/<(script|style|iframe|object|embed|link|meta|base)\b(?:[^>"']|"[^"]*"|'[^']*')*>(?:[\s\S]*?<\/\1\s*>)?/gi, '')
+                .replace(/<(?:[^>"']|"[^"]*"|'[^']*')*>/g, function (tag) {
+                    return tag.replace(/\s(?:src|srcset|href|xlink:href|poster|background|data|style|srcdoc)\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '');
+                });
+            var d = new DOMParser().parseFromString(html, 'text/html');
+            d.querySelectorAll('br').forEach(function (el) { el.replaceWith(d.createTextNode('\n')); });
+            d.querySelectorAll('p, div, li, h1, h2, h3, h4, h5, h6, tr').forEach(function (el) { el.appendChild(d.createTextNode('\n\n')); });
+            return (d.body.textContent || '').replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+        }
         function pairs() {
             return Array.prototype.map.call(list.children, function (r) {
                 var q = r.querySelector('input').value.trim(), a = r.querySelector('textarea').value.trim();
