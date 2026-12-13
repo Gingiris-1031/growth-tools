@@ -541,12 +541,14 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
             urls.sitemapIndex = sitemapIndex;
             return urls;
         }
+        function isZhPage() {
+            return /^zh(?:-|$)/i.test(document.documentElement.lang) || /(?:^|\/)zh(?:\/|$)/i.test(location.pathname);
+        }
         function showSitemapIndexNotice(urls) {
             var notice = document.getElementById('importNotice');
             notice.replaceChildren();
             var message = document.createElement('p');
-            var isZh = /^zh(?:-|$)/i.test(document.documentElement.lang) || /(?:^|\/)zh(?:\/|$)/i.test(location.pathname);
-            message.textContent = isZh
+            message.textContent = isZhPage()
                 ? '这是站点地图索引。请粘贴其中一个子站点地图：'
                 : 'This is a sitemap index. Paste one of its child sitemaps:';
             notice.appendChild(message);
@@ -588,7 +590,7 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
             if (summary) out.push('', '> ' + summary);
             if (base) out.push('', 'Base URL: ' + base);
             if (details) out.push('', details.replace(/^#{1,2}\s/gm, '### '));
-            var urlCount = 0, seen = {}, dupes = 0, bad = [], rel = 0, untitled = 0;
+            var urlCount = 0, seen = {}, dupes = 0, bad = [], relativeSkipped = 0, untitled = 0;
             secs.forEach(function (s, i) {
                 if (!s.name && !s.links.length) return;
                 out.push('', '## ' + (s.name || 'Section ' + (i + 1)));
@@ -596,13 +598,17 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
                 if (s.summary) out.push('', s.summary);
                 if (s.links.length) out.push('');
                 s.links.forEach(function (l) {
+                    var url = l.url;
+                    if (url && !/^[a-z][a-z0-9+.-]*:/i.test(url)) {
+                        if (!base) { relativeSkipped++; return; }
+                        try { url = new URL(url, base).href; }
+                        catch (_) { bad.push(l.url || '(empty)'); return; }
+                    }
+                    if (!/^https?:\/\/\S+$/.test(url)) { bad.push(url || '(empty)'); return; }
                     urlCount++;
-                    if (seen[l.url]) dupes++; seen[l.url] = 1;
-                    if (/^https?:\/\/\S+$/.test(l.url)) { /* absolute */ }
-                    else if (l.url && !/\s/.test(l.url) && !/^\w+:/.test(l.url)) rel++;
-                    else bad.push(l.url || '(empty)');
+                    if (seen[url]) dupes++; seen[url] = 1;
                     if (!l.note) untitled++;
-                    out.push('- [' + l.title.replace(/[\[\]]/g, '') + '](' + l.url + ')' + (l.note ? ': ' + l.note : ''));
+                    out.push('- [' + l.title.replace(/[\[\]]/g, '') + '](' + url + ')' + (l.note ? ': ' + l.note : ''));
                 });
             });
             var txt = out.join('\n') + '\n';
@@ -612,7 +618,9 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
             else checks.unshift(['ok', 'Valid llms.txt structure: H1' + (summary ? ', summary' : '') + ', ' + urlCount + ' link' + (urlCount === 1 ? '' : 's') + '.']);
             if (name && !summary) checks.push(['warn', 'Add a one-paragraph summary. It is the first thing an agent reads.']);
             if (bad.length) checks.push(['warn', bad.length + ' link' + (bad.length > 1 ? 's are' : ' is') + ' not a valid URL: ' + bad.slice(0, 3).join(', ')]);
-            if (rel && !base) checks.push(['warn', rel + ' relative link' + (rel > 1 ? 's' : '') + ' without a Base URL. Use absolute https URLs or set a Base URL.']);
+            if (relativeSkipped) checks.push(['warn', isZhPage()
+                ? relativeSkipped + ' 个相对链接已跳过——设置 Base URL 后可将其包含。'
+                : relativeSkipped + ' relative links skipped — set a Base URL to include them.']);
             if (dupes) checks.push(['warn', dupes + ' duplicate URL' + (dupes > 1 ? 's' : '') + '. List each page once.']);
             if (urlCount > 100) checks.push(['warn', urlCount + ' links is a lot. llms.txt should be a curated short list; keep the pages an agent actually needs.']);
             if (urlCount && untitled === urlCount) checks.push(['warn', 'No link has a note yet. A one-line note per link tells an agent what each page answers.']);
