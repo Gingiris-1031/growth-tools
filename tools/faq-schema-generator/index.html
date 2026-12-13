@@ -341,6 +341,7 @@
             <div class="tool-row" style="margin-top:12px">
                 <button type="button" class="link-btn" id="addBtn">+ Add question</button>
                 <label class="opt"><input type="checkbox" id="optTag" checked> Wrap in &lt;script&gt; tag</label>
+                <label class="opt"><input type="checkbox" id="optStrip"> Strip HTML from answers</label>
             </div>
             <ul class="checks" id="checks" aria-live="polite"></ul>
             <div class="out">
@@ -496,9 +497,10 @@
             return (d.body.textContent || '').replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
         }
         function pairs() {
+            var strip = document.getElementById('optStrip').checked;
             return Array.prototype.map.call(list.children, function (r) {
                 var q = r.querySelector('input').value.trim(), a = r.querySelector('textarea').value.trim();
-                return { q: q, a: stripHtml(a) };
+                return { q: q, a: strip ? stripHtml(a) : a };
             }).filter(function (p) { return p.q || p.a; });
         }
         function parseBulk(text) {
@@ -557,6 +559,7 @@
         list.addEventListener('click', function (e) { if (e.target.hasAttribute('data-del')) { e.target.closest('.qa-row').remove(); renumber(); build(); } });
         document.getElementById('addBtn').addEventListener('click', function () { addRow(); build(); });
         document.getElementById('optTag').addEventListener('change', build);
+        document.getElementById('optStrip').addEventListener('change', build);
         document.getElementById('exampleBtn').addEventListener('click', function () { list.innerHTML = ''; EXAMPLE.forEach(function (p) { addRow(p[0], p[1]); }); build(); });
         document.getElementById('clearBtn').addEventListener('click', function () { list.innerHTML = ''; addRow(); addRow(); addRow(); document.getElementById('bulk').value = ''; build(); });
         document.getElementById('importBtn').addEventListener('click', function () {
