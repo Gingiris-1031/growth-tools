@@ -519,11 +519,26 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
             return { title: parts[0], url: parts[1] || '', note: parts.slice(2).join(' | ') };
         }
         function extractUrls(text) {
-            var locs = [], m, re = /<loc>\s*([^<\s]+)\s*<\/loc>/gi;
-            while ((m = re.exec(text))) locs.push(m[1].replace(/&amp;/g, '&'));
-            if (!locs.length) locs = (text.match(/https?:\/\/[^\s"'<>]+/g) || []);
+            var source = String(text).trim(), locs = [], sitemapIndex = false;
+            if (/^</.test(source)) {
+                var xml = new DOMParser().parseFromString(source, 'application/xml');
+                if (xml.documentElement && xml.documentElement.localName !== 'parsererror') {
+                    sitemapIndex = xml.documentElement.localName === 'sitemapindex';
+                    Array.prototype.forEach.call(xml.getElementsByTagNameNS('*', 'loc'), function (node) {
+                        var url = node.textContent.trim();
+                        if (url) locs.push(url);
+                    });
+                }
+            } else {
+                source.split(/\r?\n/).forEach(function (line) {
+                    var urls = line.match(/https?:\/\/[^\s"'<>]+/g);
+                    if (urls) Array.prototype.push.apply(locs, urls);
+                });
+            }
             var seen = {};
-            return locs.filter(function (u) { if (seen[u]) return false; seen[u] = 1; return true; });
+            var urls = locs.filter(function (u) { if (seen[u]) return false; seen[u] = 1; return true; });
+            urls.sitemapIndex = sitemapIndex;
+            return urls;
         }
         function groupUrls(urls) {
             var groups = {}, order = [];
