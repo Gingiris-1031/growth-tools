@@ -53,6 +53,16 @@
         "en": "Product Hunt comment generator",
         "zh": "Product Hunt 评论生成器",
         "url": "/tools/ph-comment-generator/"
+      },
+      {
+        "en": "FAQ schema generator",
+        "zh": "FAQ Schema 生成器",
+        "url": "/tools/faq-schema-generator/"
+      },
+      {
+        "en": "llms.txt generator",
+        "zh": "llms.txt 生成器",
+        "url": "/tools/llms-txt-generator/"
       }
     ]
   },

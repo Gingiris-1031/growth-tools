@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Developer Community Directory 2026 | Gingiris Growth Tools</title>
-  <meta name="description" content="Browse community and discovery resources for AI, developer tools, vibe coding and SaaS. Filter by topic and inspect each destination's participation rules before joining.">
+  <meta name="description" content="Browse communities for AI, developer tools, vibe coding, SaaS and SEO. Filter by topic and check each one's participation rules before joining.">
   <meta name="keywords" content="developer community, discord servers, open source community, AI community, vibe coding community, startup community">
   <link rel="canonical" href="https://tools.gingiris.com/communities/">
   <meta property="og:title" content="Developer Community Directory 2026 | Gingiris">
@@ -68,6 +68,7 @@
     /* Section */
     .section{max-width:1100px;margin:0 auto 2.5rem;padding:0 1.5rem}
     .section-title{font-size:1.1rem;font-weight:700;margin-bottom:1rem;display:flex;align-items:center;gap:.5rem}
+    .section-note{font-size:14px;line-height:1.6;margin:-.25rem 0 1rem;opacity:.85}
     .section-count{font-size:.75rem;font-weight:400;color:var(--text-muted);background:var(--surface-hover);padding:.1rem .5rem;border-radius:10px;border:1px solid var(--border)}
 
     /* Community grid */
@@ -1759,6 +1760,74 @@ The premier community for AI influencers/ A</p>
         </a>
       </div>
     </section>
+    <section class="section" data-cat="seo" id="seo-communities">
+      <div class="section-title">🔎 SEO & Search Marketing <span class="section-count">6 communities</span></div>
+      <p class="section-note">Where to join an SEO community in 2026: free Slack and Discord groups, Reddit and a members community. Prices and member counts are from each site, checked 2026-12-12.</p>
+      <div class="cm-grid">
+        <a href="https://theseocommunity.com/join-us" class="cm-card" target="_blank" rel="nofollow noopener">
+          <div class="cm-head">
+            <span class="cm-icon">💬</span>
+            <div class="cm-info">
+              <span class="cm-name">The SEO Community</span>
+              <span class="cm-platform">Slack</span>
+            </div>
+            <span class="cm-members">5.4K+ SEOs</span>
+          </div>
+          <p class="cm-desc">Free Slack group for SEOs with live events and an SEO jobs board. Optional paid Campfire tier: $10/month or $100/year.</p>
+        </a>
+<a href="https://trafficthinktank.com/" class="cm-card" target="_blank" rel="nofollow noopener">
+          <div class="cm-head">
+            <span class="cm-icon">🧠</span>
+            <div class="cm-info">
+              <span class="cm-name">Traffic Think Tank</span>
+              <span class="cm-platform">Community</span>
+            </div>
+          </div>
+          <p class="cm-desc">Search Engine Land's members community, with channels for SEO, local SEO, link building, AI and analytics.</p>
+        </a>
+<a href="https://builtforseo.com/community" class="cm-card" target="_blank" rel="nofollow noopener">
+          <div class="cm-head">
+            <span class="cm-icon">🗣️</span>
+            <div class="cm-info">
+              <span class="cm-name">Built For SEO Community</span>
+              <span class="cm-platform">Discourse / Discord</span>
+            </div>
+          </div>
+          <p class="cm-desc">Free forum and Discord server for SEO agencies and consultants.</p>
+        </a>
+<a href="https://localseo.community/" class="cm-card" target="_blank" rel="nofollow noopener">
+          <div class="cm-head">
+            <span class="cm-icon">📍</span>
+            <div class="cm-info">
+              <span class="cm-name">Local SEO Community</span>
+              <span class="cm-platform">Website</span>
+            </div>
+          </div>
+          <p class="cm-desc">Local SEO and Google Business Profile training, including free courses.</p>
+        </a>
+<a href="https://www.reddit.com/r/SEO/" class="cm-card" target="_blank" rel="nofollow noopener">
+          <div class="cm-head">
+            <span class="cm-icon">🔴</span>
+            <div class="cm-info">
+              <span class="cm-name">r/SEO</span>
+              <span class="cm-platform">Reddit</span>
+            </div>
+          </div>
+          <p class="cm-desc">General SEO questions and discussion. Read the subreddit rules before posting links.</p>
+        </a>
+<a href="https://www.reddit.com/r/TechSEO/" class="cm-card" target="_blank" rel="nofollow noopener">
+          <div class="cm-head">
+            <span class="cm-icon">🔴</span>
+            <div class="cm-info">
+              <span class="cm-name">r/TechSEO</span>
+              <span class="cm-platform">Reddit</span>
+            </div>
+          </div>
+          <p class="cm-desc">Technical SEO: crawling, indexing, rendering, structured data and site migrations.</p>
+        </a>
+      </div>
+    </section>
+
     <section class="section" data-cat="saas">
       <div class="section-title">🚀 SaaS & Startup Growth <span class="section-count">24 communities</span></div>
       <div class="cm-grid">
@@ -2247,7 +2316,7 @@ The premier community for AI influencers/ A</p>
     var cards = Array.from(document.querySelectorAll('.cm-card'));
     var sections = Array.from(document.querySelectorAll('.section[data-cat]'));
     var currentFilter = 'all';
-    var groups = {ai:['ai-llm','ai-creative'],dev:['data','dev'],vibecoding:['vibe'],saas:['saas','ecom']};
+    var groups = {ai:['ai-llm','ai-creative'],dev:['data','dev'],vibecoding:['vibe'],saas:['seo','saas','ecom']};
     document.getElementById('resourceTotal').textContent = cards.length;
     document.querySelectorAll('.filter-btn').forEach(function(btn){
       var key=btn.dataset.filter;

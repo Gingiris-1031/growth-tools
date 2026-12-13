@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped"
+seo_title: "Remote MCP Server for a SaaS in 200 Lines: 3 Bugs We Caught"
 date: 2026-04-29 14:00:00 +0800
 categories: [saas, mcp, dev]
 description: "How we exposed AnyRival's competitor-analysis pipeline to Claude Desktop and Cursor as a Remote MCP server — including the 3 silent failures we caught only because we ran an independent code review on every change."

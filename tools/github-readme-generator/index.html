@@ -6,7 +6,7 @@
     
     <title>GitHub README Generator: Free, Open Source README.md Generator</title>
     <meta name="title" content="Free, Open Source README Generator for GitHub (No Signup)">
-    <meta name="description" content="Free README generator for GitHub: turn your project facts into an editable README.md template with badges, quick start and contributing sections. No signup; missing details stay TODO.">
+    <meta name="description" content="Free README generator for GitHub: turn project facts into an editable README.md with badges, quick start and contributing sections. No signup.">
     <meta name="keywords" content="github readme generator, readme generator, readme template, github readme template, readme.md generator, open source readme">
     <meta name="author" content="Gingiris">
     <meta name="robots" content="index, follow">
@@ -166,6 +166,10 @@
         .guide-steps { padding-left: 22px; line-height: 1.7; margin-bottom: 28px; }
         .guide-steps li { margin-bottom: 8px; }
         .guide-sub { font-size: 19px; font-weight: 700; margin: 28px 0 12px; }
+        .table-wrap { overflow-x: auto; margin: 0 0 12px; }
+        .table-wrap table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
+        .table-wrap th, .table-wrap td { border: 1px solid var(--border, #e5e5e5); padding: 8px 10px; text-align: left; vertical-align: top; }
+        .table-wrap th { font-weight: 700; }
         .sections p { line-height: 1.7; }
         .faq-item { border: 1px solid var(--border, rgba(0,0,0,.16)); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
         .faq-item summary { cursor: pointer; font-weight: 600; }
@@ -434,6 +438,19 @@
             <li><strong>Pick sections.</strong> Badges, table of contents, hero image, AI-agent install, contributing and star history are optional.</li>
             <li><strong>Generate, copy, preview.</strong> Paste into <code>README.md</code>, preview on GitHub, then replace placeholders with real screenshots.</li>
         </ol>
+        <h3 class="guide-sub">Project README or GitHub profile README?</h3>
+        <p>Many "GitHub README generator" results build profile READMEs. This generator builds project READMEs. Pick the one that matches where the file will live:</p>
+        <div class="table-wrap"><table>
+            <thead><tr><th></th><th>Project README</th><th>Profile README</th></tr></thead>
+            <tbody>
+                <tr><td>Where it lives</td><td><code>README.md</code> in the repository root</td><td><code>README.md</code> in a public repository named exactly like your username</td></tr>
+                <tr><td>Where it shows</td><td>The repository page</td><td>The top of your GitHub profile</td></tr>
+                <tr><td>Reader's question</td><td>What does this do, and how do I run it?</td><td>Who is this person, and what do they work on?</td></tr>
+                <tr><td>Key sections</td><td>Description, quick start, features, contributing, license</td><td>Short intro, current work, pinned projects, contact</td></tr>
+                <tr><td>Start from</td><td>The generator above</td><td>Template 12 in the README template guide</td></tr>
+            </tbody>
+        </table></div>
+        <p>GitHub documents the profile rule in <a href="https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme" rel="noopener" target="_blank">Managing your profile README</a>.</p>
         <h3 class="guide-sub">Prefer a ready-made README template?</h3>
         <p>Copy one of the <a href="/blog/2026/04/02/github-readme-template-guide/">12 GitHub README template examples</a> by project type: minimal, open-source app, npm package, Python package, CLI tool, API service, AI agent / MCP server, ML research, mobile app, monorepo, internal project and GitHub profile. Then check the result against the <a href="/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">8-point README best-practices checklist</a>.</p>
         <h3 class="guide-sub">FAQ</h3>

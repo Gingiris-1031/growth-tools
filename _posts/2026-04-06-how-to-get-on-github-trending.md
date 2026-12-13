@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How to Get on GitHub Trending: The Algorithm, the Tactics, and the Real Data"
-seo_title: "How to Get on GitHub Trending (2026): How the Algorithm Works + 28 Real Appearances"
+seo_title: "How to Get on GitHub Trending (2026): 28 Real Appearances"
 date: 2026-04-06
 canonical_url: https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"

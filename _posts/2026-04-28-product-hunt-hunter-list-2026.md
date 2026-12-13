@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Product Hunt Hunter List 2026: How to Pick the Right Hunter (Activity > Followers)"
+seo_title: "Product Hunt Hunter List 2026: Pick by Activity, Not Followers"
 date: 2026-04-28 09:00:00 +0800
 last_modified_at: 2026-04-28
 categories: [product-hunt, growth, hunter]

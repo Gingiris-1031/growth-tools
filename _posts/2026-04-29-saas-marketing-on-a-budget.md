@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, AnyRival, and 30+ Launches"
+seo_title: "SaaS Marketing on a Budget: 7 Tactics That Worked (30+ Launches)"
 description: "I've built two SaaS products with almost no paid marketing — one to 33K GitHub stars on about $30K of creator and Product Hunt spend, one to 39 users in 4 weeks with $0. Here are the 7 marketing tactics that actually moved the needle, with the real numbers behind each."
 date: 2026-04-29
 tags: [saas-marketing, bootstrap, indiehackers, growth, startup-marketing]

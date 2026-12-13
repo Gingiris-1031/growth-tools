@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Pick a Product Hunt Hunter (or Skip Them Entirely) — 7 Criteria from 30 #1 Launches"
+seo_title: "How to Pick a Product Hunt Hunter: 7 Criteria from 30 #1 Launches"
 description: "After helping 30 products win Product Hunt #1, here is the actual decision framework I use to pick a hunter — and the cases where self-submitting outperforms a top hunter."
 date: 2026-04-29
 tags: [producthunt, startup, marketing, launch, growth]

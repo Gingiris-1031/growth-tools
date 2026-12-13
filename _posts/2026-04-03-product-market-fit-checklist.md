@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Product-Market Fit: 25 Signs You Have It + The Complete Measurement Checklist"
-description: "How to measure product-market fit: the Sean Ellis 40% rule, NPS benchmarks, retention curves, and a 25-point PMF checklist for SaaS founders. Real examples from AFFiNE's 60k-star journey."
+description: "How to measure product-market fit: the Sean Ellis 40% rule, NPS benchmarks, retention curves, and a 25-point PMF checklist for SaaS founders. Real examples from AFFiNE's 33K-star journey."
 date: 2026-04-03
 tags: [product-market-fit, saas-growth, startup, metrics, product-strategy]
 canonical_url: https://tools.gingiris.com/blog/2026/04/03/product-market-fit-checklist/

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Meet TEN, the World's First Truly Real-time Multimodal Agent Framework for Creating Next-Gen AI Agents"
+seo_title: "Meet TEN: A Real-Time Multimodal AI Agent Framework"
 canonical_url: https://tools.gingiris.com/blog/2024/09/23/meet-ten-the-worlds-first-truly-realtime-multimodal-agent-framework-for-creating-nextgen-ai-agents/
 image: "https://tools.gingiris.com/assets/images/blog-devrel-dashboard.jpg"
 date: 2024-09-23

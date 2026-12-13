@@ -57,7 +57,9 @@
 @media (max-width: 768px) {
   .localized-directory .main { grid-template-columns: minmax(0, 1fr); padding: 20px 16px 0; }
   .localized-directory .header-inner { padding: 0; }
-  .localized-directory .header-links { order: 4; }
+  /* One scrollable row so the web-font swap cannot change the header height. */
+  .localized-directory .header-links { order: 4; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+  .localized-directory .header-links a { white-space: nowrap; flex-shrink: 0; }
   .localized-directory .header-links a { font-size: 14px; }
   .localized-directory .header-links .submit-btn { font-size: 14px; }
   .localized-directory .stats-banner { padding: 22px 18px; }
