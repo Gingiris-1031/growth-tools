@@ -341,7 +341,6 @@
             <div class="tool-row" style="margin-top:12px">
                 <button type="button" class="link-btn" id="addBtn">+ Add question</button>
                 <label class="opt"><input type="checkbox" id="optTag" checked> Wrap in &lt;script&gt; tag</label>
-                <label class="opt"><input type="checkbox" id="optStrip"> Strip HTML from answers</label>
             </div>
             <ul class="checks" id="checks" aria-live="polite"></ul>
             <div class="out">
@@ -487,10 +486,9 @@
         function renumber() { Array.prototype.forEach.call(list.children, function (r, i) { r.querySelector('.qa-row-top span').textContent = 'Question ' + (i + 1); }); }
         function stripHtml(s) { var d = document.createElement('div'); d.innerHTML = s.replace(/<(script|style)\b[\s\S]*?<\/\1\s*>/gi, ''); return (d.textContent || '').replace(/\s+\n/g, '\n').trim(); }
         function pairs() {
-            var strip = document.getElementById('optStrip').checked;
             return Array.prototype.map.call(list.children, function (r) {
                 var q = r.querySelector('input').value.trim(), a = r.querySelector('textarea').value.trim();
-                return { q: q, a: strip ? stripHtml(a) : a };
+                return { q: q, a: stripHtml(a) };
             }).filter(function (p) { return p.q || p.a; });
         }
         function parseBulk(text) {
@@ -511,10 +509,13 @@
             var data = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: ps.filter(function (p) { return p.q && p.a; }).map(function (p) {
                 return { '@type': 'Question', name: p.q, acceptedAnswer: { '@type': 'Answer', text: p.a } };
             }) };
-            var json = JSON.stringify(data, null, 2).replace(/<\//g, '<\\/');
+            var json = JSON.stringify(data, null, 2).replace(/</g, '\\u003c');
             var wrapped = document.getElementById('optTag').checked ? '<script type="application/ld+json">\n' + json + '\n</' + 'script>' : json;
             var vis = '<section class="faq">\n  <h2>Frequently asked questions</h2>\n' + ps.filter(function (p) { return p.q && p.a; }).map(function (p) {
-                return '  <details>\n    <summary>' + esc(p.q) + '</summary>\n    <p>' + (document.getElementById('optStrip').checked ? esc(p.a) : p.a).replace(/\n/g, '<br>') + '</p>\n  </details>';
+                var paragraphs = p.a.split(/\n\s*\n/).map(function (paragraph) {
+                    return '    <p>' + paragraph.split('\n').map(esc).join('<br>') + '</p>';
+                }).join('\n');
+                return '  <details>\n    <summary>' + esc(p.q) + '</summary>\n' + paragraphs + '\n  </details>';
             }).join('\n') + '\n</section>';
             document.getElementById('outJson').textContent = wrapped;
             document.getElementById('outHtml').textContent = vis;
@@ -541,7 +542,6 @@
         list.addEventListener('click', function (e) { if (e.target.hasAttribute('data-del')) { e.target.closest('.qa-row').remove(); renumber(); build(); } });
         document.getElementById('addBtn').addEventListener('click', function () { addRow(); build(); });
         document.getElementById('optTag').addEventListener('change', build);
-        document.getElementById('optStrip').addEventListener('change', build);
         document.getElementById('exampleBtn').addEventListener('click', function () { list.innerHTML = ''; EXAMPLE.forEach(function (p) { addRow(p[0], p[1]); }); build(); });
         document.getElementById('clearBtn').addEventListener('click', function () { list.innerHTML = ''; addRow(); addRow(); addRow(); document.getElementById('bulk').value = ''; build(); });
         document.getElementById('importBtn').addEventListener('click', function () {
