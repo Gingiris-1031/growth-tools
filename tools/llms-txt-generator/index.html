@@ -521,18 +521,27 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
         }
         function extractUrls(text) {
             var source = String(text).trim(), locs = [], sitemapIndex = false;
-            if (/^</.test(source)) {
+            var isSitemapXml = source.indexOf('<?xml') === 0
+                || source.indexOf('<urlset') !== -1
+                || source.indexOf('<sitemapindex') !== -1;
+            if (isSitemapXml) {
                 var xml = new DOMParser().parseFromString(source, 'application/xml');
                 if (xml.documentElement && xml.documentElement.localName !== 'parsererror') {
-                    sitemapIndex = xml.documentElement.localName === 'sitemapindex';
-                    Array.prototype.forEach.call(xml.getElementsByTagNameNS('*', 'loc'), function (node) {
-                        var url = node.textContent.trim();
-                        if (url) locs.push(url);
+                    var root = xml.documentElement;
+                    sitemapIndex = root.localName === 'sitemapindex';
+                    var containerName = sitemapIndex ? 'sitemap' : 'url';
+                    Array.prototype.forEach.call(xml.getElementsByTagNameNS('*', containerName), function (container) {
+                        Array.prototype.forEach.call(container.children, function (node) {
+                            if (node.localName !== 'loc' || node.namespaceURI !== container.namespaceURI) return;
+                            var url = node.textContent.trim();
+                            if (url) locs.push(url);
+                        });
                     });
                 }
             } else {
                 source.split(/\r?\n/).forEach(function (line) {
-                    var urls = line.match(/https?:\/\/[^\s"'<>]+/g);
+                    var value = line.trim().replace(/^<([^<>]+)>$/, '$1');
+                    var urls = value.match(/https?:\/\/[^\s"'<>]+/g);
                     if (urls) Array.prototype.push.apply(locs, urls);
                 });
             }
