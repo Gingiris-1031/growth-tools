@@ -511,7 +511,8 @@
             text.split(/\r?\n/).forEach(function (line) {
                 var t = line.trim();
                 var mq = /^(?:Q|Question)\s*[:：.\-]\s*(.*)$/i.exec(t), ma = /^(?:A|Answer)\s*[:：.\-]\s*(.*)$/i.exec(t);
-                if (mq) { cur = { q: mq[1], a: '' }; out.push(cur); }
+                if (/^#{1,6}\s+/.test(t)) { cur = null; }
+                else if (mq) { cur = { q: mq[1], a: '' }; out.push(cur); }
                 else if (ma && cur) appendAnswerLine(ma[1]);
                 else if (/\?$|？$/.test(t) && (!cur || cur.a.trim())) { cur = { q: t, a: '' }; out.push(cur); }
                 else if (cur) appendAnswerLine(t);
