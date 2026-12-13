@@ -503,16 +503,21 @@
         }
         function parseBulk(text) {
             var out = [], cur = null;
+            function appendAnswerLine(line) {
+                if (cur) cur.a += (cur.a ? '\n' : '') + line;
+            }
             text.split(/\r?\n/).forEach(function (line) {
                 var t = line.trim();
                 var mq = /^(?:Q|Question)\s*[:：.\-]\s*(.*)$/i.exec(t), ma = /^(?:A|Answer)\s*[:：.\-]\s*(.*)$/i.exec(t);
                 if (mq) { cur = { q: mq[1], a: '' }; out.push(cur); }
-                else if (ma && cur) { cur.a = (cur.a ? cur.a + '\n' : '') + ma[1]; }
-                else if (!t) { if (cur && cur.a) cur = null; }
-                else if (/\?$|？$/.test(t) && (!cur || cur.a)) { cur = { q: t, a: '' }; out.push(cur); }
-                else if (cur) { cur.a = (cur.a ? cur.a + '\n' : '') + t; }
+                else if (ma && cur) appendAnswerLine(ma[1]);
+                else if (/\?$|？$/.test(t) && (!cur || cur.a.trim())) { cur = { q: t, a: '' }; out.push(cur); }
+                else if (cur) appendAnswerLine(t);
             });
-            return out.filter(function (p) { return p.q; });
+            return out.filter(function (p) { return p.q; }).map(function (p) {
+                p.a = p.a.replace(/\n{3,}/g, '\n\n').replace(/\n+$/, '').trim();
+                return p;
+            });
         }
         function build() {
             var ps = pairs();
