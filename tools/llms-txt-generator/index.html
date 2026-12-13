@@ -639,7 +639,10 @@ Acme does not sell data or run ads. For billing questions, see the pricing page.
             if (urls.sitemapIndex) { showSitemapIndexNotice(urls); return; }
             if (!urls.length) { window.alert('No URLs found. Paste sitemap.xml contents or one URL per line.'); return; }
             if (urls.length > 300) { window.alert('Imported the first 300 of ' + urls.length + ' URLs. Keep the pages agents need and delete the rest.'); urls = urls.slice(0, 300); }
-            var empty = Array.prototype.every.call(secList.children, function (r) { return !r.querySelector('textarea').value.trim(); });
+            var empty = Array.prototype.every.call(secList.children, function (r) {
+                var fields = r.querySelectorAll('input');
+                return !fields[0].value.trim() && !fields[1].value.trim() && !r.querySelector('textarea').value.trim();
+            });
             if (empty) secList.innerHTML = '';
             groupUrls(urls).forEach(function (g) { addSec(g.name, '', g.urls.map(function (u) { return titleFromUrl(u) + ' | ' + u + ' | '; }).join('\n')); });
             if (!document.getElementById('lBase').value.trim()) { try { document.getElementById('lBase').placeholder = new URL(urls[0]).origin + '/'; } catch (_) { /* ignore */ } }
