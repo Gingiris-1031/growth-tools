@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Content Marketing for Startups: 0 to 10k Monthly Visitors"
-description: "The complete content marketing guide for startups — how to go from zero traffic to 10k+ monthly visitors with limited resources. Keyword strategy, content types, distribution, and real examples from AFFiNE's 60k-star growth journey."
+description: "The complete content marketing guide for startups — how to go from zero traffic to 10k+ monthly visitors with limited resources. Keyword strategy, content types, distribution, and real examples from AFFiNE's 33K-star growth journey."
 date: 2026-04-03
 tags: [content-marketing, startup-growth, seo, growth-tools, saas-marketing]
 canonical_url: https://tools.gingiris.com/blog/2026/04/03/content-marketing-for-startups/

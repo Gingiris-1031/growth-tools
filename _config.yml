@@ -42,6 +42,10 @@ defaults:
     values:
       layout: "post"
       author: "Iris Wei"
+  - scope:
+      path: "assets/documents"
+    values:
+      sitemap: false
 
 # Exclude
 exclude:
