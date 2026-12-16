@@ -1,0 +1,6 @@
+{% assign document_language = document_language | default: page.lang %}
+{% assign nav_locale = 'en' %}{% if document_language == 'zh-CN' or document_language == 'zh' %}{% assign nav_locale = 'zh' %}{% endif %}
+<figure class="footer-wechat-official" style="display:grid;gap:8px;justify-items:center;margin:0 auto 24px;max-width:220px;text-align:center;">
+  <img src="{{ '/assets/images/gingiris-wechat-official.jpg' | relative_url }}" alt="{% if nav_locale == 'zh' %}Gingiris 微信公众号二维码{% else %}Gingiris WeChat Official Account QR code{% endif %}" width="120" height="120" loading="lazy" decoding="async" style="display:block;height:120px;max-width:100%;object-fit:contain;width:120px;">
+  <figcaption style="font-size:12px;line-height:1.5;">{% if nav_locale == 'zh' %}扫码关注 Gingiris 公众号{% else %}Scan to follow Gingiris on WeChat{% endif %}</figcaption>
+</figure>
