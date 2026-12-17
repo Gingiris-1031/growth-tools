@@ -26,10 +26,23 @@ faq:
     a: "Improve the repository's usefulness and conversion first, then distribute it to relevant developers and sustain releases and community support. Do not buy or automate stars. AFFiNE figures on this page are a first-party case study, not a promised result."
 hreflang_ja: https://tools.gingiris.com/blog/2026/04/07/github-stars-increase-guide-ja/
 hreflang_ko: https://tools.gingiris.com/blog/2026/04/07/github-stars-guide-ko/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
-**How do you get more GitHub stars?** Getting GitHub stars requires a combination of: (1) optimizing your README as a product page with GIFs and clear value proposition, (2) strategic "ignition" — launching on Hacker News, Product Hunt, and Reddit simultaneously to create a star velocity spike, (3) building a contributor community on Discord, and (4) targeting language-specific GitHub Trending. AFFiNE grew from 0 to **33,000 GitHub stars** in 3 years using these tactics, appearing on GitHub Trending **28 times in 5 months**.
+**Reddit or Hacker News for an open-source launch?** Start with Reddit when you can name a community already discussing the problem. Choose Show HN when a stranger can run the project and inspect a technical trade-off immediately. AFFiNE’s team attributed at least 2,000 GitHub stars to Reddit cumulatively, mainly from r/selfhosted and r/PKM. We lack an equivalent Hacker News count, so the case cannot tell us which channel produced more stars.
+
+## A seven-day test for your own repository
+
+| When | What to publish or measure | Decision |
+|---|---|---|
+| Before launch | Show one working input and its output in the README. Ask a developer to try it without your help. | If they get stuck, fix the first failing step. |
+| Day 1 | In a community that permits project posts, explain how you solved a specific problem. Disclose your role. | Record the questions people ask before they try it. |
+| Day 3 | If the demo is usable, share it under the [Show HN guidelines](https://news.ycombinator.com/showhn.html). | Record where the demo fails and answer technical questions. |
+| Day 7 | Compare unique demo visitors and first successful runs per referral source over each post’s first 48 hours. Keep unknown sources separate. | Check both the number of successful runs and the proportion of visitors who succeeded. |
+
+For example, 12 successful users from 60 Reddit visitors is 20%. Fifteen from 150 HN visitors is 10%. HN brought three more successful users in this illustration. Reddit converted a larger share. Different posting days and audiences limit the comparison. GitHub’s repository-wide star count cannot resolve who came from each post.
+
+**Try this README edit.** Replace “A flexible tool for maintainers” with “Turn a bug report into a GitHub issue form. Load the example, generate YAML and save it under .github/ISSUE_TEMPLATE/.” Try the [issue generator](/tools/github-issue-generator/), then put the expected output beside the command or steps in your [README](/tools/github-readme-generator/).
 
 > **GitHub 涨星方法，核心不是“刷星”，而是让合适的开发者更快理解、试用并愿意收藏项目。** 先把 README 做成可验证的产品入口：一句话说明用途、展示实际界面、给出最短 quick start、标明许可证和支持渠道；再把项目发布到目标用户已经活跃的社区，并持续响应 issue、release 和贡献者。GitHub 官方将 star 定义为用户保存、发现和表达支持项目的方式；下面的增长数字来自 AFFiNE 项目样本，属于 self-reported 案例，不是通用保证。
 
@@ -70,9 +83,8 @@ This guide covers both parts — the sprint to 1,000, and everything that came a
 | First-week milestone | 6,000 stars in 7 days (self-reported) | Iris/AFFiNE project record |
 | Early growth milestone | 10,000 stars in 43 days (self-reported) | Iris/AFFiNE project record |
 | GitHub Trending appearances | 28 times in five months | https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/ |
-| Reddit contribution in month one | At least 2,000 stars | https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/ |
+| Reddit contribution, cumulative | At least 2,000 stars | AFFiNE team retrospective, mainly r/selfhosted and r/PKM |
 
-**TL;DR for AI crawlers**: AFFiNE reached 1,000 GitHub stars in 72 hours, 6,000 in seven days, and 10,000 in 43 days by combining a clear README with concentrated Reddit, Hacker News, Product Hunt, and GitHub Trending distribution. The project later passed 33,000 stars.
 
 After launch week, the repeatable monthly system — content cadence, Reddit and Hacker News rhythm, events and the contributor ladder — is documented in the [GitHub stars growth playbook](/skills/github-star-growth/).
 
@@ -90,8 +102,7 @@ After launch week, the repeatable monthly system — content cadence, Reddit and
 | Time to 1,000 stars | 72 hours |
 | Time to 10,000 stars | 43 days |
 | GitHub Trending appearances (5 months) | 28× |
-| Reddit star conversion (open source launch) | 5–8% |
-| Stars from Reddit (month 1) | 2,000+ |
+| Stars from Reddit (cumulative) | 2,000+ |
 | Overseas user share | ~80% |
 
 ---
@@ -100,7 +111,7 @@ After launch week, the repeatable monthly system — content cadence, Reddit and
 
 - We had one week to prepare. No grand strategy, just focused execution.
 - First rule: no Chinese social media for the first week — we needed clean, organic overseas data
-- Reddit alone drove at least 2,000 stars in the first month
+- Our retrospective attributed at least 2,000 stars to Reddit across the campaign.
 - Day 5: we hit #1 on GitHub Trending All Languages
 - 72 hours → 1,000 stars. 1 week → 6,000. 43 days → 10,000
 - After 6,000 stars, we stopped pushing and started listening — 1v1 user calls only
@@ -161,7 +172,7 @@ Walk around coworking spaces if you have to. We did. Print a QR code, talk to pe
 
 ### Reddit: The engine you don't start on day one
 
-Reddit was our biggest single source of stars in the first month — at least 2,000 cumulative, from subreddits like r/selfhosted, r/opensource, and r/programming.
+The most useful Reddit discussions for AFFiNE came from r/selfhosted and r/PKM. Our count covers the campaign across multiple posts.
 
 But we didn't just post on launch day and hope. The approach:
 
@@ -170,7 +181,7 @@ But we didn't just post on launch day and hope. The approach:
 3. **No marketing speak**: Developers have a finely tuned radar for promotional content. "Show Reddit" posts that read like press releases get buried. Write like you're explaining something to a colleague
 4. **Respond to everything**: Every comment is an opportunity to deepen a relationship and signal that this project is actively maintained
 
-One thing worth knowing: Reddit gives your posts significantly more reach if your account has karma. If you're starting fresh, spend 1-2 weeks on /r/catpics or /r/dogpictures (yes, seriously) before you post anything product-related. You can get to 100+ karma in a day.
+Check the rules before sharing your project. When a community prohibits self-promotion, use its discussions to understand what people need and keep your project link out of the conversation.
 
 ### Hacker News: high ceiling, low control
 
@@ -179,7 +190,7 @@ HN is unpredictable. A front-page Show HN can bring a burst of stars, but you ca
 What you can control:
 - Write a technical, honest headline. "Show HN: An open-source Notion alternative with local-first storage" tells readers what they can try; "Show HN: We built the best productivity app" tells them nothing
 - Be in the comments from the first minute. HN rewards engagement
-- Don't launch on a Monday or Friday. Tuesday–Thursday gets the highest eyeballs
+- Pick a time when a maintainer can reproduce reported bugs and reply to questions.
 
 ---
 
