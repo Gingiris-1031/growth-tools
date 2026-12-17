@@ -48,7 +48,13 @@
         "url": "https://tools.gingiris.com/en/",
         "applicationCategory": "BusinessApplication",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "author": { "@type": "Person", "name": "Iris", "url": "https://twitter.com/WeiYipei" }
+        "author": { "@type": "Person", "name": "Iris", "url": "https://twitter.com/WeiYipei" },
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "url": "https://tools.gingiris.com/en/",
+            "inLanguage": "en",
+            "dateModified": "2026-12-17"
+        }
     }
     </script>
     
@@ -482,6 +488,12 @@
         }
         .hero-trust strong { color: #fff; font-weight: 700; }
         .hero-trust-sep { width: 4px; height: 4px; border-radius: 50%; background: rgba(0,0,0,0.55); }
+        .home-guide { margin: 48px 0 24px; padding-top: 32px; border-top: 1px solid var(--border); line-height: 1.8; }
+        .home-guide h2 { font-size: 22px; margin: 0 0 12px; }
+        .home-guide h2 + p, .home-guide ul { margin-bottom: 24px; }
+        .home-guide ul { padding-left: 20px; }
+        .home-guide li { margin-bottom: 8px; }
+        .home-guide a { color: var(--accent); }
         @media (max-width: 600px) {
             .hero-inner { padding: 42px 18px 36px; }
             .hero-actions { gap: 10px; }
@@ -630,7 +642,7 @@
         <div class="hero-inner">
             <div class="hero-eyebrow"><span class="hero-dot"></span> GINGIRIS · GROWTH TOOLS</div>
             <h1 class="hero-title">Every growth tool for going global, <span class="hero-accent">in one place</span></h1>
-            <p class="hero-sub">100+ curated tools for global launch — social listening, KOL outreach, Reddit growth, SEO, Product Hunt, UGC. Explore growth playbooks and AI agent skills with instructions for each use case.</p>
+            <p class="hero-sub">Gingiris Growth Tools is a curated directory of growth tools, playbooks, and AI agent skills for AI and SaaS teams planning a global launch. Compare tools by task and price for social listening, creator outreach, Reddit, and SEO. Use the free browser tools to prepare launch materials or calculate growth metrics. Read the playbooks and skill instructions when you need a workflow rather than a tool.</p>
             <div class="hero-actions">
                 <a href="#tools" class="hero-btn hero-btn-primary">Browse all tools →</a>
                 <a href="/blog/" class="hero-btn hero-btn-ghost">📝 Read the Blog</a>
@@ -642,6 +654,7 @@
                 <span class="hero-trust-sep"></span>
                 <span><strong>4</strong> languages</span>
             </div>
+            <p class="hero-trust"><span>Updated <time datetime="2026-12-17">2026-12-17</time></span></p>
         </div>
     </section>
 
@@ -705,6 +718,18 @@
                 <h3>No tools found</h3>
                 <p>Try different keywords or categories</p>
             </div>
+
+            <section class="home-guide" aria-labelledby="homeGuideTitle">
+                <h2 id="homeGuideTitle">Free tools for specific growth tasks</h2>
+                <p>Gingiris builds the tools below. They run in your browser without an account; third-party tools in the directory may have free or paid plans. Start with the output you need: a launch draft, a market estimate, a campaign comparison, or code to add to your site.</p>
+                <ul>
+                    <li><strong>Prepare an open-source launch.</strong> Use the <a href="/tools/github-readme-generator/">GitHub README Generator</a> to draft the project overview and setup instructions, then create templates for bug reports and feature requests with the <a href="/tools/github-issue-generator/">Issue Template Generator</a>. After release, the <a href="/tools/github-star-tracker/">GitHub Star Tracker</a> shows how stars have accumulated over time.</li>
+                    <li><strong>Size a market and choose a strategy.</strong> The <a href="/tools/tam-sam-som-calculator/">TAM, SAM, and SOM Calculator</a> separates the total market from the part you can serve and the share you can realistically reach. The <a href="/tools/swot-analysis-template/">SWOT template</a> pairs internal strengths and weaknesses with external opportunities and threats so you can turn the analysis into possible actions.</li>
+                    <li><strong>Compare campaigns and check SaaS economics.</strong> Use the <a href="/tools/cpm-calculator/">CPM Calculator</a> to compare the cost of reaching audiences and the <a href="/tools/ctr-calculator/">CTR Calculator</a> to see what share clicked. If you sell subscriptions, the <a href="/tools/saas-metrics-calculator/">SaaS Metrics Calculator</a> estimates lifetime value, acquisition cost, churn, recurring revenue, and the customer count needed to break even.</li>
+                    <li><strong>Review launch copy before it goes live.</strong> The <a href="/tools/email-subject-line-tester/">Email Subject Line Tester</a> flags subject length, potential spam words, and text that may get cut off on mobile. For Product Hunt, the <a href="/tools/ph-comment-generator/">Product Hunt Comment Generator</a> gives you a draft to adapt for your launch-day introduction.</li>
+                    <li><strong>Publish answers and a map of your content.</strong> If your page has a visible FAQ, the <a href="/tools/faq-schema-generator/">FAQ Schema Generator</a> produces matching FAQPage JSON-LD and HTML from your questions and answers. The <a href="/tools/llms-txt-generator/">llms.txt Generator</a> helps organize links to product pages and documentation in a Markdown file.</li>
+                </ul>
+            </section>
         </main>
     </div>
     

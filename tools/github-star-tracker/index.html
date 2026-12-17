@@ -44,6 +44,17 @@
     }
     </script>
     <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tools.gingiris.com/"},
+            {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://tools.gingiris.com/tools/"},
+            {"@type": "ListItem", "position": 3, "name": "GitHub Star Tracker", "item": "https://tools.gingiris.com/tools/github-star-tracker/"}
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -255,6 +266,11 @@
                 <div class="field">
                     <label for="stRepo">GitHub repository (owner/name or URL)</label>
                     <input id="stRepo" type="text" placeholder="e.g. toeverything/AFFiNE" maxlength="140">
+                    <div class="field-hint"><strong>Try:</strong>
+                        <a href="?repo=toeverything%2FAFFiNE" data-star-example="toeverything/AFFiNE">toeverything/AFFiNE</a> ·
+                        <a href="?repo=InsForge%2FInsForge" data-star-example="InsForge/InsForge">InsForge/InsForge</a> ·
+                        <a href="?repo=hypit-ai%2Fhypit" data-star-example="hypit-ai/hypit">hypit-ai/hypit</a>
+                    </div>
                 </div>
                 <div class="field">
                     <label for="stToken">GitHub token (optional, needed for the star history chart)</label>
@@ -374,6 +390,16 @@
                 <p>Turn your project facts into an editable README.md draft.</p>
                 <span class="related-link">Use free tool →</span>
             </a>
+            <a href="/tools/github-issue-generator/" class="related-card">
+                <h4>📝 GitHub Issue Generator</h4>
+                <p>Create bug report and feature request issue forms in YAML.</p>
+                <span class="related-link">Use free tool →</span>
+            </a>
+            <a href="/tools/" class="related-card">
+                <h4>🛠️ All Growth Tools</h4>
+                <p>Browse the full collection of free browser-based growth tools.</p>
+                <span class="related-link">Browse tools →</span>
+            </a>
             <a href="https://gingiris.gumroad.com/l/vhmkew" class="related-card" target="_blank" rel="noopener" data-seo-cta="gumroad" onclick="if(typeof gtag==='function')gtag('event','seo_cta_click',{cta_type:'gumroad',cta_location:'tool_related',page_path:location.pathname,destination:this.href});">
                 <h4>📚 Open-Source Marketing Manual</h4>
                 <p>The manual behind AFFiNE's 0→33K stars: positioning, README, Reddit, Hacker News and community SOPs.</p>
@@ -399,6 +425,17 @@
         setTheme(saved || (prefersDark ? 'dark' : 'light'));
         toggle.addEventListener('click', function() { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
 
+        function trackToolEvent(name, details) {
+            if (typeof gtag === 'function') {
+                gtag('event', name, Object.assign({ tool_name: 'github_star_tracker' }, details || {}));
+            }
+        }
+
+        document.querySelectorAll('[data-star-example]').forEach(function(link) {
+            link.addEventListener('click', function() {
+                trackToolEvent('github_star_example', { repo: link.getAttribute('data-star-example') });
+            });
+        });
 
         var API = 'https://api.github.com';
         function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function(c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
