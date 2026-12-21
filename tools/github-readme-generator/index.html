@@ -774,9 +774,12 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
 
         document.getElementById('rExample').addEventListener('click', function() {
             var form = document.querySelector('.tool-form');
-            var inputs = form.querySelectorAll('input[type=text], textarea, select');
-            if (Array.from(inputs).some(function(field) { return field.value.trim(); }) &&
-                !window.confirm('Replace your inputs with the Gingiris Skills example?')) return;
+            var inputs = form.querySelectorAll('input, textarea, select');
+            var hasEdits = Array.from(inputs).some(function(field) {
+                if (field.type === 'checkbox') return field.checked !== field.defaultChecked;
+                return field.value.trim() !== '';
+            });
+            if (hasEdits && !window.confirm('Replace your inputs and section choices with the Gingiris Skills example?')) return;
 
             document.getElementById('rRepo').value = 'Gingiris-1031/gingiris-skills';
             document.getElementById('rTitle').value = 'Gingiris Skills';
