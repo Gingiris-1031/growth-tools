@@ -295,6 +295,10 @@
         <div class="tool-card">
             <h2>Generate Your README.md</h2>
             <p class="tool-sub">Commands are never inferred from a repository name. Supply verified instructions or leave TODOs. Review before publishing; nothing is executed. Runs in your browser — no signup, no API key.</p>
+            <p class="tool-sub">
+                <button type="button" class="copy-btn" id="rExample">Try the Gingiris Skills example</button>
+                Edit the inputs and regenerate, then save <code>README.md</code> in your repository root.
+            </p>
             <div class="tool-form">
                 <div class="field-row">
                     <div class="field">
@@ -610,7 +614,6 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
             return '- **' + f + '**';
         }
         function rmGenerate(){
-            if (typeof gtag === 'function') gtag('event', 'tool_run', { tool_name: 'github_readme_generator' });
             var repo = (document.getElementById('rRepo').value || '').trim().replace(/^https?:\/\/github\.com\//,'').replace(/\.git$/,'').replace(/\/$/,'');
             var title = (document.getElementById('rTitle').value || (repo.split('/')[1] || 'My Project')).trim();
             var repoPath = /^[A-Za-z0-9-]+\/[A-Za-z0-9_.-]+$/.test(repo) && !/\/(?:\.|\.\.)$/.test(repo) ? repo : '';
@@ -724,10 +727,12 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
                 '<pre id="rPre"></pre>';
             document.getElementById('rPre').textContent = md;
             out._md = md;
+            trackReadme('tool_run');
             document.getElementById('rCopy').onclick = async function(){
                 var b = this;
                 try {
                     await navigator.clipboard.writeText(out._md);
+                    trackReadme('github_readme_copy');
                     b.textContent = '✓ Copied';
                     setTimeout(function(){ b.textContent = 'Copy'; }, 1400);
                 } catch (_) {
@@ -739,6 +744,7 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
                 var blob = new Blob([out._md], { type: 'text/markdown' });
                 var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'README.md';
                 document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(a.href);
+                trackReadme('github_readme_download_click');
             };
 
             // Live coaching tips from the gr-readme checklist
@@ -762,6 +768,35 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
                 tips.map(function(x){ return '<li><span class="ic">' + (x.ok ? '✅' : '⚠️') + '</span><span>' + x.t + '</span></li>'; }).join('') +
                 '</ul></div>';
         }
+        function trackReadme(eventName) {
+            if (typeof gtag === 'function') gtag('event', eventName, { tool_name: 'github_readme_generator' });
+        }
+
+        document.getElementById('rExample').addEventListener('click', function() {
+            var form = document.querySelector('.tool-form');
+            var inputs = form.querySelectorAll('input[type=text], textarea, select');
+            if (Array.from(inputs).some(function(field) { return field.value.trim(); }) &&
+                !window.confirm('Replace your inputs with the Gingiris Skills example?')) return;
+
+            document.getElementById('rRepo').value = 'Gingiris-1031/gingiris-skills';
+            document.getElementById('rTitle').value = 'Gingiris Skills';
+            document.getElementById('rTagline').value = 'Turn product questions into research, content and growth decisions.';
+            document.getElementById('rWhat').value = 'An open-source library for founders and growth teams working with AI agents. Bring your product context and source material; use a focused workflow to produce a competitor brief, an article, a launch plan or a reviewable experiment.';
+            document.getElementById('rInstallCommand').value = 'npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops';
+            document.getElementById('rFeatures').value = [
+                'Growth Workflow Router', 'Competitor Research Playbook', 'User Interview Execution',
+                'AI Content Operations', 'Open-Source Growth Strategy', 'Product Launch Strategy', 'GitHub README Writing'
+            ].join('\n');
+            document.getElementById('rLicense').value = 'MIT';
+            document.getElementById('rSkill').value = '';
+            document.getElementById('rDiscord').value = '';
+            form.querySelectorAll('input[type=checkbox]').forEach(function(field) {
+                field.checked = field.defaultChecked;
+            });
+            trackReadme('github_readme_example');
+            rmGenerate();
+            document.getElementById('rOutput').scrollIntoView({ block: 'nearest' });
+        });
         document.getElementById('rGenBtn').addEventListener('click', rmGenerate);
     </script>
 <script src="/assets/js/tool-cta.js" defer></script>

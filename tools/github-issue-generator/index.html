@@ -348,7 +348,16 @@
     <section class="tool" id="tool">
         <div class="tool-card">
             <h2>Generate Your Issue Template</h2>
-            <p class="tool-sub">Pick a template type, add your project details, and get a ready-to-commit GitHub issue form (YAML). 100% in your browser — no signup, no API key.</p>
+            <div class="tool-sub">
+                <button class="utility-btn" id="iExampleBtn" type="button">Load example</button>
+                <strong>Acme CLI bug report</strong> · first four lines
+                <pre style="text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0"><code>name: "Bug Report"
+description: "Report a problem to help us improve Acme CLI"
+title: "[Bug]: "
+labels: ["bug"]</code></pre>
+                Save the full form as <code style="overflow-wrap:anywhere">.github/ISSUE_TEMPLATE/bug_report.yml</code>.
+                Reporters must describe the problem, steps to reproduce and expected behavior.
+            </div>
             <div class="tool-form">
                 <div class="field-row">
                     <div class="field">
@@ -378,7 +387,6 @@
                 <p class="security-notice" id="iSecurityNotice" hidden><strong>Do not put vulnerability details in a public issue.</strong> This option generates <code>.github/VULNERABILITY_REPORT.yml</code> for <a href="https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository" target="_blank" rel="noopener noreferrer">GitHub private vulnerability reporting</a>.</p>
                 <div class="tool-actions">
                     <button class="gen-btn" id="iGenBtn" type="button">✨ Generate Template</button>
-                    <button class="utility-btn" id="iExampleBtn" type="button">Load example</button>
                     <button class="utility-btn" id="iResetBtn" type="button">Reset</button>
                 </div>
             </div>
