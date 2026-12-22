@@ -377,11 +377,25 @@ function showResults(){
     <div class="tags"><span class="tag">${typeL[d.productType]}</span><span class="tag">${stageL[d.stage]}</span><span class="tag tag-red">Bottleneck: ${bnL[d.bottleneck]}</span></div>
     <div class="diagnosis-box"><h3>Diagnosis</h3><p>${d.diagnosis}</p><div class="channel-rec">Recommended focus: <span>${d.primaryChannel}</span></div></div>
     <div class="action-section"><h2>🎯 Your Action Plan</h2>${d.actions.map((a,i)=>`<div class="action-card"><span class="action-num">${i+1}</span><span class="action-title">${a.title}</span><p class="action-desc">${a.desc}</p><div class="action-remedy">💡 <strong>How:</strong> ${a.remedy}</div></div>`).join('')}</div>
+    <section class="cta-card cta-primary">
+      <h3>How does your product compare?</h3>
+      <p>Enter your website on AnyRival to compare two competitors and get a 30-day growth plan. Each audit costs 110 AnyRival credits.</p>
+      <a id="growth-audit-link" class="cta-btn cta-btn-primary" href="https://www.anyrival.com/growth-audit.html?via=growth_diagnostic">Compare my product with two competitors →</a>
+    </section>
     <div class="skills-section"><h2>🤖 Recommended AI Playbooks</h2><p class="desc">Install into Claude Code, Cursor, or any AI agent:</p><div class="code-block"><pre>${installs}</pre></div><p class="code-note">MIT-0 licensed · Free · No signup · <a href="https://tools.gingiris.com/skills/">Browse all 40+ skills →</a></p></div>
     <div data-gg-cta data-tool="growth_diagnostic" data-skill="growth-finder" data-docs="《AI 全球 2B 产品全生命周期增长指南》《竞品调研 SOP》《数据看板搭建手册》" data-product="zaarq" data-zh="从定位、渠道到发布和增长的完整方法" style="padding:0;margin:32px 0"></div>
     <div class="restart-link"><button onclick="restart()">↻ Retake with different answers</button></div>
     <div class="footer">Built by <a href="https://gingiris.com">Iris (生姜iris)</a> · <a href="https://tools.gingiris.com">gingiris.tools</a> · <a href="https://tools.gingiris.com/skills/">Skills</a></div>
   </div>`;
+  r.querySelector('#growth-audit-link').addEventListener('click', () => {
+    if (typeof gtag === 'function') {
+      gtag('event', 'growth_audit_click', {
+        tool_name: 'growth_diagnostic',
+        placement: 'results',
+        transport_type: 'beacon'
+      });
+    }
+  });
   if(window.GGToolCta)GGToolCta.render(r);
 }
 
