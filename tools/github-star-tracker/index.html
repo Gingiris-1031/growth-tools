@@ -138,6 +138,13 @@
         /* Sections */
         .features, .sections, .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
         .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+        #stRepo { scroll-margin-top: 90px; }
+        .star-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin: 20px 0; list-style: none; font-size: 13px; text-align: center; font-variant-numeric: tabular-nums; }
+        .star-week li { display: grid; grid-template-rows: 100px auto auto; gap: 4px; }
+        .star-week li::before { content: ""; align-self: end; height: var(--bar); background: var(--accent); opacity: .55; border-radius: 4px 4px 0 0; }
+        .star-week .peak::before { opacity: 1; }
+        .star-week b { font-size: clamp(10px, 3vw, 14px); }
+        #launch-week pre { overflow-x: auto; padding: 12px; background: var(--surface); font-size: 12px; }
         .guide-answer { font-size: 16px; line-height: 1.7; margin-bottom: 20px; }
         .guide-steps { padding-left: 22px; line-height: 1.7; margin-bottom: 28px; }
         .guide-steps li { margin-bottom: 8px; }
@@ -284,6 +291,33 @@
     </section>
 
     <section data-gg-cta data-tool="github_star_tracker" data-skill="github-star-growth" data-docs="《开源项目发布整合营销行动手册》《开源产品竞品分析框架指南》《开源产品商业化指南》" data-product="vhmkew" data-zh="开源项目从冷启动到 GitHub Trending 的完整打法"></section>
+
+    <section class="sections" id="launch-week" aria-labelledby="launch-week-title">
+        <div class="section-label">Launch week · August 3–9, 2022 · UTC</div>
+        <h2 class="section-title" id="launch-week-title">When did AFFiNE get the most stars in its launch week?</h2>
+        <p><strong>August 8 was the peak, with 1,086 recorded star events</strong> for <a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a>. Compare that date with release notes and referral traffic before attributing the spike to a campaign.</p>
+        <ol class="star-week" aria-label="Recorded GitHub star events by day in August 2022, UTC">
+            <li style="--bar:11%"><b>120</b>03</li>
+            <li style="--bar:56%"><b>612</b>04</li>
+            <li style="--bar:59%"><b>640</b>05</li>
+            <li style="--bar:49%"><b>529</b>06</li>
+            <li style="--bar:82%"><b>887</b>07</li>
+            <li class="peak" style="--bar:100%"><b>1,086</b>08</li>
+            <li style="--bar:78%"><b>845</b>09</li>
+        </ol>
+        <p class="st-note">Each WatchEvent records a star. Removing a star does not subtract an event. The live tracker samples current stargazers, so its curve can differ from these archived counts.</p>
+        <details class="faq-item">
+            <summary>Reproduce the daily counts</summary>
+            <p>Run this query in the <a href="https://play.clickhouse.com/">ClickHouse playground</a> using the public GitHub events dataset. Checked December 22, 2026. <a href="https://docs.github.com/en/rest/using-the-rest-api/github-event-types#watchevent">GitHub WatchEvent definition</a>.</p>
+            <pre><code>SELECT toDate(created_at, 'UTC') AS day, count() AS stars
+FROM github_events
+WHERE event_type = 'WatchEvent'
+  AND repo_name = 'toeverything/AFFiNE'
+  AND day BETWEEN '2022-08-03' AND '2022-08-09'
+GROUP BY day ORDER BY day</code></pre>
+        </details>
+        <p><a href="#stRepo">Track your own repository</a> · <a href="/blog/2026/04/29/affine-github-stars-timeline-day-by-day/">See AFFiNE’s launch timeline</a></p>
+    </section>
 
     <section class="sections" id="most-starred">
         <div class="section-label">Ranking</div>
@@ -473,7 +507,7 @@
                 '<text x="' + (W - P) + '" y="' + (H - 12) + '" font-size="12" text-anchor="end" fill="currentColor">' + d(t1) + '</text>' +
                 '<text x="' + P + '" y="' + (P - 12) + '" font-size="12" fill="currentColor">' + fmt(top) + (top === 1 ? ' star' : ' stars') + '</text></svg>';
         }
-        async function track() {
+        async function track(trigger) {
             var out = document.getElementById('stOut');
             var repo = parseRepo(document.getElementById('stRepo').value);
             if (!repo) { out.innerHTML = '<div class="st-error">Enter a repository as owner/name, for example toeverything/AFFiNE.</div>'; return; }
@@ -521,13 +555,17 @@
                     '<div class="tips"><div class="tips-box"><h4>Repo SEO checklist</h4><ul>' + checks.map(function(c) { return '<li><span class="ic">' + (c[0] ? '✅' : '⚠️') + '</span><span>' + esc(c[1]) + '</span></li>'; }).join('') + '</ul></div></div>' +
                     '<div class="output-bar" style="margin-top:18px"><span class="o-label">Stars badge for your README</span><div class="output-actions"><button class="copy-btn" id="stCopy">Copy</button></div></div><pre id="stBadge"></pre>';
                 document.getElementById('stBadge').textContent = badge;
+                trackToolEvent('github_star_result', {
+                    source: trigger instanceof Event ? 'manual' : 'prefill',
+                    history: !stars ? 'empty' : sampled ? 'sampled' : 'unavailable'
+                });
                 document.getElementById('stCopy').onclick = function() { var b = this; navigator.clipboard.writeText(badge).then(function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy'; }, 1400); }, function() { b.textContent = 'Select and copy'; }); };
             } catch (e) {
                 out.innerHTML = '<div class="st-error">' + esc(e.message) + '</div>';
             }
         }
         document.getElementById('stBtn').addEventListener('click', track);
-        document.getElementById('stRepo').addEventListener('keydown', function(e) { if (e.key === 'Enter') track(); });
+        document.getElementById('stRepo').addEventListener('keydown', function(e) { if (e.key === 'Enter') track(e); });
         var qRepo = parseRepo(new URLSearchParams(location.search).get('repo'));
         if (qRepo) { document.getElementById('stRepo').value = qRepo; track(); }
         document.getElementById('rankRefresh').addEventListener('click', async function() {
