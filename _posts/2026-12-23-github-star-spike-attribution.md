@@ -48,16 +48,21 @@ Run the following in the [ClickHouse playground](https://play.clickhouse.com/). 
 SELECT t,
        countIf(created_at >= t - INTERVAL 24 HOUR AND created_at < t) AS before_24h,
        countIf(created_at >= t AND created_at < t + INTERVAL 24 HOUR) AS after_24h
-FROM github_events
+FROM (
+    SELECT created_at
+    FROM github_events
+    WHERE repo_name = 'toeverything/AFFiNE'
+      AND event_type = 'WatchEvent'
+      AND toDate(created_at, 'UTC') BETWEEN '2022-08-03' AND '2022-08-09'
+    UNION ALL
+    SELECT NULL AS created_at  -- Keep every launch even when the repository has no events.
+)
 ARRAY JOIN [
     toDateTime('2022-08-04 21:25:55', 'UTC'),
     toDateTime('2022-08-05 14:15:42', 'UTC'),
     toDateTime('2022-08-07 01:10:51', 'UTC'),
     toDateTime('2022-08-08 05:47:44', 'UTC')
 ] AS t
-WHERE repo_name = 'toeverything/AFFiNE'
-  AND event_type = 'WatchEvent'
-  AND toDate(created_at, 'UTC') BETWEEN '2022-08-03' AND '2022-08-09'
 GROUP BY t ORDER BY t
 ```
 
