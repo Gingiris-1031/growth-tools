@@ -2,24 +2,41 @@
 layout: post
 title: "GitHub Issue Template: How to Get More Contributions and Build Community"
 date: 2026-04-02
+last_modified_at: 2026-12-23
 canonical_url: https://tools.gingiris.com/blog/2026/04/02/github-issue-template-guide/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
 description: "How to write GitHub issue templates that get better bug reports. Ready-to-use templates for bug reports, feature requests, and questions — copy and paste."
 faq:
   - q: "What is a GitHub issue template?"
-    a: "A GitHub issue template is a pre-filled form that appears when someone opens a new issue in your repository. Templates guide contributors to provide structured, useful information — eliminating the back-and-forth of asking for reproduction steps, version numbers, and environment details. They're stored in .github/ISSUE_TEMPLATE/ as markdown files and can include required fields, dropdowns, and checkboxes."
+    a: "A GitHub issue template guides contributors through a bug report or feature request. Markdown templates provide editable text. YAML issue forms support required fields, dropdowns and checkboxes."
   - q: "How do you create a GitHub issue template?"
-    a: "Create a GitHub issue template by: (1) Creating the directory .github/ISSUE_TEMPLATE/ in your repository. (2) Adding a markdown file (e.g., bug_report.md) with YAML front matter specifying the template name, description, and labels. (3) Writing the template body with H2 sections for required information (Steps to Reproduce, Expected Behavior, Actual Behavior, Environment). (4) Optionally creating a config.yml in the same folder to control which issue types are available. Push to main and templates appear automatically in the issue creation flow."
+    a: "Create a GitHub issue template by: (1) Creating the directory .github/ISSUE_TEMPLATE/ in your repository. (2) Adding a markdown file (e.g., bug_report.md) with YAML front matter specifying the template name, description, and labels. (3) Writing the template body with H2 sections for required information (Steps to Reproduce, Expected Behavior, Actual Behavior, Environment). (4) Optionally creating a config.yml in the same folder to control which issue types are available. Merge the files into the default branch and check the New issue chooser."
   - q: "What should a bug report GitHub issue template include?"
     a: "A bug report template should include: Environment section (OS, browser/runtime version, package version), Steps to Reproduce (numbered list, minimum reproduction steps), Expected Behavior (what should happen), Actual Behavior (what actually happens, including error messages or screenshots), and Additional Context (logs, related issues, workarounds tried). Keep it short enough that reporters actually fill it out — the most useful templates take under 3 minutes to complete. Long templates lead to reporters deleting sections entirely."
 ---
-**What is a GitHub issue template?** A GitHub issue template is a pre-formatted markdown file that guides contributors when filing bugs or feature requests. Stored at `.github/ISSUE_TEMPLATE/`, issue templates reduce low-quality bug reports, increase contribution rates, and help maintainers triage faster. Well-designed issue templates can increase contribution volume by 2-3x by lowering the barrier for first-time contributors.
+**What is a GitHub issue template?** A GitHub issue template guides contributors through a bug report or feature request. Markdown templates provide editable text. YAML issue forms support required fields, dropdowns and checkboxes.
 
 > **Want a YAML issue form instead of copying Markdown?** Use the [free GitHub Issue Generator](/tools/github-issue-generator/) to choose a form type, preview valid YAML, and open the correct file path in GitHub.
 
+## Why does GitHub show a link instead of my bug report form?
+
+Imagine you added a support link and a bug report, but **New issue** only offers support. Check the files on the repository’s default branch.
+
+| File under `.github/ISSUE_TEMPLATE/` | What it does |
+|---|---|
+| `bug_report.yml` | Defines the bug report form and its fields |
+| `config.yml` | Controls blank issues and external contact links |
+| `bug_report.md` | Provides a Markdown template with editable text |
+
+Generate a bug report in the [GitHub Issue Generator](/tools/github-issue-generator/). Save the form in `bug_report.yml` alongside your existing `config.yml`. Keep your support link in the configuration file. If you already have a Markdown bug template, decide whether to keep both choices.
+
+After merging, open **Issues → New issue**. Select the bug report and check that a reproduction field appears. Return to the chooser and verify the support link still opens the intended destination. You can check both paths without submitting an issue.
+
+[GitHub’s guide to configuring issue templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
+
 ## TL;DR
 
-- Good issue templates increase contributor activity by 40%+
+- A required reproduction field helps maintainers test a bug
 - Bug report template → better bugs, faster fixes
 - Feature request template → clearer roadmap
 - Pull request template → higher merge rate
@@ -117,7 +134,7 @@ Mockups, examples, references.
 - [ ] No console.log
 ```
 
-### 4. Custom Issue Template (config.yml)
+### 4. Configure the issue chooser (config.yml)
 
 ```yaml
 blank_issues_enabled: false
@@ -136,7 +153,7 @@ contact_links:
 
 ### Make Templates Discoverable
 
-Add a `ISSUE_TEMPLATE.md` at repo root:
+Add a short note to `CONTRIBUTING.md` at the repository root:
 
 ```markdown
 # Contributing
@@ -240,7 +257,7 @@ This article is part of the **[How to Get More GitHub Stars: The Definitive Guid
       "name": "How do GitHub issue templates increase contributions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "GitHub issue templates increase contributions by lowering the barrier for first-time contributors. When the form is pre-structured, contributors spend less mental effort figuring out what information to provide. Clear templates signal a well-maintained project, which attracts more contributors. Projects with issue templates typically see 2-3x higher contribution rates compared to projects without them, and significantly fewer incomplete or duplicate issues."
+        "text": "Templates tell first-time contributors which details maintainers need, such as the affected version and steps to reproduce a bug."
       }
     }
   ]
