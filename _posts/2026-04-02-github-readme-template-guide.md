@@ -7,7 +7,7 @@ date: 2026-04-02
 canonical_url: https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
 description: "12 copy-paste GitHub README templates by project type, a finished example README, README.txt vs README.md, and a free generator for the first draft."
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 gumroad_url: "https://gingiris.gumroad.com/l/vhmkew"
 gumroad_title: "Open-Source Project Integrated Marketing Action Manual"
 gumroad_desc: "The complete open-source marketing manual for going from 0 to your first 10K GitHub stars: Reddit, Hacker News and GitHub community SOPs plus the full content distribution workflow."
@@ -27,7 +27,7 @@ faq:
 ---
 **A GitHub README template is a ready-made `README.md` structure you copy into your repository and fill with real project facts.** The right template depends on what you ship: a library needs install and API examples, a self-hosted app needs screenshots and deployment steps, and an AI agent tool needs setup for each client. Below are 12 copy-paste templates by project type.
 
-Every template uses placeholders in `CAPITALS`. Replace them, delete sections that do not apply, and preview the file on GitHub before you publish. If you would rather fill a form than edit markdown, the free [GitHub README Generator](/tools/github-readme-generator/) builds the first draft in your browser and leaves unknown details as TODOs.
+Every template uses placeholders in `CAPITALS`. Replace them, delete sections that do not apply, and preview the file on GitHub before you publish. If you would rather fill a form than edit markdown, the free <a href="/tools/github-readme-generator/?via=readme_intro" data-seo-cta="readme_generator" data-placement="readme_intro">GitHub README Generator</a> builds the first draft in your browser and leaves unknown details as TODOs.
 
 ## Pick a template
 
@@ -667,7 +667,7 @@ To convert a `README.txt`, rename it to `README.md`, turn section titles into `#
 4. **Preview on GitHub.** Check images, relative links, tables and the first screen on mobile.
 5. **Review before launches.** Re-check the quick start and screenshots before every release or launch post.
 
-The [GitHub README Generator](/tools/github-readme-generator/) does steps 1–3 in your browser: fill in your project facts and copy the markdown. Nothing is executed, and anything you do not supply stays marked TODO.
+The <a href="/tools/github-readme-generator/?via=readme_instructions" data-seo-cta="readme_generator" data-placement="readme_instructions">GitHub README Generator</a> does steps 1–3 in your browser: fill in your project facts and copy the markdown. Nothing is executed, and anything you do not supply stays marked TODO.
 
 ## Common README template mistakes
 
@@ -701,7 +701,7 @@ Pick by project type: the minimal template for small repos, the open-source app 
 
 ### How do I add a README template to my GitHub repository?
 
-Create `README.md` in the repository root, paste the template, replace every placeholder in capitals with real project facts, delete sections that do not apply, and preview it on GitHub before committing. The free [GitHub README Generator](/tools/github-readme-generator/) can fill the template from your project facts.
+Create `README.md` in the repository root, paste the template, replace every placeholder in capitals with real project facts, delete sections that do not apply, and preview it on GitHub before committing. The free <a href="/tools/github-readme-generator/?via=readme_faq" data-seo-cta="readme_generator" data-placement="readme_faq">GitHub README Generator</a> can fill the template from your project facts.
 
 ### How long should a GitHub README be?
 
@@ -717,7 +717,7 @@ Yes. Create a public repository whose name exactly matches your GitHub username 
 
 ## Next steps
 
-1. Generate a first draft with the [GitHub README Generator](/tools/github-readme-generator/).
+1. Generate a first draft with the <a href="/tools/github-readme-generator/?via=readme_next_steps" data-seo-cta="readme_generator" data-placement="readme_next_steps">GitHub README Generator</a>.
 2. Review it against the [8-point README best-practices checklist](/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/).
 3. Plan what happens after the README is ready with the [GitHub stars growth playbook](/skills/github-star-growth/), and measure the result with the free [GitHub Star Tracker](/tools/github-star-tracker/).
 

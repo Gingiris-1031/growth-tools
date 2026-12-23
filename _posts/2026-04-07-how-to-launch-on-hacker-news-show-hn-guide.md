@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "Show HN Guide 2026: What 46,284 Posts Say About Launching on Hacker News"
-seo_title: "How to Launch on Hacker News: Show HN Guide + 2026 Data"
+seo_title: "Show HN Launch Checklist & Data From 46,284 Posts"
 date: 2026-04-07
 canonical_url: https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
-description: "How to post a Show HN that follows Hacker News rules, plus our analysis of all 46,284 Show HN posts from Jan–Nov 2026: what share got traction, whether timing matters and which titles did better."
-seo_description: "Show HN rules, a launch checklist and first-party data from 46,284 Show HN posts in 2026: 7.8% reached 10 points, 1.6% reached 100, and posting time changed little."
-last_modified_at: 2026-12-11
+description: "Download a free Show HN checklist. See the rules and results from 46,284 posts in Jan–Nov 2026. Only 7.8% reached 10 points."
+seo_description: "Download a free Show HN checklist. See the rules and results from 46,284 posts in Jan–Nov 2026. Only 7.8% reached 10 points."
+last_modified_at: 2026-12-22
 faq:
   - q: "What is Show HN?"
     a: "Show HN is the Hacker News format for sharing something you built that other people can try. The title starts with 'Show HN:'. HN's rules say it must be a working product or project: landing pages, sign-up pages, fundraisers, blog posts, newsletters and other reading material do not qualify."
@@ -25,6 +25,8 @@ hreflang_ja: https://tools.gingiris.com/blog/2026/04/07/hacker-news-show-hn-guid
 hreflang_ko: https://tools.gingiris.com/blog/2026/04/07/hacker-news-guide-ko/
 ---
 **Short answer:** a Show HN works when people can try what you built in a minute, the title says plainly what it is, and you write the backstory yourself and stay in the thread to answer questions. Most posts get almost no attention: in 2026, the median Show HN had 2 points. Posting time made little difference. HN does not allow asking anyone for upvotes or comments.
+
+<a href="/assets/downloads/show-hn-checklist.md" download data-seo-cta="show_hn_checklist" data-placement="show_hn_intro">Download the Show HN launch checklist (Markdown)</a> to track readiness, replies and signups in your own notes.
 
 This guide has two parts: the rules HN actually publishes, and what we found in every Show HN post from January to November 2026.
 
@@ -156,7 +158,7 @@ Title examples:
 
 **Before you post**
 - [ ] People can try it in a minute, ideally without signing up. If sign-up is required, provide a demo account or a video.
-- [ ] The README or landing page says in one sentence what it does. Our [README generator](https://tools.gingiris.com/tools/github-readme-generator/) helps with the first screen.
+- [ ] The README or landing page says in one sentence what it does. Our <a href="/tools/github-readme-generator/?via=show_hn" data-seo-cta="readme_generator" data-placement="show_hn_readme">README generator</a> helps with the first screen.
 - [ ] Your servers, rate limits and error messages can handle a traffic spike.
 - [ ] You have written the backstory by hand: why you built it, what is technically different, what doesn't work yet, and what feedback you want.
 - [ ] Your HN username is personal, and your profile has an email address so moderators can contact you.
@@ -165,7 +167,7 @@ Title examples:
 - [ ] Submit with the `Show HN:` prefix and the backstory text.
 - [ ] Stay in the thread. Answer technical questions with specifics, thank people for bug reports, and admit what's missing.
 - [ ] Do not ask anyone to upvote or comment, in public or private.
-- [ ] Watch signups, GitHub stars and issues. HN visits show up in analytics with the referrer `news.ycombinator.com`. Our [GitHub star tracker](https://tools.gingiris.com/tools/github-star-tracker/) shows the daily star curve.
+- [ ] Watch signups, GitHub stars and issues. HN visits show up in analytics with the referrer `news.ycombinator.com`. Our <a href="/tools/github-star-tracker/?via=show_hn#stRepo" data-seo-cta="star_tracker" data-placement="show_hn_tracker">GitHub star tracker</a> shows a sampled star history.
 
 **Afterwards**
 - [ ] Turn feedback into issues and fix the top complaints.

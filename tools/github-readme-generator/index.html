@@ -536,6 +536,7 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
         </table></div>
         <p>GitHub documents the profile rule in <a href="https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme" rel="noopener" target="_blank">Managing your profile README</a>.</p>
         <h3 class="guide-sub">Prefer a ready-made README template?</h3>
+        <p><a href="/skills/examples/gr-readme/">Compare two README openings for a fictional CSV checker</a> and see which one tells readers what the command returns.</p>
         <p>Copy one of the <a href="/blog/2026/04/02/github-readme-template-guide/">12 GitHub README template examples</a> by project type: minimal, open-source app, npm package, Python package, CLI tool, API service, AI agent / MCP server, ML research, mobile app, monorepo, internal project and GitHub profile. Then check the result against the <a href="/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">8-point README best-practices checklist</a>.</p>
         <h3 class="guide-sub">FAQ</h3>
         <div class="faq-list">
@@ -551,9 +552,9 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
         <div class="section-label">More Tools</div>
         <h2 class="section-title">Related Growth Tools</h2>
         <div class="related-grid">
-            <a href="https://tools.gingiris.com/tools/github-issue-generator" class="related-card">
-                <h4>📝 GitHub Issue Generator</h4>
-                <p>Generate bug report and feature request templates for your open source project.</p>
+            <a href="/tools/github-issue-generator/?via=readme_related" class="related-card">
+                <h4>📝 GitHub Issue Template Generator</h4>
+                <p>Preview a bug report or feature request form and download the YAML for .github/ISSUE_TEMPLATE.</p>
                 <span class="related-link">Use free tool →</span>
             </a>
             <a href="https://tools.gingiris.com/tools/github-star-tracker/" class="related-card">
@@ -613,7 +614,7 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
             if (w.length > 3) return '- **' + w.slice(0, 2).join(' ') + '** ' + w.slice(2).join(' ');
             return '- **' + f + '**';
         }
-        function rmGenerate(){
+        function rmGenerate(source){
             var repo = (document.getElementById('rRepo').value || '').trim().replace(/^https?:\/\/github\.com\//,'').replace(/\.git$/,'').replace(/\/$/,'');
             var title = (document.getElementById('rTitle').value || (repo.split('/')[1] || 'My Project')).trim();
             var repoPath = /^[A-Za-z0-9-]+\/[A-Za-z0-9_.-]+$/.test(repo) && !/\/(?:\.|\.\.)$/.test(repo) ? repo : '';
@@ -727,15 +728,16 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
                 '<pre id="rPre"></pre>';
             document.getElementById('rPre').textContent = md;
             out._md = md;
-            trackReadme('tool_run');
+            trackReadme('tool_run', source);
             document.getElementById('rCopy').onclick = async function(){
                 var b = this;
                 try {
                     await navigator.clipboard.writeText(out._md);
-                    trackReadme('github_readme_copy');
+                    trackReadme('github_readme_copy', source);
                     b.textContent = '✓ Copied';
                     setTimeout(function(){ b.textContent = 'Copy'; }, 1400);
                 } catch (_) {
+                    trackReadme('github_readme_copy_failed', source);
                     b.textContent = 'Copy';
                     window.alert('Automatic copying is unavailable. Select the README text in the preview and copy it manually, or use Download .md.');
                 }
@@ -744,7 +746,7 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
                 var blob = new Blob([out._md], { type: 'text/markdown' });
                 var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'README.md';
                 document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(a.href);
-                trackReadme('github_readme_download_click');
+                trackReadme('github_readme_download_click', source);
             };
 
             // Live coaching tips from the gr-readme checklist
@@ -768,8 +770,17 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
                 tips.map(function(x){ return '<li><span class="ic">' + (x.ok ? '✅' : '⚠️') + '</span><span>' + x.t + '</span></li>'; }).join('') +
                 '</ul></div>';
         }
-        function trackReadme(eventName) {
-            if (typeof gtag === 'function') gtag('event', eventName, { tool_name: 'github_readme_generator' });
+        const readmeVia = new URLSearchParams(location.search).get('via');
+        const readmeEntry = ['readme_intro', 'readme_instructions', 'readme_faq', 'readme_next_steps', 'show_hn', 'readme_case'].includes(readmeVia)
+            ? readmeVia : 'other';
+        if (readmeEntry !== 'other') trackReadme('github_readme_arrival');
+
+        function trackReadme(eventName, source) {
+            if (typeof gtag === 'function') gtag('event', eventName, {
+                tool_name: 'github_readme_generator',
+                entry_point: readmeEntry,
+                generation_source: source
+            });
         }
 
         document.getElementById('rExample').addEventListener('click', function() {
@@ -797,10 +808,10 @@ Selected license: MIT. Confirm it matches the repository LICENSE before publishi
                 field.checked = field.defaultChecked;
             });
             trackReadme('github_readme_example');
-            rmGenerate();
+            rmGenerate('example');
             document.getElementById('rOutput').scrollIntoView({ block: 'nearest' });
         });
-        document.getElementById('rGenBtn').addEventListener('click', rmGenerate);
+        document.getElementById('rGenBtn').addEventListener('click', function() { rmGenerate('manual'); });
     </script>
 <script src="/assets/js/tool-cta.js" defer></script>
 </body>

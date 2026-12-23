@@ -513,18 +513,41 @@
                 navigator.clipboard.writeText(text).then(function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy'; }, 1400); }, function() { b.textContent = 'Select and copy'; });
             };
         }
-        var tracked = {};
-        function track(mode, force) {
-            if (typeof gtag !== 'function' || (tracked[mode] && !force)) return;
-            tracked[mode] = true;
-            gtag('event', 'tool_run', { tool_name: 'cpm_calculator', mode: mode });
+        const via = new URLSearchParams(location.search).get('via');
+        const entry = ['rate_card_en', 'rate_card_zh'].includes(via) ? via : 'other';
+        const edited = new Set();
+        const tracked = new Set();
+        function track(mode, user) {
+            if (!user || typeof gtag !== 'function') return;
+            const source = edited.has(mode) ? 'manual' : 'example';
+            const key = mode + ':' + source;
+            if (tracked.has(key)) return;
+            tracked.add(key);
+            gtag('event', source === 'manual' ? 'tool_run' : 'cpm_example', {
+                tool_name: 'cpm_calculator', mode: mode, entry_point: entry
+            });
         }
-        var lastCpm = NaN;
-        function offerPaid(cpm) {
-            lastCpm = cpm;
-            if (!$('kPaid').value && isFinite(cpm) && cpm > 0) $('kPaidHint').textContent = 'Your last calculated CPM is ' + money(cpm) + '. Leave this empty to use it as the benchmark.';
-        }
+        ['cpm', 'funnel', 'creators'].forEach(function(mode) {
+            $('panel-' + mode).addEventListener('input', function(e) {
+                if (e.target.dataset.k !== 'name') edited.add(mode);
+                if (mode === 'creators') $('kOut').replaceChildren();
+                else clearBenchmark(mode);
+            }, true);
+        });
 
+        let benchmarkMode;
+        let benchmark;
+        function setBenchmark(mode, cpm) {
+            if (!edited.has(mode) || !(cpm > 0)) return;
+            benchmarkMode = mode;
+            benchmark = cpm;
+            $('kPaidHint').textContent = 'Leave blank to compare against your calculated CPM of ' + money(cpm) + '.';
+        }
+        function clearBenchmark(mode) {
+            if (benchmarkMode !== mode) return;
+            benchmark = undefined;
+            $('kPaidHint').textContent = 'Used as the benchmark for each quote.';
+        }
         function calcCpm(user) {
             var out = $('cOut'), raw = ['cCost', 'cImp', 'cCpm'].map(function(id) { return $(id).value.trim(); });
             var bad = ['Total cost', 'Impressions', 'CPM'].filter(function(_, i) { return raw[i] !== '' && isNaN(C.parseNum(raw[i])); });
@@ -542,7 +565,7 @@
                 (notes.length ? '<ul class="cp-notes">' + notes.map(function(n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' : '') + copyBtn('cCopy', 'Calculation') + '<pre id="cSum"></pre>';
             $('cSum').textContent = summary;
             wireCopy('cCopy', summary);
-            offerPaid(r.cpm);
+            if (user) setBenchmark('cpm', r.cpm);
             track('cpm', user);
         }
 
@@ -571,7 +594,7 @@
             out.innerHTML = html + (notes.length ? '<ul class="cp-notes">' + notes.map(function(n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' : '') + copyBtn('fCopy', 'Summary') + '<pre id="fSum"></pre>';
             $('fSum').textContent = summary;
             wireCopy('fCopy', summary);
-            offerPaid(r.cpm);
+            if (user) setBenchmark('funnel', r.cpm);
             track('funnel', user);
         }
 
@@ -599,8 +622,11 @@
                 return { name: g('name'), price: C.parseNum(g('price')), views: C.parseNum(g('views')), clicks: C.parseNum(g('clicks')) };
             });
             if (badCells.length) { out.innerHTML = '<p class="cp-error">Enter numbers for: ' + esc(badCells.join(', ')) + '.</p>'; return; }
-            var paid = v('kPaid'), usedLast = false;
-            if (isNaN(paid) && isFinite(lastCpm) && lastCpm > 0) { paid = lastCpm; usedLast = true; }
+            var paid = $('kPaid').value.trim() ? v('kPaid') : benchmark;
+            if ($('kPaid').value.trim() && !(paid > 0)) {
+                out.innerHTML = '<p class="cp-error">Enter a positive ad CPM or leave it blank.</p>';
+                return;
+            }
             var res = C.compareCreators(rows, paid);
             if (!res.rows.length) { out.innerHTML = '<p class="cp-error">Add at least one creator with a price and expected views above 0.</p>'; return; }
             var hasClicks = res.rows.some(function(r) { return r.cpc; }), hasPaid = res.rows[0].vsPaid !== undefined;
@@ -612,10 +638,10 @@
             }).join('');
             var notes = ['All ' + res.rows.length + ' quote' + (res.rows.length > 1 ? 's' : '') + ' together: ' + money(res.totalPrice) + ' for about ' + count(res.totalViews) + ' views, a blended CPM of ' + money(res.blendedCpm) + '.'];
             if (res.rows.length > 1) notes.push(esc(res.rows[0].name) + ' is the cheapest reach at ' + money(res.rows[0].ecpm) + ' CPM; ' + esc(res.rows[res.rows.length - 1].name) + ' costs ' + (res.rows[res.rows.length - 1].ecpm / res.rows[0].ecpm).toFixed(1).replace(/\.0$/, '') + '× as much per view.');
-            if (usedLast) notes.push('Benchmark: your last calculated CPM of ' + money(paid) + '.');
             if (res.skipped.length) notes.push('Skipped ' + esc(res.skipped.join(', ')) + ': add a price and expected views above 0.');
             notes.push('Cheap reach is not the same as a good fit. Check that each audience matches your buyer before you book.');
             var tsv = ['Creator\tPrice\tExpected views\tEffective CPM\tCost per view' + (hasClicks ? '\tCost per click' : '')].concat(res.rows.map(function(r) { return [r.name, money(r.price), count(r.views), money(r.ecpm), money(r.cpv)].concat(hasClicks ? [r.cpc ? money(r.cpc) : ''] : []).join('\t'); })).join('\n');
+            const exportSource = edited.has('creators') ? 'manual' : 'example';
             out.innerHTML = '<div class="cp-table-wrap"><table class="cp-table"><thead>' + th + '</thead><tbody>' + tb + '</tbody></table></div>' +
                 '<ul class="cp-notes">' + notes.map(function(n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' +
                 '<div class="cp-actions" style="margin-top:14px"><button class="cp-ghost" id="kCopy" type="button">Copy table</button><button class="cp-ghost" id="kCsv" type="button">Download CSV</button></div>';
@@ -624,7 +650,7 @@
                 var blob = new Blob(['\ufeff' + C.toCsv(res, $('cpCur').selectedOptions[0].text.replace(/\s*\(.*\)$/, ''))], { type: 'text/csv;charset=utf-8' });
                 var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'influencer-cpm-comparison.csv';
                 document.body.appendChild(a); a.click(); setTimeout(function() { URL.revokeObjectURL(a.href); a.remove(); }, 0);
-                if (typeof gtag === 'function') gtag('event', 'tool_export', { tool_name: 'cpm_calculator', format: 'csv' });
+                if (typeof gtag === 'function') gtag('event', 'tool_export', { tool_name: 'cpm_calculator', format: 'csv', entry_point: entry, generation_source: exportSource });
             };
             track('creators', user);
         }
@@ -646,21 +672,30 @@
         });
 
         $('cBtn').addEventListener('click', function() { calcCpm(true); });
-        $('cClear').addEventListener('click', function() { ['cCost', 'cImp', 'cCpm'].forEach(function(id) { $(id).value = ''; }); $('cOut').innerHTML = ''; $('cCost').focus(); });
-        ['cCost', 'cImp', 'cCpm'].forEach(function(id) { $(id).addEventListener('input', function() { calcCpm(false); }); $(id).addEventListener('keydown', function(e) { if (e.key === 'Enter') calcCpm(true); }); });
+        $('cClear').addEventListener('click', function() { clearBenchmark('cpm'); ['cCost', 'cImp', 'cCpm'].forEach(function(id) { $(id).value = ''; }); $('cOut').innerHTML = ''; $('cCost').focus(); });
+        ['cCost', 'cImp', 'cCpm'].forEach(function(id) { $(id).addEventListener('input', function() { calcCpm(true); }); $(id).addEventListener('keydown', function(e) { if (e.key === 'Enter') calcCpm(true); }); });
         $('fBtn').addEventListener('click', function() { calcFunnel(true); });
         ['fCost', 'fImp', 'fClicks', 'fConv', 'fRev', 'fTarget'].forEach(function(id) { $(id).addEventListener('keydown', function(e) { if (e.key === 'Enter') calcFunnel(true); }); });
         $('kBtn').addEventListener('click', function() { calcCreators(true); });
         $('kAdd').addEventListener('click', function() { addRow(); var r = $('kRows').lastElementChild; if (r) r.querySelector('input').focus(); });
         $('kPaid').addEventListener('keydown', function(e) { if (e.key === 'Enter') calcCreators(true); });
         $('cpCur').addEventListener('change', function() {
+            clearBenchmark(benchmarkMode);
             if ($('cOut').innerHTML) calcCpm(false);
             if ($('fOut').innerHTML) calcFunnel(false);
             if ($('kOut').innerHTML) calcCreators(false);
         });
-        addRow('@creator_a', '1,200', '150k', '900');
-        addRow('@creator_b', '400', '30k', '');
-        addRow('@creator_c', '3,000', '220k', '1,100');
+        if (entry !== 'other') {
+            selectTab($('tab-creators'));
+            addRow('A', '300', '10,000', '');
+            addRow('B', '180', '4,000', '');
+            calcCreators(false);
+            if (typeof gtag === 'function') gtag('event', 'cpm_quote_arrival', { entry_point: entry });
+        } else {
+            addRow('@creator_a', '1,200', '150k', '900');
+            addRow('@creator_b', '400', '30k', '');
+            addRow('@creator_c', '3,000', '220k', '1,100');
+        }
         calcCpm(false);
     </script>
 <script src="/assets/js/tool-cta.js" defer></script>

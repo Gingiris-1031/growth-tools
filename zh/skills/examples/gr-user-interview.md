@@ -43,3 +43,5 @@ readme: https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-use
 状态：需求与复测草案完成；尚未改产品、招募或发送消息。
 
 [返回使用指南](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-user-interview/README.zh-CN.md)
+
+[用访谈提纲和 CSV 证据卡记录哪些人需要提示](https://gingiris.com/zh/insights/customer-interview-template-startups)。
