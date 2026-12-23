@@ -2,7 +2,7 @@
 layout: post
 title: "AI Search Optimization: Evidence-Based Guide (2026)"
 date: 2026-04-17
-last_modified_at: 2026-08-06
+last_modified_at: 2026-12-23
 description: "An evidence-based AI search optimization guide covering discovery, indexing, extractable answers, source quality, citation tracking, and limitations."
 seo_title: "AI Search Optimization: Evidence-Based Guide (2026)"
 seo_description: "Learn AI search optimization through technical SEO, citable evidence, clear answer blocks, and controlled citation tracking—without unsupported GEO hacks."
@@ -85,6 +85,8 @@ Primary sources: [Bing on sitemaps in AI-powered search](https://blogs.bing.com/
 ### Use structured data as a description, not a shortcut
 
 Article, Person, Organization, BreadcrumbList, and FAQPage markup can make explicit relationships machine-readable. The visible page and JSON-LD must agree. Schema does not make weak claims authoritative, and FAQPage markup does not guarantee a rich result or AI citation. Add only markup that accurately describes content a reader can see.
+
+Try the [llms.txt generator](/tools/llms-txt-generator/) with your product name, a one-sentence description and two public URLs, one for pricing and one for documentation. Open both links from the output and check the plan limits against the live pages. Keep private dashboards out of the file. A published file alone gives no evidence that a model used it.
 
 ## What makes a passage citable?
 

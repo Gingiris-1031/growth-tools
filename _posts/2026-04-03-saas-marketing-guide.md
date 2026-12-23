@@ -31,7 +31,7 @@ faq:
 gumroad_url: "https://gingiris.gumroad.com/l/zaarq"
 gumroad_title: "AI Global B2B Product Full-Lifecycle Growth Guide"
 gumroad_desc: "The full-lifecycle growth manual for AI B2B products going global: GTM strategy, channel playbooks, pricing and ARR scaling."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-23
 ---
 
 **A SaaS marketing strategy is the plan for acquiring, activating, retaining, and expanding subscription-software customers.** The right sequence is stage-dependent: before product-market fit, use interviews and direct outreach; after repeatable activation, add founder content, SEO, community, and launches; only scale paid acquisition when retention and customer lifetime value can support it. This guide maps those decisions from pre-PMF through $100K+ MRR.
@@ -101,7 +101,7 @@ Three things make SaaS marketing fundamentally different:
 The best SaaS marketing happens inside the product: collaboration invites (Slack, Figma), shareable outputs (Notion, AFFiNE), attribution footers ("Made with X"). When the product creates acquisition, CAC approaches zero.
 
 **2. LTV changes the economics**
-A SaaS customer paying $50/month for 24 months is worth $1,200 in LTV. You can spend $300-400 to acquire them profitably. Traditional product economics (buy once, done) force much lower CAC targets.
+A customer paying $50 a month for 24 months generates $1,200 in revenue. At an 80% gross margin, that leaves $960 before acquisition costs and overhead.
 
 **3. Churn kills all marketing**
 A 5% monthly churn means you replace your entire customer base every 20 months. No marketing budget fixes a leaky bucket. SaaS marketing must be paired with retention investment.
@@ -250,6 +250,8 @@ Total marketing + sales spend ÷ new customers acquired in the period.
 **2. LTV (Lifetime Value)**
 ARPU × Gross margin × (1 / Monthly churn rate)
 - Example: $50 ARPU × 80% margin × (1 / 3% churn) = $1,333 LTV
+
+Try the [SaaS metrics calculator](/tools/saas-metrics-calculator/) with $50 monthly revenue per account, 80% gross margin, 3% monthly churn and $400 CAC. Each account contributes $40 per month, so acquisition takes 10 months to repay. If churn doubles to 6%, estimated LTV falls from $1,333 to $667 and LTV:CAC drops from 3.33 to 1.67. Check retention before increasing ad spend.
 
 **3. CAC Payback Period**
 Months to recover CAC from gross margin.
