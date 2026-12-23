@@ -49,3 +49,5 @@ Accepted trial: “We added an export button. Testing hasn't started, so we aren
 Ask the author to mark what sounds like them, what they would not say and why. Test another genre or emotional register before widening the guide. Status stays provisional until reviewed. Voice supplies neither facts nor permission to publish.
 
 [Back to usage guide](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-brand-voice-calibration/README.md)
+
+[Compare your two drafts with the six-criterion Excel scorecard](https://gingiris.com/en/insights/train-ai-brand-voice).

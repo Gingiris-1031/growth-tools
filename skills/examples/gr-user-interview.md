@@ -40,3 +40,5 @@ Observe one prototype with comparable new users. Record independent/assisted/inc
 Status: proposal only; no product edit, recruitment or message sent.
 
 [Back to usage guide](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-user-interview/README.md)
+
+[Use the interview script and CSV evidence card to record which participants needed a hint](https://gingiris.com/en/insights/customer-interview-template-startups).

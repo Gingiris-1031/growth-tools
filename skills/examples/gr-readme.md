@@ -65,3 +65,5 @@ File not found: check the path. Missing columns: correct the source or revisit t
 The interface and expected output come from a fictional fact card; no real application has been executed. For a real project, run the shortest command in isolation, verify input hashes and output, then record the tested version. Logos, badges and star CTAs cannot substitute for this test. Unsupported cloud and auto-repair claims are omitted.
 
 [Back to usage guide](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-readme/README.md)
+
+[Draft a README for your own project](/tools/github-readme-generator/?via=readme_case). Replace the fictional commands with ones you have tested.

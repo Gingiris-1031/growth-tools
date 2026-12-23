@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Primary Meta Tags -->
-    <title>GitHub Issue Template Generator (Free): Bug Report YAML Forms</title>
-    <meta name="title" content="GitHub Issue Template Generator (Free): Bug Report YAML Forms">
-    <meta name="description" content="Generate a GitHub bug report or feature request issue form (YAML) in seconds, ready for .github/ISSUE_TEMPLATE. Free, no signup.">
+    <title>Free GitHub Issue Template Generator – Download YAML</title>
+    <meta name="title" content="Free GitHub Issue Template Generator – Download YAML">
+    <meta name="description" content="Create a GitHub bug report or feature request form. Preview the fields, then copy or download the YAML for .github/ISSUE_TEMPLATE. No signup required.">
     <meta name="keywords" content="github issue template, bug report template, feature request template, github template, issue generator, open source tools">
     <meta name="author" content="Gingiris">
     <meta name="robots" content="index, follow">
@@ -16,8 +16,8 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tools.gingiris.com/tools/github-issue-generator/">
-    <meta property="og:title" content="GitHub Issue Template Generator (Free): Bug Report YAML Forms">
-    <meta property="og:description" content="Generate a GitHub bug report or feature request issue form (YAML) in seconds, ready for .github/ISSUE_TEMPLATE. Free, no signup.">
+    <meta property="og:title" content="Free GitHub Issue Template Generator – Download YAML">
+    <meta property="og:description" content="Create a GitHub bug report or feature request form. Preview the fields, then copy or download the YAML for .github/ISSUE_TEMPLATE. No signup required.">
     <meta property="og:image" content="https://tools.gingiris.com/assets/images/github-issue-generator-hero.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -25,8 +25,8 @@
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="GitHub Issue Template Generator (Free): Bug Report YAML Forms">
-    <meta name="twitter:description" content="Generate a GitHub bug report or feature request issue form (YAML) in seconds, ready for .github/ISSUE_TEMPLATE. Free, no signup.">
+    <meta name="twitter:title" content="Free GitHub Issue Template Generator – Download YAML">
+    <meta name="twitter:description" content="Create a GitHub bug report or feature request form. Preview the fields, then copy or download the YAML for .github/ISSUE_TEMPLATE. No signup required.">
     <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/github-issue-generator-hero.jpg">
     <meta name="twitter:creator" content="@WeiYipei">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -332,7 +332,7 @@
         <p>Generate ready-to-commit GitHub issue form YAML for bug reports, feature requests, questions, documentation, and private vulnerability reporting.</p>
         <div class="hero-cta">
             <a href="#tool" class="btn btn-primary" data-cta="use_tool">
-                🚀 Use the Tool Free
+                Create an issue form
             </a>
             <a href="https://tools.gingiris.com/blog/2026/04/02/github-issue-template-guide/" class="btn btn-secondary" data-cta="setup_guide">
                 Read the setup guide
@@ -675,9 +675,13 @@ body:
         setTheme(saved || (prefersDark ? 'dark' : 'light'));
         toggle.addEventListener('click', function() { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
 
+        const issueEntry = new URLSearchParams(location.search).get('via') === 'readme_related'
+            ? 'readme_related' : 'other';
+        if (issueEntry === 'readme_related') trackToolEvent('github_issue_arrival');
+
         function trackToolEvent(name, details) {
             if (typeof gtag === 'function') {
-                gtag('event', name, Object.assign({ tool_name: 'github_issue_generator' }, details || {}));
+                gtag('event', name, Object.assign({ tool_name: 'github_issue_generator', entry_point: issueEntry }, details || {}));
             }
         }
         document.querySelectorAll('[data-cta]').forEach(function(link) {
@@ -810,7 +814,7 @@ body:
                 privateReport: !!t.privateReport
             };
         }
-        function iGenerate(){
+        function iGenerate(source){
             var type = document.getElementById('iType').value;
             var project = (document.getElementById('iProject').value || '').trim();
             var contact = (document.getElementById('iContact').value || '').trim();
@@ -828,22 +832,26 @@ body:
             document.getElementById('iPre').textContent = res.yaml;
             out._yaml = res.yaml; out._file = res.file;
             document.getElementById('iLaunchGuide').hidden = res.privateReport;
-            trackToolEvent('github_issue_generate', { template_type: type, has_repository: !!repository });
-            trackToolEvent('tool_run', { template_type: type });
+            trackToolEvent('github_issue_generate', { template_type: type, generation_source: source, has_repository: !!repository });
+            trackToolEvent('tool_run', { template_type: type, generation_source: source });
             out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
             document.getElementById('iCopy').onclick = function(){
                 var b=this;
                 copyText(out._yaml).then(function(){
                     var o=b.textContent; b.textContent='✓ Copied';
-                    trackToolEvent('github_issue_copy', { template_type: type });
+                    trackToolEvent('github_issue_copy', { template_type: type, generation_source: source });
                     setTimeout(function(){ b.textContent=o; },1400);
-                }).catch(function(){ b.textContent='Copy failed'; setTimeout(function(){ b.textContent='Copy'; },1800); });
+                }).catch(function(){
+                    trackToolEvent('github_issue_copy_failed', { template_type: type, generation_source: source });
+                    b.textContent = 'Copy failed';
+                    setTimeout(function(){ b.textContent = 'Copy'; }, 1800);
+                });
             };
             document.getElementById('iDownload').onclick = function(){
                 var blob = new Blob([out._yaml], { type: 'text/yaml' });
                 var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = out._file;
                 document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(a.href);
-                trackToolEvent('github_issue_download', { template_type: type });
+                trackToolEvent('github_issue_download', { template_type: type, generation_source: source });
             };
             if (repository) {
                 document.getElementById('iGithubEditor').onclick = function() {
@@ -852,7 +860,7 @@ body:
                     var editorWindow = window.open('about:blank', '_blank');
                     copyText(out._yaml).then(function() {
                         button.textContent = '✓ Copied — opening GitHub';
-                        trackToolEvent('github_issue_open_editor', { template_type: type });
+                        trackToolEvent('github_issue_open_editor', { template_type: type, generation_source: source });
                         if (editorWindow) editorWindow.location = editorUrl;
                         else window.open(editorUrl, '_blank', 'noopener');
                         setTimeout(function(){ button.textContent = 'Copy & open GitHub'; }, 1800);
@@ -864,12 +872,12 @@ body:
                 };
             }
         }
-        document.getElementById('iGenBtn').addEventListener('click', iGenerate);
+        document.getElementById('iGenBtn').addEventListener('click', function() { iGenerate('manual'); });
         var typeSelect = document.getElementById('iType');
         var securityNotice = document.getElementById('iSecurityNotice');
         typeSelect.addEventListener('change', function() {
             securityNotice.hidden = typeSelect.value !== 'security';
-            if (document.getElementById('iOutput').innerHTML) iGenerate();
+            if (document.getElementById('iOutput').innerHTML) iGenerate('template_change');
         });
         document.getElementById('iExampleBtn').addEventListener('click', function() {
             typeSelect.value = 'bug';
@@ -878,7 +886,7 @@ body:
             document.getElementById('iRepository').value = 'acme/cli';
             securityNotice.hidden = true;
             trackToolEvent('github_issue_example');
-            iGenerate();
+            iGenerate('example');
         });
         document.getElementById('iResetBtn').addEventListener('click', function() {
             typeSelect.value = 'bug';
@@ -894,7 +902,7 @@ body:
             function chooseTemplate() {
                 typeSelect.value = card.getAttribute('data-template-type');
                 securityNotice.hidden = typeSelect.value !== 'security';
-                if (document.getElementById('iOutput').innerHTML) iGenerate();
+                if (document.getElementById('iOutput').innerHTML) iGenerate('template_change');
                 document.getElementById('tool').scrollIntoView({ behavior: 'smooth', block: 'start' });
                 document.getElementById('iProject').focus({ preventScroll: true });
                 trackToolEvent('github_issue_template_select', { template_type: typeSelect.value });

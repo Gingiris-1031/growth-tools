@@ -138,6 +138,9 @@
         /* Sections */
         .features, .sections, .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
         .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+        .st-comparison { width: 100%; margin-top: 18px; table-layout: fixed; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+        .st-comparison th, .st-comparison td { text-align: right; padding: 10px 6px; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+        .st-comparison th:first-child { text-align: left; }
         #stRepo { scroll-margin-top: 90px; }
         .star-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin: 20px 0; list-style: none; font-size: 13px; text-align: center; font-variant-numeric: tabular-nums; }
         .star-week li { display: grid; grid-template-rows: 100px auto auto; gap: 4px; }
@@ -280,6 +283,11 @@
                     </div>
                 </div>
                 <div class="field">
+                    <label for="stCompare">Compare with a second repository (optional)</label>
+                    <input id="stCompare" type="text" placeholder="owner/name or GitHub URL" maxlength="140">
+                    <div class="field-hint">Compare stars, forks and average stars per day since creation. This uses one extra API request. The history chart covers the first repository.</div>
+                </div>
+                <div class="field">
                     <label for="stToken">GitHub token (optional, needed for the star history chart)</label>
                     <input id="stToken" type="password" placeholder="Fine-grained token with public read access" maxlength="255" autocomplete="off">
                     <div class="field-hint">GitHub now requires authentication to page through stargazers. The token stays in this tab, is sent only to api.github.com and raises your limit to 5,000 requests per hour. Without it you still get stars, forks and the SEO checklist.</div>
@@ -316,7 +324,7 @@ WHERE event_type = 'WatchEvent'
   AND day BETWEEN '2022-08-03' AND '2022-08-09'
 GROUP BY day ORDER BY day</code></pre>
         </details>
-        <p><a href="#stRepo">Track your own repository</a> · <a href="/blog/2026/04/29/affine-github-stars-timeline-day-by-day/">See AFFiNE’s launch timeline</a></p>
+        <p><a href="#stRepo">Track your own repository</a> · <a href="/blog/2026/04/29/affine-github-stars-timeline-day-by-day/">See AFFiNE’s launch timeline</a> · <a href="/blog/2026/12/23/github-star-spike-attribution/">Check which post preceded a star spike</a></p>
     </section>
 
     <section class="sections" id="most-starred">
@@ -507,14 +515,47 @@ GROUP BY day ORDER BY day</code></pre>
                 '<text x="' + (W - P) + '" y="' + (H - 12) + '" font-size="12" text-anchor="end" fill="currentColor">' + d(t1) + '</text>' +
                 '<text x="' + P + '" y="' + (P - 12) + '" font-size="12" fill="currentColor">' + fmt(top) + (top === 1 ? ' star' : ' stars') + '</text></svg>';
         }
+        function comparisonTable(first, second, now) {
+            function daily(repo) {
+                var days = Math.max(1, (now - Date.parse(repo.created_at)) / 864e5);
+                return (repo.stargazers_count / days).toFixed(1);
+            }
+            var rows = [
+                ['Created (UTC)', first.created_at.slice(0, 10), second.created_at.slice(0, 10)],
+                ['Stars', fmt(first.stargazers_count), fmt(second.stargazers_count)],
+                ['Forks', fmt(first.forks_count), fmt(second.forks_count)],
+                ['Stars/day (lifetime)', daily(first), daily(second)]
+            ];
+            return '<table class="st-comparison"><thead><tr><th scope="col">Repository</th>' +
+                '<th scope="col">' + esc(first.full_name) + '</th><th scope="col">' + esc(second.full_name) +
+                '</th></tr></thead><tbody>' + rows.map(function(row) {
+                    return '<tr><th scope="row">' + row[0] + '</th><td>' + esc(row[1]) + '</td><td>' + esc(row[2]) + '</td></tr>';
+                }).join('') + '</tbody></table>' +
+                '<p class="st-note">Lifetime rate divides current stars by repository age in days, with a minimum age of one day. Compare repositories at similar stages.</p>';
+        }
+
+        var latestRequest = 0;
         async function track(trigger) {
+            var request = ++latestRequest;
+            var source = trigger instanceof Event ? 'manual' : 'prefill';
             var out = document.getElementById('stOut');
             var repo = parseRepo(document.getElementById('stRepo').value);
-            if (!repo) { out.innerHTML = '<div class="st-error">Enter a repository as owner/name, for example toeverything/AFFiNE.</div>'; return; }
+            var compareInput = document.getElementById('stCompare').value.trim();
+            var comparison = parseRepo(compareInput);
+            if (!repo) {
+                trackToolEvent('github_star_error', { source: source, reason: 'invalid_repo' });
+                out.innerHTML = '<div class="st-error">Enter a repository as owner/name, for example toeverything/AFFiNE.</div>';
+                return;
+            }
+            if (compareInput && (!comparison || comparison.toLowerCase() === repo.toLowerCase())) {
+                out.innerHTML = '<div class="st-error">Enter a different repository as owner/name or clear the comparison field.</div>';
+                return;
+            }
             out.innerHTML = '<p class="st-note">Loading ' + esc(repo) + '…</p>';
             if (typeof gtag === 'function') gtag('event', 'tool_run', { tool_name: 'github_star_tracker' });
             try {
                 var info = await gh('/repos/' + repo);
+                if (request !== latestRequest) return;
                 var stars = info.stargazers_count, created = Date.parse(info.created_at), now = Date.now();
                 var points = [[created, 0]];
                 var hasToken = !!(document.getElementById('stToken').value || '').trim();
@@ -523,6 +564,7 @@ GROUP BY day ORDER BY day</code></pre>
                 var results = await Promise.all(pages.map(function(p) {
                     return gh('/repos/' + info.full_name + '/stargazers?per_page=100&page=' + p, 'application/vnd.github.star+json').then(function(list) { return [p, list]; }).catch(function() { return [p, null]; });
                 }));
+                if (request !== latestRequest) return;
                 var sampled = 0;
                 results.forEach(function(r) {
                     var list = r[1]; if (!list || !list.length) return; sampled++;
@@ -546,6 +588,7 @@ GROUP BY day ORDER BY day</code></pre>
                 checks.push([pushedDays <= 90, 'Last push ' + pushedDays + ' days ago.' + (pushedDays > 90 ? ' Inactive repos lose trust; ship a release or close stale issues.' : '')]);
                 var badge = '[![GitHub stars](https://img.shields.io/github/stars/' + info.full_name + '?style=social)](https://github.com/' + info.full_name + '/stargazers)';
                 out.innerHTML = '<div class="output-bar"><span class="o-label"><a href="' + esc(info.html_url) + '" target="_blank" rel="noopener">' + esc(info.full_name) + '</a></span></div>' +
+                    (comparison ? '<div id="stComparison" aria-live="polite">Loading comparison…</div>' : '') +
                     '<div class="st-stats"><div class="st-stat"><b>' + fmt(stars) + '</b><span>Stars</span></div>' +
                     '<div class="st-stat"><b>' + fmt(info.forks_count) + '</b><span>Forks</span></div>' +
                     '<div class="st-stat"><b>' + (stars / ageDays).toFixed(1) + '</b><span>Stars/day (lifetime)</span></div>' +
@@ -556,17 +599,51 @@ GROUP BY day ORDER BY day</code></pre>
                     '<div class="output-bar" style="margin-top:18px"><span class="o-label">Stars badge for your README</span><div class="output-actions"><button class="copy-btn" id="stCopy">Copy</button></div></div><pre id="stBadge"></pre>';
                 document.getElementById('stBadge').textContent = badge;
                 trackToolEvent('github_star_result', {
-                    source: trigger instanceof Event ? 'manual' : 'prefill',
+                    source: source,
+                    entry_point: knownEntries.includes(entry) ? entry : 'other',
                     history: !stars ? 'empty' : sampled ? 'sampled' : 'unavailable'
                 });
-                document.getElementById('stCopy').onclick = function() { var b = this; navigator.clipboard.writeText(badge).then(function() { b.textContent = '✓ Copied'; setTimeout(function() { b.textContent = 'Copy'; }, 1400); }, function() { b.textContent = 'Select and copy'; }); };
+                document.getElementById('stCopy').onclick = async function() {
+                    try {
+                        await navigator.clipboard.writeText(badge);
+                        this.textContent = 'Copied';
+                        setTimeout(() => { this.textContent = 'Copy'; }, 1400);
+                        trackToolEvent('github_star_badge_copy', { source: source });
+                    } catch (_) {
+                        this.textContent = 'Select and copy';
+                        trackToolEvent('github_star_badge_copy_failed', { source: source });
+                    }
+                };
+                if (comparison) {
+                    var panel = document.getElementById('stComparison');
+                    try {
+                        var other = await gh('/repos/' + comparison);
+                        if (request !== latestRequest) return;
+                        panel.innerHTML = comparisonTable(info, other, now);
+                        trackToolEvent('github_star_compare', { status: 'success' });
+                    } catch (error) {
+                        if (request !== latestRequest) return;
+                        panel.textContent = 'Comparison unavailable. ' + error.message;
+                        trackToolEvent('github_star_compare', { status: 'unavailable' });
+                    }
+                }
             } catch (e) {
+                if (request !== latestRequest) return;
+                trackToolEvent('github_star_error', { source: source, reason: 'lookup_failed' });
                 out.innerHTML = '<div class="st-error">' + esc(e.message) + '</div>';
             }
         }
         document.getElementById('stBtn').addEventListener('click', track);
-        document.getElementById('stRepo').addEventListener('keydown', function(e) { if (e.key === 'Enter') track(e); });
-        var qRepo = parseRepo(new URLSearchParams(location.search).get('repo'));
+        ['stRepo', 'stCompare'].forEach(function(id) {
+            document.getElementById(id).addEventListener('keydown', function(e) { if (e.key === 'Enter') track(e); });
+        });
+        var params = new URLSearchParams(location.search);
+        var entry = params.get('via');
+        var knownEntries = ['affine_launch', 'affine_timeline', 'star_growth', 'launch_zh', 'launch_en', 'show_hn', 'star_spike'];
+        if (knownEntries.includes(entry)) {
+            trackToolEvent('github_star_arrival', { entry_point: entry });
+        }
+        var qRepo = parseRepo(params.get('repo'));
         if (qRepo) { document.getElementById('stRepo').value = qRepo; track(); }
         document.getElementById('rankRefresh').addEventListener('click', async function() {
             var b = this; b.textContent = 'Loading…';

@@ -50,3 +50,5 @@ readme: https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-bra
 请作者分别标注：哪句像自己、哪句不愿这样说，以及理由。再提供一个情绪或体裁不同的原稿，检查规则是否需要收窄。未经这轮反馈，指南状态保持“暂定”。没有把文字风格作为事实、发布时间或账号授权。
 
 [返回使用指南](https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-brand-voice-calibration/README.zh-CN.md)
+
+[用六项 Excel 评分表对照自己的两版文案](https://gingiris.com/zh/insights/train-ai-brand-voice)。

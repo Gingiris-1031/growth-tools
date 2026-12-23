@@ -2383,7 +2383,11 @@ The premier community for AI influencers/ A</p>
       document.getElementById('filterCount').textContent = 'Showing ' + visible + ' of ' + cards.length + ' listed resources';
       document.getElementById('emptyState').hidden=visible!==0;
     }
-    applyFilters();
+    if (new URLSearchParams(location.search).get('topic') === 'seo') {
+      document.querySelector('[data-filter="seo"]').click();
+    } else {
+      applyFilters();
+    }
   </script>
 </body>
 </html>

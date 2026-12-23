@@ -105,7 +105,7 @@ Write from first-hand experience. Generic AI-written posts are easy to produce a
 
 ## Distribution: Publishing Is Half the Work
 
-- **Communities:** share the useful part of a post where your buyers already ask questions, following each community's self-promotion rules.
+- **Communities:** share the useful part of a post where your buyers already ask questions, following each community's self-promotion rules. If your audience works in search, <a href="/communities/?topic=seo#seo-communities" data-seo-cta="seo_communities" data-placement="content_distribution">find an English-speaking SEO group on Slack, Discord or Reddit</a>.
 - **Syndication:** republish on platforms such as DEV or Medium with a canonical URL pointing to your original page.
 - **Launch platforms:** a free tool or template can be launched on its own. See the [Product Hunt launch playbook](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/).
 - **Internal links:** every new post links to one decision page, so authority flows to the pages that convert.

@@ -1,0 +1,5 @@
+﻿Repository,Published UTC,Event URL,Destination,Previous 24h WatchEvents,Next 24h WatchEvents,Difference (all sources),Referral visits,Successful uses,Paid customers,Source assessment,Next check
+toeverything/AFFiNE,2022-08-04 21:25:55,https://news.ycombinator.com/item?id=32348489,Repository,521,686,165,,,,Unassigned,Release overlaps follow-up
+toeverything/AFFiNE,2022-08-05 14:15:42,https://github.com/toeverything/AFFiNE/releases/tag/v0.0.1-alpha.0.3.4,Release,794,521,-273,,,,Unassigned,HN post overlaps baseline
+toeverything/AFFiNE,2022-08-07 01:10:51,https://news.ycombinator.com/item?id=32372964,Website,540,881,341,,,,Unassigned,Check website referrals and outbound clicks
+toeverything/AFFiNE,2022-08-08 05:47:44,https://news.ycombinator.com/item?id=32382685,Repository,979,920,-59,,,,Unassigned,Check traffic before publication

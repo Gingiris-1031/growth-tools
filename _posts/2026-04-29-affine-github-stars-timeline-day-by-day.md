@@ -2,14 +2,14 @@
 layout: post
 title: "AFFiNE GitHub Stars Timeline: Verified Milestones from 0 to 33K (2022–2024)"
 date: 2026-04-29 16:00:00 +0800
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 categories: [open-source, github-stars, case-study]
 tags: [affine, github-stars, open-source, growth, timeline, case-study]
 canonical_url: https://tools.gingiris.com/blog/2026/04/29/affine-github-stars-timeline-day-by-day/
 description: "AFFiNE's GitHub star timeline with sources: 1K stars in 72 hours, 10K in 43 days, 28 GitHub Trending appearances in 2022, about 33K by April 2024, 82K+ today. What the numbers do and don't show."
 faq:
   - q: "How long did AFFiNE take to reach 10,000 GitHub stars?"
-    a: "43 days. AFFiNE was open-sourced on 3 August 2022, reached 1,000 stars in 72 hours, 6,000 in 7 days and 10,000 in 43 days. AFFiNE's October 2023 funding press release also cites the 43-day figure."
+    a: "43 days. AFFiNE was open-sourced on 3 August 2022, reached 1,000 stars in 72 hours, about 6,000 in 7 days according to Iris Wei’s recollection and 10,000 in 43 days. AFFiNE's October 2023 funding press release also cites the 43-day figure."
   - q: "How many GitHub stars did AFFiNE have when Iris Wei left?"
     a: "About 33,000. AFFiNE went from 0 to 33K stars in about 18 months while Iris Wei was COO (she left in April 2024). The repository has since passed 80,000 stars (82,651 on 9 December 2026)."
   - q: "How often was AFFiNE on GitHub Trending?"
@@ -35,7 +35,7 @@ Iris Wei was AFFiNE's COO from before the open-source launch until April 2024.
 | Dec 2021 | Product pivots from an academic editor to an all-in-one Notion alternative | Iris Wei |
 | 3 Aug 2022 | AFFiNE open-sourced on GitHub ([toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)) | Iris Wei; GitHub |
 | +72 hours | 1,000 stars | Iris Wei |
-| +7 days | 6,000 stars | Iris Wei |
+| +7 days | About 6,000 stars (recollection) | Iris Wei |
 | +43 days | 10,000 stars | Iris Wei; [AFFiNE press release, Oct 2023](https://www.prnewswire.com/news-releases/all-in-one-collaboration-tool-affine-fastest-growth-ever-in-github-history-raises-8m-funding-round-301957261.html) |
 | Cumulative | Reddit brings at least 2,000 stars, mostly from r/selfhosted and r/PKM | Iris Wei |
 | 2022 (full year) | Featured on GitHub Trending 28 times | AFFiNE press release, Oct 2023 |
@@ -49,9 +49,23 @@ The 72-hour, 7-day and 43-day milestones come from one launch push across GitHub
 
 ---
 
+## Which day recorded the most star events?
+
+August 8 led the week with 1,086 recorded star events. The public GitHub event archive for `toeverything/AFFiNE` shows these counts for August 2022.
+
+| UTC date | Aug 3 | Aug 4 | Aug 5 | Aug 6 | Aug 7 | Aug 8 | Aug 9 |
+|---|---|---|---|---|---|---|---|
+| WatchEvent count | 120 | 612 | 640 | 529 | 887 | 1,086 | 845 |
+
+The archive query returned 4,719 events over these seven UTC dates. It counts a star even if someone later removes it. Iris recalled roughly 6,000 stars after a week. The event data cannot confirm that reported total or assign individual stars to a channel.
+
+<a href="/tools/github-star-tracker/?via=affine_timeline#launch-week" data-seo-cta="star_tracker" data-placement="timeline_evidence">Reproduce the query and check your own repository</a>.
+
+[Compare the 24 hours before and after three Hacker News posts and one release](/blog/2026/12/23/github-star-spike-attribution/). The worksheet shows which time windows overlap.
+
 ## What the timeline shows
 
-**The first week decided the curve.** 6,000 of the first 10,000 stars came in 7 days. Everything needed for that week had to exist before launch day: a README that explained the product in one screen, a working product people could try, and a team ready to answer issues.
+**Prepare for launch week.** The busiest day in the archive came five days after launch. Everything needed for that week had to exist before launch day: a README that explained the product in one screen, a working product people could try, and a team ready to answer issues.
 
 **GitHub Trending kept the launch visible.** 28 Trending appearances in 2022 means the repo kept coming back after the first spike. Each new release gave people a reason to look again.
 
@@ -80,7 +94,7 @@ GitHub Insights → Traffic shows referring sites and popular content for the la
 
 ---
 
-*Written by [Iris Wei](https://gingiris.com), former COO of AFFiNE. Last updated: 2026-12-11.*
+*Written by [Iris Wei](https://gingiris.com), former COO of AFFiNE. Last updated: 2026-12-22.*
 
 ---
 
