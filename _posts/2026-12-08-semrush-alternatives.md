@@ -122,7 +122,7 @@ Extra users start at $45/mo. If you only need keyword research for one site, mos
 
 ### 8. AnyRival: one-off competitor teardowns
 
-<a href="https://www.anyrival.com/tools/website-traffic-checker.html?via=semrush_guide" data-seo-cta="traffic_checker" data-placement="semrush_comparison">Check a competitor’s organic search traffic for free</a> before buying a report. Enter a domain to see whether an estimate is available. A missing estimate does not tell you that the site has zero visitors.
+<a href="https://www.anyrival.com/tools/website-traffic-checker?via=semrush_guide" data-seo-cta="traffic_checker" data-placement="semrush_comparison">Check a competitor’s organic search traffic for free</a> before buying a report. Enter a domain to see whether an estimate is available. A missing estimate does not tell you that the site has zero visitors.
 
 **Answer:** if you open Semrush mainly to size up a competitor before a launch or pricing change, AnyRival generates a competitor report covering traffic, keywords, pricing and positioning. New accounts get 30 free credits; a deep competitor report costs 100 credits, credit packs start at $15 for 150 credits, and the subscription is $29/mo.
 
