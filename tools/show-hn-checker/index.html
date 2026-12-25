@@ -22,18 +22,19 @@ permalink: /tools/show-hn-checker/
   <h1>Show HN checker</h1>
   <p>Review your draft against the <a href="https://news.ycombinator.com/showhn.html">official Show HN guidelines</a> and
   <a href="https://news.ycombinator.com/newsguidelines.html">Hacker News site rules</a>. This independent check runs in your browser.</p>
+  <noscript>Enable JavaScript to check your draft locally.</noscript>
   <form id="hn-form">
     <label>Your title
-      <input name="headline" required pattern=".*\S.*" placeholder="Show HN: …" autocomplete="off">
+      <input id="hn-title" required pattern=".*\S.*" placeholder="Show HN: …" autocomplete="off">
     </label>
     <label>What can visitors try?
       <select name="access" required>
         <option value="">Choose an option</option>
         <option value="open">A working demo or downloadable project</option>
-        <option value="sample">A hardware demo video or sample book chapter</option>
+        <option value="sample">A hardware demo video, detailed hardware article or sample book chapter</option>
         <option value="signup">A working product after signing up</option>
         <option value="wait">Only a landing page or waitlist</option>
-        <option value="article">A blog post, newsletter or list</option>
+        <option value="article">Other blog post, newsletter or list</option>
       </select>
     </label>
     <label>Did you personally do substantial work on it and can you discuss it?
@@ -51,7 +52,7 @@ permalink: /tools/show-hn-checker/
         <option value="votes">Ask others for votes or comments</option>
       </select>
     </label>
-    <button>Check my draft</button>
+    <button disabled>Check my draft</button>
   </form>
   <section id="hn-result" tabindex="-1" hidden>
     <h2></h2>
@@ -69,9 +70,12 @@ permalink: /tools/show-hn-checker/
   reviewForm.addEventListener('submit', event => {
     event.preventDefault();
     const draft = new FormData(reviewForm);
-    const headline = draft.get('headline').trim();
+    const headline = document.getElementById('hn-title').value.trim();
     const fixes = [];
     const tips = [];
+    if (Array.from(headline).length > 80) {
+      fixes.push('Shorten your title to 80 characters or fewer, including the Show HN prefix.');
+    }
     if (!/^Show HN\b/.test(headline) || !/[\p{L}\p{N}]/u.test(headline.slice(7))) {
       fixes.push('Start with “Show HN” and explain what your project does.');
     }
@@ -97,4 +101,5 @@ permalink: /tools/show-hn-checker/
     reviewResult.focus();
     if (typeof gtag === 'function') gtag('event', 'show_hn_check_complete', {has_blockers: fixes.length > 0});
   });
+  reviewForm.querySelector('button').disabled = false;
 </script>
