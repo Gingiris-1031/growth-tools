@@ -1,0 +1,100 @@
+---
+layout: default
+lang: en
+title: "Show HN Checker: Review Your Title and Demo Before Posting"
+description: "Check your Show HN title, demo access and launch plan against Hacker News guidelines. Get a list of fixes before you submit."
+permalink: /tools/show-hn-checker/
+---
+<style>
+  .hn-review {max-width: 680px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6;}
+  .hn-review h1 {font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1;}
+  .hn-review a {color: inherit; text-decoration: underline;}
+  .hn-review form {margin: 2rem 0; display: grid; gap: 1.1rem;}
+  .hn-review input, .hn-review select, .hn-review button {
+    display: block; box-sizing: border-box; width: 100%; padding: .8rem; margin-top: .3rem;
+    border: 1px solid #888; border-radius: .45rem; font: inherit; color: var(--text); background: var(--bg);
+  }
+  .hn-review button {background: var(--text); color: var(--bg); cursor: pointer;}
+  .hn-review section {border-left: 4px solid #fb7528; padding: .5rem 1rem; margin-bottom: 2rem;}
+  .hn-review ul {padding-left: 1.2rem;}
+</style>
+<div class="hn-review">
+  <h1>Show HN checker</h1>
+  <p>Review your draft against the <a href="https://news.ycombinator.com/showhn.html">official Show HN guidelines</a> and
+  <a href="https://news.ycombinator.com/newsguidelines.html">Hacker News site rules</a>. This independent check runs in your browser.</p>
+  <form id="hn-form">
+    <label>Your title
+      <input name="headline" required pattern=".*\S.*" placeholder="Show HN: …" autocomplete="off">
+    </label>
+    <label>What can visitors try?
+      <select name="access" required>
+        <option value="">Choose an option</option>
+        <option value="open">A working demo or downloadable project</option>
+        <option value="sample">A hardware demo video or sample book chapter</option>
+        <option value="signup">A working product after signing up</option>
+        <option value="wait">Only a landing page or waitlist</option>
+        <option value="article">A blog post, newsletter or list</option>
+      </select>
+    </label>
+    <label>Did you personally do substantial work on it and can you discuss it?
+      <select name="maker" required>
+        <option value="">Choose an option</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+    </label>
+    <label>How will you post?
+      <select name="plan" required>
+        <option value="">Choose an option</option>
+        <option value="manual">Write and submit it myself, without asking for votes</option>
+        <option value="auto">Use generated text or an automated submission</option>
+        <option value="votes">Ask others for votes or comments</option>
+      </select>
+    </label>
+    <button>Check my draft</button>
+  </form>
+  <section id="hn-result" tabindex="-1" hidden>
+    <h2></h2>
+    <ul></ul>
+    <p>HN lists Show HN submissions on <a href="https://news.ycombinator.com/shownew">shownew</a>.
+    Reaching the Show page requires a points threshold. This check cannot predict placement.</p>
+  </section>
+  <p>For example, a waitlist alone gives readers nothing to try. A working demo behind a login is different. Offering guest access makes it easier to test.</p>
+  <p><a href="/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/">See the Show HN launch guide and download the checklist</a></p>
+</div>
+<script>
+  const reviewForm = document.getElementById('hn-form');
+  const reviewResult = document.getElementById('hn-result');
+  reviewForm.addEventListener('input', () => { reviewResult.hidden = true; });
+  reviewForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const draft = new FormData(reviewForm);
+    const headline = draft.get('headline').trim();
+    const fixes = [];
+    const tips = [];
+    if (!/^Show HN\b/.test(headline) || !/[\p{L}\p{N}]/u.test(headline.slice(7))) {
+      fixes.push('Start with “Show HN” and explain what your project does.');
+    }
+    if (headline.includes('!') || /\b[A-Z]{5,}\b/.test(headline)) {
+      tips.push('Check for promotional emphasis. Remove exclamation marks and unnecessary capitals.');
+    }
+    if (draft.get('access') === 'wait') fixes.push('Wait until readers can try the project. Link directly to the demo.');
+    if (draft.get('access') === 'article') fixes.push('Consider a regular HN submission for reading material.');
+    if (draft.get('access') === 'signup') tips.push('If possible, add guest access so readers can try it immediately.');
+    if (draft.get('maker') === 'no') fixes.push('Have a maker who worked on the project share it when available for discussion.');
+    if (draft.get('plan') === 'auto') fixes.push('Write the post yourself and submit it manually.');
+    if (draft.get('plan') === 'votes') fixes.push('Remove requests for votes and comments from your launch plan.');
+    reviewResult.querySelector('h2').textContent = fixes.length ? 'Address these before posting' : 'No blockers found in these checks';
+    const list = reviewResult.querySelector('ul');
+    list.replaceChildren();
+    for (const message of [...fixes, ...tips.map(tip => 'Suggestion: ' + tip)]) {
+      const item = document.createElement('li');
+      item.textContent = message;
+      list.append(item);
+    }
+    if (!list.children.length) list.appendChild(document.createElement('li')).textContent = 'Try your link in a private window and explain why you built the project.';
+    reviewResult.hidden = false;
+    reviewResult.focus();
+    if (typeof gtag === 'function') gtag('event', 'show_hn_check_complete', {has_blockers: fixes.length > 0});
+  });
+</script>
