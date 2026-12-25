@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Show HN Guide 2026: What 46,284 Posts Say About Launching on Hacker News"
-seo_title: "Show HN Launch Checklist & Data From 46,284 Posts"
+seo_title: "Show HN Guidelines: What Qualifies & Free Launch Checklist"
 date: 2026-04-07
 canonical_url: https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/
 image: "https://tools.gingiris.com/assets/images/blog-github-stars.jpg"
@@ -27,6 +27,8 @@ hreflang_ko: https://tools.gingiris.com/blog/2026/04/07/hacker-news-guide-ko/
 **Short answer:** a Show HN works when people can try what you built in a minute, the title says plainly what it is, and you write the backstory yourself and stay in the thread to answer questions. Most posts get almost no attention: in 2026, the median Show HN had 2 points. Posting time made little difference. HN does not allow asking anyone for upvotes or comments.
 
 <a href="/assets/downloads/show-hn-checklist.md" download data-seo-cta="show_hn_checklist" data-placement="show_hn_intro">Download the Show HN launch checklist (Markdown)</a> to track readiness, replies and signups in your own notes.
+
+[Check your Show HN title and demo access](/tools/show-hn-checker/) before posting.
 
 This guide has two parts: the rules HN actually publishes, and what we found in every Show HN post from January to November 2026.
 

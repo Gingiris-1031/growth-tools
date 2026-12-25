@@ -598,6 +598,10 @@ GROUP BY day ORDER BY day</code></pre>
                     '<div class="tips"><div class="tips-box"><h4>Repo SEO checklist</h4><ul>' + checks.map(function(c) { return '<li><span class="ic">' + (c[0] ? '✅' : '⚠️') + '</span><span>' + esc(c[1]) + '</span></li>'; }).join('') + '</ul></div></div>' +
                     '<div class="output-bar" style="margin-top:18px"><span class="o-label">Stars badge for your README</span><div class="output-actions"><button class="copy-btn" id="stCopy">Copy</button></div></div><pre id="stBadge"></pre>';
                 document.getElementById('stBadge').textContent = badge;
+                // Count manual lookups in standard GA4 reports without relying on custom dimensions.
+                if (entry === 'affine_launch' && source === 'manual') {
+                    trackToolEvent('affine_manual_star_result');
+                }
                 trackToolEvent('github_star_result', {
                     source: source,
                     entry_point: knownEntries.includes(entry) ? entry : 'other',
