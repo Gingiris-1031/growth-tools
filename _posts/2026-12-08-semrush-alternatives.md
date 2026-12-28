@@ -27,6 +27,8 @@ faq:
 
 **Short answer:** the best Semrush alternative depends on which part of Semrush you actually use. **Ahrefs** is the closest all-in-one replacement. **SE Ranking** and **Mangools** are the budget picks for keyword research and rank tracking. **Similarweb** and **SpyFu** are specialists for competitor traffic and ads. All prices below were checked on each vendor's official pricing page in December 2026.
 
+For a one-off competitor teardown rather than a daily SEO suite, see [AnyRival's Semrush alternatives comparison](https://www.anyrival.com/alternatives/semrush.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=semrush-alternatives&utm_content=short_answer). To check whether a competitor traffic estimate is available first, use the [website traffic checker](https://www.anyrival.com/tools/website-traffic-checker?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=semrush-alternatives&utm_content=short_answer_checker).
+
 ## TL;DR
 
 - **Closest full replacement:** Ahrefs (Lite $129/mo).
@@ -122,7 +124,7 @@ Extra users start at $45/mo. If you only need keyword research for one site, mos
 
 ### 8. AnyRival: one-off competitor teardowns
 
-<a href="https://www.anyrival.com/tools/website-traffic-checker?via=semrush_guide" data-seo-cta="traffic_checker" data-placement="semrush_comparison">Check a competitor’s organic search traffic for free</a> before buying a report. Enter a domain to see whether an estimate is available. A missing estimate does not tell you that the site has zero visitors.
+<a href="https://www.anyrival.com/tools/website-traffic-checker?utm_source=tools_gingiris&amp;utm_medium=referral&amp;utm_campaign=semrush-alternatives&amp;utm_content=anyrival_section" data-seo-cta="traffic_checker" data-placement="semrush_comparison">Check a competitor’s organic search traffic for free</a> before buying a report. Enter a domain to see whether an estimate is available. A missing estimate does not tell you that the site has zero visitors.
 
 **Answer:** if you open Semrush mainly to size up a competitor before a launch or pricing change, AnyRival generates a competitor report covering traffic, keywords, pricing and positioning. New accounts get 30 free credits; a deep competitor report costs 100 credits, credit packs start at $15 for 150 credits, and the subscription is $29/mo.
 

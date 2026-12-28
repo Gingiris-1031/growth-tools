@@ -1,0 +1,58 @@
+name: "Bug Report"
+description: "Report a problem to help us improve Acme CLI"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Thanks for taking the time to report a bug in Acme CLI!
+        Please fill out the sections below so we can reproduce and fix it quickly.
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: "What happened?"
+      description: "A clear and concise description of the bug."
+      placeholder: "When I click X, Y happens instead of Z..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: "Steps to reproduce"
+      description: "Tell us how to reproduce this behavior."
+      placeholder: |
+        1. Go to ...
+        2. Click on ...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: "Expected behavior"
+      description: "What did you expect to happen?"
+      placeholder: "I expected ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: "Version"
+      description: "What version are you running?"
+      options:
+        - "Latest"
+        - "Other (add the version under Environment)"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Environment"
+      description: "OS, browser, runtime version, etc."
+      placeholder: "App version 2.3.1, macOS 14, Chrome 120, Node 20"
+  - type: textarea
+    id: relevant_logs_screenshots
+    attributes:
+      label: "Relevant logs / screenshots"
+      description: "Paste any error output. Code blocks are auto-formatted."
