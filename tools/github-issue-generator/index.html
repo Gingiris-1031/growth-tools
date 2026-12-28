@@ -736,8 +736,8 @@ body:
                         { in: 'What happened?', desc: 'A clear and concise description of the bug.', ph: 'When I click X, Y happens instead of Z...', req: true, area: true },
                         { in: 'Steps to reproduce', desc: 'Tell us how to reproduce this behavior.', ph: '1. Go to ...\n2. Click on ...\n3. See error', req: true, area: true },
                         { in: 'Expected behavior', desc: 'What did you expect to happen?', ph: 'I expected ...', req: true, area: true },
-                        { dd: 'Version', desc: 'What version are you running?', opts: ['Latest', 'Other (specify above)'], req: true },
-                        { in: 'Environment', desc: 'OS, browser, runtime version, etc.', ph: 'macOS 14, Chrome 120, Node 20', req: false, area: true },
+                        { dd: 'Version', desc: 'What version are you running?', opts: ['Latest', 'Other (add the version under Environment)'], req: true },
+                        { in: 'Environment', desc: 'OS, browser, runtime version, etc.', ph: 'App version 2.3.1, macOS 14, Chrome 120, Node 20', req: false, area: true },
                         { in: 'Relevant logs / screenshots', desc: 'Paste any error output. Code blocks are auto-formatted.', ph: '', req: false, area: true }
                     ] },
                 feature: { name: 'Feature Request', about: 'Suggest an idea for ' + p, title: '[Feature]: ', labels: ['enhancement'], file: 'feature_request.yml',

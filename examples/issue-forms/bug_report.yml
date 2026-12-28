@@ -42,7 +42,7 @@ body:
       description: "What version are you running?"
       options:
         - "Latest"
-        - "Other (specify above)"
+        - "Other (add the version under Environment)"
     validations:
       required: true
   - type: textarea
@@ -50,7 +50,7 @@ body:
     attributes:
       label: "Environment"
       description: "OS, browser, runtime version, etc."
-      placeholder: "macOS 14, Chrome 120, Node 20"
+      placeholder: "App version 2.3.1, macOS 14, Chrome 120, Node 20"
   - type: textarea
     id: relevant_logs_screenshots
     attributes:
