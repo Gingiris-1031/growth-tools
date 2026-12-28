@@ -121,6 +121,8 @@ Annual billing saves up to 17%. Extra users cost $40–$80/mo each depending on 
 
 **Answer:** if you open Ahrefs mainly to size up one competitor, [AnyRival](https://www.anyrival.com/compare/ahrefs.html?utm_source=gingiris_tools&utm_medium=referral&utm_campaign=analook_funnel&utm_content=ahrefs-alternatives) generates a report covering traffic and SEO estimates, pricing, Product Hunt launches and social footprint. New accounts get 30 free credits; credit packs start at $15 and Pro is $29/mo. It also runs as an MCP server for Claude Code and Cursor.
 
+For a side-by-side of cheaper options, see [AnyRival's Ahrefs alternatives comparison](https://www.anyrival.com/alternatives/ahrefs.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=ahrefs-alternatives&utm_content=section9). As a sample of its traffic data, ahrefs.com itself had an estimated 1,012,682 monthly Google US organic visits in December 2026 ([full breakdown](https://www.anyrival.com/tools/traffic/ahrefs-com.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=ahrefs-alternatives&utm_content=section9_example)).
+
 - **Trade-off:** not a backlink index or daily rank tracker.
 - **Disclosure:** AnyRival is built by Iris, the author of this blog.
 

@@ -65,6 +65,8 @@ More importantly: Trending compounds. We appeared 28 times between August and De
 
 GitHub does not publish its Trending algorithm. But from years of observation and testing, the dominant signal is clear: **star velocity in the past 24–48 hours.**
 
+To see a repository's stars per day, use the free [GitHub Star Tracker](/tools/github-star-tracker/).
+
 What this means practically:
 - A repo gaining 100 stars today ranks above one that gained 10,000 stars last year
 - Your total star count is almost irrelevant for Trending eligibility
@@ -153,6 +155,8 @@ This is why 28 appearances happened: not because we did 28 full launches, but be
 ### README optimization (prerequisite)
 
 Before you try for Trending, your README needs to convert. A developer who lands on your repo from Trending has 10–15 seconds to decide whether to star it. If the README doesn't immediately answer "what is this and why does it matter," they leave without starring — and you lose the Trending benefit.
+
+Draft a repository README with the [GitHub README Generator](/tools/github-readme-generator/).
 
 Your README must have:
 - **Hero GIF or screenshot above the fold** — developers are visual, show don't tell

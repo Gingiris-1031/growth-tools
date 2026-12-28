@@ -43,11 +43,20 @@
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [
-            {"@type": "Question", "name": "What is the Gingiris Growth Diagnostic?", "acceptedAnswer": {"@type": "Answer", "text": "A free 2-minute interactive assessment that identifies your startup's primary growth bottleneck — whether it's awareness, acquisition, activation, retention, monetization, or referral — and provides personalized playbook recommendations based on your product type, growth stage, and budget."}},
-            {"@type": "Question", "name": "How does the growth diagnostic work?", "acceptedAnswer": {"@type": "Answer", "text": "Answer 6 questions about your product (type, stage, key metric, funnel bottleneck, channels tried, budget). The diagnostic engine scores your growth readiness, identifies your primary bottleneck, and recommends specific Gingiris AI playbooks you can install into Claude Code or Cursor for step-by-step execution."}},
-            {"@type": "Question", "name": "Is the growth diagnostic free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, 100% free. No signup, no email required. Get your full growth diagnosis and playbook recommendations instantly."}},
-            {"@type": "Question", "name": "What growth strategies does it recommend?", "acceptedAnswer": {"@type": "Answer", "text": "Based on your answers, it recommends from 40+ battle-tested playbooks covering Product Hunt launches, open source marketing, B2B SaaS growth, ASO, KOL outreach, SEO/GEO, community building, and more. Each playbook is installable as an AI agent skill."}},
-            {"@type": "Question", "name": "Who created this growth diagnostic?", "acceptedAnswer": {"@type": "Answer", "text": "Built by Iris Wei (生姜iris), former COO of AFFiNE (33K GitHub stars) and Forbes Asia 30 Under 30. The diagnostic logic is based on her Growth Finder framework and repeated launch and growth work with startup teams."}}
+            {"@type": "Question", "name": "Is the growth diagnostic free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. No signup and no email. The diagnosis is computed in your browser; only the stage and bottleneck you pick are counted anonymously in analytics."}},
+            {"@type": "Question", "name": "How is the result decided?", "acceptedAnswer": {"@type": "Answer", "text": "Your product type and stage set the starting diagnosis and channel weights, the funnel stage you pick sets the first fix, and your channels and budget shape the action plan. It is a rule-based starting point, not a substitute for your own data."}},
+            {"@type": "Question", "name": "What should I do after the diagnosis?", "acceptedAnswer": {"@type": "Answer", "text": "Run the first action for two weeks and measure it before adding another channel. For acquisition or activation problems, start with five user interviews."}}
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tools.gingiris.com/"},
+            {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://tools.gingiris.com/tools/"},
+            {"@type": "ListItem", "position": 3, "name": "Growth Diagnostic", "item": "https://tools.gingiris.com/tools/growth-diagnostic/"}
         ]
     }
     </script>
@@ -206,6 +215,15 @@
     .card-enter { animation: cardIn 0.35s ease; }
     @keyframes cardIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
 .diag-guide{line-height:1.7;margin-top:48px}.diag-guide h2{margin:28px 0 12px}.diag-guide ol{padding-left:20px}.diag-guide li{margin-bottom:8px}.diag-guide a{color:var(--accent,inherit);text-decoration:underline}.diag-guide details{border:1px solid var(--border,#ddd);border-radius:8px;padding:12px 16px;margin-bottom:10px}.diag-guide summary{cursor:pointer;font-weight:700}.diag-guide details p{margin-top:8px}
+    .related { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+    .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+    .section-title { font-size: 26px; font-weight: 700; margin-bottom: 28px; letter-spacing: -0.2px; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 20px; }
+    .related-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: border-color 0.15s, transform 0.15s; display: block; color: var(--text); text-decoration: none; }
+    .related-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .related-card h4 { font-size: 15px; font-weight: 650; margin-bottom: 6px; color: var(--text); }
+    .related-card p { font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
+    .related-link { font-size: 13px; color: var(--accent); font-weight: 500; }
 </style>
 <link rel="stylesheet" href="/assets/css/tool-interface-brand.css">
 <link rel="stylesheet" href="/assets/css/brand-vis.css">
@@ -228,9 +246,13 @@
       <div class="logo-divider"></div>
       <span class="logo-sub">Growth Diagnostic</span>
     </a>
-    <div class="breadcrumb">
-      <a href="https://tools.gingiris.com/">Tools</a><span>/</span>Growth Diagnostic
-    </div>
+    <nav class="breadcrumb">
+      <a href="https://tools.gingiris.com">Home</a>
+      <span>›</span>
+      <a href="https://tools.gingiris.com/tools">Tools</a>
+      <span>›</span>
+      Growth Diagnostic
+    </nav>
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">🌙</button>
   </div>
 </header>
@@ -278,9 +300,9 @@
     <h2>What You Get</h2>
     <p>A stage-specific diagnosis, one recommended focus channel, a 3-step action plan and install commands for the matching AI playbooks. Want the full method with templates? See the <a href="/playbooks/">Gingiris playbooks</a>.</p>
     <h2>FAQ</h2>
-    <details><summary>Is the growth diagnostic free?</summary><p>Yes. No signup and no email. The diagnosis is computed in your browser; only the stage and bottleneck you pick are counted anonymously in analytics.</p></details>
-    <details><summary>How is the result decided?</summary><p>Your product type and stage set the starting diagnosis and channel weights, the funnel stage you pick sets the first fix, and your channels and budget shape the action plan. It is a rule-based starting point, not a substitute for your own data.</p></details>
-    <details><summary>What should I do after the diagnosis?</summary><p>Run the first action for two weeks and measure it before adding another channel. For acquisition or activation problems, start with five <a href="/blog/2026/03/25/how-to-conduct-user-interviews-the-937interview-framework-that-found-pmf/">user interviews</a>.</p></details>
+    <details class="faq-item"><summary>Is the growth diagnostic free?</summary><p>Yes. No signup and no email. The diagnosis is computed in your browser; only the stage and bottleneck you pick are counted anonymously in analytics.</p></details>
+    <details class="faq-item"><summary>How is the result decided?</summary><p>Your product type and stage set the starting diagnosis and channel weights, the funnel stage you pick sets the first fix, and your channels and budget shape the action plan. It is a rule-based starting point, not a substitute for your own data.</p></details>
+    <details class="faq-item"><summary>What should I do after the diagnosis?</summary><p>Run the first action for two weeks and measure it before adding another channel. For acquisition or activation problems, start with five <a href="/blog/2026/03/25/how-to-conduct-user-interviews-the-937interview-framework-that-found-pmf/">user interviews</a>.</p></details>
   </div>
 </div>
 
@@ -305,6 +327,23 @@
 <div id="results" class="hidden"></div>
 
 </div>
+
+<section class="related">
+  <div class="section-label">More tools</div>
+  <h2 class="section-title">Related tools</h2>
+  <div class="related-grid">
+    <a href="/tools/ph-comment-generator/" class="related-card">
+      <h4>💬 Product Hunt Comment Generator</h4>
+      <p>Prepare editable Product Hunt maker drafts from facts you supply.</p>
+      <span class="related-link">Use the tool →</span>
+    </a>
+    <a href="/tools/show-hn-checker/" class="related-card">
+      <h4>Show HN Checker</h4>
+      <p>Review a Show HN title, demo access and launch plan before posting.</p>
+      <span class="related-link">Check a draft →</span>
+    </a>
+  </div>
+</section>
 
 <script>
 const questions=[{id:'product_type',title:'What type of product are you building?',desc:'This determines which growth channels work best.',options:[{value:'saas',label:'B2B SaaS',icon:'💼',desc:'Web app sold to businesses'},{value:'oss',label:'Open Source',icon:'⭐',desc:'OSS with commercial layer'},{value:'ai',label:'AI Product',icon:'🤖',desc:'AI-powered tool or platform'},{value:'mobile',label:'Mobile App',icon:'📱',desc:'iOS/Android app'},{value:'devtool',label:'Developer Tool',icon:'⚡',desc:'CLI, SDK, API, IDE extension'},{value:'consumer',label:'Consumer Web',icon:'🌐',desc:'B2C web or marketplace'}]},{id:'stage',title:'What stage is your product at?',desc:'Growth tactics differ dramatically by stage.',options:[{value:'pre_launch',label:'Pre-launch',icon:'🥚',desc:'Building, no public users'},{value:'launch',label:'Launch Phase',icon:'🚀',desc:'About to launch or <30 days'},{value:'cold_start',label:'Cold Start',icon:'🧊',desc:'Launched but <100 WAU'},{value:'growth',label:'Growing',icon:'📈',desc:'Steady growth, optimizing'},{value:'scale',label:'Scaling',icon:'🏔️',desc:'$1M+ ARR or 10K+ DAU'}]},{id:'metric',title:"What's your primary growth metric?",desc:'The one number you check every morning.',options:[{value:'signups',label:'New Signups',icon:'📊',desc:'Daily/total registrations'},{value:'revenue',label:'Revenue / MRR',icon:'💰',desc:'Monthly recurring revenue'},{value:'stars',label:'GitHub Stars',icon:'⭐',desc:'Community & visibility'},{value:'dau',label:'DAU / MAU',icon:'👥',desc:'Active users'},{value:'downloads',label:'App Downloads',icon:'📲',desc:'Store installs'},{value:'none',label:'Not sure yet',icon:'🤷',desc:"Haven't defined it"}]},{id:'bottleneck',title:'Where does your funnel break?',desc:'Where users drop off or where you feel the most pain.',options:[{value:'awareness',label:'Awareness',icon:'👀',desc:"People don't know we exist"},{value:'acquisition',label:'Acquisition',icon:'🎣',desc:'Traffic but low signups'},{value:'activation',label:'Activation',icon:'⚡',desc:"Signups don't reach aha moment"},{value:'retention',label:'Retention',icon:'🔄',desc:"Users don't come back"},{value:'monetization',label:'Monetization',icon:'💸',desc:"Users love it but won't pay"},{value:'referral',label:'Referral',icon:'📣',desc:'No word-of-mouth'}]},{id:'channels',title:'Which channels have you tried?',desc:'Select all that apply.',multi:true,options:[{value:'seo',label:'SEO / Content',icon:'🔍'},{value:'social',label:'Social Media',icon:'🐦'},{value:'ph',label:'Product Hunt',icon:'🏆'},{value:'community',label:'Community / Reddit',icon:'💬'},{value:'paid',label:'Paid Ads',icon:'📢'},{value:'kol',label:'KOL / Influencers',icon:'🤝'},{value:'email',label:'Email',icon:'📧'},{value:'none',label:'None yet',icon:'❌'}]},{id:'budget',title:"What's your growth budget?",desc:'Helps prioritize organic vs paid channels.',options:[{value:'zero',label:'$0 — Bootstrap',icon:'🌱',desc:'Pure organic, sweat equity'},{value:'low',label:'<$1K/month',icon:'💵',desc:'Minimal budget'},{value:'mid',label:'$1K–$10K/month',icon:'💰',desc:'Can invest in select channels'},{value:'high',label:'$10K+/month',icon:'🏦',desc:'Serious budget'}]}];

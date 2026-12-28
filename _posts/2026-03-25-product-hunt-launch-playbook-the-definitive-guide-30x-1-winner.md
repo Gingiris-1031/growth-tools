@@ -9,7 +9,7 @@ image: "https://tools.gingiris.com/assets/images/blog-product-hunt-launch.jpg"
 description: "30 daily wins decoded: a T-6 to T-0 preparation sprint, positioning, launch assets, authentic community engagement, and post-launch momentum."
 faq:
   - q: "What results is this Product Hunt playbook based on?"
-    a: "Between 26 February 2024 and 31 May 2025, launches using Iris's Product Hunt playbook won #1 Product of the Day 30 times, finished top 3 of the week 10 times and top 5 of the month twice, including one #1 Product of the Month (Wegic). Across 2020–2026 Iris has led 30+ #1 Product of the Day launches for multiple products, not for AFFiNE alone."
+    a: "Between 2024-02-26 and 2025-05-31, launches using Iris's Product Hunt playbook won #1 Product of the Day 30 times, finished top 3 of the week 10 times and top 5 of the month twice, including one #1 Product of the Month (Wegic). These results span multiple products, not AFFiNE alone."
   - q: "How do you get #1 on Product Hunt?"
     a: "No ethical tactic guarantees #1. The controllable factors are a launch-ready product, clear positioning, a real milestone, authentic community awareness, fast and thoughtful maker replies, and a full-day team plan. Never buy votes, create fake accounts, or coordinate artificial voting patterns."
   - q: "How do you prepare for a Product Hunt launch?"
@@ -21,12 +21,23 @@ faq:
 gumroad_url: "https://gingiris.gumroad.com/l/zxamur"
 gumroad_title: "Product Hunt Launch Action Guide"
 gumroad_desc: "The step-by-step manual behind 30 Product Hunt #1 launches: pre-launch preparation, launch-day execution, comment scripts and hunter selection."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-29
 ---
 
-> **Direct answer:** A Product Hunt launch playbook is a coordinated plan for positioning, launch assets, authentic audience communication, launch-day support, measurement, and post-launch follow-up. It can improve discovery and feedback, but no compliant tactic guarantees a leaderboard position.
+> **Direct answer:** Between 2024-02-26 and 2025-05-31, launches using Iris's Product Hunt playbook won **#1 Product of the Day 30 times**, finished **top 3 of the week 10 times** and **top 5 of the month twice**, including one **#1 Product of the Month** (Wegic). These results span multiple products, not AFFiNE alone.
 
-> **Track record behind this playbook:** between 26 February 2024 and 31 May 2025, launches using Iris's Product Hunt playbook won **#1 Product of the Day 30 times**, finished **top 3 of the week 10 times** and **top 5 of the month twice**, including one **#1 Product of the Month** (Wegic). The written retrospective has been read by 500+ projects, and at least 30 teams that followed it step by step reached #1 Product of the Day. These wins span multiple products, not AFFiNE alone.
+| Result (2024-02-26 to 2025-05-31) | Count |
+|---|---:|
+| #1 Product of the Day | 30 |
+| Top 3 Product of the Week | 10 |
+| Top 5 Product of the Month | 2 |
+| #1 Product of the Month | 1 (Wegic) |
+
+Named launches include InsForge (#1 Product of the Day) and Wegic (#1 Product of the Month).
+
+Source: Iris's Product Hunt launch records.
+
+The written retrospective has been read by 500+ projects, and at least 30 teams that followed it step by step reached #1 Product of the Day.
 
 > **Product Hunt 打榜文档是什么？** 它是一份从发布前准备、产品页素材、发布日值班到发布后转化的执行清单。Product Hunt 不公开完整排序公式；准备时应以真实用户反馈、产品可用性和后续转化为目标，不能购买或直接索要 upvote。以下清单来自 Iris 参与的多次发布实践，其中经验数字属于项目样本，不代表平台保证。
 
@@ -75,7 +86,6 @@ The results below come from Iris's own Product Hunt retrospective, which lists e
 | Top 5 Product of the Month | 2 (including one #1 Product of the Month, Wegic) |
 
 - Across 2020–2026, Iris has led 30+ #1 Product of the Day launches for multiple products. Never read the 30 wins as AFFiNE's alone.
-- The retrospective has been read by 500+ projects; at least 30 teams that followed it step by step reached #1 Product of the Day.
 - Iris's rule of thumb: launch on Product Hunt only after signup-to-paid conversion passes about 10%. Before that, use Product Hunt for competitor research.
 
 Product Hunt does not publish its ranking formula. Tactics below are project observations, not platform guarantees. Official mechanics are linked to Product Hunt's own help center.
@@ -94,7 +104,6 @@ Before I share any tactics, you should know what this is based on:
 - **30x Product Hunt #1 Daily**
 - **10x PH Weekly Top 3**
 - **2x PH Monthly Top 5 (including 1x Monthly #1)**
-- At least 30 teams that followed the written playbook step by step reached their own daily #1
 
 This guide was first written after AFFiNE's February 2024 launch. It's been updated with everything learned since.
 

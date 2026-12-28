@@ -42,6 +42,29 @@
         "author": { "@type": "Organization", "name": "Gingiris", "url": "https://tools.gingiris.com/" }
     }
     </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tools.gingiris.com/"},
+            {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://tools.gingiris.com/tools/"},
+            {"@type": "ListItem", "position": 3, "name": "PH Comment Generator", "item": "https://tools.gingiris.com/tools/ph-comment-generator/"}
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": "What does the Product Hunt comment generator create?", "acceptedAnswer": {"@type": "Answer", "text": "It creates eight editable maker drafts, including maker introductions, product details, question replies, feedback invitations, use-case discussions, limits and availability notes, updates, and closing notes."}},
+            {"@type": "Question", "name": "Does it post comments to Product Hunt automatically?", "acceptedAnswer": {"@type": "Answer", "text": "No. The drafts stay editable in your browser; nothing is posted automatically."}},
+            {"@type": "Question", "name": "What happens if I leave product facts blank?", "acceptedAnswer": {"@type": "Answer", "text": "Missing facts are marked with [TODO: ...] placeholders. Replace them with verified information before posting."}},
+            {"@type": "Question", "name": "Do I need a signup or API key?", "acceptedAnswer": {"@type": "Answer", "text": "No. The generator runs in your browser without a signup or API key."}}
+        ]
+    }
+    </script>
     
 <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -130,12 +153,16 @@
     .comment-text { font-size: 15px; line-height: 1.6; color: var(--text-secondary); }
 
     /* Related */
+    .sections { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
     .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 20px; }
     .related-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: border-color 0.15s, transform 0.15s; display: block; color: var(--text); text-decoration: none; }
     .related-card:hover { border-color: var(--accent); transform: translateY(-2px); }
     .related-card h4 { font-size: 15px; font-weight: 650; margin-bottom: 6px; color: var(--text); }
     .related-card p { font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
     .related-link { font-size: 13px; color: var(--accent); font-weight: 500; }
+    .faq-item { border: 1px solid var(--border, rgba(0,0,0,.16)); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+    .faq-item summary { cursor: pointer; font-weight: 600; }
+    .faq-item p { margin-top: 8px; }
 
     /* Footer */
     .footer { border-top: 1px solid var(--border); padding: 20px 24px; text-align: center; color: var(--text-muted); font-size: 13px; }
@@ -314,6 +341,17 @@
             <div class="comment-item"><div class="comment-type">📝 Maker Update</div><div class="comment-text">Update: [TODO: verified update, date, and evidence; omit if unavailable].</div></div>
         </div>
     </section>
+
+    <section class="sections">
+        <div class="section-label">Questions</div>
+        <h2 class="section-title">FAQ</h2>
+        <div class="faq-list">
+            <details class="faq-item"><summary>What does the Product Hunt comment generator create?</summary><p>It creates eight editable maker drafts, including maker introductions, product details, question replies, feedback invitations, use-case discussions, limits and availability notes, updates, and closing notes.</p></details>
+            <details class="faq-item"><summary>Does it post comments to Product Hunt automatically?</summary><p>No. The drafts stay editable in your browser; nothing is posted automatically.</p></details>
+            <details class="faq-item"><summary>What happens if I leave product facts blank?</summary><p>Missing facts are marked with [TODO: ...] placeholders. Replace them with verified information before posting.</p></details>
+            <details class="faq-item"><summary>Do I need a signup or API key?</summary><p>No. The generator runs in your browser without a signup or API key.</p></details>
+        </div>
+    </section>
     
     <section class="related">
         <div class="section-label">Growth Resources</div>
@@ -333,6 +371,23 @@
                 <h4>📚 Gingiris Launch Playbooks</h4>
                 <p>The Product Hunt, open-source marketing and AI B2B go-global manuals behind 30 Product Hunt #1 launches and AFFiNE's 0→33K stars. Consultation is not included.</p>
                 <span class="related-link">Get the playbooks on Gumroad →</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="related">
+        <div class="section-label">More tools</div>
+        <h2 class="section-title">Related tools</h2>
+        <div class="related-grid">
+            <a href="/tools/growth-diagnostic/" class="related-card">
+                <h4>🫚 Growth Strategy Diagnostic</h4>
+                <p>Answer questions about your product, stage, bottleneck, channels and budget to see a rule-based diagnosis and action plan.</p>
+                <span class="related-link">Use the tool →</span>
+            </a>
+            <a href="/tools/show-hn-checker/" class="related-card">
+                <h4>Show HN Checker</h4>
+                <p>Review a Show HN title, demo access and launch plan before posting.</p>
+                <span class="related-link">Check a draft →</span>
             </a>
         </div>
     </section>
