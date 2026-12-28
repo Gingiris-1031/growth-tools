@@ -4,13 +4,25 @@
 
 # Growth Tools — 出海增长工具库 & 实战博客
 
-### Best growth tools for startups & SaaS — 100+ curated tools, 46 SEO articles, free startup marketing resources
+Build a GitHub issue form, check a launch draft or inspect a repository’s star history.
+
+| Task | Try it | Check the result |
+|---|---|---|
+| Collect a reproducible bug report | [Customize the YAML](https://tools.gingiris.com/tools/github-issue-generator/?utm_source=github&utm_medium=readme&utm_campaign=growth-tools&utm_content=issue_form) | [Complete Acme CLI example](examples/issue-forms/bug_report.yml) |
+| Review a Show HN draft | [Check a title and demo](https://tools.gingiris.com/tools/show-hn-checker/?utm_source=github&utm_medium=readme&utm_campaign=growth-tools&utm_content=show_hn) | Check the 80-character limit including the prefix and review access to the demo. |
+| Inspect a launch spike | [Check GitHub stars](https://tools.gingiris.com/tools/github-star-tracker/?utm_source=github&utm_medium=readme&utm_campaign=growth-tools&utm_content=star_history) | Compare the dates of new stars with your release timeline. |
+
+### How do I add a bug report form to GitHub?
+
+Copy the [example YAML](examples/issue-forms/bug_report.yml) to `.github/ISSUE_TEMPLATE/bug_report.yml` on your default branch. Replace Acme CLI with your project name. Enable Issues and open **New issue → Bug Report**. The form asks for the problem, steps to reproduce, expected behavior and version. Remove secrets from logs before attaching them.
+
+[GitHub’s issue form syntax](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms)
 
 [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/growth-tools?style=social)](https://github.com/Gingiris-1031/growth-tools/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Gingiris-1031/growth-tools?style=social)](https://github.com/Gingiris-1031/growth-tools/network/members)
 [![GitHub watchers](https://img.shields.io/github/watchers/Gingiris-1031/growth-tools?style=social)](https://github.com/Gingiris-1031/growth-tools/watchers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Blog-gingiris.tools-blue)](https://tools.gingiris.com/blog/)
+[![Website](https://img.shields.io/badge/Blog-tools.gingiris.com-blue)](https://tools.gingiris.com/blog/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Gingiris-1031/growth-tools/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/Gingiris-1031/growth-tools?color=blue)](https://github.com/Gingiris-1031/growth-tools/commits/main)
 [![Contributors](https://img.shields.io/github/contributors/Gingiris-1031/growth-tools?color=orange)](https://github.com/Gingiris-1031/growth-tools/graphs/contributors)
@@ -25,7 +37,7 @@
 
 > 💡 **Need a 1-on-1 consultation on SEO, open source growth, or global launch strategy?**
 >
-> Book a session at **[gingiris.tools](https://tools.gingiris.com)** — 1:1 sessions, startup coaching, and retainer options.
+> [Open-source growth consulting](https://gingiris.com/en/services/open-source-growth-consulting?utm_source=github&utm_medium=readme&utm_campaign=growth-tools&utm_content=consulting)
 > Or reach out directly: [Telegram @WeiYipei](https://t.me/Iris_carrot)
 
 ---
@@ -78,10 +90,10 @@ If this resource saves you time or helps you grow — a GitHub Star ⭐ helps ot
 
 ### What's Inside
 
-| Resource | Count | Link |
+| Resource | Format | Link |
 |:---------|:------|:-----|
-| 📝 SEO Blog Articles | 46 posts | [gingiris.tools/blog/](https://tools.gingiris.com/blog/) |
-| 🛠️ Free Growth Tools | 3 tools | [gingiris.tools/tools/](https://tools.gingiris.com/tools/) |
+| 📝 SEO Blog Articles | Guides | [tools.gingiris.com/blog/](https://tools.gingiris.com/blog/) |
+| 🛠️ Free Growth Tools | Interactive | [tools.gingiris.com/tools/](https://tools.gingiris.com/tools/) |
 | 🔧 Curated Growth Tools | 100+ tools | [README below ↓](#-social-listening--analytics) |
 
 ### Blog Posts by Topic
@@ -152,10 +164,10 @@ If this resource saves you time or helps you grow — a GitHub Star ⭐ helps ot
 
 ### 内容索引
 
-| 资源 | 数量 | 链接 |
+| 资源 | 形式 | 链接 |
 |:-----|:-----|:-----|
-| 📝 SEO 博客文章 | 46 篇 | [gingiris.tools/blog/](https://tools.gingiris.com/blog/) |
-| 🛠️ 免费增长工具 | 3 个 | [gingiris.tools/tools/](https://tools.gingiris.com/tools/) |
+| 📝 SEO 博客文章 | 指南 | [tools.gingiris.com/blog/](https://tools.gingiris.com/blog/) |
+| 🛠️ 免费增长工具 | 在线使用 | [tools.gingiris.com/tools/](https://tools.gingiris.com/tools/) |
 | 🔧 精选增长工具库 | 100+ | [见下方 ↓](#-社媒监听--分析-social-listening--analytics) |
 
 ### 文章分类
@@ -382,7 +394,7 @@ Want all four playbooks? Get the **Open-Source Project Integrated Marketing Acti
 | 🐦 Twitter | [@WeiYipei](https://x.com/WeiYipei) |
 | 💼 LinkedIn | [Yipei Wei](https://www.linkedin.com/in/yipei-wei-550825105/) |
 | 💬 Telegram | [@WeiYipei](https://t.me/Iris_carrot) |
-| 🌐 Website | [gingiris.tools](https://tools.gingiris.com) |
+| 🌐 Website | [tools.gingiris.com](https://tools.gingiris.com) |
 | 📱 即刻 | 生姜iris |
 | 📧 公众号 | 云宝的桃花坞 |
 
