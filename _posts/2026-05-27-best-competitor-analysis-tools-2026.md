@@ -56,6 +56,7 @@ Before naming specific tools, understand the categories. You can mix-and-match a
 ### Category 2: SEO-focused competitor research
 **Best for**: deep keyword analysis, backlink intelligence, content gap finding
 **Examples**: Ahrefs ($129/month), SEMrush ($139/month), Moz ($99/month)
+For cheaper options, see AnyRival's [Semrush alternatives](https://www.anyrival.com/alternatives/semrush.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=best-competitor-analysis-tools-2026&utm_content=seo_category) and [SpyFu alternatives](https://www.anyrival.com/alternatives/spyfu.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=best-competitor-analysis-tools-2026&utm_content=seo_category) comparisons.
 **Strengths**: deepest backlink data + keyword data on the planet
 **Weaknesses**: misses non-SEO signals (Product Hunt, GitHub, pricing changes, social)
 
@@ -120,6 +121,8 @@ I'm biased here — I built [AnyRival](https://www.anyrival.com) (formerly Analo
 
 Ahrefs has the largest backlink index in the industry (35T+ links). For pure SEO competitor analysis — figuring out what keywords your competitor ranks for, where their backlinks come from, what content is driving their traffic — nothing else comes close. The catch: it doesn't tell you anything about their Product Hunt launches, GitHub presence, or pricing changes. You need a second tool for those.
 
+If $129/month is more than you need, compare [Ahrefs alternatives](https://www.anyrival.com/alternatives/ahrefs.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=best-competitor-analysis-tools-2026&utm_content=ahrefs_section).
+
 **Verdict**: Buy if SEO is >50% of your acquisition strategy. Skip if you're earlier-stage and need broader signals.
 
 ### #3 Best for enterprise sales enablement: **Crayon**
@@ -141,6 +144,8 @@ The catch: it's enterprise-priced, requires 3-6 weeks of onboarding, and most fo
 SimilarWeb's data quality drops sharply for small or new websites — anyone with under 10K monthly visits often gets "insufficient data." For mid-to-large competitors, it's the gold standard. The free tier gives you basic numbers; the paid tier unlocks channel breakdowns and keyword overlap.
 
 **Verdict**: Get the free tier for spot checks. Pay for it only if traffic intelligence is the #1 thing you're optimizing for.
+
+For a free search-traffic spot check, try the [website traffic checker](https://www.anyrival.com/tools/website-traffic-checker?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=best-competitor-analysis-tools-2026&utm_content=similarweb_section), or compare [Similarweb alternatives by data type](https://www.anyrival.com/alternatives/similarweb.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=best-competitor-analysis-tools-2026&utm_content=similarweb_section).
 
 ### #5 Best for pricing / landing page change monitoring: **Visualping**
 

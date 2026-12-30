@@ -29,6 +29,8 @@ faq:
 
 For a one-off competitor brief, compare [AnyRival's Similarweb alternatives guide](https://www.anyrival.com/alternatives/similarweb.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=similarweb-alternatives&utm_content=short_answer). If you only need a search-traffic estimate, try the [website traffic checker](https://www.anyrival.com/tools/website-traffic-checker?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=similarweb-alternatives&utm_content=short_answer_checker) before choosing a subscription.
 
+Example output: similarweb.com had an estimated 1,531,821 monthly Google US organic visits in December 2026, and 98.2% of them landed on pages other than its homepage ([full breakdown](https://www.anyrival.com/tools/traffic/similarweb-com.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=similarweb-alternatives&utm_content=example_output)).
+
 ## TL;DR
 
 | Question you want answered | Best fit | Starting price |

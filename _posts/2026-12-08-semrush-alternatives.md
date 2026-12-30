@@ -29,6 +29,8 @@ faq:
 
 For a one-off competitor teardown rather than a daily SEO suite, see [AnyRival's Semrush alternatives comparison](https://www.anyrival.com/alternatives/semrush.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=semrush-alternatives&utm_content=short_answer). To check whether a competitor traffic estimate is available first, use the [website traffic checker](https://www.anyrival.com/tools/website-traffic-checker?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=semrush-alternatives&utm_content=short_answer_checker).
 
+Example output: semrush.com had an estimated 1,553,148 monthly Google US organic visits in December 2026 ([full breakdown](https://www.anyrival.com/tools/traffic/semrush-com.html?utm_source=tools_gingiris&utm_medium=referral&utm_campaign=semrush-alternatives&utm_content=example_output)).
+
 ## TL;DR
 
 - **Closest full replacement:** Ahrefs (Lite $129/mo).

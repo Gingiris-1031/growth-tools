@@ -5,7 +5,7 @@ date: 2026-04-06
 tags: [producthunt, startup, marketing, growth]
 canonical_url: https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/
 seo_title: "After Product Hunt Launch: 7 Ways to Keep the Momentum Going"
-seo_description: "Won Product Hunt #1 — now what? Traffic drops 80-90% in 72 hours. Here's the exact follow-through system from 30x daily #1 experience."
+seo_description: "Won Product Hunt #1 — now what? Traffic drops 80-90% in 72 hours. Here's the exact follow-through system from 30+ daily #1 wins across products."
 keywords: [product hunt launch, product hunt marketing, startup launch, launch momentum]
 last_modified_at: 2026-06-02
 faq:
@@ -30,14 +30,14 @@ It wasn't. Traffic was down 70%. By hour 36: down 85%.
 
 I had launched on PH before. I knew the drop was coming. What I didn't fully understand yet was that the drop is not the event — the launch is the event, and everything you do in the next 30 days determines whether it turns into something durable or just becomes a screenshot in a Notion page. (I have a lot of screenshots in my Notion pages from launches where I forgot this.)
 
-Here's what the follow-through system looks like after 30 #1 wins.
+Here's what the follow-through system looks like after 30+ daily #1 wins across products.
 
 ## Key Stats
 
 | Metric | Data |
 |--------|------|
 | PH traffic drop within 72 hours | 80–90% |
-| AFFiNE Product Hunt #1 wins | 30× |
+| Iris's Product Hunt #1 wins across products | 30+ |
 | Weekly badge exposure vs. Daily | 7× |
 | Monthly badge exposure vs. Daily | 30× |
 

@@ -5,19 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GitHub Star Tracker: Free Star History Chart for Any Repo</title>
     <meta name="title" content="GitHub Star Tracker: Free Star History Chart for Any Repo">
-    <meta name="description" content="Free GitHub star tracker: see any repo's current stars, star history chart and stars per day, plus the 30 most starred GitHub repositories. No signup.">
+    <meta name="description" content="Free GitHub star tracker: see any repo's current stars, star history chart and stars per day, plus free ways to get more GitHub stars without buying them. No signup.">
     <meta name="author" content="Gingiris">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tools.gingiris.com/tools/github-star-tracker/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tools.gingiris.com/tools/github-star-tracker/">
     <meta property="og:title" content="GitHub Star Tracker: Free Star History Chart for Any Repo">
-    <meta property="og:description" content="See any repository's stars, star history and stars per day. Free, no signup.">
+    <meta property="og:description" content="Free GitHub star tracker: see any repo's current stars, star history chart and stars per day, plus free ways to get more GitHub stars without buying them.">
     <meta property="og:image" content="https://tools.gingiris.com/assets/images/blog-github-stars.jpg">
     <meta property="og:site_name" content="Gingiris Growth Tools">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="GitHub Star Tracker: Free Star History Chart for Any Repo">
-    <meta name="twitter:description" content="See any repository's stars, star history and stars per day. Free, no signup.">
+    <meta name="twitter:description" content="Free GitHub star tracker: see any repo's current stars, star history chart and stars per day, plus free ways to get more GitHub stars without buying them.">
     <meta name="twitter:image" content="https://tools.gingiris.com/assets/images/blog-github-stars.jpg">
     <meta name="twitter:creator" content="@WeiYipei">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,7 +63,8 @@
     {"@type":"Question","name":"How do I see a GitHub repository's star history?","acceptedAnswer":{"@type":"Answer","text":"Enter owner/repo and a GitHub token, then click Track. The tool reads up to 8 evenly spaced pages of the repository's stargazer list with their starred_at timestamps and plots cumulative stars over time, ending at today's total. For very large repositories GitHub may not return deep pages; the chart then uses the points it could read."}},
     {"@type":"Question","name":"What is the most starred GitHub repository?","acceptedAnswer":{"@type":"Answer","text":"In our snapshot taken on 2026-12-08 from the GitHub search API, codecrafters-io/build-your-own-x had the most stars (567,977), followed by sindresorhus/awesome (549,156) and public-apis/public-apis (503,564). Click Refresh live to load the current top 30."}},
     {"@type":"Question","name":"Why does my star count differ from star-history.com?","acceptedAnswer":{"@type":"Answer","text":"Both read GitHub data, but sampled charts interpolate between points, and stars can be removed. The current total in this tool comes straight from the repository API, so it matches the number on GitHub."}},
-    {"@type":"Question","name":"How do I get more GitHub stars?","acceptedAnswer":{"@type":"Answer","text":"Make the repository easy to find and to try: a clear About line and topics, a README that shows the product and a one-command quick start, then launch posts on Hacker News, Product Hunt and developer communities. Never buy stars; GitHub's Acceptable Use Policies prohibit inauthentic activity."}}
+    {"@type":"Question","name":"How do I get more GitHub stars?","acceptedAnswer":{"@type":"Answer","text":"Make the repository easy to find and to try: a clear About line and topics, a README that shows the product and a one-command quick start, then launch posts on Hacker News, Product Hunt and developer communities. Never buy stars; GitHub's Acceptable Use Policies prohibit inauthentic activity."}},
+    {"@type":"Question","name":"Can I get GitHub stars for free?","acceptedAnswer":{"@type":"Answer","text":"Yes, by making the repository easy to find and try and by asking real users. Fill in the About line and topics, show the product in the README, add a one-line star request, and post on Show HN, relevant subreddits and awesome lists. Avoid star generators and star exchanges: GitHub's Acceptable Use Policies treat automated starring as rank abuse."}}
   ]
 }
     </script>
@@ -388,7 +389,22 @@ GROUP BY day ORDER BY day</code></pre>
             <details class="faq-item"><summary>What is the most starred GitHub repository?</summary><p>In our snapshot taken on 2026-12-08 from the GitHub search API, codecrafters-io/build-your-own-x had the most stars (567,977), followed by sindresorhus/awesome (549,156) and public-apis/public-apis (503,564). Click Refresh live to load the current top 30.</p></details>
             <details class="faq-item"><summary>Why does my star count differ from star-history.com?</summary><p>Both read GitHub data, but sampled charts interpolate between points, and stars can be removed. The current total in this tool comes straight from the repository API, so it matches the number on GitHub.</p></details>
             <details class="faq-item"><summary>How do I get more GitHub stars?</summary><p>Make the repository easy to find and to try: a clear About line and topics, a README that shows the product and a one-command quick start, then launch posts on Hacker News, Product Hunt and developer communities. Never buy stars; GitHub&#x27;s Acceptable Use Policies prohibit inauthentic activity.</p></details>
+            <details class="faq-item"><summary>Can I get GitHub stars for free?</summary><p>Yes, by making the repository easy to find and try and by asking real users. Fill in the About line and topics, show the product in the README, add a one-line star request, and post on Show HN, relevant subreddits and awesome lists. Avoid star generators and star exchanges: GitHub&#x27;s Acceptable Use Policies treat automated starring as rank abuse.</p></details>
         </div>
+    </section>
+
+    <section class="sections" id="free-stars">
+        <div class="section-label">Guide</div>
+        <h2 class="section-title">How to Get Free GitHub Stars (Without Buying Them)</h2>
+        <p>Free GitHub stars come from developers who find the repository useful and can tell within a minute. Star generators, bought stars and star-for-star exchanges are not free: GitHub&#x27;s Acceptable Use Policies list automated starring as rank abuse, and inflated counts don&#x27;t bring users.</p>
+        <ol class="guide-steps">
+            <li><strong>Fix what visitors see first.</strong> Add an About line, topics, a website link and a license. The checklist under the tracker above flags what is missing.</li>
+            <li><strong>Show the product at the top of the README.</strong> Put a screenshot or GIF and a one-command quick start above the fold. Draft it with the <a href="/tools/github-readme-generator/">README generator</a>.</li>
+            <li><strong>Ask the people who already use it.</strong> Add one line asking for a star in the README, the release notes and the first-run message of your CLI or app.</li>
+            <li><strong>Launch where developers look.</strong> Post a Show HN (check it first with the <a href="/tools/show-hn-checker/">Show HN checker</a>), share in subreddits whose rules allow it, and launch on Product Hunt.</li>
+            <li><strong>Get listed in awesome lists.</strong> Open a pull request that follows each list&#x27;s contribution guidelines.</li>
+            <li><strong>Measure each post.</strong> Track the repository here 24 hours and 7 days after every launch post to see which channel moved stars per day.</li>
+        </ol>
     </section>
 
     <section class="related" id="launch-curves">
@@ -595,9 +611,15 @@ GROUP BY day ORDER BY day</code></pre>
                     '<div class="st-stat"><b>' + (sampled || !stars ? recent.toFixed(1) : '—') + '</b><span>Stars/day (recent)</span></div></div>' +
                     (sampled || !stars ? '<div class="st-chart">' + chart(points) + '</div>' : '<div class="st-error">Star history needs a GitHub token: GitHub did not return stargazer pages without authentication. Add a token above and track again.</div>') +
                     '<p class="st-note">Created ' + esc(info.created_at.slice(0, 10)) + '.' + (sampled ? ' Chart uses ' + sampled + ' sampled stargazer page' + (sampled === 1 ? '' : 's') + ' plus today\'s total; lines between points are interpolated.' + (sampled < pages.length ? ' GitHub did not return ' + (pages.length - sampled) + ' of the requested pages; very large repositories often cannot be read deep into the list.' : '') : '') + '</p>' +
+                    '<p class="st-note"><a id="stBenchmark" href="/blog/2026/12/30/github-star-growth-benchmark-138-developer-tool-repos-2026/">Compare star growth across 138 developer tool repositories</a>. ' +
+                    'The median share of first-year recorded stars was 3.1% in the first week and 34.1% across the seven busiest days, which can be months apart. ' +
+                    'The study uses archived star events. This live chart samples current stargazers.</p>' +
                     '<div class="tips"><div class="tips-box"><h4>Repo SEO checklist</h4><ul>' + checks.map(function(c) { return '<li><span class="ic">' + (c[0] ? '✅' : '⚠️') + '</span><span>' + esc(c[1]) + '</span></li>'; }).join('') + '</ul></div></div>' +
                     '<div class="output-bar" style="margin-top:18px"><span class="o-label">Stars badge for your README</span><div class="output-actions"><button class="copy-btn" id="stCopy">Copy</button></div></div><pre id="stBadge"></pre>';
                 document.getElementById('stBadge').textContent = badge;
+                document.getElementById('stBenchmark').addEventListener('click', function() {
+                    trackToolEvent('github_star_benchmark_click', { source: source });
+                });
                 // Count manual lookups in standard GA4 reports without relying on custom dimensions.
                 if (entry === 'affine_launch' && source === 'manual') {
                     trackToolEvent('affine_manual_star_result');
