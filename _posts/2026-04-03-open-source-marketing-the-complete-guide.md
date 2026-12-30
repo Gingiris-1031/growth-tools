@@ -167,6 +167,7 @@ Publish technical content on launch day:
 - Hashnode (technical bloggers)
 - Personal blog (if you have one)
 - Hacker News (Submit, do not spam)
+- <a href="https://docs.daily.dev/growing-your-squad/" rel="sponsored">daily.dev Squads</a> **(Sponsored)** — You can create a free Squad for your project. Choose **Share a link** in the Squad feed, paste your tutorial URL and ask readers to try one step. For example, “Did the quickstart work on Windows? If it failed, which command stopped you?”
 
 **Content types that work:**
 - "How we built [specific technical challenge]" — honest engineering
