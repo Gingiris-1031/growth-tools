@@ -68,6 +68,7 @@ Build relationships before you have anything to sell.
 - Twitter/X (industry conversations)
 - Reddit (honest discussions)
 - Stack Overflow (problem-solving)
+- <a href="https://business.daily.dev" rel="sponsored">daily.dev</a> **(Sponsored)** — Where developers discover what to read next. It's a personalized feed of technical articles from thousands of sources, used by millions of developers through a browser extension and the web and mobile apps. Developer marketers and DevRel teams can share their own tutorials and deep-dives with the community for free through Squads, or put them in front of developers who follow specific technologies with native in-feed ads.
 
 **Community-first approach:**
 1. Join conversations (do not start with promotion)
