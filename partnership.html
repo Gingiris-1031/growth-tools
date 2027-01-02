@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Partners | Gingiris Growth Tools"
-description: "Trusted partners and collaborators in SEO, AI tools, and startup growth. Outbound links marked with rel=sponsored or nofollow for full transparency."
+title: "Sponsorships & Partners | Gingiris Growth Tools"
+description: "Sponsor a listing in an existing growth guide for $150 or a dedicated article for $350. See the daily.dev example and email Iris to discuss your product."
 canonical_url: https://tools.gingiris.com/partnership/
 lang: en
 ---
@@ -88,6 +88,36 @@ lang: en
       <p class="partners-disclosure">{{ disclosure }} <code>rel="nofollow sponsored"</code>{% if partner_language == 'en' %}.{% else %}。{% endif %}</p>
     </header>
 
+    <section class="become-partner" aria-labelledby="rates-{{ partner_language }}">
+      {% if partner_language == 'en' %}
+        <h2 id="rates-en">Sponsorship rates (USD)</h2>
+        <p><strong>$150 · Sponsored listing</strong><br>Introduce your product with a short description and link in an existing guide or comparison.</p>
+        <p><strong>$350 · Sponsored article</strong><br>A dedicated article shows readers how to use your product for a specific task.</p>
+      {% else %}
+        <h2 id="rates-zh-CN">赞助报价（美元）</h2>
+        <p><strong>$150 · 赞助条目</strong><br>在已有指南或对比文章中加入一段产品介绍和链接。</p>
+        <p><strong>$350 · 赞助专文</strong><br>用一篇独立文章演示读者如何用你的产品解决一个具体问题。</p>
+      {% endif %}
+      <p>
+        <a href="/blog/2026/03/24/developer-marketing-playbook-how-to-reach-technical-audiences-in-2026/#2-community-before-product" data-seo-cta="sponsor_example">
+          {% if partner_language == 'en' %}See the daily.dev listing in the Developer Marketing Playbook{% else %}查看开发者营销指南中的 daily.dev 赞助条目{% endif %}
+        </a>
+      </p>
+      {% if partner_language == 'en' %}
+        <p>Both formats carry a Sponsored label and links with <code>rel="sponsored"</code>.</p>
+        <p>Email me your product URL, target audience and preferred format. I’ll review the fit, confirm the placement with you and send a PayPal invoice. I publish after payment clears.</p>
+        {% assign subject = 'Growth Tools sponsorship inquiry' %}
+        {% assign brief = 'Product URL: |Target audience: |Preferred format: ' %}
+      {% else %}
+        <p>两种合作均标注 Sponsored，付费链接使用 <code>rel="sponsored"</code>。</p>
+        <p>请发邮件告诉我产品网址、目标用户和你希望的合作方式。我会先审核产品是否适合读者，与你确认方案后发送 PayPal 账单。款项到账后，我会发布内容。</p>
+        {% assign subject = 'Growth Tools 赞助询价' %}
+        {% assign brief = '产品网址：|目标用户：|合作方式（赞助条目或赞助专文）：' %}
+      {% endif %}
+      <a class="partner-cta" data-seo-cta="sponsor_email"
+         href="mailto:iris.wei@gingiris.com?subject={{ subject | url_encode | replace: '+', '%20' }}&amp;body={{ brief | url_encode | replace: '+', '%20' | replace: '%7C', '%0D%0A' }}">iris.wei@gingiris.com</a>
+    </section>
+
     <article class="partner-card" aria-labelledby="alignify-{{ partner_language }}">
       <div class="partner-meta"><span class="featured-badge">{{ featured_label }}</span><span>{{ category }}</span></div>
       <h2 id="alignify-{{ partner_language }}">Alignify</h2>
@@ -122,6 +152,29 @@ lang: en
   const controls = page.querySelector('.partners-languages');
   const buttons = controls.querySelectorAll('button');
   const views = page.querySelectorAll('[data-partners-view]');
+  const guides = {{ site.posts | map: 'sponsor_guide' | compact | jsonify }};
+  const guide = new URLSearchParams(location.search).get('guide');
+  const source = guides.includes(guide) ? guide : '';
+  if (source) {
+    page.querySelectorAll('[data-seo-cta="sponsor_email"]').forEach(link => {
+      const email = new URL(link.href);
+      email.searchParams.set('subject', email.searchParams.get('subject') + ' [' + source + ']');
+      link.href = email.href.replace(/\+/g, '%20');
+    });
+  }
+  page.querySelectorAll('[data-seo-cta]').forEach(link => {
+    link.addEventListener('click', () => {
+      if (typeof gtag === 'function') {
+        gtag('event', 'seo_cta_click', {
+          cta_type: link.dataset.seoCta,
+          cta_location: 'partnership',
+          sponsor_guide: source,
+          page_path: location.pathname,
+          language: link.closest('[lang]').lang
+        });
+      }
+    });
+  });
   buttons.forEach(button => {
     button.addEventListener('click', () => {
       const language = button.dataset.partnersLanguage;

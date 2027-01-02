@@ -1,5 +1,6 @@
 ---
 layout: post
+sponsor_guide: developer-marketing
 title: "Developer Marketing Playbook: How to Reach Technical Audiences in 2026"
 date: 2026-03-24
 canonical_url: https://tools.gingiris.com/blog/2026/03/24/developer-marketing-playbook-how-to-reach-technical-audiences-in-2026/

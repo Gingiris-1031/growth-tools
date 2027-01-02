@@ -28,6 +28,15 @@ html:not([data-theme="dark"]) body:has(.partners-page):not([data-theme="dark"]) 
   overflow-wrap: anywhere;
 }
 .partners-page [hidden] { display: none !important; }
+/* Supplement the shared WenKai subset with the missing partnership characters. */
+@font-face {
+  font-family: "Partners CJK";
+  src: url("../fonts/Partners-CJK.woff2") format("woff2");
+  font-display: swap;
+}
+#partners-zh-CN {
+  font-family: "Josefin Slab", "LXGW WenKai", "Partners CJK", "PingFang SC", "Microsoft YaHei", sans-serif !important;
+}
 .partners-page :is(h1, h2, h3) {
   font-family: "Gingiris Partners Display", "PingFang SC", "Microsoft YaHei", serif;
   font-weight: 400;
