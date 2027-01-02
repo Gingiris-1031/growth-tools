@@ -74,6 +74,10 @@ layout: default
           {% assign duplicate_heading = opening_heading | append: '</h1>' %}
           {{ content | remove_first: duplicate_heading }}
         {% else %}{{ content }}{% endif %}
+        {% if page.sponsor_guide and page.privacy_strict != true %}
+        <p><a href="{{ '/partnership/' | relative_url }}?guide={{ page.sponsor_guide | url_encode }}#rates-en"
+              data-seo-cta="sponsor_rates" data-placement="guide_footer">Sponsor this guide · See rates from $150</a></p>
+        {% endif %}
     </div>
 
     {% if page.collection == 'posts' and page.privacy_strict != true %}

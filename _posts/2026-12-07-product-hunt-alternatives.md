@@ -1,5 +1,6 @@
 ---
 layout: post
+sponsor_guide: product-hunt-alternatives
 title: "10 Product Hunt Alternatives: Free vs Paid Launch Options"
 seo_title: "10 Product Hunt Alternatives: Free vs Paid Launch Options"
 seo_description: "Compare 10 launch sites. TinyLaunch offers a free queue, Show HN requires a working project and BetaList charges for every submission."
